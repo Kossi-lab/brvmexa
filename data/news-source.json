@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T22:00:19.567Z",
+ "updatedAt": "2026-11-28T22:15:13.932Z",
  "items": [
   {
    "id": "gn-3fes47",
@@ -231,22 +231,6 @@
    "tries": 1
   },
   {
-   "id": "gn-pfcddy",
-   "title": "Bridge Bank Group (BBGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "symbols": [
-    "BBGC"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
    "id": "gn-1x5tkjz",
    "title": "BRVM : 4,9 milliards $ de capitalisation perdus en dix séances de baisse",
    "summary": null,
@@ -259,6 +243,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-pfcddy",
+   "title": "Bridge Bank Group (BBGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-27T00:17:49.000Z",
+   "symbols": [
+    "BBGC"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "sika-65984",
