@@ -74,8 +74,11 @@
     }).concat(stocks.map(function (q) {
       return '<span class="ticker-item"><b>' + esc(q.symbol) + '</b><span class="num">' + price(q.close) + '</span><span class="num ' + tone(q.change) + '">' + pct(q.change) + '</span></span>';
     })).join('');
+    // Samedi et dimanche (heure d'Abidjan = GMT) : la Bourse est fermée
+    var ferme = [0, 6].indexOf(new Date().getUTCDay()) !== -1;
     document.querySelectorAll('[data-bx-ticker]').forEach(function (el) {
-      el.innerHTML = '<div class="ticker-track">' + tickerItems + tickerItems + '</div>';
+      el.innerHTML = (ferme ? '<div class="ticker-closed"><span>Séance fermée</span></div>' : '') +
+        '<div class="ticker-track">' + tickerItems + tickerItems + '</div>';
     });
 
     // Carte flottante de l'accueil
@@ -92,7 +95,10 @@
 
     document.querySelectorAll('[data-bx-market]').forEach(function (box) {
       var session = box.querySelector('[data-bx-session]');
-      if (session) session.textContent = 'Séance du ' + sessionLabel(quotes.sessionDate);
+      if (session) {
+        session.textContent = ferme ? 'Séance fermée' : 'Séance du ' + sessionLabel(quotes.sessionDate);
+        session.classList.toggle('is-closed', ferme);
+      }
 
       var ixBox = box.querySelector('[data-bx-indices]');
       if (ixBox) {

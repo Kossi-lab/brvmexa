@@ -2502,3 +2502,11 @@ body.gt-on .al, body.nx-open .al { display: none; }
   .ec-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 4px; }
   .ec-tabs a { flex-direction: column; gap: 4px; padding: 9px 4px; font-size: .78rem; white-space: normal; text-align: center; line-height: 1.2; }
 }
+
+/* Week-end : séance fermée (bandeau et carte « Le marché aujourd'hui ») */
+.ticker-closed { position: absolute; left: 0; top: 0; bottom: 0; z-index: 3; display: flex; align-items: center; padding: 0 14px 0 12px; background: var(--bg-2); }
+.ticker-closed span { background: #E5372C; color: #fff; font-weight: 800; font-size: .82rem; line-height: 1; padding: 7px 11px; border-radius: 6px; white-space: nowrap; }
+.live.is-closed::before { background: #E5372C; box-shadow: 0 0 0 4px rgba(229, 55, 44, .18); animation: none; }
+/* Alice : uniquement le visage dans le bouton (le nom reste dans la fenêtre) */
+.al-launch { padding: 0 6px; }
+.al-lbl { display: none; }

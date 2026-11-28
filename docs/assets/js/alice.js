@@ -151,7 +151,7 @@
       '<div class="al-nudge" hidden role="status"><button type="button" class="al-nudge-x" aria-label="Masquer">×</button>' +
         '<b>Une question ?</b> Je vous montre où trouver chaque information du site.</div>' +
       '<button type="button" class="al-launch" aria-haspopup="dialog" aria-expanded="false" aria-label="Ouvrir Alice, l’assistante BRVMexa">' +
-        '<span class="al-face" aria-hidden="true">' + ALICE + '</span><span class="al-dot" aria-hidden="true"></span><span class="al-lbl">Alice</span></button>';
+        '<span class="al-face" aria-hidden="true">' + ALICE + '</span><span class="al-dot" aria-hidden="true"></span></button>';
     document.body.appendChild(root);
     root.querySelector('.al-launch').addEventListener('click', toggle);
     root.querySelector('.al-nudge-x').addEventListener('click', function () { nudge(false); ss('al-nudge', '1'); });
