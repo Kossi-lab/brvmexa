@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T20:30:16.897Z",
+ "updatedAt": "2026-11-28T20:45:25.649Z",
  "items": [
   {
    "id": "gn-3fes47",
@@ -212,6 +212,22 @@
    "publishedAt": "2026-11-27T08:50:00Z",
    "symbols": [],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-wlw5cj",
+   "title": "Coris Bank International (CBIBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-27T08:00:00.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "skip",
    "tries": 1
   },
   {
@@ -736,22 +752,6 @@
    "publishedAt": "2026-11-25T11:12:00Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-wlw5cj",
-   "title": "Coris Bank International (CBIBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-25T10:52:09.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "skip",
    "tries": 1
   },
   {
