@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-11-29T06:30:15.935Z",
+ "updatedAt": "2026-11-29T06:45:18.023Z",
  "items": [
+  {
+   "id": "gn-1f8b0ps",
+   "title": "Fortune de Yérim Sow : ce que Bridge Bank vaut en bourse",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGeTlmcm8zR0VGZWNMdk40MmZqYWlEdXFYTFVXM0NSMk1hdEJHSkJ3MGhuU3VYalZldnpQckdXLTZraHJQU2lDV2FHUG5Za1FYQjA0YkgwLXlCX0U2bUZQTUtjdUNQaXlp?oc=5",
+   "image": null,
+   "source": "Afrique sur 7",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-29T06:38:00.000Z",
+   "symbols": [
+    "BBGC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-3fes47",
    "title": "L'hebdo des marchés financiers : unis et Johannesburg rebondissent, la BRVM décroche, les grandes IPO animent la cote",
@@ -4295,22 +4311,6 @@
    "premium": false,
    "publishedAt": "2026-11-05T08:00:00.000Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65506",
-   "title": "BRVM : NEI Ceda paie le prix de son résultat",
-   "summary": "La BRVM termine la séance de ce mercredi sur une note légèrement négative, pénalisée par le repli de plusieurs valeurs,...",
-   "url": "https://www.sikafinance.com/marches/brvm-nei-ceda-paie-le-prix-de-son-resultat_65506",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-04T16:59:00Z",
-   "symbols": [
-    "NEIC"
-   ],
    "status": "done",
    "tries": 1
   }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T06:30:15.938Z",
+ "updatedAt": "2026-11-29T06:45:18.026Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,32 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1f8b0ps",
+   "title": "Analyse de la valorisation boursière de Bridge Bank dans le portefeuille de Yérim Sow",
+   "summary": "Le 29 novembre 2026, une analyse s'est penchée sur la valorisation boursière de Bridge Bank, un actif clé au sein du patrimoine de l'homme d'affaires Yérim Sow.",
+   "body": [
+    "Dans un contexte marqué par les mouvements sur les marchés financiers, l'attention s'est portée ce 29 novembre 2026 sur la capitalisation boursière de Bridge Bank. Cet établissement financier constitue un élément central des investissements détenus par Yérim Sow.",
+    "L'étude de cette valorisation permet de mieux appréhender le poids de Bridge Bank au sein du portefeuille de l'investisseur. Cette évaluation reflète la dynamique actuelle de l'institution bancaire sur la place boursière."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1f8b0ps",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-29T06:38:00.000Z",
+   "writtenAt": "2026-11-29T06:45:18.023Z",
+   "symbols": [
+    "BBGC"
+   ],
+   "origin": {
+    "name": "Afrique sur 7",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGeTlmcm8zR0VGZWNMdk40MmZqYWlEdXFYTFVXM0NSMk1hdEJHSkJ3MGhuU3VYalZldnpQckdXLTZraHJQU2lDV2FHUG5Za1FYQjA0YkgwLXlCX0U2bUZQTUtjdUNQaXlp?oc=5",
+    "title": "Fortune de Yérim Sow : ce que Bridge Bank vaut en bourse"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-3fes47",
@@ -3772,30 +3798,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/orange-dote-sa-filiale-de-capital-risque-de-250-millions-deuros-pour-investir-dans-les-startups-sur-la-periode-2027-32_65796",
     "title": "Orange dote sa filiale de capital-risque de 250 millions d’euros pour investir dans les startups sur la période 2027-32"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65795",
-   "title": "Croissance africaine : La BAD table sur 4,6% en 2026 malgré des vents contraires",
-   "summary": "La Banque africaine de développement anticipe une accélération de la croissance économique continentale pour 2026, tout en soulignant trois obstacles majeurs à surmonter.",
-   "body": [
-    "La Banque africaine de développement (BAD) a révisé à la hausse ses projections économiques pour l'Afrique, visant désormais un taux de croissance de 4,6 % pour l'année 2026. Cette perspective optimiste intervient dans un contexte global marqué par des tensions géopolitiques au Moyen-Orient, lesquelles pèsent sur les cours du pétrole et renchérissent les coûts énergétiques.",
-    "Malgré ces prévisions encourageantes, l'institution financière prévient que la trajectoire de prospérité du continent reste conditionnée par la résolution de trois défis majeurs. La capacité des économies africaines à naviguer face à ces incertitudes sera déterminante pour confirmer cette dynamique de croissance d'ici deux ans."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65795",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-17T17:11:00Z",
-   "writtenAt": "2026-11-17T17:34:00.548Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/afrique-la-bad-rehausse-a-4-6-la-prevision-de-croissance-en-2026-mais-3-defis-conditionnent-la-prosperite_65795",
-    "title": "Afrique : La BAD rehausse à 4,6% la prévision de croissance en 2026, mais 3 défis conditionnent la prospérité"
    },
    "rewritten": true
   }
