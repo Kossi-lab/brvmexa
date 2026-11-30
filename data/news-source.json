@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-11-30T18:45:25.675Z",
+ "updatedAt": "2026-11-30T19:01:05.154Z",
  "items": [
+  {
+   "id": "gn-1t22rtm",
+   "title": "BRVM : Coris Bank Côte d’Ivoire clôture son offre de 62,7 milliards FCFA dès le premier jour",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQnlIenAtbnRlUEJqQ0pYd0h2N0xpR1UwaGxlaHVtQ3Vwb0xLTmlHN1VkdHRhaDhlNG9qUkhCbHcyUTFHUEMydlpqck5tU2ZuSFNwRkk1ZE1yTkpkb3pyVUl5YndNZk93cXVSVXFMX3NPczNIU1hlZnMtS2ZsNk9nZVNQMHduLXNWeVh6M0J5aVFEeVk?oc=5",
+   "image": null,
+   "source": "beninwebtv.com",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T18:55:59.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66044",
+   "title": "Tech : 196 000 emplois supprimés dans le monde depuis janvier 2026",
+   "summary": "Les entreprises du secteur technologique ont supprimé 196 335 emplois dans le monde depuis janvier 2026. Si cette tenda...",
+   "url": "https://www.sikafinance.com/marches/tech-196-000-emplois-supprimes-dans-le-monde-depuis-janvier-2026_66044",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-11-30T18:50:00Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 1
+  },
+  {
+   "id": "sika-66043",
+   "title": "Percée de l’IA dans les pays émergents : 56% d’adoption contre la fraude financière",
+   "summary": "Les banques et institutions financières des pays émergents et en développement transforment leur façon de travai...",
+   "url": "https://www.sikafinance.com/marches/percee-de-lia-dans-les-pays-emergents-56-dadoption-contre-la-fraude-financiere_66043",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-11-30T18:45:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66041",
    "title": "La RDC signe un accord avec le Nigérian Dangote pour sécuriser ses approvisionnements en carburants",
@@ -4273,52 +4317,6 @@
    "premium": false,
    "publishedAt": "2026-11-06T16:17:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65556",
-   "title": "Sénégal : 190 millions USD pour faire émerger une nouvelle génération de PME à forte croissance",
-   "summary": "Au Sénégal, le défi n'est plus seulement de faire naître des entreprises, mais de leur donner les moyens de chang...",
-   "url": "https://www.sikafinance.com/marches/senegal-190-millions-usd-pour-faire-emerger-une-nouvelle-generation-de-pme-a-forte-croissance_65556",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-06T15:52:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65554",
-   "title": "Projet aurifère de Doropo : NSIA Banque participe à une mobilisation de 148 milliards FCFA pour une mine stratégique en Côte d’Ivoire",
-   "summary": "NSIA Banque Côte d'Ivoire, représentée par son Directeur Général Adjoint, M. Sékou SANOGO, a signé les convention...",
-   "url": "https://www.sikafinance.com/marches/projet-aurifere-de-doropo-nsia-banque-participe-a-une-mobilisation-de-148-milliards-fcfa-pour-une-mine-strategique-en-cote-divoire_65554",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-06T15:23:00Z",
-   "symbols": [
-    "NSBC"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65552",
-   "title": "Togo : Coris Bank International renouvelle sa direction pour soutenir ses ambitions de croissance",
-   "summary": "Coris Bank International Togo renouvelle son équipe dirigeante avec la nomination de Michel Kodzo GAFAN au poste de Dir...",
-   "url": "https://www.sikafinance.com/marches/togo-coris-bank-international-renouvelle-sa-direction-pour-soutenir-ses-ambitions-de-croissance_65552",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-06T14:39:00Z",
-   "symbols": [
-    "CBIBF"
-   ],
    "status": "done",
    "tries": 1
   }

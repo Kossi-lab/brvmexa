@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 30 novembre 2026
 
-> Script généré automatiquement le 2026-11-30 à 18:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (581 mots).
+> Script généré automatiquement le 2026-11-30 à 19:01 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (594 mots).
 
 ## 0:00 · Générique
 
@@ -38,8 +38,8 @@ Le groupe Yango diversifie ses activités en Côte d'Ivoire avec le lancement de
 Les annonceurs disposent désormais de formats variés pour toucher une audience active : bannières sur l'écran d'accueil, publicités durant le suivi des trajets, ou encore personnalisation des icônes de véhicules sur la carte. Cette offre vise à intégrer la marque au cœur de l'expérience quotidienne des utilisateurs.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-La RDC s'associe à la raffinerie Dangote pour sécuriser ses approvisionnements en carburants. La République démocratique du Congo a signé un protocole d'accord avec Dangote Petroleum Refinery pour diversifier ses sources d'approvisionnement en produits pétroliers et optimiser ses coûts d'achat.
-Performance boursière remarquable pour Coris Bank Côte d’Ivoire à la BRVM. L'action Coris Bank Côte d’Ivoire enregistre une progression significative sur le marché financier régional ce 30 novembre 2026.
+Coris Bank Côte d’Ivoire : succès immédiat pour l'emprunt obligataire de 62,7 milliards FCFA. L'opération de levée de fonds lancée par Coris Bank Côte d’Ivoire a été intégralement souscrite dès son ouverture, atteignant son objectif de 62,7 milliards FCFA en une seule journée.
+L'intelligence artificielle transforme les services financiers dans les pays émergents. Les institutions financières des pays émergents intègrent massivement l'intelligence artificielle pour optimiser leurs services et lutter contre la fraude, tout en faisant face à de nouveaux défis de régulation.
 
 ## 3:15 · Le mot de la fin
 
