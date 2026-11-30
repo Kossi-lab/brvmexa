@@ -1,7 +1,7 @@
-# BRVMexa Soir — vendredi 27 novembre 2026
+# BRVMexa Soir — lundi 30 novembre 2026
 
-> Script généré automatiquement le 2026-11-30 à 09:01 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (481 mots).
+> Script généré automatiquement le 2026-11-30 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,7 minutes (406 mots).
 
 ## 0:00 · Générique
 
@@ -9,37 +9,31 @@
 
 ## 0:10 · Les titres
 
-Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 27 novembre 2026.
+Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 30 novembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
-BOA Burkina Faso signe la meilleure performance du jour.
-Et dans l’actualité : Côte d'Ivoire : Yango déploie son offre publicitaire digitale pour les entreprises.
+Et à la une : Publicité digitale : Yango lance son offre Yango Ads en Côte d'Ivoire.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 453 points, en baisse de 0,05 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,06 %, et le BRVM Prestige en baisse de 0,8 %.
-Sur l’ensemble de la séance, 21 actions ont progressé, 20 ont reculé et 7 sont restées stables.
-Côté activité, environ 1,3 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 3,0 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 2,8 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 453 points, stable.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
+Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, BOA Burkina Faso gagne 7,5 % à 7 310 francs CFA.
-Suivent SAFCA CI, en hausse de 7,4 %, et BOA Niger, en hausse de 5,3 %.
-En bas du tableau, Société Ivoirienne de Banque cède 7,4 %, Servair Abidjan 7,3 % et TotalEnergies Marketing Sénégal 5,3 %.
-La valeur la plus échangée du jour est Sonatel, avec 98 876 titres, à 3 575 francs CFA, en baisse de 3,1 %.
-À noter aussi : Société Ivoirienne de Banque, très échangée, recule de 7,4 %.
-
 ## 2:00 · L’actualité du jour
 
-Dans l’actualité du jour :
-Côte d'Ivoire : Yango déploie son offre publicitaire digitale pour les entreprises. Le groupe Yango lance Yango Ads en Côte d'Ivoire, une solution permettant aux annonceurs de diffuser des campagnes publicitaires ciblées au sein de son écosystème numérique.
+Notre sujet principal ce soir : Publicité digitale : Yango lance son offre Yango Ads en Côte d'Ivoire.
+Le groupe Yango diversifie ses activités en Côte d'Ivoire avec le lancement de Yango Ads, une solution publicitaire intégrée à son application mobile pour cibler les utilisateurs lors de leurs déplacements.
+Les annonceurs disposent désormais de formats variés pour toucher une audience active : bannières sur l'écran d'accueil, publicités durant le suivi des trajets, ou encore personnalisation des icônes de véhicules sur la carte. Cette offre vise à intégrer la marque au cœur de l'expérience quotidienne des utilisateurs.
+Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
+En bref :
 Analyse de la valorisation boursière de Bridge Bank dans le portefeuille de Yérim Sow. Le 29 novembre 2026, une analyse s'est penchée sur la valorisation boursière de Bridge Bank, un actif clé au sein du patrimoine de l'homme d'affaires Yérim Sow.
 
 ## 3:15 · Le mot de la fin
 
-Le mot du jour : « obligation ». C’est un prêt que vous accordez à un État ou à une entreprise, en échange d’intérêts. Le risque et le rendement sont en général plus faibles que ceux d’une action, mais pas nuls.
+Le mot du jour : « horizon de placement ». C’est la durée pendant laquelle vous comptez garder votre argent investi. En bourse, plus l’horizon est long, plus on peut traverser les baisses passagères ; l’argent dont on a besoin à court terme ne devrait pas y être placé.
 
 ## 3:35 · BRVMexa, partout avec vous
 
