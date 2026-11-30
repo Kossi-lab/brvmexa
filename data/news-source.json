@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T11:00:39.639Z",
+ "updatedAt": "2026-11-30T11:15:21.139Z",
  "items": [
   {
    "id": "sika-66026",
@@ -25,6 +25,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-30T10:13:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66029",
+   "title": "Côte d’Ivoire : De nouvelles normes comptables pour renforcer la gestion des retraites dans 14 pays",
+   "summary": "Les organismes de prévoyance sociale (OPS) des États membres de la Conférence interafricaine de la prévoyance so...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-de-nouvelles-normes-comptables-pour-renforcer-la-gestion-des-retraites-dans-14-pays_66029",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-11-30T09:50:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4300,20 +4314,6 @@
    "symbols": [],
    "status": "done",
    "tries": 2
-  },
-  {
-   "id": "sika-65522",
-   "title": "Burkina : Le FMI prévoit plus de 87 millions USD de décaissements après deux revues de programme",
-   "summary": "Le Burkina Faso pourrait bénéficier d'un nouveau soutien financier du Fonds monétaire international (FMI), à l'issue de...",
-   "url": "https://www.sikafinance.com/marches/burkina-le-fmi-prevoit-plus-de-87-millions-usd-de-decaissements-apres-deux-revues-de-programme_65522",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-05T12:39:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
   }
  ]
 }

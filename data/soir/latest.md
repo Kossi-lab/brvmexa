@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 30 novembre 2026
 
-> Script généré automatiquement le 2026-11-30 à 11:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (592 mots).
+> Script généré automatiquement le 2026-11-30 à 11:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (583 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 30 novembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
+Au programme ce soir : une BRVM quasiment stable.
 Servair Abidjan signe la meilleure performance du jour.
 Et à la une : Publicité digitale : Yango lance son offre Yango Ads en Côte d'Ivoire.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 454 points, en hausse de 0,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,1 %, et le BRVM Prestige en hausse de 0,2 %.
-Sur l’ensemble de la séance, 14 actions ont progressé, 23 ont reculé et 11 sont restées stables.
-Côté activité, environ 276 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 1,8 %, tandis que les Industriels ferme la marche, en baisse de 4,7 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 454 points, en hausse de 0,05 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,04 %, et le BRVM Prestige en baisse de 0,1 %.
+Sur l’ensemble de la séance, 15 actions ont progressé, 20 ont reculé et 13 sont restées stables.
+Côté activité, environ 340 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 1,4 %, tandis que les Industriels ferme la marche, en baisse de 4,5 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Servair Abidjan gagne 6,3 % à 2 550 francs CFA.
-Suivent CFAO Motors CI, en hausse de 5,5 %, et Société Ivoirienne de Banque, en hausse de 4,7 %.
+Suivent CFAO Motors CI, en hausse de 5,5 %, et Coris Bank International, en hausse de 4,2 %.
 En bas du tableau, Africa Global Logistics CI cède 7,4 %, Erium CI 7,3 % et BOA Niger 6,8 %.
-La valeur la plus échangée du jour est Sonatel, avec 31 900 titres, à 3 570 francs CFA, en baisse de 0,1 %.
+La valeur la plus échangée du jour est Sonatel, avec 41 831 titres, à 3 570 francs CFA, en baisse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 

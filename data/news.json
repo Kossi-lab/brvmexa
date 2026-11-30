@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T11:00:39.641Z",
+ "updatedAt": "2026-11-30T11:15:21.140Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -63,6 +63,30 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/ghana-la-banque-centrale-restreint-les-transactions-apres-des-cyberattaques-visant-plusieurs-secteurs-de-leconomie_66025",
     "title": "Ghana : La Banque centrale restreint les transactions après des cyberattaques visant plusieurs secteurs de l’économie"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66029",
+   "title": "CIPRES : Vers une harmonisation des normes comptables des organismes de prévoyance sociale",
+   "summary": "Les organismes de prévoyance sociale de 14 pays membres de la CIPRES devront adopter de nouveaux référentiels comptables et prudentiels d'ici début 2029 pour renforcer la gestion des retraites.",
+   "body": [
+    "À l'issue d'un séminaire technique tenu à Abidjan du 23 au 27 novembre 2026, 119 cadres issus de 21 organismes de prévoyance sociale ont été formés aux nouvelles normes comptables. Ce référentiel révisé, qui inclut des indicateurs de gestion inédits et des modèles d'états financiers harmonisés, vise à améliorer la transparence et la supervision des institutions au sein des 14 États membres de la CIPRES.",
+    "Ces nouvelles règles prudentielles ont pour objectif de garantir la solvabilité et la pérennité des régimes de retraite par répartition et par capitalisation. Le ministre ivoirien de l'Emploi et de la Protection sociale, Adama Kamara, a exhorté les directions des organismes à prioriser cette transition opérationnelle, soulignant l'importance de moderniser les systèmes d'information pour sécuriser les engagements envers les assurés sociaux d'ici l'échéance de 2029."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66029",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-11-30T09:50:00Z",
+   "writtenAt": "2026-11-30T11:15:21.138Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-de-nouvelles-normes-comptables-pour-renforcer-la-gestion-des-retraites-dans-14-pays_66029",
+    "title": "Côte d’Ivoire : De nouvelles normes comptables pour renforcer la gestion des retraites dans 14 pays"
    },
    "rewritten": true
   },
@@ -3777,30 +3801,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/uemoa-le-risque-souverain-pese-sur-37-6-des-actifs-bancaires_65810",
     "title": "UEMOA : Le risque souverain pèse sur 37,6% des actifs bancaires"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-dvy0wj",
-   "title": "Nexora Securities renforce son expertise avec un suivi croisé BRVM et marchés internationaux",
-   "summary": "La société Nexora Securities annonce l'intégration d'un nouveau dispositif de suivi combinant les places boursières mondiales et la BRVM pour optimiser ses analyses financières.",
-   "body": [
-    "Depuis le 18 novembre 2026, Nexora Securities a mis en place un système de surveillance élargi. Cette initiative vise à coupler les données des marchés internationaux avec celles de la Bourse régionale des valeurs mobilières (BRVM).",
-    "L'objectif de cette démarche est de faciliter une analyse transfrontalière plus approfondie pour les acteurs du marché, en permettant une meilleure compréhension des interactions entre les places financières régionales et globales."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-dvy0wj",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-18T12:13:00.000Z",
-   "writtenAt": "2026-11-18T12:30:38.741Z",
-   "symbols": [],
-   "origin": {
-    "name": "EIN News",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVDZqbUJyOWZQMGRMTmVpR0FhZW5mX3paMk1YUlNoLUpVbnpDd2tNcUJMRmxKaDRfdFNCaVA4aXVUZU1Ea2NxLWNCdURMbXVRakdWeW9OQjRnN3FuQy12TkFPWjNlZWhsQURFMVVnSUV4d29fbmFraUFGWTdmTWh4MVZPQ2hKQnFxWVVwdFZFcGVMM2JSOUJWN0VhWW1OR19fVFB0Wm56VjBvdGstMEs0MEstVWFYdXlBYXNpYzNBVGExaWZJM3ZSRFJsWEtjODVWaFJJc3dsUW5ybkE1M3dlRE9wUmx1ZTVKdGZBaThsUQ?oc=5",
-    "title": "Nexora Securities Intègre le Suivi des Marchés Internationaux et de la BRVM pour Soutenir l'Analyse Transfrontalière"
    },
    "rewritten": true
   }
