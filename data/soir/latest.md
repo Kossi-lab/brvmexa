@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 27 novembre 2026
 
-> Script généré automatiquement le 2026-11-27 à 23:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (567 mots).
+> Script généré automatiquement le 2026-11-30 à 00:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (445 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 27 novembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
 BOA Burkina Faso signe la meilleure performance du jour.
-Et à la une : Double opération d'appel public à l'épargne pour Coris Bank International.
+Et dans l’actualité : Analyse de la valorisation boursière de Bridge Bank dans le portefeuille de Yérim Sow.
 
 ## 0:30 · La séance
 
@@ -33,13 +33,8 @@ La valeur la plus échangée du jour est Sonatel, avec 98 876 titres, à 3 575 f
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : Double opération d'appel public à l'épargne pour Coris Bank International.
-Coris Bank International dynamise le marché financier régional en lançant deux nouvelles introductions en bourse ce mercredi 26 novembre 2026. Une étape stratégique pour l'institution financière au sein de la BRVM.
-Ces initiatives visent à renforcer la présence de l'institution sur le marché financier de l'Union Économique et Monétaire Ouest-Africaine (UEMOA). Cette double opération témoigne de la volonté du groupe de poursuivre son développement stratégique à travers le levier boursier.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
-Intelligence artificielle : les défis structurels et financiers selon Moody's. Une note de Moody's souligne que les contraintes matérielles et énergétiques freinent le développement de l'IA, avec des répercussions directes sur les coûts et les investissements en Afrique.
-Évolution des principaux partenaires commerciaux de la Côte d'Ivoire sur cinq ans. La structure des échanges extérieurs ivoiriens enregistre une transformation significative, marquée par l'émergence de nouveaux acteurs dominants sur le marché international.
+Dans l’actualité du jour :
+Analyse de la valorisation boursière de Bridge Bank dans le portefeuille de Yérim Sow. Le 29 novembre 2026, une analyse s'est penchée sur la valorisation boursière de Bridge Bank, un actif clé au sein du patrimoine de l'homme d'affaires Yérim Sow.
 
 ## 3:15 · Le mot de la fin
 
