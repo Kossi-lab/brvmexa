@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 30 novembre 2026
 
-> Script généré automatiquement le 2026-11-30 à 14:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (583 mots).
+> Script généré automatiquement le 2026-11-30 à 14:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (597 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,19 @@ Et à la une : Publicité digitale : Yango lance son offre Yango Ads en Côte d'
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 460 points, en hausse de 1,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,5 %, et le BRVM Prestige en hausse de 0,8 %.
-Sur l’ensemble de la séance, 24 actions ont progressé, 17 ont reculé et 7 sont restées stables.
-Côté activité, environ 1,9 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 2,8 %, tandis que les Industriels ferme la marche, en baisse de 1,3 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 457 points, en hausse de 0,8 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,8 %, et le BRVM Prestige en hausse de 0,09 %.
+Sur l’ensemble de la séance, 23 actions ont progressé, 21 ont reculé et 4 sont restées stables.
+Côté activité, environ 2,3 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 2,0 %, tandis que les Industriels ferme la marche, en baisse de 1,2 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Coris Bank International gagne 7,5 % à 25 800 francs CFA.
-Suivent CFAO Motors CI, en hausse de 7,3 %, et BOA Mali, en hausse de 6,9 %.
+Suivent Bridge Bank Group CI, en hausse de 6,6 %, et Servair Abidjan, en hausse de 6,0 %.
 En bas du tableau, Erium CI cède 7,3 %, Ecobank Côte d’Ivoire 7,2 % et Loterie Nationale du Bénin 6,2 %.
-La valeur la plus échangée du jour est Sonatel, avec 96 103 titres, à 3 640 francs CFA, en hausse de 1,8 %.
+La valeur la plus échangée du jour est Sonatel, avec 108 128 titres, à 3 600 francs CFA, en hausse de 0,7 %.
+À noter aussi : Onatel Burkina Faso, très échangée, recule de 5,1 %.
 
 ## 2:00 · L’actualité du jour
 

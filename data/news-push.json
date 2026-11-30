@@ -1,17 +1,13 @@
 {
-<<<<<<< Updated upstream
- "lastPushAt": "2026-11-30T14:30:28.634Z",
-=======
- "lastPushAt": "2026-11-30T14:18:15.634Z",
->>>>>>> Stashed changes
+ "lastPushAt": null,
  "sent": [
+  "pin-lemag-n1",
   "gn-1iwcpdv",
   "sika-66032",
   "sika-66030",
-  "sika-66029",
-  "pin-lemag-n1",
   "sika-66026",
   "sika-66025",
+  "sika-66029",
   "sika-66024",
   "sika-66021",
   "sika-66023",
@@ -155,10 +151,6 @@
   "sika-65820",
   "sika-65819",
   "sika-65818",
-  "sika-65816",
-  "sika-65815",
-  "sika-65811",
-  "sika-65810",
-  "gn-dvy0wj"
+  "sika-65816"
  ]
 }
