@@ -1,36 +1,29 @@
 {
- "updatedAt": "2026-11-30T13:15:15.552Z",
+ "updatedAt": "2026-11-30T13:18:07.377Z",
  "sessionDate": "2026-11-30",
- "sessionTime": "13:03",
+ "sessionTime": "13:15",
  "source": "brvm.org",
- "transactionsValue": 660272411,
- "capitalisationActions": 18029937217970,
+ "transactionsValue": 693109291,
+ "capitalisationActions": 18019692930735,
  "capitalisationBonds": 13420861233011,
- "advancing": 22,
- "declining": 20,
+ "advancing": 24,
+ "declining": 18,
  "unchanged": 6,
- "totalVolume": 469121,
+ "totalVolume": 474128,
  "gainers": [
   {
    "symbol": "CBIBF",
    "shortName": "Coris Bank International",
-   "close": 25800,
-   "change": 7.5,
-   "volume": 575
-  },
-  {
-   "symbol": "BBGC",
-   "shortName": "Bridge Bank Group CI",
-   "close": 8050,
-   "change": 5.92,
-   "volume": 3348
+   "close": 25500,
+   "change": 6.25,
+   "volume": 587
   },
   {
    "symbol": "SAFC",
    "shortName": "SAFCA CI",
    "close": 3295,
    "change": 5.78,
-   "volume": 1006
+   "volume": 1036
   },
   {
    "symbol": "BOAM",
@@ -45,6 +38,13 @@
    "close": 1160,
    "change": 5.45,
    "volume": 565
+  },
+  {
+   "symbol": "BBGC",
+   "shortName": "Bridge Bank Group CI",
+   "close": 8000,
+   "change": 5.26,
+   "volume": 3645
   }
  ],
  "losers": [
@@ -60,14 +60,14 @@
    "shortName": "Erium CI",
    "close": 1265,
    "change": -7.33,
-   "volume": 2048
+   "volume": 2268
   },
   {
    "symbol": "SCRC",
    "shortName": "Sucrivoire CI",
-   "close": 1325,
-   "change": -6.69,
-   "volume": 15306
+   "close": 1350,
+   "change": -4.93,
+   "volume": 15392
   },
   {
    "symbol": "SMBC",
@@ -77,48 +77,48 @@
    "volume": 186
   },
   {
-   "symbol": "ONTBF",
-   "shortName": "Onatel Burkina Faso",
-   "close": 2895,
-   "change": -1.86,
-   "volume": 2254
+   "symbol": "SHEC",
+   "shortName": "Vivo Energy CI",
+   "close": 1710,
+   "change": -3.93,
+   "volume": 1507
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3625,
-   "change": 1.4,
-   "volume": 71848
+   "close": 3630,
+   "change": 1.54,
+   "volume": 72707
   },
   {
    "symbol": "ORAC",
    "shortName": "Orange Côte d’Ivoire",
-   "close": 18700,
-   "change": 3.95,
-   "volume": 2712
-  },
-  {
-   "symbol": "BOAC",
-   "shortName": "BOA Côte d’Ivoire",
-   "close": 10700,
-   "change": 1.66,
-   "volume": 4073
-  },
-  {
-   "symbol": "BBGC",
-   "shortName": "Bridge Bank Group CI",
-   "close": 8050,
-   "change": 5.92,
-   "volume": 3348
+   "close": 18695,
+   "change": 3.92,
+   "volume": 2726
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 36185,
-   "change": -0.04,
-   "volume": 740
+   "close": 36140,
+   "change": -0.17,
+   "volume": 1364
+  },
+  {
+   "symbol": "BOAC",
+   "shortName": "BOA Côte d’Ivoire",
+   "close": 10550,
+   "change": 0.24,
+   "volume": 4129
+  },
+  {
+   "symbol": "BBGC",
+   "shortName": "Bridge Bank Group CI",
+   "close": 8000,
+   "change": 5.26,
+   "volume": 3645
   }
  ]
 }
