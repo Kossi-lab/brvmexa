@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T09:45:23.895Z",
+ "updatedAt": "2026-11-30T10:00:28.527Z",
  "items": [
   {
    "id": "sika-66021",
@@ -12,6 +12,23 @@
    "premium": true,
    "publishedAt": "2026-11-30T09:33:00Z",
    "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66023",
+   "title": "BRVM / Semaine 47 : Sucrivoire et SETAO CI émergent d'une semaine sous tension",
+   "summary": "Le marché actions voit sa spirale baissière s'accentuer nettement avec un repli de 8,08 % à 453,34 points, après une ba...",
+   "url": "https://www.sikafinance.com/marches/brvm-semaine-47-sucrivoire-et-setao-ci-emergent-d-une-semaine-sous-tension_66023",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-11-30T09:32:00Z",
+   "symbols": [
+    "SCRC",
+    "STAC"
+   ],
    "status": "done",
    "tries": 1
   },
@@ -4297,20 +4314,6 @@
    "symbols": [
     "CFAC"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65514",
-   "title": "Après le Nigeria, l’Inde met en garde le secteur financier contre les cyberattaques dopées à l’IA",
-   "summary": "À l'instar de la Banque centrale du Nigeria, qui tirait la sonnette d'alarme en septembre dernier, le Centre ind...",
-   "url": "https://www.sikafinance.com/marches/apres-le-nigeria-linde-met-en-garde-le-secteur-financier-contre-les-cyberattaques-dopees-a-lia_65514",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-05T09:49:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }

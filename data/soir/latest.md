@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 30 novembre 2026
 
-> Script généré automatiquement le 2026-11-30 à 09:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (439 mots).
+> Script généré automatiquement le 2026-11-30 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (563 mots).
 
 ## 0:00 · Générique
 
@@ -10,17 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 30 novembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
+Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
+TotalEnergies Marketing CI signe la meilleure performance du jour.
 Et à la une : Publicité digitale : Yango lance son offre Yango Ads en Côte d'Ivoire.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 453 points, stable.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
-Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige en baisse de 0,01 %.
+Sur l’ensemble de la séance, 7 actions ont progressé, 11 ont reculé et 30 sont restées stables.
+Côté activité, environ 101 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,5 %, tandis que les Industriels ferme la marche, en baisse de 0,3 %.
 
 ## 1:15 · Le palmarès
+
+Dans le haut du tableau, TotalEnergies Marketing CI gagne 1,6 % à 2 945 francs CFA.
+Suivent BOA Mali, en hausse de 0,9 %, et BIIC Bénin, en hausse de 0,7 %.
+En bas du tableau, BOA Bénin cède 0,6 %, NEI-CEDA CI 0,6 % et Africa Global Logistics CI 0,5 %.
+La valeur la plus échangée du jour est Sonatel, avec 12 794 titres, à 3 575 francs CFA, stable.
 
 ## 2:00 · L’actualité du jour
 
@@ -30,7 +38,7 @@ Les annonceurs disposent désormais de formats variés pour toucher une audience
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
 Classement des dix principaux pays producteurs d'or en Afrique. Le continent africain consolide sa place de leader sur le marché mondial de l'or, porté par une production dynamique répartie entre plusieurs nations clés.
-Analyse de la valorisation boursière de Bridge Bank dans le portefeuille de Yérim Sow. Le 29 novembre 2026, une analyse s'est penchée sur la valorisation boursière de Bridge Bank, un actif clé au sein du patrimoine de l'homme d'affaires Yérim Sow.
+BRVM : Une 47ème semaine marquée par une forte correction du marché. Le marché actions de la BRVM a enregistré une chute marquée de 8,08 % au cours de la 47ème semaine, clôturant à 453,34 points.
 
 ## 3:15 · Le mot de la fin
 

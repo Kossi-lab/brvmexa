@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T09:45:23.896Z",
+ "updatedAt": "2026-11-30T10:00:28.532Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -39,6 +39,33 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/afrique-quels-sont-les-10-premiers-pays-producteurs-dor-sur-le-continent-_66021",
     "title": "Afrique : Quels sont les 10 premiers pays producteurs d’or sur le continent ?"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66023",
+   "title": "BRVM : Une 47ème semaine marquée par une forte correction du marché",
+   "summary": "Le marché actions de la BRVM a enregistré une chute marquée de 8,08 % au cours de la 47ème semaine, clôturant à 453,34 points.",
+   "body": [
+    "La place boursière régionale a traversé une période de turbulences lors de la semaine 47, subissant une pression vendeuse qui a entraîné l'indice principal à 453,34 points, soit une baisse de 8,08 %.",
+    "Malgré ce contexte baissier généralisé, les titres Sucrivoire et SETAO CI ont réussi à se distinguer en émergeant de cette tendance négative observée sur l'ensemble du marché."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66023",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-11-30T09:32:00Z",
+   "writtenAt": "2026-11-30T10:00:28.527Z",
+   "symbols": [
+    "SCRC",
+    "STAC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-semaine-47-sucrivoire-et-setao-ci-emergent-d-une-semaine-sous-tension_66023",
+    "title": "BRVM / Semaine 47 : Sucrivoire et SETAO CI émergent d'une semaine sous tension"
    },
    "rewritten": true
   },
@@ -3776,30 +3803,6 @@
     "name": "Linfodrome",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUWQwTmM3ajlNemV2U3NZbmVZZWdZSzI4YU96VTdtZW82encyYkFsWU1vUTcwX243WnI3OHpvODNkVWhnT1RHaVBVbkZzLTZlclNOY3JTRkxSZVBMZEJ3aERoVnVsdUtqdGgtQlk3ZzBPLWJFRTFvNFZuT0dVZ0lFZTFKdDg0dVlJa0dnQklZVDFDVnN2eFNzN0tvZ1RoWXNMVjBKczMwc0hZdVZValdsQzBHeHJ3OVlUNEE?oc=5",
     "title": "BRVM : Une banque prépare deux introductions en Bourse pour 81 milliards FCFA"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-s2rxx3",
-   "title": "BRVM : une séance marquée par une tendance baissière ce 17 novembre",
-   "summary": "La séance de cotation du 17 novembre 2026 a été dominée par les vendeurs sur le marché financier régional, entraînant une pression sur les cours.",
-   "body": [
-    "La journée boursière du 17 novembre 2026 à la Bourse régionale des valeurs mobilières (BRVM) a été caractérisée par une prédominance des ordres de vente. Cette dynamique a pesé sur l'évolution globale des titres cotés.",
-    "Les investisseurs ont manifesté un comportement prudent, favorisant les sorties sur plusieurs valeurs. Cette tendance vendeuse a ainsi dicté le rythme de la séance, reflétant un climat de marché sous tension."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-s2rxx3",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-17T23:22:20.000Z",
-   "writtenAt": "2026-11-18T00:55:11.382Z",
-   "symbols": [],
-   "origin": {
-    "name": "Financial Afrik",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS2lKSVVfcnAyVGNhY3M4NVVIU0k1OXY2bTR0YUxHQUdLTmlQRUpHMTRacHNrZHhGZktfcmtOOTFiNmxST09fX0E0SjZBaVJ6b2dSd1dfQ0l6ck9kZFp3M1NDTm9Ed2MxYUNiVTQyT3VLcVlMQzk1Ml9JeEVmLUtRNUdsc3FwVnAwcklSZGVHMDNHQnRZS0tWV19JU3VWemdTTENWQ1BsU2EtV25ESWFLMnloSkF1MkR4VDhCdktGQzNLRllieDNKRGNn?oc=5",
-    "title": "La quotidienne des marchés financiers africains : à la BRVM, la pression vendeuse l’emporte"
    },
    "rewritten": true
   }
