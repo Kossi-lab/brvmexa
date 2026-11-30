@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T22:30:25.740Z",
+ "updatedAt": "2026-11-30T22:45:24.350Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,32 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1k85ddo",
+   "title": "Succès record pour l'introduction en bourse de Coris Bank CI à la BRVM",
+   "summary": "L'offre publique de vente de Coris Bank CI a été clôturée en un temps record de 2h30, permettant de mobiliser 62,74 milliards FCFA sur le marché financier régional.",
+   "body": [
+    "La séance de cotation a été marquée par une opération exceptionnelle pour Coris Bank CI. L'offre publique de vente (OPV) lancée par l'institution a rencontré un vif succès auprès des investisseurs de la Bourse régionale des valeurs mobilières (BRVM).",
+    "En seulement deux heures et trente minutes, l'intégralité des titres mis sur le marché a été souscrite. Cette opération financière majeure a permis de lever un montant total de 62,74 milliards FCFA, illustrant l'attrait des investisseurs pour cette valeur."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1k85ddo",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T22:06:42.000Z",
+   "writtenAt": "2026-11-30T22:45:24.348Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "origin": {
+    "name": "Africtelegraph",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWVp6dlJCNFFWcU8tN1ZhLVRHczZqZ1pkdERuT2pnbjNjUUlkZjNhS2J3U05FTE5MczcxOE1nakVvUjJFQjlMX1NOR3NHdzg5ZXpqUGNYWG1MX3ZDR1NpMk1ZNUhyTWluam1FVjlrRkFPLXVnbm1hejQ2Q2ttVmJaUW45V0pHVElmXzEzRklCY0VOempYNWtrZGlpNTRQQVc2MTlTRA?oc=5",
+    "title": "Coris Bank CI boucle son OPV de 62,74 milliards FCFA en 2h30 à la BRVM"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1sxl0ne",
@@ -3790,30 +3816,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/sirexe-2026-la-cote-divoire-appelle-a-mutualiser-les-infrastructures-energetiques-a-lechelle-africaine_65834",
     "title": "SIREXE 2026 : La Côte d’Ivoire appelle à mutualiser les infrastructures énergétiques à l’échelle africaine"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1g4lzob",
-   "title": "L'emprunt obligataire de la société Swami Agri fait son entrée à la BRVM",
-   "summary": "La Bourse régionale des valeurs mobilières a officiellement intégré l'emprunt obligataire émis par Swami Agri à son compartiment obligataire.",
-   "body": [
-    "Le marché financier régional a acté, ce 19 novembre 2026, l'admission à la cote de l'emprunt obligataire lancé par l'entreprise Swami Agri.",
-    "Cette opération permet désormais aux investisseurs de négocier ces titres sur la plateforme boursière, conformément aux procédures de cotation en vigueur au sein de la BRVM."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1g4lzob",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-19T12:16:33.000Z",
-   "writtenAt": "2026-11-19T12:30:39.410Z",
-   "symbols": [],
-   "origin": {
-    "name": "LeQuotidien.sn",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSlVVZHpuSjJoMjdsdjdDaEU4czNNSVlkQmhrUW50WGVHQ3RaSEZsUWx5MGtqYmNuX21CSlZTb3l0RV9VanZqdHFldzBjRGNud2RycjY0UDN4MWYyVHN0bkJwOXJ4YWRrOE84NnpLeHFsV1lJTldZLUY5TGxVTW5RbTNNV3dGM1c0b21fWFRkWi0zem1IdEZ2NkpzZ0VIbk5QUklaLUtuR2szU2I4U2paeVdpakszUHBJSUE?oc=5",
-    "title": "Ape – Bourse régionale des valeurs mobilières : L’emprunt obligataire de Swami Agri admis à la cote"
    },
    "rewritten": true
   }

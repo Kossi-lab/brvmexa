@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T22:30:25.738Z",
+ "updatedAt": "2026-11-30T22:45:24.348Z",
  "items": [
   {
    "id": "gn-1k85ddo",
@@ -14,8 +14,8 @@
    "symbols": [
     "CBIBF"
    ],
-   "status": "new",
-   "tries": 2
+   "status": "done",
+   "tries": 3
   },
   {
    "id": "gn-1sxl0ne",
