@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T17:15:23.324Z",
+ "updatedAt": "2026-11-30T17:30:24.240Z",
  "items": [
   {
    "id": "sika-66038",
@@ -29,6 +29,20 @@
     "CBIBF"
    ],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1pitp5t",
+   "title": "BRVM : Coris Holding boucle en 2 h 30 la vente de 20 % de sa banque ivoirienne",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSjdvVVp0Q3NrNHpUQlRsVlJJakY5YnRzWGRsVWxpdG9IclYtelkyX1JCQnNTLUlNczI3U2xnQlpZWFFRc2xrNWMxUEQyNVNHeTB0YktTUjB0akNGM0R2RW00akgyMzZRYXJwQW80OWRlcHZxUnU5dUNtY3FXNU81TFpBdXFkUWxtcktwVFlTVjBnMk93X3pIRXdJUQ?oc=5",
+   "image": null,
+   "source": "EcoMatin",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T16:19:10.000Z",
+   "symbols": [],
+   "status": "new",
    "tries": 1
   },
   {
@@ -4304,20 +4318,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-06T11:57:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65547",
-   "title": "Produits de base : Les prix mondiaux attendus en hausse de 23% en 2026 sous l’effet des chocs internationaux",
-   "summary": "Les marchés mondiaux des matières premières encaissent les chocs à répétition. Après 3 années de repli, les prix de l'é...",
-   "url": "https://www.sikafinance.com/marches/produits-de-base-les-prix-mondiaux-attendus-en-hausse-de-23-en-2026-sous-leffet-des-chocs-internationaux_65547",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-06T11:40:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
