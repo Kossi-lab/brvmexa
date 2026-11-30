@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 30 novembre 2026
 
-> Script généré automatiquement le 2026-11-30 à 11:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (584 mots).
+> Script généré automatiquement le 2026-11-30 à 11:46 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (593 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 30 novembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
-CFAO Motors CI signe la meilleure performance du jour.
+Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
+BOA Mali signe la meilleure performance du jour.
 Et à la une : Publicité digitale : Yango lance son offre Yango Ads en Côte d'Ivoire.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 453 points, en baisse de 0,06 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,08 %, et le BRVM Prestige en baisse de 0,03 %.
-Sur l’ensemble de la séance, 16 actions ont progressé, 23 ont reculé et 9 sont restées stables.
-Côté activité, environ 373 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 1,2 %, tandis que les Industriels ferme la marche, en baisse de 5,4 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 453 points, en baisse de 0,09 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,02 %, et le BRVM Prestige en baisse de 0,2 %.
+Sur l’ensemble de la séance, 16 actions ont progressé, 26 ont reculé et 6 sont restées stables.
+Côté activité, environ 422 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 1,3 %, tandis que les Industriels ferme la marche, en baisse de 5,5 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, CFAO Motors CI gagne 5,5 % à 1 160 francs CFA.
-Suivent Servair Abidjan, en hausse de 4,2 %, et Coris Bank International, en hausse de 4,2 %.
+Dans le haut du tableau, BOA Mali gagne 5,7 % à 5 500 francs CFA.
+Suivent CFAO Motors CI, en hausse de 5,5 %, et Servair Abidjan, en hausse de 4,2 %.
 En bas du tableau, Africa Global Logistics CI cède 7,4 %, Erium CI 7,3 % et SETAO CI 7,3 %.
-La valeur la plus échangée du jour est Sonatel, avec 44 139 titres, à 3 570 francs CFA, en baisse de 0,1 %.
+La valeur la plus échangée du jour est Sonatel, avec 47 337 titres, à 3 565 francs CFA, en baisse de 0,3 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ Le groupe Yango diversifie ses activités en Côte d'Ivoire avec le lancement de
 Les annonceurs disposent désormais de formats variés pour toucher une audience active : bannières sur l'écran d'accueil, publicités durant le suivi des trajets, ou encore personnalisation des icônes de véhicules sur la carte. Cette offre vise à intégrer la marque au cœur de l'expérience quotidienne des utilisateurs.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+La BAD investit 10 millions d'euros dans Scanning Systems pour fluidifier le commerce. La Banque africaine de développement soutient l'expansion de l'entreprise ivoirienne Scanning Systems afin de moderniser les postes frontaliers et stimuler les échanges commerciaux en Afrique de l'Ouest.
 Sénégal : Bassirou Diomaye Faye envisage un décret pour la loi de finances 2027. Face au blocage parlementaire, le président sénégalais Bassirou Diomaye Faye assure que la loi de finances 2027 sera adoptée, n'excluant pas le recours à un décret pour garantir la continuité de l'État.
-Ghana : La Banque centrale limite les transactions suite à des cyberattaques. Face à des cyberattaques perturbant les services bancaires numériques, la Banque du Ghana a instauré des plafonds de transaction temporaires pour sécuriser le système financier.
 
 ## 3:15 · Le mot de la fin
 

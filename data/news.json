@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T11:30:24.012Z",
+ "updatedAt": "2026-11-30T11:46:02.861Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,31 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66030",
+   "title": "La BAD investit 10 millions d'euros dans Scanning Systems pour fluidifier le commerce",
+   "summary": "La Banque africaine de développement soutient l'expansion de l'entreprise ivoirienne Scanning Systems afin de moderniser les postes frontaliers et stimuler les échanges commerciaux en Afrique de l'Ouest.",
+   "body": [
+    "Le 25 novembre, le conseil d'administration de la Banque africaine de développement (BAD) a validé un financement de 10 millions d'euros, équivalant à 6,36 milliards FCFA, en faveur de Scanning Systems SA. Cette société ivoirienne, spécialisée dans la gestion de postes frontières conjoints, utilisera ces fonds pour étendre son réseau sur des corridors commerciaux clés, sous l'égide de concessions octroyées par l'UEMOA.",
+    "L'initiative vise à lever les freins logistiques qui limitent le commerce intra-régional, actuellement restreint à 13,2 % du total des échanges en Afrique de l'Ouest. En regroupant les services de contrôle douanier, policier et sanitaire au sein de plateformes numériques intégrées, ce modèle a déjà prouvé son efficacité : les délais de passage ont été réduits de plusieurs jours à quelques heures, favorisant ainsi la compétitivité et la hausse des recettes douanières.",
+    "Par cet engagement, la BAD cherche à stimuler l'implication du secteur privé dans les infrastructures régionales. En s'inscrivant dans la Nouvelle Architecture financière africaine pour le développement (NAFAD), cette opération ambitionne de créer une nouvelle classe d'actifs tout en soutenant l'intégration économique continentale, notamment dans le cadre de la ZLECAf."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66030",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-11-30T11:35:00Z",
+   "writtenAt": "2026-11-30T11:46:02.858Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/infrastructures-la-bad-injecte-10-millions-deuros-dans-livoirien-scanning-systems-pour-fluidifier-le-commerce-africain_66030",
+    "title": "Infrastructures : La BAD injecte 10 millions d’euros dans l’ivoirien Scanning Systems pour fluidifier le commerce africain"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66026",
@@ -3777,30 +3802,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/comptes-inactifs-croissance-record-pi-spi-le-defi-du-mobile-money-dans-luemoa-derriere-les-219-000-milliards-fcfa-de-transactions_65811",
     "title": "Comptes inactifs, croissance record, PI-SPI… Le défi du mobile money dans l’UEMOA derrière les 219 000 milliards FCFA de transactions"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65810",
-   "title": "UEMOA : une exposition des banques aux titres souverains atteignant 37,6%",
-   "summary": "Les établissements bancaires de l'espace UEMOA consacrent une part croissante de leurs actifs au financement des États, soulevant des interrogations sur la concentration des risques dans leurs bilans.",
-   "body": [
-    "Au 18 novembre 2026, les données révèlent que les créances sur les États représentent désormais 37,6 % des actifs totaux du secteur bancaire au sein de l'Union économique et monétaire ouest-africaine (UEMOA).",
-    "Cette tendance souligne une dépendance accrue des banques vis-à-vis du financement public, une situation qui pourrait limiter la capacité de ces institutions à diversifier leurs engagements et à soutenir le secteur privé."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65810",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-18T12:41:00Z",
-   "writtenAt": "2026-11-18T12:45:29.574Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/uemoa-le-risque-souverain-pese-sur-37-6-des-actifs-bancaires_65810",
-    "title": "UEMOA : Le risque souverain pèse sur 37,6% des actifs bancaires"
    },
    "rewritten": true
   }
