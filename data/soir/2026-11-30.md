@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 30 novembre 2026
 
-> Script généré automatiquement le 2026-11-30 à 15:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (593 mots).
+> Script généré automatiquement le 2026-11-30 à 16:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (585 mots).
 
 ## 0:00 · Générique
 
@@ -38,8 +38,8 @@ Le groupe Yango diversifie ses activités en Côte d'Ivoire avec le lancement de
 Les annonceurs disposent désormais de formats variés pour toucher une audience active : bannières sur l'écran d'accueil, publicités durant le suivi des trajets, ou encore personnalisation des icônes de véhicules sur la carte. Cette offre vise à intégrer la marque au cœur de l'expérience quotidienne des utilisateurs.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Dangote Petroleum Refinery réalise la plus grande introduction en Bourse d'Afrique. La raffinerie d'Aliko Dangote a levé 2,04 milliards de dollars lors d'une introduction en Bourse historique, visant à doubler sa capacité de production pétrolière.
 Coris Bank CI clôture son opération publique de vente en moins d'une journée. Coris Bank CI a finalisé son offre publique de vente en moins de 24 heures, une performance similaire à celle observée récemment pour Bridge Bank.
-Le Niger obtient un financement suisse de 6,8 milliards FCFA pour ses régions. Le Niger et la Suisse ont signé deux accords de financement totalisant 6,8 milliards FCFA pour soutenir le développement local, l'autonomisation des femmes et l'insertion des jeunes dans quatre régions.
 
 ## 3:15 · Le mot de la fin
 

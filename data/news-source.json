@@ -1,6 +1,36 @@
 {
- "updatedAt": "2026-11-30T15:45:21.119Z",
+ "updatedAt": "2026-11-30T16:00:57.146Z",
  "items": [
+  {
+   "id": "gn-77vec1",
+   "title": "BRVM : Coris Bank International Côte d’Ivoire boucle une OPV de 62,7 milliards FCFA en 2 h 30",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQblpZWXBkdUZtTFNnTC1GTE4wQlJGNVUtaXV5X1ZOT0FNTHF1UnRvRm9lal9HRXdOa29SSk1TNGJsRnRTUUlvd1ZZMEczUjA0RUF4SU14YkJyYjBTLU9WdzFJRTZvT3VVZ0F6dm85TXpOX1diVVlaR1lMdlpPVzVmWVdldk1fTXlvLXhxS1lfRUF3UFhPWThXX2ZtRWlmZ09nUDJKV3A3RlpBeS02bFRCZ295Mmwwbm9scmwtaHhRa3A?oc=5",
+   "image": null,
+   "source": "Burkina24.com",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T15:55:35.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "new",
+   "tries": 1
+  },
+  {
+   "id": "sika-66036",
+   "title": "Nigeria : Dangote lève 2 milliards USD en Bourse pour financer le doublement de sa raffinerie",
+   "summary": "La raffinerie de pétrole du milliardaire nigérian Aliko Dangote signe une entrée fracassante sur le marché financier. &...",
+   "url": "https://www.sikafinance.com/marches/nigeria-dangote-leve-2-milliards-usd-en-bourse-pour-financer-le-doublement-de-sa-raffinerie_66036",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-11-30T15:40:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1iwcpdv",
    "title": "BRVM : après Bridge Bank, Coris Bank CI clôture son OPV en moins de 24 heures",
@@ -159,6 +189,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-30T08:53:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-16ubuh2",
+   "title": "Les actions de la BRVM poursuivent leur baisse alors que le marché recule pour la quatrième semaine consécutive",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNekd1YTJwTnhvb2RwTzBHRUpKZlVfSHZ6VDE2bGhUSU1UZXNLb0ZvREZRVlV6dldYeV8xWUR4dDBpZEpWalEwMU51OXlYeVdvdlFQWmpqbWxQZVpfZ0pjRk5hOGxid3ZGNW1DNTZ4eWNkcWthcGM3OF9PalFYTTB4bTRhcXU4Nmc0MkpFQWFNalNKWW5wNzM2TmxaN3lwUHdZQWpJ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T00:29:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -393,36 +437,36 @@
    "tries": 1
   },
   {
-   "id": "gn-1bkqz72",
-   "title": "Saph Côte d'Ivoire (SPHC) — BRVM",
+   "id": "gn-c25ulg",
+   "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
    "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVWZyMmlqQ1JyNjFwRnlINzU3WEp4VDh1Ykszano4RXU1TzJSa3RTaklKVWN1UTZDNllocVY4d05fcDNXdVN1M0pyWDE1RU9zS2xLSzN0UEtuZVE5RExzR1N5amN3QQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWnZodnlzMzFOTjBpZDZnTGMwcTlQcndqaF9mbWlNN053QkRMRUlZMGtHUFVaM3Q2RGNQc3RjNzBXdk5VR2Y5OFgta0lidndUdGw5X3hMNUJKaXh1ejhtNkZkUXM1QQ?oc=5",
    "image": null,
    "source": "Dabafinance",
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-27T08:00:00.000Z",
    "symbols": [
-    "SPHC"
+    "NSBC"
    ],
    "status": "new",
    "tries": 0
   },
   {
-   "id": "gn-wlw5cj",
-   "title": "Coris Bank International (CBIBF) — BRVM",
+   "id": "gn-1apynbn",
+   "title": "Air Liquide Côte d'Ivoire (SIVC) — BRVM",
    "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TU9WZUExelpvaEV5MlVDV0Y5blVQalVYRmVkWXFWUVVvS3RZUXctR1dObXR5di1GeFoyc2lTN0dmNTgzbEpYVGtWdVpod0FrS0Jfc0hCcmZGTmhYakpnNEZWM3Nrdw?oc=5",
    "image": null,
    "source": "Dabafinance",
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-27T08:00:00.000Z",
    "symbols": [
-    "CBIBF"
+    "SIVC"
    ],
-   "status": "skip",
-   "tries": 1
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-pfcddy",
@@ -438,6 +482,22 @@
     "BBGC"
    ],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-wlw5cj",
+   "title": "Coris Bank International (CBIBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-27T08:00:00.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "skip",
    "tries": 1
   },
   {
@@ -4256,64 +4316,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-06T10:08:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65538",
-   "title": "InTouch et Yabx misent sur le crédit numérique pour toucher des millions d’Africains",
-   "summary": "Les transactions du quotidien pourraient bientôt devenir un nouveau point d'entrée vers le financement. À ...",
-   "url": "https://www.sikafinance.com/marches/intouch-et-yabx-misent-sur-le-credit-numerique-pour-toucher-des-millions-dafricains_65538",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-06T09:02:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65539",
-   "title": "La Côte d’Ivoire inaugure la plus grande centrale biomasse d’Afrique de l’Ouest",
-   "summary": "Inaugurée le 5 novembre 2026 à Ayébo, dans le sud-est de la Côte d'Ivoire, la centrale de 46 MW tra...",
-   "url": "https://www.sikafinance.com/marches/la-cote-divoire-inaugure-la-plus-grande-centrale-biomasse-dafrique-de-louest_65539",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-06T08:49:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65534",
-   "title": "BRVM : SICABLE rebondit après un point bas à 2 500 FCFA",
-   "summary": "La BRVM traverse une séance particulièrement difficile ce jeudi, marquée par un repli accentué de ses principaux indice...",
-   "url": "https://www.sikafinance.com/marches/brvm-sicable-rebondit-apres-un-point-bas-a-2-500-fcfa_65534",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-05T17:09:00Z",
-   "symbols": [
-    "CABC"
-   ],
-   "status": "done",
-   "tries": 2
-  },
-  {
-   "id": "sika-65533",
-   "title": "RDC : Après la confirmation du potentiel cuprifère de Molulu, Critical Metals cherche à sécuriser des débouchés commerciaux",
-   "summary": "Le britannique Critical Metals plc a engagé des discussions avec un acheteur potentiel en vue de commercialiser ...",
-   "url": "https://www.sikafinance.com/marches/rdc-apres-la-confirmation-du-potentiel-cuprifere-de-molulu-critical-metals-cherche-a-securiser-des-debouches-commerciaux_65533",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-05T15:30:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
