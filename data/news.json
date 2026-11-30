@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T20:00:28.868Z",
+ "updatedAt": "2026-11-30T20:15:25.935Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,32 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-7zq6or",
+   "title": "Succès immédiat pour l'offre de vente de Coris Bank Côte d’Ivoire à la BRVM",
+   "summary": "L'opération de vente d'actions lancée par Coris Bank Côte d’Ivoire a atteint ses objectifs dès son ouverture ce 30 novembre 2026.",
+   "body": [
+    "La séance de cotation du 30 novembre 2026 a été marquée par une clôture rapide de l'offre de vente initiée par Coris Bank Côte d’Ivoire. Les investisseurs ont manifesté un intérêt tel que l'opération a été finalisée dès le premier jour.",
+    "Cette clôture précoce témoigne d'une forte dynamique autour de la valeur au sein du marché financier régional. Les souscriptions ont permis d'atteindre les objectifs fixés par la banque dès le lancement de l'opération."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-7zq6or",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T19:35:15.000Z",
+   "writtenAt": "2026-11-30T20:15:25.932Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "origin": {
+    "name": "Bénin Web TV",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcnhFUlN6MFRfNm1QdHc3RlJSeXBrQ3NvSmlfbHpLRG5mUExQdy1lSGRyaVN4UEF6ZFFWdUhMUFBrLTlXVkdUSl9ockZoTENESUhDQjZKYldQN3dBYmZWcXJDMlk2b0t3SS16Wkx5d2FsYUwxcU5XWnRPcXZnbDBPcldhbFI?oc=5",
+    "title": "BRVM : Coris Bank Côte d’Ivoire clôture son offre de vente dès le premier jour"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1t22rtm",
@@ -3787,30 +3813,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-bassirou-diomaye-faye-impose-le-budget-rectificatif-2026-par-decret_65833",
     "title": "Sénégal : Bassirou Diomaye Faye impose le budget rectificatif 2026 par décret"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65831",
-   "title": "L'ICIEC obtient la note AA- de S&P pour ses engagements en devises étrangères",
-   "summary": "L'agence S&P Global Ratings a attribué une note de solidité financière « AA- » à l'ICIEC, renforçant la confiance des investisseurs internationaux envers cet assureur multilatéral.",
-   "body": [
-    "Le 19 novembre 2026, la Société islamique d'assurance des investissements et du crédit à l'exportation (ICIEC) a vu sa solidité financière évaluée à « AA- » par S&P Global Ratings pour ses opérations en devises étrangères. Cette notation, assortie d'une perspective stable, confirme la capacité de l'institution, membre du Groupe de la Banque islamique de développement, à respecter ses obligations internationales.",
-    "Cette reconnaissance vient compléter la note déjà obtenue pour la monnaie locale, offrant ainsi une garantie supplémentaire aux banques, investisseurs et exportateurs. Cette évaluation s'inscrit dans la dynamique de la stratégie 2026-2030 de l'organisme, qui vise à renforcer le soutien aux investissements durables et à sécuriser les transactions transfrontalières tout en respectant les principes de la finance islamique."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65831",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T11:57:00Z",
-   "writtenAt": "2026-11-19T12:00:26.795Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/la-societe-islamique-dassurance-des-investissements-et-du-credit-a-lexportation-decroche-la-note-aa-de-sp-en-devises-etrangeres_65831",
-    "title": "La Société islamique d’assurance des investissements et du crédit à l’exportation décroche la note ‘’AA-‘’ de S&P en devises étrangères"
    },
    "rewritten": true
   }
