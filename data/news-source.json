@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T01:30:33.454Z",
+ "updatedAt": "2026-11-30T01:45:23.337Z",
  "items": [
   {
    "id": "gn-1f8b0ps",
@@ -227,22 +227,6 @@
    "premium": false,
    "publishedAt": "2026-11-27T08:50:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-c25ulg",
-   "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWnZodnlzMzFOTjBpZDZnTGMwcTlQcndqaF9mbWlNN053QkRMRUlZMGtHUFVaM3Q2RGNQc3RjNzBXdk5VR2Y5OFgta0lidndUdGw5X3hMNUJKaXh1ejhtNkZkUXM1QQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "symbols": [
-    "NSBC"
-   ],
    "status": "done",
    "tries": 1
   },
@@ -4313,6 +4297,20 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-24mewh",
+   "title": "La BRVM évoque l'ouverture de l'introduction en bourse de la raffinerie Dangote",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaEJMeEdnMEk2dWIxMzktWHB5aE55VlhlV3hTR1ppcUo1UU9Tb2I4QmxPZGo3RHBjRk1KMHRfcjVqdUlEMzFwTUJvRWxFczBfQkxlTktRVWFfd0ZWTEVuQU5lYUZydXVKeENhV1gwY1I1OHpSWEZCY0FsYzJCZXYxTzROclZkT3hUWkxGVmxoMTVBNWwzWGNkbWRTS2VyZ3lXM0E?oc=5",
+   "image": null,
+   "source": "energynews.pro",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-04T08:00:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   }
  ]
 }
