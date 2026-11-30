@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 30 novembre 2026
 
-> Script généré automatiquement le 2026-11-30 à 13:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (582 mots).
+> Script généré automatiquement le 2026-11-30 à 13:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (599 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,19 @@ Et à la une : Publicité digitale : Yango lance son offre Yango Ads en Côte d'
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 458 points, en hausse de 1,0 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,1 %, et le BRVM Prestige en hausse de 1,0 %.
-Sur l’ensemble de la séance, 22 actions ont progressé, 19 ont reculé et 7 sont restées stables.
-Côté activité, environ 588 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 1,7 %, tandis que les Industriels ferme la marche, en baisse de 5,5 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 460 points, en hausse de 1,4 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,5 %, et le BRVM Prestige en hausse de 1,3 %.
+Sur l’ensemble de la séance, 22 actions ont progressé, 20 ont reculé et 6 sont restées stables.
+Côté activité, environ 660 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 2,8 %, tandis que les Industriels ferme la marche, en baisse de 4,8 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Coris Bank International gagne 6,0 % à 25 450 francs CFA.
-Suivent SAFCA CI, en hausse de 5,8 %, et BOA Mali, en hausse de 5,8 %.
-En bas du tableau, Africa Global Logistics CI cède 7,4 %, Erium CI 7,3 % et SETAO CI 7,3 %.
-La valeur la plus échangée du jour est Sonatel, avec 64 020 titres, à 3 600 francs CFA, en hausse de 0,7 %.
+Dans le haut du tableau, Coris Bank International gagne 7,5 % à 25 800 francs CFA.
+Suivent Bridge Bank Group CI, en hausse de 5,9 %, et SAFCA CI, en hausse de 5,8 %.
+En bas du tableau, Africa Global Logistics CI cède 7,4 %, Erium CI 7,3 % et Sucrivoire CI 6,7 %.
+La valeur la plus échangée du jour est Sonatel, avec 71 848 titres, à 3 625 francs CFA, en hausse de 1,4 %.
+À noter aussi : Bridge Bank Group CI, très échangée, progresse de 5,9 %.
 
 ## 2:00 · L’actualité du jour
 
