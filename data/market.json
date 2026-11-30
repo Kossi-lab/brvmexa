@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-11-30T15:00:31.778Z",
+ "updatedAt": "2026-11-30T15:03:25.402Z",
  "sessionDate": "2026-11-30",
  "sessionTime": "14:45",
  "source": "brvm.org",
- "transactionsValue": 2376560531,
+ "transactionsValue": 2377631781,
  "capitalisationActions": 17883061872135,
  "capitalisationBonds": 13420861233011,
  "advancing": 21,
  "declining": 23,
  "unchanged": 4,
- "totalVolume": 751148,
+ "totalVolume": 751293,
  "gainers": [
   {
    "symbol": "CBIBF",

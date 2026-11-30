@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T15:00:31.778Z",
+ "updatedAt": "2026-11-30T15:03:25.402Z",
  "sessionDate": "2026-11-30",
  "sessionTime": "14:45",
  "source": "brvm.org",
@@ -157,7 +157,7 @@
   {
    "symbol": "BOAS",
    "name": "BANK OF AFRICA SENEGAL",
-   "volume": 3071,
+   "volume": 3211,
    "prevClose": 7455,
    "refPrice": 7410,
    "open": 7200,
@@ -217,7 +217,7 @@
   {
    "symbol": "CIEC",
    "name": "CIE COTE D'IVOIRE",
-   "volume": 2628,
+   "volume": 2633,
    "prevClose": 4230,
    "refPrice": 4230,
    "open": 4230,
