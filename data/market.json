@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-11-30T14:15:16.306Z",
+ "updatedAt": "2026-11-30T14:18:09.786Z",
  "sessionDate": "2026-11-30",
- "sessionTime": "14:02",
+ "sessionTime": "14:15",
  "source": "brvm.org",
- "transactionsValue": 1857811586,
- "capitalisationActions": 18080523905950,
+ "transactionsValue": 1862608486,
+ "capitalisationActions": 18039206073450,
  "capitalisationBonds": 13420346973011,
  "advancing": 24,
  "declining": 17,
  "unchanged": 7,
- "totalVolume": 549432,
+ "totalVolume": 550245,
  "gainers": [
   {
    "symbol": "CBIBF",
@@ -56,6 +56,13 @@
    "volume": 2340
   },
   {
+   "symbol": "ECOC",
+   "shortName": "Ecobank Côte d’Ivoire",
+   "close": 12900,
+   "change": -7.19,
+   "volume": 1231
+  },
+  {
    "symbol": "LNBB",
    "shortName": "Loterie Nationale du Bénin",
    "close": 3650,
@@ -65,16 +72,9 @@
   {
    "symbol": "ONTBF",
    "shortName": "Onatel Burkina Faso",
-   "close": 2820,
-   "change": -4.41,
-   "volume": 3658
-  },
-  {
-   "symbol": "SDSC",
-   "shortName": "Africa Global Logistics CI",
-   "close": 2650,
-   "change": -3.81,
-   "volume": 2127
+   "close": 2800,
+   "change": -5.08,
+   "volume": 4161
   },
   {
    "symbol": "SCRC",
