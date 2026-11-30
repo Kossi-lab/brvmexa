@@ -1,6 +1,6 @@
 # BRVMexa Soir — lundi 30 novembre 2026
 
-> Script généré automatiquement le 2026-11-30 à 14:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-11-30 à 14:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (583 mots).
 
 ## 0:00 · Générique
@@ -17,17 +17,17 @@ Et à la une : Publicité digitale : Yango lance son offre Yango Ads en Côte d'
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 461 points, en hausse de 1,7 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,7 %, et le BRVM Prestige en hausse de 1,4 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 460 points, en hausse de 1,5 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,5 %, et le BRVM Prestige en hausse de 0,8 %.
 Sur l’ensemble de la séance, 24 actions ont progressé, 17 ont reculé et 7 sont restées stables.
 Côté activité, environ 1,9 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 2,8 %, tandis que les Industriels ferme la marche, en baisse de 2,8 %.
+Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 2,8 %, tandis que les Industriels ferme la marche, en baisse de 1,3 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Coris Bank International gagne 7,5 % à 25 800 francs CFA.
 Suivent CFAO Motors CI, en hausse de 7,3 %, et BOA Mali, en hausse de 6,9 %.
-En bas du tableau, Erium CI cède 7,3 %, Loterie Nationale du Bénin 6,2 % et Onatel Burkina Faso 4,4 %.
+En bas du tableau, Erium CI cède 7,3 %, Ecobank Côte d’Ivoire 7,2 % et Loterie Nationale du Bénin 6,2 %.
 La valeur la plus échangée du jour est Sonatel, avec 96 103 titres, à 3 640 francs CFA, en hausse de 1,8 %.
 
 ## 2:00 · L’actualité du jour
