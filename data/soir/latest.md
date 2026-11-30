@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 30 novembre 2026
 
-> Script généré automatiquement le 2026-11-30 à 11:46 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (593 mots).
+> Script généré automatiquement le 2026-11-30 à 12:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (581 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 30 novembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
-BOA Mali signe la meilleure performance du jour.
+Au programme ce soir : une BRVM quasiment stable.
+Servair Abidjan signe la meilleure performance du jour.
 Et à la une : Publicité digitale : Yango lance son offre Yango Ads en Côte d'Ivoire.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 453 points, en baisse de 0,09 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,02 %, et le BRVM Prestige en baisse de 0,2 %.
-Sur l’ensemble de la séance, 16 actions ont progressé, 26 ont reculé et 6 sont restées stables.
-Côté activité, environ 422 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 1,3 %, tandis que les Industriels ferme la marche, en baisse de 5,5 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 454 points, en hausse de 0,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige stable.
+Sur l’ensemble de la séance, 18 actions ont progressé, 21 ont reculé et 9 sont restées stables.
+Côté activité, environ 445 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 1,8 %, tandis que les Industriels ferme la marche, en baisse de 5,0 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, BOA Mali gagne 5,7 % à 5 500 francs CFA.
-Suivent CFAO Motors CI, en hausse de 5,5 %, et Servair Abidjan, en hausse de 4,2 %.
-En bas du tableau, Africa Global Logistics CI cède 7,4 %, Erium CI 7,3 % et SETAO CI 7,3 %.
-La valeur la plus échangée du jour est Sonatel, avec 47 337 titres, à 3 565 francs CFA, en baisse de 0,3 %.
+Dans le haut du tableau, Servair Abidjan gagne 6,3 % à 2 550 francs CFA.
+Suivent BOA Mali, en hausse de 5,7 %, et CFAO Motors CI, en hausse de 5,5 %.
+En bas du tableau, Africa Global Logistics CI cède 7,4 %, Erium CI 7,3 % et BOA Niger 6,7 %.
+La valeur la plus échangée du jour est Sonatel, avec 47 958 titres, à 3 570 francs CFA, en baisse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 
