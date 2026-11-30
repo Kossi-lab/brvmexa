@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T16:15:33.095Z",
+ "updatedAt": "2026-11-30T16:30:30.577Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,32 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1fe8oh1",
+   "title": "Performance boursière remarquable pour Coris Bank Côte d’Ivoire à la BRVM",
+   "summary": "L'action Coris Bank Côte d’Ivoire enregistre une progression significative sur le marché financier régional ce 30 novembre 2026.",
+   "body": [
+    "La séance de cotation de ce lundi 30 novembre 2026 a été marquée par une dynamique haussière notable pour le titre Coris Bank Côte d’Ivoire au sein de la Bourse régionale des valeurs mobilières.",
+    "Cette évolution positive de la valeur de l'établissement bancaire intervient dans un contexte de mouvements marqués sur les places boursières de l'Union économique et monétaire ouest-africaine."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1fe8oh1",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T16:24:33.000Z",
+   "writtenAt": "2026-11-30T16:30:30.575Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "origin": {
+    "name": "Financial Afrik",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbDR3ZktMeDZQcENTREd5OHlwQzJSZllOVzZNbFNkaFZsMnFtSXFpWWFjMHA0T0Qwd0c2UTF4Ukx1VWdlbTdEczN5NFJMOFRmRGM0bkhXYzdfb01GbmplVnV3eTdTTnRIUm92ajBBenF6ZmtrdWdyVDlWQy0ybDlaV1hORXFtcnJYTjBWTERKdUNPdFVPb1N1Q3ZidG5DMXA1bWxrVmtXM0pHR3BsMVNYMmhaRFhldkFC?oc=5",
+    "title": "Coup de Trafalgar à la BRVM : Coris Bank Côte d’Ivoire franchit le mur du son"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-77vec1",
@@ -3775,31 +3801,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/sirexe-2026-atlantic-group-accelere-son-developpement-minier_65826",
     "title": "SIREXE 2026 : Atlantic Group accélère son développement minier"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65825",
-   "title": "La fintech américaine Wave obtient une licence de monnaie électronique en RDC",
-   "summary": "La Banque centrale du Congo a accordé un agrément d'établissement de monnaie électronique à l'américain Wave, marquant une première dans le pays depuis 2015.",
-   "body": [
-    "Le 17 novembre 2026, la Banque centrale du Congo (BCC) a officiellement autorisé la fintech américaine Wave à opérer en tant qu'établissement de monnaie électronique. Cette décision porte à cinq le nombre total d'acteurs agréés sur ce segment en République démocratique du Congo, rejoignant ainsi Airtel Money, Orange Money, Vodacash et Afrimobile Money. Il s'agit de la première nouvelle licence délivrée dans ce secteur depuis septembre 2015.",
-    "Avec ce statut, Wave est désormais habilité à gérer, émettre et distribuer de la monnaie électronique de manière autonome sur le territoire congolais. Le régulateur mise sur cette arrivée pour stimuler la concurrence, diversifier les services financiers numériques et favoriser une baisse des coûts de transaction, au bénéfice des petites entreprises et des populations moins bien desservies.",
-    "Wave, qui revendique 25 millions d'utilisateurs actifs mensuels dans onze pays africains, renforce ainsi sa présence sur le continent. Contrairement à son modèle au Cameroun où elle s'appuie sur un partenariat bancaire, l'entreprise bénéficie en RDC d'une licence directe. Cette implantation fait suite à une phase de recrutement lancée localement dès septembre 2026 pour structurer ses opérations."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65825",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T09:22:00Z",
-   "writtenAt": "2026-11-19T09:45:49.478Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/rdc-lamericain-wave-decroche-une-licence-pour-proposer-des-services-de-monnaie-electronique_65825",
-    "title": "RDC : L’américain Wave décroche une licence pour proposer des services de monnaie électronique"
    },
    "rewritten": true
   }

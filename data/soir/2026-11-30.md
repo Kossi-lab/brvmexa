@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 30 novembre 2026
 
-> Script généré automatiquement le 2026-11-30 à 16:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (586 mots).
+> Script généré automatiquement le 2026-11-30 à 16:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (581 mots).
 
 ## 0:00 · Générique
 
@@ -38,8 +38,8 @@ Le groupe Yango diversifie ses activités en Côte d'Ivoire avec le lancement de
 Les annonceurs disposent désormais de formats variés pour toucher une audience active : bannières sur l'écran d'accueil, publicités durant le suivi des trajets, ou encore personnalisation des icônes de véhicules sur la carte. Cette offre vise à intégrer la marque au cœur de l'expérience quotidienne des utilisateurs.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Performance boursière remarquable pour Coris Bank Côte d’Ivoire à la BRVM. L'action Coris Bank Côte d’Ivoire enregistre une progression significative sur le marché financier régional ce 30 novembre 2026.
 Coris Bank International Côte d'Ivoire lève 62,7 milliards FCFA à la BRVM. Coris Bank International Côte d'Ivoire a réussi une Offre publique de vente d'un montant de 62,7 milliards de FCFA en un temps record de deux heures et demie.
-Tensions pétrolières au Niger : Niamey vise les partenaires chinois. Le Niger durcit le ton face aux compagnies pétrolières chinoises en raison de retards contractuels, annonçant des sanctions financières et la reprise de gisements.
 
 ## 3:15 · Le mot de la fin
 

@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-11-30T16:15:33.091Z",
+ "updatedAt": "2026-11-30T16:30:30.575Z",
  "items": [
+  {
+   "id": "gn-1fe8oh1",
+   "title": "Coup de Trafalgar à la BRVM : Coris Bank Côte d’Ivoire franchit le mur du son",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbDR3ZktMeDZQcENTREd5OHlwQzJSZllOVzZNbFNkaFZsMnFtSXFpWWFjMHA0T0Qwd0c2UTF4Ukx1VWdlbTdEczN5NFJMOFRmRGM0bkhXYzdfb01GbmplVnV3eTdTTnRIUm92ajBBenF6ZmtrdWdyVDlWQy0ybDlaV1hORXFtcnJYTjBWTERKdUNPdFVPb1N1Q3ZidG5DMXA1bWxrVmtXM0pHR3BsMVNYMmhaRFhldkFC?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T16:24:33.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-77vec1",
    "title": "BRVM : Coris Bank International Côte d’Ivoire boucle une OPV de 62,7 milliards FCFA en 2 h 30",
@@ -4301,20 +4317,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1kamwte",
-   "title": "La BRVM reporte à 2027 le lancement de son marché de produits dérivés",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFU0dDNPMG5vdlVhXzZfV2NqWGNtSWV0amVLdXA5RVh4MVlydGVWcFJjdk83LWdmaUtiQnQta1ZKenliamVpbnhYQ2NqYkVHTzd4YWQ5UHhYMGFGX1pCbW44cmxFS3gwOXktelZ3Tm92VWZ5cWdRbmI4bGFvNGhKTmdmXzIxQzc3OTlXM1BBZ2t1VmU4RFlPYlpGMXE2cjNqWF9TdFJmLS1vNmwyOV81SjVpNV9va1lqa1NQUXNEc2FQVUdmZFVfZQ?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-05T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
