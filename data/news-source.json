@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T15:30:27.333Z",
+ "updatedAt": "2026-11-30T15:45:21.119Z",
  "items": [
   {
    "id": "gn-1iwcpdv",
@@ -100,6 +100,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-30T09:50:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1g9j5b9",
+   "title": "Marché financier régional; les Etats mobilisent plus, et moins cher",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRFpwTXdVYjBvbjRVaDNvYVJvY2E5bVp6OHY2SU9nOGwtV2tlbW9taENVMWhRS014WkthcVE3N3c5b0VWekw1TDU0SlJ5NEwzVTZuOFcybjh0ZFlULVVtdHhHWHpEUGNyR2pmSXZtM3I2dzJzUklzY09hRlpUai1IcjJrUTR5NW1naVRhT3pzM1ZMQjA5WGZEbV9zLU4zeWpjN1lzVjlRLVZuakk?oc=5",
+   "image": null,
+   "source": "L'economiste du faso",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T09:34:40.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4300,20 +4314,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-05T15:30:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65532",
-   "title": "Côte d’Ivoire : Le Japon accorde 48 milliards FCFA pour la deuxième phase du projet de trois échangeurs à Abidjan",
-   "summary": "Le Japon accorde un don de 48,4 milliards FCFA à la Côte d'Ivoire dans le cadre de la deuxième phase du projet de...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-le-japon-accorde-48-milliards-fcfa-pour-la-deuxieme-phase-du-projet-de-trois-echangeurs-a-abidjan_65532",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-05T14:40:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

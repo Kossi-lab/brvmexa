@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T15:30:27.335Z",
+ "updatedAt": "2026-11-30T15:45:21.121Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -187,6 +187,30 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-diomaye-faye-necarte-pas-un-decret-de-mise-en-vigueur-de-la-loi-de-finances-2027_66024",
     "title": "Sénégal : Diomaye Faye n’écarte pas un décret de mise en vigueur de la loi de finances 2027"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-1g9j5b9",
+   "title": "Financement des États sur le marché régional : des conditions plus favorables",
+   "summary": "Au 30 novembre 2026, les États de la zone UEMOA parviennent à lever des capitaux plus importants tout en réduisant leurs coûts d'emprunt sur le marché financier régional.",
+   "body": [
+    "Le marché financier régional affiche une dynamique positive pour les émetteurs souverains. En cette fin novembre 2026, les États membres parviennent à mobiliser des volumes de financement en hausse, tout en bénéficiant de conditions de taux plus avantageuses.",
+    "Cette tendance marque une amélioration de l'accès aux ressources pour les trésors publics, qui réussissent à attirer davantage de liquidités à un coût moindre, témoignant d'une évolution favorable des conditions de levée de fonds sur la place boursière régionale."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1g9j5b9",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T09:34:40.000Z",
+   "writtenAt": "2026-11-30T15:45:21.119Z",
+   "symbols": [],
+   "origin": {
+    "name": "L'economiste du faso",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRFpwTXdVYjBvbjRVaDNvYVJvY2E5bVp6OHY2SU9nOGwtV2tlbW9taENVMWhRS014WkthcVE3N3c5b0VWekw1TDU0SlJ5NEwzVTZuOFcybjh0ZFlULVVtdHhHWHpEUGNyR2pmSXZtM3I2dzJzUklzY09hRlpUai1IcjJrUTR5NW1naVRhT3pzM1ZMQjA5WGZEbV9zLU4zeWpjN1lzVjlRLVZuakk?oc=5",
+    "title": "Marché financier régional; les Etats mobilisent plus, et moins cher"
    },
    "rewritten": true
   },
@@ -3781,30 +3805,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-quelques-eclaircies-dans-un-marche-toujours-sous-pression_65818",
     "title": "BRVM : Quelques éclaircies dans un marché toujours sous pression"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65816",
-   "title": "Gazoduc transsaharien : Le Niger intensifie ses préparatifs avec l'Algérie",
-   "summary": "Le Niger accélère les travaux préparatoires du Gazoduc transsaharien pour renforcer son rôle stratégique dans le corridor énergétique reliant le Nigeria à l'Algérie.",
-   "body": [
-    "Le 17 novembre dernier, une délégation algérienne composée de représentants du ministère des Hydrocarbures, de la SONATRACH et de l'ENAC a été reçue à Niamey par le ministère nigérien du Pétrole. Cette mission, qui s'étendra jusqu'au 20 novembre, vise à accélérer les études techniques du tracé et à définir les prochaines étapes opérationnelles pour la construction du segment nigérien du Gazoduc transsaharien (TSGP).",
-    "Ce projet, qui doit relier le Nigeria à l'Algérie via le Niger, représente un enjeu économique majeur pour Niamey. Les autorités nigériennes, appuyées par la SONIDEP et des comités interministériels, espèrent stimuler l'emploi local, diversifier les recettes publiques et favoriser le transfert de compétences. Alors que l'Algérie a déjà débuté les travaux sur son propre tronçon, le Niger cherche désormais à transformer ces concertations en réalisations concrètes pour s'imposer comme un acteur clé du transit énergétique continental."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65816",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-18T15:12:00Z",
-   "writtenAt": "2026-11-18T15:30:27.852Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/gazoduc-transsaharien-le-niger-accelere-les-preparatifs-pour-capter-les-retombees-economiques-du-projet_65816",
-    "title": "Gazoduc transsaharien : Le Niger accélère les préparatifs pour capter les retombées économiques du projet"
    },
    "rewritten": true
   }
