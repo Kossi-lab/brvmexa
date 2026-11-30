@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 30 novembre 2026
 
-> Script généré automatiquement le 2026-11-30 à 18:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (585 mots).
+> Script généré automatiquement le 2026-11-30 à 18:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (581 mots).
 
 ## 0:00 · Générique
 
@@ -38,8 +38,8 @@ Le groupe Yango diversifie ses activités en Côte d'Ivoire avec le lancement de
 Les annonceurs disposent désormais de formats variés pour toucher une audience active : bannières sur l'écran d'accueil, publicités durant le suivi des trajets, ou encore personnalisation des icônes de véhicules sur la carte. Cette offre vise à intégrer la marque au cœur de l'expérience quotidienne des utilisateurs.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+La RDC s'associe à la raffinerie Dangote pour sécuriser ses approvisionnements en carburants. La République démocratique du Congo a signé un protocole d'accord avec Dangote Petroleum Refinery pour diversifier ses sources d'approvisionnement en produits pétroliers et optimiser ses coûts d'achat.
 Performance boursière remarquable pour Coris Bank Côte d’Ivoire à la BRVM. L'action Coris Bank Côte d’Ivoire enregistre une progression significative sur le marché financier régional ce 30 novembre 2026.
-Coris Holding finalise en un temps record la cession de 20 % de sa filiale ivoirienne. L'opération de vente portant sur 20 % du capital de la filiale ivoirienne de Coris Holding a été conclue avec succès en seulement deux heures et trente minutes.
 
 ## 3:15 · Le mot de la fin
 

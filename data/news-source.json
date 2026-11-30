@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-11-30T18:00:43.513Z",
+ "updatedAt": "2026-11-30T18:15:34.395Z",
  "items": [
+  {
+   "id": "sika-66041",
+   "title": "La RDC signe un accord avec le Nigérian Dangote pour sécuriser ses approvisionnements en carburants",
+   "summary": "La République démocratique du Congo (RDC) et Dangote Petroleum Refinery and Petrochemicals ont signé, le 28 nove...",
+   "url": "https://www.sikafinance.com/marches/la-rdc-signe-un-accord-avec-le-nigerian-dangote-pour-securiser-ses-approvisionnements-en-carburants_66041",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-11-30T18:02:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66038",
    "title": "BRVM : L'OPV de Coris CI ravive les couleurs du marché",
@@ -4305,20 +4319,6 @@
    "symbols": [
     "CBIBF"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65548",
-   "title": "Côte d’Ivoire : L’État s’engage à mobiliser 5 à 10 milliards FCFA au profit de 32 pépites tech",
-   "summary": "Trois mois après l'ouverture des candidatures aux programmes Ivoire Tech Next 15 et Ivoire Tech Scale-Up, le ministre d...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-letat-sengage-a-mobiliser-5-a-10-milliards-fcfa-au-profit-de-32-pepites-tech_65548",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-06T11:57:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }

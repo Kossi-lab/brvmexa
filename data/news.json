@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T18:00:43.516Z",
+ "updatedAt": "2026-11-30T18:15:34.398Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,30 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66041",
+   "title": "La RDC s'associe à la raffinerie Dangote pour sécuriser ses approvisionnements en carburants",
+   "summary": "La République démocratique du Congo a signé un protocole d'accord avec Dangote Petroleum Refinery pour diversifier ses sources d'approvisionnement en produits pétroliers et optimiser ses coûts d'achat.",
+   "body": [
+    "Le 28 novembre 2026, Kinshasa et le groupe nigérian Dangote ont formalisé un cadre de coopération à Lagos. Ce protocole d'accord non exclusif constitue une étape préliminaire visant à préparer des transactions ponctuelles, puis un contrat à long terme. Les modalités opérationnelles, les volumes de livraison et les tarifs restent toutefois à définir lors de prochaines négociations impliquant les entreprises publiques du secteur pétrolier congolais.",
+    "L'objectif de cette démarche est de privilégier les relations directes avec les producteurs pour améliorer la compétitivité des achats et réduire la dépendance aux intermédiaires. Cette stratégie s'inscrit dans une dynamique régionale plus large, Dangote ayant récemment conclu des partenariats similaires au Cameroun et entamé des discussions pour du raffinage à façon avec la Guinée équatoriale."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66041",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-11-30T18:02:00Z",
+   "writtenAt": "2026-11-30T18:15:34.394Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/la-rdc-signe-un-accord-avec-le-nigerian-dangote-pour-securiser-ses-approvisionnements-en-carburants_66041",
+    "title": "La RDC signe un accord avec le Nigérian Dangote pour sécuriser ses approvisionnements en carburants"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66038",
@@ -3786,30 +3810,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/sirexe-2026--des-infrastructures-strategiques-sont-indispensables-a-lexploitation-optimale-et-durable-de-nos-ressources-_65828",
     "title": "SIREXE 2026 : ''Des infrastructures stratégiques sont indispensables à l’exploitation optimale et durable de nos ressources''"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1atp9td",
-   "title": "Le Directeur général de la BRVM honoré à Kigali pour son impact sur la finance africaine",
-   "summary": "Le Dr Edoh Kossi Amenounvé a reçu une distinction à Kigali en reconnaissance de son rôle dans l'essor des services financiers sur le continent.",
-   "body": [
-    "Le 19 novembre 2026, le Dr Edoh Kossi Amenounvé a été mis à l'honneur lors d'une cérémonie organisée à Kigali. Cette récompense salue son engagement et sa contribution active à l'évolution du secteur des services financiers en Afrique.",
-    "Ce prix souligne le travail accompli par le dirigeant pour renforcer l'écosystème financier régional, marquant une étape importante pour la reconnaissance des acteurs du marché boursier ouest-africain à l'échelle continentale."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1atp9td",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-19T09:59:32.000Z",
-   "writtenAt": "2026-11-19T10:00:23.468Z",
-   "symbols": [],
-   "origin": {
-    "name": "Pressecotedivoire",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPc1hrdmJDeUFEWFdEYTRfYmIzMDdJamg4eUlzUGo0bzV4dGRkWEI1Yk9Rb0I1MmlycmU4cllYVDMtaExXYS1sU2JIYWVUQmFTeWtETmtZbnZKU3VLSlFNRjdZNTV6U0JiSy1IWUJKX3FRd09fY0ZTY3BJZlFpYVNLdDhxYnltVlNNQnliRTZCNTVNZEZXMU9fMWpGOTNMN2s1eGp0RTdtODhMWXI4VDI3eUxXYWdkV191VUVaTzJIc0lzak5CVkF4WUtxZWFNRGQ0YkItallIZ2diZWtsSFlHUzBJT09ONXJ5N0FIU1Z0QWdMY2c?oc=5",
-    "title": "Bourse : Dr Edoh Kossi Amenounvé distingué à Kigali pour sa contribution au développement des services financiers en Afrique"
    },
    "rewritten": true
   }
