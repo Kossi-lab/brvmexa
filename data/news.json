@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T21:00:27.149Z",
+ "updatedAt": "2026-11-30T21:15:27.366Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,32 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1sxl0ne",
+   "title": "Coris Bank Côte d’Ivoire : une levée de fonds de 62,7 milliards FCFA réalisée en une matinée",
+   "summary": "La filiale ivoirienne du groupe Coris Bank a réussi une opération financière majeure en mobilisant 62,7 milliards FCFA sur le marché financier en seulement quelques heures.",
+   "body": [
+    "L'institution financière Coris Bank Côte d'Ivoire a marqué les esprits ce 30 novembre 2026. En une seule matinée, la banque a finalisé avec succès une opération de levée de fonds d'un montant total de 62,7 milliards FCFA.",
+    "Cette performance témoigne de la capacité de mobilisation rapide de capitaux par l'établissement sur le marché régional. Ce résultat souligne l'activité soutenue de la banque au sein de l'écosystème financier de la zone UEMOA."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1sxl0ne",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T20:58:00.000Z",
+   "writtenAt": "2026-11-30T21:15:27.363Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "origin": {
+    "name": "Afrique sur 7",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CSWNnOTFoVjZZQmk2MHpwaEV3eDkwbUJvSUk5cXJ5NGxJam4yaENrVWJqXzk2WHlYR0o0bEp3LTRQb29wclBOYUhNTXl3X0Z3cFJubGxvVmt2SGFwT3hRMjNzZ3IzOXVZNlFhTG5VVTBJeDlNYVVXRUNxWQ?oc=5",
+    "title": "Coris Bank Côte d’Ivoire : 62,7 milliards FCFA raflés en un matin"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-7zq6or",
@@ -3788,31 +3814,6 @@
     "name": "LeQuotidien.sn",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSlVVZHpuSjJoMjdsdjdDaEU4czNNSVlkQmhrUW50WGVHQ3RaSEZsUWx5MGtqYmNuX21CSlZTb3l0RV9VanZqdHFldzBjRGNud2RycjY0UDN4MWYyVHN0bkJwOXJ4YWRrOE84NnpLeHFsV1lJTldZLUY5TGxVTW5RbTNNV3dGM1c0b21fWFRkWi0zem1IdEZ2NkpzZ0VIbk5QUklaLUtuR2szU2I4U2paeVdpakszUHBJSUE?oc=5",
     "title": "Ape – Bourse régionale des valeurs mobilières : L’emprunt obligataire de Swami Agri admis à la cote"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65833",
-   "title": "Sénégal : Le président Bassirou Diomaye Faye valide le budget rectificatif 2026 par décret",
-   "summary": "Face au blocage parlementaire, le chef de l'État sénégalais a officialisé le projet de loi de finances rectificative 2026 par décret, contournant ainsi le rejet des députés.",
-   "body": [
-    "Le président Bassirou Diomaye Faye a promulgué le budget rectificatif pour l'année 2026 via le décret n° 2026-2416, daté du 19 novembre 2026. Cette mesure met fin à une impasse institutionnelle survenue après que les parlementaires ont refusé d'adopter le texte en séance plénière il y a deux semaines.",
-    "Le rejet initial, porté par le parti Pastef sous l'impulsion d'Ousmane Sonko, était motivé par des critiques sur la sincérité budgétaire et la suppression de certains projets sociaux. Les députés exigent désormais une révision des priorités budgétaires, notamment dans les secteurs de la santé, de l'éducation et des infrastructures, tout en appelant à la protection du pouvoir d'achat face aux coûts de l'énergie.",
-    "Alors que le ministre de l'Économie, des Finances et du Plan, Cheikh Diba, avait alerté sur les risques d'une absence de consensus, le gouvernement a dû agir pour débloquer la situation. La question demeure désormais de savoir si cette procédure sera reconduite pour le projet de loi de finances initiale 2027, également rejeté par les partisans du Pastef."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65833",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T12:09:00Z",
-   "writtenAt": "2026-11-19T12:30:49.806Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/senegal-bassirou-diomaye-faye-impose-le-budget-rectificatif-2026-par-decret_65833",
-    "title": "Sénégal : Bassirou Diomaye Faye impose le budget rectificatif 2026 par décret"
    },
    "rewritten": true
   }

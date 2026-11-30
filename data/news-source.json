@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-11-30T21:00:27.147Z",
+ "updatedAt": "2026-11-30T21:15:27.363Z",
  "items": [
+  {
+   "id": "gn-1sxl0ne",
+   "title": "Coris Bank Côte d’Ivoire : 62,7 milliards FCFA raflés en un matin",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CSWNnOTFoVjZZQmk2MHpwaEV3eDkwbUJvSUk5cXJ5NGxJam4yaENrVWJqXzk2WHlYR0o0bEp3LTRQb29wclBOYUhNTXl3X0Z3cFJubGxvVmt2SGFwT3hRMjNzZ3IzOXVZNlFhTG5VVTBJeDlNYVVXRUNxWQ?oc=5",
+   "image": null,
+   "source": "Afrique sur 7",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T20:58:00.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-7zq6or",
    "title": "BRVM : Coris Bank Côte d’Ivoire clôture son offre de vente dès le premier jour",
@@ -4303,22 +4319,6 @@
    "premium": false,
    "publishedAt": "2026-11-06T16:32:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1h8662y",
-   "title": "Clôture BRVM : Ecobank CI propulse la capitalisation avec un gain de près de 30 milliards FCFA",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVTlwT2M0WDI3cVpqR1pMWnlDeGY1Nl9rQ01PVURBN1dQUU1Ja2lsb3BTWWhtWDZLRTdCWFJvZFNHMmJFbEdNZWZFNDBuT1dyZXBybWx5WE9EeUJQUUwwQlFtVWhSMlJPZ3dicWFUWVdpVW1QdVhjUjNKY0tDcDdtYVBjeW5Ib3oxZ2VHY3lpMEd4RW0wbDBnNTNpTzh2MXhWWVB1R200YWptLUY4Sy1wQ292MzNQcllWQ242N3E1Nkt4R2lrMzUxSldjdnFVZE0?oc=5",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-06T16:21:15.000Z",
-   "symbols": [
-    "ECOC"
-   ],
    "status": "done",
    "tries": 1
   }
