@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T10:00:28.532Z",
+ "updatedAt": "2026-11-30T10:15:26.169Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,30 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66024",
+   "title": "Sénégal : Le président Faye envisage un décret pour valider la loi de finances 2027",
+   "summary": "Face aux blocages parlementaires, le chef de l'État sénégalais se dit prêt à utiliser les outils juridiques nécessaires pour assurer la continuité budgétaire et le fonctionnement du pays.",
+   "body": [
+    "Lors d'une récente intervention télévisée, le président Bassirou Diomaye Faye a affirmé que le Sénégal se dotera impérativement d'une loi de finances pour 2027. Face aux tensions avec l'Assemblée nationale, il a souligné sa volonté de recourir aux prérogatives que lui confère la loi pour éviter toute paralysie institutionnelle, rappelant que le cadre juridique autorise une intervention présidentielle par décret après 60 jours de désaccord.",
+    "Le chef de l'État a également fait le point sur les relations avec le FMI, précisant que les réformes budgétaires progressent et que les engagements financiers sont maintenus. Parallèlement, le gouvernement mise sur une stratégie de transformation locale des ressources naturelles, illustrée par des projets miniers tels que ceux de la Falémé, dotés d'une enveloppe de 530 milliards FCFA, visant à créer plus de 1 500 emplois et à favoriser le raffinage sur place."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66024",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-11-30T09:49:00Z",
+   "writtenAt": "2026-11-30T10:15:26.166Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/senegal-diomaye-faye-necarte-pas-un-decret-de-mise-en-vigueur-de-la-loi-de-finances-2027_66024",
+    "title": "Sénégal : Diomaye Faye n’écarte pas un décret de mise en vigueur de la loi de finances 2027"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66021",
@@ -3779,30 +3803,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
     "title": "Bridge Bank Group (BBGC) — BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1fub1n7",
-   "title": "BRVM : Une institution bancaire projette deux nouvelles introductions en Bourse",
-   "summary": "Une banque s'apprête à introduire deux entités sur le marché financier régional, pour une valeur totale de 81 milliards FCFA.",
-   "body": [
-    "Le paysage boursier de l'UEMOA devrait s'enrichir prochainement. Une institution bancaire a annoncé son intention de mener deux opérations d'introduction en Bourse au sein de la BRVM.",
-    "Ces deux projets d'entrée sur le marché financier affichent une valorisation globale de 81 milliards FCFA. Cette initiative, datée du 18 novembre 2026, marque une étape significative pour le dynamisme de la place boursière régionale."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1fub1n7",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-18T00:05:55.000Z",
-   "writtenAt": "2026-11-18T00:55:02.986Z",
-   "symbols": [],
-   "origin": {
-    "name": "Linfodrome",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUWQwTmM3ajlNemV2U3NZbmVZZWdZSzI4YU96VTdtZW82encyYkFsWU1vUTcwX243WnI3OHpvODNkVWhnT1RHaVBVbkZzLTZlclNOY3JTRkxSZVBMZEJ3aERoVnVsdUtqdGgtQlk3ZzBPLWJFRTFvNFZuT0dVZ0lFZTFKdDg0dVlJa0dnQklZVDFDVnN2eFNzN0tvZ1RoWXNMVjBKczMwc0hZdVZValdsQzBHeHJ3OVlUNEE?oc=5",
-    "title": "BRVM : Une banque prépare deux introductions en Bourse pour 81 milliards FCFA"
    },
    "rewritten": true
   }

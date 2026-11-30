@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-11-30T10:00:28.527Z",
+ "updatedAt": "2026-11-30T10:15:26.167Z",
  "items": [
+  {
+   "id": "sika-66024",
+   "title": "Sénégal : Diomaye Faye n’écarte pas un décret de mise en vigueur de la loi de finances 2027",
+   "summary": "Au Sénégal, le président de la République Bassirou Diomaye Faye s'est prononcé publiquement sur le blocage des lois de ...",
+   "url": "https://www.sikafinance.com/marches/senegal-diomaye-faye-necarte-pas-un-decret-de-mise-en-vigueur-de-la-loi-de-finances-2027_66024",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-11-30T09:49:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66021",
    "title": "Afrique : Quels sont les 10 premiers pays producteurs d’or sur le continent ?",
@@ -4298,22 +4312,6 @@
    "premium": true,
    "publishedAt": "2026-11-05T10:40:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65515",
-   "title": "Le bénéfice de CFAO Mobility CI recule de 27 % au 1er semestre 2026",
-   "summary": "Nonobstant le maintien de sa position de leader sur le marché ivoirien de la distribution automobile, avec 38 % de part...",
-   "url": "https://www.sikafinance.com/marches/le-benefice-de-cfao-mobility-ci-recule-de-27-au-1er-semestre-2026_65515",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-05T09:55:00Z",
-   "symbols": [
-    "CFAC"
-   ],
    "status": "done",
    "tries": 1
   }
