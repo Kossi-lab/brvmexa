@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T16:45:27.478Z",
+ "updatedAt": "2026-11-30T17:00:36.709Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,39 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66038",
+   "title": "La BRVM rebondit grâce au groupe Coris et met fin à sa série de baisses",
+   "summary": "Après dix séances de repli, la BRVM repart à la hausse ce lundi, soutenue par le succès de l'OPV de Coris CI et la performance de Coris Bank International BF.",
+   "body": [
+    "La Bourse régionale des valeurs mobilières a retrouvé des couleurs en ce début de semaine, mettant un terme à une série de plus de dix séances consécutives dans le rouge. Le mouvement haussier a profité au BRVM-Composite qui monte de 0,59 % à 456,03 points. De leur côté, le BRVM-30 s'octroie 0,63 % à 220,84 points et le BRVM-Prestige s'accroît de 0,25 % à 172,45 points. Néanmoins, ce rebond demeure sélectif puisque 23 actions ont fini en repli contre 21 en progression, sur un total de 44 titres ayant varié.",
+    "L'actualité a été marquée par les activités du groupe Coris. L'introduction en Bourse de sa filiale en Côte d'Ivoire, lancée ce lundi, s'est conclue par une clôture anticipée dès avant la fin de la matinée en raison de la vente totale des actions proposées. Sur le marché secondaire, l'action Coris Bank International BF a affiché la plus forte hausse en grimpant de 7,50 % pour atteindre 25 800 FCFA, générant un apport de 57,6 milliards FCFA à la capitalisation boursière. D'autres valeurs ont participé à cette dynamique, à l'instar de Servair Abidjan CI en progression de 6,04 % à 2 545 FCFA et de SAFCA Côte d'Ivoire en hausse de 5,94 % à 3 300 FCFA.",
+    "À l'inverse, plusieurs valeurs ont subi des pressions vendeuses, emmenées par Erium Côte d'Ivoire qui a perdu 7,33 % à 1 265 FCFA, NEI-CEDA Côte d'Ivoire en baisse de 6,46 % à 1 665 FCFA, ainsi que NSIA Banque Côte d'Ivoire en repli de 6,22 % à 15 000 FCFA. Les échanges totaux de la séance se sont chiffrés à 1,38 milliard FCFA. Le titre Sonatel Sénégal a dominé les volumes d'échanges en mobilisant 401,9 millions FCFA, soit près de 29,12 % du montant global de la journée."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66038",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-11-30T16:43:00Z",
+   "writtenAt": "2026-11-30T17:00:36.706Z",
+   "symbols": [
+    "ABJC",
+    "CBIBF",
+    "NEIC",
+    "NSBC",
+    "SAFC",
+    "SIVC",
+    "SNTS"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-l-opv-de-coris-ci-ravive-les-couleurs-du-marche_66038",
+    "title": "BRVM: L'OPV de Coris CI ravive les couleurs du marché"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1fe8oh1",
@@ -3776,30 +3809,6 @@
    "origin": {
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/sirexe-2026-atlantic-group-accelere-son-developpement-minier_65827",
-    "title": "SIREXE 2026 : Atlantic Group accélère son développement minier"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65826",
-   "title": "Atlantic Group affirme ses ambitions dans le secteur minier au SIREXE 2026",
-   "summary": "Présent au SIREXE 2026, Atlantic Group détaille sa stratégie pour prolonger la durée de vie de la mine de Tongon et étendre son portefeuille d'actifs miniers en Afrique.",
-   "body": [
-    "Lors de la deuxième édition du Salon international des ressources extractives et de l'énergie (SIREXE) à Abidjan, le directeur général d'Atlantic Group, Kouakou Anzoua Abissa, a exposé la vision minière du conglomérat. Fort de son expertise historique dans la finance, l'industrie et l'agro-industrie, le groupe fondé par Koné Dossongui mise sur la rigueur opérationnelle et une capacité éprouvée à structurer des financements complexes pour développer ses actifs miniers.",
-    "Acquise auprès de Barrick pour un montant pouvant atteindre 305 millions de dollars, la mine de Tongon est au cœur de cette stratégie. Atlantic Group, qui détient 90 % de l'actif, a lancé un vaste programme de forage de 180 000 mètres sur deux ans pour explorer les gisements satellites. L'objectif est de renouveler les réserves et d'optimiser la production actuelle, tout en préparant l'expansion du groupe vers d'autres opportunités minières sur le continent africain."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65826",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T09:31:00Z",
-   "writtenAt": "2026-11-19T09:45:36.171Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/sirexe-2026-atlantic-group-accelere-son-developpement-minier_65826",
     "title": "SIREXE 2026 : Atlantic Group accélère son développement minier"
    },
    "rewritten": true

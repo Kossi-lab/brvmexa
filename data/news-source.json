@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-11-30T16:45:27.475Z",
+ "updatedAt": "2026-11-30T17:00:36.707Z",
  "items": [
+  {
+   "id": "sika-66038",
+   "title": "BRVM: L'OPV de Coris CI ravive les couleurs du marché",
+   "summary": "Après plus de dix séances consécutives dans le rouge, la BRVM entame la semaine sur une note positive. Les principaux i...",
+   "url": "https://www.sikafinance.com/marches/brvm-l-opv-de-coris-ci-ravive-les-couleurs-du-marche_66038",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-11-30T16:43:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1fe8oh1",
    "title": "Coup de Trafalgar à la BRVM : Coris Bank Côte d’Ivoire franchit le mur du son",
@@ -4304,20 +4318,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-06T11:40:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65543",
-   "title": "Pays en développement : La dette extérieure atteint un niveau historique de 9 400 milliards USD en 2025, en hausse de 5,5%",
-   "summary": "L'accès aux marchés internationaux se rouvre, mais à quel prix ? En 2025, la dette extérieure des pays en développ...",
-   "url": "https://www.sikafinance.com/marches/pays-en-developpement-la-dette-exterieure-atteint-un-niveau-historique-de-9-400-milliards-usd-en-2025-en-hausse-de-5-5_65543",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-06T10:50:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
