@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-11-30T17:45:35.433Z",
+ "updatedAt": "2026-11-30T18:00:43.513Z",
  "items": [
   {
    "id": "sika-66038",
-   "title": "BRVM: L'OPV de Coris CI ravive les couleurs du marché",
+   "title": "BRVM : L'OPV de Coris CI ravive les couleurs du marché",
    "summary": "Après plus de dix séances consécutives dans le rouge, la BRVM entame la semaine sur une note positive. Les principaux i...",
    "url": "https://www.sikafinance.com/marches/brvm-l-opv-de-coris-ci-ravive-les-couleurs-du-marche_66038",
    "image": null,
@@ -42,8 +42,8 @@
    "premium": false,
    "publishedAt": "2026-11-30T16:19:10.000Z",
    "symbols": [],
-   "status": "new",
-   "tries": 2
+   "status": "done",
+   "tries": 3
   },
   {
    "id": "gn-77vec1",

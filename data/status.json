@@ -1,5 +1,7 @@
 {
- "lastRun": "2026-11-30T17:45:35.938Z",
- "ok": true,
- "errors": []
+ "lastRun": "2026-11-30T18:00:44.250Z",
+ "ok": false,
+ "errors": [
+  "Cours : https://www.brvm.org/fr/cours-actions/0 : HTTP 503"
+ ]
 }
