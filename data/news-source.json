@@ -1,16 +1,30 @@
 {
- "updatedAt": "2026-11-30T10:15:26.167Z",
+ "updatedAt": "2026-11-30T10:30:38.225Z",
  "items": [
   {
-   "id": "sika-66024",
+   "id": "sika-66026",
    "title": "Sénégal : Diomaye Faye n’écarte pas un décret de mise en vigueur de la loi de finances 2027",
    "summary": "Au Sénégal, le président de la République Bassirou Diomaye Faye s'est prononcé publiquement sur le blocage des lois de ...",
-   "url": "https://www.sikafinance.com/marches/senegal-diomaye-faye-necarte-pas-un-decret-de-mise-en-vigueur-de-la-loi-de-finances-2027_66024",
+   "url": "https://www.sikafinance.com/marches/senegal-diomaye-faye-necarte-pas-un-decret-de-mise-en-vigueur-de-la-loi-de-finances-2027_66026",
    "image": null,
    "source": "Sika Finance",
    "category": "Marchés",
    "premium": false,
-   "publishedAt": "2026-11-30T09:49:00Z",
+   "publishedAt": "2026-11-30T10:17:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66025",
+   "title": "Ghana : La Banque centrale restreint les transactions après des cyberattaques visant plusieurs secteurs de l’économie",
+   "summary": "Après plusieurs jours de pannes sur les applications bancaires et les services de paiement numérique, la Banque du Ghan...",
+   "url": "https://www.sikafinance.com/marches/ghana-la-banque-centrale-restreint-les-transactions-apres-des-cyberattaques-visant-plusieurs-secteurs-de-leconomie_66025",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-11-30T10:13:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4298,20 +4312,6 @@
    "symbols": [
     "CABC"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65519",
-   "title": "TotalEnergies Marketing SN : 7 milliards FCFA de bénéfice à fin septembre 2026",
-   "summary": "La baisse du chiffre d'affaires ne rime pas nécessairement avec une dégradation de la rentabilité. Dans le secteur pétr...",
-   "url": "https://www.sikafinance.com/marches/totalenergies-marketing-sn-7-milliards-fcfa-de-benefice-a-fin-septembre-2026_65519",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-05T10:40:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
