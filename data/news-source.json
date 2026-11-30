@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-11-30T08:45:21.649Z",
+ "updatedAt": "2026-11-30T09:00:29.958Z",
  "items": [
+  {
+   "id": "sika-66020",
+   "title": "Côte d’Ivoire : Yango veut faire de son application un nouveau canal pour les annonceurs",
+   "summary": "L'application Yango pourrait bientôt devenir un espace de visibilité privilégié pour les marques en Côte d'...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-yango-veut-faire-de-son-application-un-nouveau-canal-pour-les-annonceurs_66020",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-11-30T08:53:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1f8b0ps",
    "title": "Fortune de Yérim Sow : ce que Bridge Bank vaut en bourse",
@@ -4298,20 +4312,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-05T09:49:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65511",
-   "title": "Côte d’Ivoire : PETROCI expédie sa première cargaison de brut depuis la reprise du champ Espoir",
-   "summary": "Trois mois après avoir repris les opérations du bloc CI-26, la compagnie pétrolière nationale a procédé, le 31 octobre ...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-petroci-expedie-sa-premiere-cargaison-de-brut-depuis-la-reprise-du-champ-espoir_65511",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-05T08:33:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

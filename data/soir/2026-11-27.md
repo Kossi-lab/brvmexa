@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 27 novembre 2026
 
-> Script généré automatiquement le 2026-11-30 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (445 mots).
+> Script généré automatiquement le 2026-11-30 à 09:01 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (481 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 27 novembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
 BOA Burkina Faso signe la meilleure performance du jour.
-Et dans l’actualité : Analyse de la valorisation boursière de Bridge Bank dans le portefeuille de Yérim Sow.
+Et dans l’actualité : Côte d'Ivoire : Yango déploie son offre publicitaire digitale pour les entreprises.
 
 ## 0:30 · La séance
 
@@ -34,6 +34,7 @@ La valeur la plus échangée du jour est Sonatel, avec 98 876 titres, à 3 575 f
 ## 2:00 · L’actualité du jour
 
 Dans l’actualité du jour :
+Côte d'Ivoire : Yango déploie son offre publicitaire digitale pour les entreprises. Le groupe Yango lance Yango Ads en Côte d'Ivoire, une solution permettant aux annonceurs de diffuser des campagnes publicitaires ciblées au sein de son écosystème numérique.
 Analyse de la valorisation boursière de Bridge Bank dans le portefeuille de Yérim Sow. Le 29 novembre 2026, une analyse s'est penchée sur la valorisation boursière de Bridge Bank, un actif clé au sein du patrimoine de l'homme d'affaires Yérim Sow.
 
 ## 3:15 · Le mot de la fin
