@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T01:15:24.780Z",
+ "updatedAt": "2026-11-30T01:30:33.456Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -411,6 +411,32 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-inauguration-de-la-3e-mine-industrielle-dor-du-pays-dotee-dun-investissement-de-270-milliards-fcfa_65989",
     "title": "Sénégal : Inauguration de la 3e mine industrielle d’or du pays, dotée d’un investissement de 270 milliards FCFA"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-c25ulg",
+   "title": "Actualité de la valeur NSIA Banque Côte d'Ivoire sur le marché boursier régional",
+   "summary": "La rédaction de BRVMexa fait le point sur la situation boursière de l'établissement financier NSIA Banque Côte d'Ivoire en ce jeudi 27 novembre 2026.",
+   "body": [
+    "Ce jeudi 27 novembre 2026, l'attention des investisseurs se porte sur le titre NSIA Banque Côte d'Ivoire (NSBC) coté à la Bourse régionale des valeurs mobilières.",
+    "Les acteurs du marché peuvent suivre l'évolution de cette valeur bancaire au sein du compartiment actions de la place financière ouest-africaine."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-c25ulg",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-27T08:00:00.000Z",
+   "writtenAt": "2026-11-30T01:30:33.453Z",
+   "symbols": [
+    "NSBC"
+   ],
+   "origin": {
+    "name": "Dabafinance",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWnZodnlzMzFOTjBpZDZnTGMwcTlQcndqaF9mbWlNN053QkRMRUlZMGtHUFVaM3Q2RGNQc3RjNzBXdk5VR2Y5OFgta0lidndUdGw5X3hMNUJKaXh1ejhtNkZkUXM1QQ?oc=5",
+    "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM"
    },
    "rewritten": true
   },
@@ -3773,31 +3799,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/dangote-cimaf-lafargeholcim-dossongui-qui-domine-le-marche-du-ciment-en-cote-divoire-_65797",
     "title": "Dangote, CIMAF, LafargeHolcim, Dossongui.. : Qui domine le marché du ciment en Côte d’Ivoire ?"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65796",
-   "title": "Orange renforce son bras armé financier pour soutenir les startups d'ici 2032",
-   "summary": "Le groupe de télécommunications Orange dote sa filiale Orange Ventures de 250 millions d'euros pour financer des jeunes pousses en Europe, en Afrique et au Moyen-Orient.",
-   "body": [
-    "L'opérateur de télécommunications français Orange a décidé d'injecter 250 millions d'euros supplémentaires dans sa structure de capital-risque, Orange Ventures. Cette nouvelle allocation, programmée pour la période 2027-2032, permettra de porter le montant total des actifs sous gestion de la filiale à près de 500 millions d'euros. Les fonds serviront à accompagner des entreprises innovantes à fort potentiel situées en Europe, au Moyen-Orient et en Afrique.",
-    "Dans le détail, la ventilation de cette enveloppe prévoit 200 millions d'euros pour le marché européen et 50 millions d'euros pour la zone Afrique et Moyen-Orient. Ces investissements s'intègrent dans le plan stratégique à l'horizon 2030 du groupe et visent à promouvoir des technologies souveraines, sécurisées et de confiance, en réponse aux défis croissants liés à la cybersécurité.",
-    "Les capitaux cibleront en priorité l'intelligence artificielle, le cloud, la fintech, la santé numérique ainsi que les solutions destinées aux particuliers et aux entreprises. Depuis sa création en 2021, la structure 100 % détenue par Orange a déjà constitué un portefeuille de 40 participations actives, incluant notamment six licornes."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65796",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-17T18:32:00Z",
-   "writtenAt": "2026-11-18T00:57:10.395Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/orange-dote-sa-filiale-de-capital-risque-de-250-millions-deuros-pour-investir-dans-les-startups-sur-la-periode-2027-32_65796",
-    "title": "Orange dote sa filiale de capital-risque de 250 millions d’euros pour investir dans les startups sur la période 2027-32"
    },
    "rewritten": true
   }
