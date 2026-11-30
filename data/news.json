@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T10:30:38.226Z",
+ "updatedAt": "2026-11-30T10:45:25.358Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -585,6 +585,32 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWnZodnlzMzFOTjBpZDZnTGMwcTlQcndqaF9mbWlNN053QkRMRUlZMGtHUFVaM3Q2RGNQc3RjNzBXdk5VR2Y5OFgta0lidndUdGw5X3hMNUJKaXh1ejhtNkZkUXM1QQ?oc=5",
     "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-pfcddy",
+   "title": "Bridge Bank Group : point sur l'actualité de l'émetteur à la BRVM",
+   "summary": "La rédaction de BRVMexa fait le point sur les informations concernant Bridge Bank Group (BBGC) coté sur le marché financier régional ce 27 novembre 2026.",
+   "body": [
+    "La valeur Bridge Bank Group (BBGC) fait l'objet d'un suivi particulier sur la Bourse régionale des valeurs mobilières en ce jeudi 27 novembre 2026.",
+    "Les investisseurs et observateurs du marché peuvent retrouver l'ensemble des données relatives à cet établissement bancaire directement via les outils de cotation de la place boursière ouest-africaine."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-pfcddy",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-27T08:00:00.000Z",
+   "writtenAt": "2026-11-30T10:45:25.355Z",
+   "symbols": [
+    "BBGC"
+   ],
+   "origin": {
+    "name": "Dabafinance",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
+    "title": "Bridge Bank Group (BBGC) — BRVM"
    },
    "rewritten": true
   },
@@ -3775,30 +3801,6 @@
     "name": "EIN News",
     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVDZqbUJyOWZQMGRMTmVpR0FhZW5mX3paMk1YUlNoLUpVbnpDd2tNcUJMRmxKaDRfdFNCaVA4aXVUZU1Ea2NxLWNCdURMbXVRakdWeW9OQjRnN3FuQy12TkFPWjNlZWhsQURFMVVnSUV4d29fbmFraUFGWTdmTWh4MVZPQ2hKQnFxWVVwdFZFcGVMM2JSOUJWN0VhWW1OR19fVFB0Wm56VjBvdGstMEs0MEstVWFYdXlBYXNpYzNBVGExaWZJM3ZSRFJsWEtjODVWaFJJc3dsUW5ybkE1M3dlRE9wUmx1ZTVKdGZBaThsUQ?oc=5",
     "title": "Nexora Securities Intègre le Suivi des Marchés Internationaux et de la BRVM pour Soutenir l'Analyse Transfrontalière"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65801",
-   "title": "Le Bénin affiche une croissance historique de 8,1% en 2025 selon le FMI",
-   "summary": "Le Bénin a enregistré une performance économique exceptionnelle en 2025. Le FMI prévoit une poursuite de cette dynamique malgré un léger ralentissement attendu pour les deux prochaines années.",
-   "body": [
-    "Le Fonds monétaire international (FMI) a souligné, à l'issue d'une mission à Cotonou achevée le 6 novembre 2026, la vitalité de l'économie béninoise. Avec un taux de 8,1 % en 2025, le pays a atteint son plus haut niveau de croissance en près de deux décennies. Si les projections tablent sur un repli à 7,8 % en 2026 puis à 7 % en 2027, cette modération est principalement attribuée à l'augmentation des frais d'importation et de transport.",
-    "Sur le plan budgétaire, le Bénin maintient une gestion rigoureuse avec un déficit de 2,3 % du PIB en 2025, respectant ainsi le plafond de 3 % de l'UEMOA. L'institution financière encourage désormais le pays à renforcer ses recettes fiscales et à moderniser ses infrastructures financières pour soutenir le secteur privé, tout en restant vigilant face aux risques climatiques, sécuritaires et à la volatilité des marchés mondiaux."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65801",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-18T09:46:00Z",
-   "writtenAt": "2026-11-18T10:34:14.542Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/benin-avec-8-1-de-croissance-2025-signe-la-meilleure-performance-en-pres-de-20-ans_65801",
-    "title": "Bénin : Avec 8,1% de croissance, 2025 signe la meilleure performance en près de 20 ans"
    },
    "rewritten": true
   }

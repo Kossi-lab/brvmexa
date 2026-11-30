@@ -1,6 +1,6 @@
 # BRVMexa Soir — lundi 30 novembre 2026
 
-> Script généré automatiquement le 2026-11-30 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-11-30 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (592 mots).
 
 ## 0:00 · Générique
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 30 novembre 2026.
-Au programme ce soir : une BRVM en hausse, avec nettement plus de baisses que de hausses.
+Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
 CFAO Motors CI signe la meilleure performance du jour.
 Et à la une : Publicité digitale : Yango lance son offre Yango Ads en Côte d'Ivoire.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 455 points, en hausse de 0,3 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,4 %, et le BRVM Prestige en hausse de 0,2 %.
-Sur l’ensemble de la séance, 12 actions ont progressé, 24 ont reculé et 12 sont restées stables.
-Côté activité, environ 224 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 1,6 %, tandis que les Industriels ferme la marche, en baisse de 3,5 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 453 points, en baisse de 0,06 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,03 %, et le BRVM Prestige en hausse de 0,1 %.
+Sur l’ensemble de la séance, 13 actions ont progressé, 24 ont reculé et 11 sont restées stables.
+Côté activité, environ 254 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 1,7 %, tandis que les Industriels ferme la marche, en baisse de 3,6 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, CFAO Motors CI gagne 5,5 % à 1 160 francs CFA.
-Suivent Coris Bank International, en hausse de 3,8 %, et BOA Mali, en hausse de 1,7 %.
-En bas du tableau, Uniwax CI cède 7,1 %, Erium CI 6,6 % et Africa Global Logistics CI 5,6 %.
-La valeur la plus échangée du jour est Sonatel, avec 28 108 titres, à 3 570 francs CFA, en baisse de 0,1 %.
+Suivent Coris Bank International, en hausse de 4,2 %, et TotalEnergies Marketing Sénégal, en hausse de 3,9 %.
+En bas du tableau, Erium CI cède 7,3 %, BOA Burkina Faso 6,8 % et Uniwax CI 5,9 %.
+La valeur la plus échangée du jour est Sonatel, avec 29 840 titres, à 3 565 francs CFA, en baisse de 0,3 %.
 
 ## 2:00 · L’actualité du jour
 
