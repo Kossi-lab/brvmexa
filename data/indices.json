@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T10:45:15.497Z",
+ "updatedAt": "2026-11-30T10:48:30.226Z",
  "sessionDate": "2026-11-30",
  "sessionTime": "10:30",
  "source": "brvm.org",
@@ -9,8 +9,8 @@
    "name": "BRVM 30",
    "group": "main",
    "prevClose": 219.46,
-   "close": 219.39,
-   "change": -0.03,
+   "close": 219.75,
+   "change": 0.13,
    "ytd": 1.97
   },
   {
@@ -18,8 +18,8 @@
    "name": "BRVM Composite",
    "group": "main",
    "prevClose": 453.34,
-   "close": 453.05,
-   "change": -0.06,
+   "close": 453.86,
+   "change": 0.11,
    "ytd": 1.7
   },
   {
@@ -27,8 +27,8 @@
    "name": "BRVM Prestige",
    "group": "main",
    "prevClose": 172.02,
-   "close": 172.19,
-   "change": 0.1,
+   "close": 172.37,
+   "change": 0.2,
    "ytd": 1.47
   },
   {
@@ -36,8 +36,8 @@
    "name": "BRVM Principal",
    "group": "main",
    "prevClose": 312.64,
-   "close": 312.07,
-   "change": -0.18,
+   "close": 312.95,
+   "change": 0.1,
    "ytd": 0.78
   },
   {
@@ -54,8 +54,8 @@
    "name": "BRVM Consommation Discrétionnaire",
    "group": "main",
    "prevClose": 150,
-   "close": 152.56,
-   "change": 1.71,
+   "close": 152.71,
+   "change": 1.81,
    "ytd": -0.87
   },
   {
@@ -72,8 +72,8 @@
    "name": "BRVM Industriels",
    "group": "main",
    "prevClose": 198.69,
-   "close": 191.5,
-   "change": -3.62,
+   "close": 189.46,
+   "change": -4.65,
    "ytd": 0.12
   },
   {
@@ -81,8 +81,8 @@
    "name": "BRVM Services Financiers",
    "group": "main",
    "prevClose": 204.69,
-   "close": 204.71,
-   "change": 0.01,
+   "close": 205.64,
+   "change": 0.46,
    "ytd": 0.56
   },
   {
@@ -99,8 +99,8 @@
    "name": "BRVM Télécommunications",
    "group": "main",
    "prevClose": 124.91,
-   "close": 124.71,
-   "change": -0.16,
+   "close": 124.69,
+   "change": -0.18,
    "ytd": 3.44
   },
   {
@@ -108,8 +108,8 @@
    "name": "BRVM Composite Total Return",
    "group": "total_return",
    "prevClose": 182.69,
-   "close": 182.57,
-   "change": -0.07,
+   "close": 182.9,
+   "change": 0.11,
    "ytd": 1.7
   }
  ]
