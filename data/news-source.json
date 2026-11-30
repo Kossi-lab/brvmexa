@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-11-30T12:30:30.525Z",
+ "updatedAt": "2026-11-30T12:45:30.448Z",
  "items": [
+  {
+   "id": "sika-66032",
+   "title": "Niger : Près de 7 milliards FCFA mobilisés auprès de la Suisse pour accélérer le développement",
+   "summary": "Le Niger renforce ses capacités de développement territorial grâce à un nouvel appui financier de la Suisse. En e...",
+   "url": "https://www.sikafinance.com/marches/niger-pres-de-7-milliards-fcfa-mobilises-aupres-de-la-suisse-pour-accelerer-le-developpement_66032",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-11-30T12:34:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66031",
    "title": "Coris Bank International CI signe l’OPV la plus rapide de l’histoire de la BRVM en 2h 30",
@@ -15,7 +29,7 @@
     "CBIBF"
    ],
    "status": "new",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "sika-66030",
@@ -346,22 +360,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1bkqz72",
-   "title": "Saph Côte d'Ivoire (SPHC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVWZyMmlqQ1JyNjFwRnlINzU3WEp4VDh1Ykszano4RXU1TzJSa3RTaklKVWN1UTZDNllocVY4d05fcDNXdVN1M0pyWDE1RU9zS2xLSzN0UEtuZVE5RExzR1N5amN3QQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "symbols": [
-    "SPHC"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "gn-wlw5cj",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T12:30:30.528Z",
+ "updatedAt": "2026-11-30T12:45:30.451Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,30 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66032",
+   "title": "Le Niger obtient un financement suisse de 6,8 milliards FCFA pour ses régions",
+   "summary": "Le Niger et la Suisse ont signé deux accords de financement totalisant 6,8 milliards FCFA pour soutenir le développement local, l'autonomisation des femmes et l'insertion des jeunes dans quatre régions.",
+   "body": [
+    "Ce partenariat financier, officialisé le 30 novembre, se décline en deux programmes distincts. Le projet « Narimey » cherche à intégrer les ressources et les contributions de la diaspora dans les stratégies de développement local. Parallèlement, le programme « Jituwa » se concentre sur l'amélioration de la gouvernance territoriale en favorisant une implication accrue des citoyens dans la gestion publique.",
+    "Les fonds seront déployés dans les régions de Niamey, Tillabéri, Dosso et Tahoua. Ces initiatives visent à renforcer la résilience des collectivités locales tout en ciblant prioritairement l'autonomisation des femmes et l'insertion professionnelle des jeunes, piliers jugés essentiels pour la stabilité et la croissance économique du pays."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66032",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-11-30T12:34:00Z",
+   "writtenAt": "2026-11-30T12:45:22.124Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/niger-pres-de-7-milliards-fcfa-mobilises-aupres-de-la-suisse-pour-accelerer-le-developpement_66032",
+    "title": "Niger : Près de 7 milliards FCFA mobilisés auprès de la Suisse pour accélérer le développement"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66030",
@@ -3778,30 +3802,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-ou-vont-les-447-milliards-fcfa-de-salaires-verses-par-les-entreprises-formelles-au-1er-trimestre-_65815",
     "title": "Sénégal : Où vont les 447 milliards FCFA de salaires versés par les entreprises formelles au 1er trimestre ?"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65811",
-   "title": "UEMOA : le marché du mobile money atteint 219 150 milliards FCFA de transactions en 2025",
-   "summary": "Le secteur du mobile money dans l'UEMOA a franchi un cap majeur en 2025, enregistrant 16,36 milliards de transactions pour un volume global de 219 150 milliards FCFA.",
-   "body": [
-    "L'année 2025 a marqué une étape décisive pour l'inclusion financière au sein de l'Union économique et monétaire ouest-africaine (UEMOA). Le volume des échanges via les services de mobile money a atteint le chiffre impressionnant de 219 150 milliards FCFA, porté par une activité intense des utilisateurs.",
-    "Cette performance repose sur un total de 16,36 milliards de transactions effectuées sur la période. Malgré ces indicateurs de croissance record, le secteur reste confronté à des enjeux structurels importants, notamment la gestion des comptes inactifs et le déploiement des infrastructures de paiement instantané (PI-SPI)."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65811",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-18T12:49:00Z",
-   "writtenAt": "2026-11-18T13:00:28.918Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/comptes-inactifs-croissance-record-pi-spi-le-defi-du-mobile-money-dans-luemoa-derriere-les-219-000-milliards-fcfa-de-transactions_65811",
-    "title": "Comptes inactifs, croissance record, PI-SPI… Le défi du mobile money dans l’UEMOA derrière les 219 000 milliards FCFA de transactions"
    },
    "rewritten": true
   }
