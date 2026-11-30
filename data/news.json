@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T13:15:22.035Z",
+ "updatedAt": "2026-11-30T13:31:40.130Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,33 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1iwcpdv",
+   "title": "Coris Bank CI clôture son opération publique de vente en moins d'une journée",
+   "summary": "Coris Bank CI a finalisé son offre publique de vente en moins de 24 heures, une performance similaire à celle observée récemment pour Bridge Bank.",
+   "body": [
+    "Le marché financier régional a été témoin d'une opération rapide pour Coris Bank CI. La banque a en effet bouclé son offre publique de vente (OPV) en un temps record, soit moins de 24 heures après son lancement.",
+    "Cette célérité dans la clôture de l'opération s'inscrit dans une dynamique observée récemment sur la BRVM, puisque Bridge Bank avait également atteint ses objectifs de souscription dans un délai équivalent."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1iwcpdv",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T13:15:00.000Z",
+   "writtenAt": "2026-11-30T13:31:40.127Z",
+   "symbols": [
+    "BBGC",
+    "CBIBF"
+   ],
+   "origin": {
+    "name": "AGENCE ECOFIN",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS2d2VUxoMThmVGtYcFFGSER3NGZocmJlV0MwemtpaWF2clFSQm5fcGU3YXdVWWY0cUNQQU9oZ3RSS1dObXdFSDJqc1N3U1J6NlRweWlSVWpNem1JQVZLN2E3d01sMGdENzhaLUZZVTk2ekJqcDRCekl6ekhveTRmdG5RY0dSdlF4LTRMZV9LdDhib0JEZWNxLVBzSUhQOU1SUXM4aHppaHRqUW5fc3ZSR0NoSTNlSFdCWnlkcmRub0lQUDA2Rm15aFNOTlAyQWc?oc=5",
+    "title": "BRVM : après Bridge Bank, Coris Bank CI clôture son OPV en moins de 24 heures"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66032",
@@ -3778,30 +3805,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/gazoduc-transsaharien-le-niger-accelere-les-preparatifs-pour-capter-les-retombees-economiques-du-projet_65816",
     "title": "Gazoduc transsaharien : Le Niger accélère les préparatifs pour capter les retombées économiques du projet"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65815",
-   "title": "Sénégal : 447,1 milliards FCFA de masse salariale au premier trimestre 2026",
-   "summary": "Le secteur formel sénégalais a distribué 447,1 milliards FCFA de salaires durant les trois premiers mois de l'année 2026, selon les données de l'Agence nationale de la statistique et de la démographie.",
-   "body": [
-    "Le rapport publié par l'Agence nationale de la statistique et de la démographie (ANSD) met en lumière l'activité économique du Sénégal au début de l'année 2026. Sur la période allant de janvier à mars, les entreprises du secteur formel ont versé un total de 447,1 milliards FCFA en rémunérations à leurs employés.",
-    "Ce chiffre témoigne du volume des flux financiers générés par le tissu entrepreneurial formel du pays. Ces données permettent d'évaluer la dynamique salariale au sein de l'économie sénégalaise pour ce premier trimestre de l'exercice 2026."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65815",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-18T14:52:00Z",
-   "writtenAt": "2026-11-18T15:00:49.515Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/senegal-ou-vont-les-447-milliards-fcfa-de-salaires-verses-par-les-entreprises-formelles-au-1er-trimestre-_65815",
-    "title": "Sénégal : Où vont les 447 milliards FCFA de salaires versés par les entreprises formelles au 1er trimestre ?"
    },
    "rewritten": true
   }

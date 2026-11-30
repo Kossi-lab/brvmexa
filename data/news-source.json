@@ -1,6 +1,23 @@
 {
- "updatedAt": "2026-11-30T13:15:22.033Z",
+ "updatedAt": "2026-11-30T13:31:40.128Z",
  "items": [
+  {
+   "id": "gn-1iwcpdv",
+   "title": "BRVM : après Bridge Bank, Coris Bank CI clôture son OPV en moins de 24 heures",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS2d2VUxoMThmVGtYcFFGSER3NGZocmJlV0MwemtpaWF2clFSQm5fcGU3YXdVWWY0cUNQQU9oZ3RSS1dObXdFSDJqc1N3U1J6NlRweWlSVWpNem1JQVZLN2E3d01sMGdENzhaLUZZVTk2ekJqcDRCekl6ekhveTRmdG5RY0dSdlF4LTRMZV9LdDhib0JEZWNxLVBzSUhQOU1SUXM4aHppaHRqUW5fc3ZSR0NoSTNlSFdCWnlkcmRub0lQUDA2Rm15aFNOTlAyQWc?oc=5",
+   "image": null,
+   "source": "AGENCE ECOFIN",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T13:15:00.000Z",
+   "symbols": [
+    "BBGC",
+    "CBIBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66032",
    "title": "Niger : Près de 7 milliards FCFA mobilisés auprès de la Suisse pour accélérer le développement",
@@ -4300,20 +4317,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "sika-65527",
-   "title": "Sénégal : Le solde de la balance commerciale ressort à -29,5 milliards FCFA en septembre 2026",
-   "summary": "Au mois de septembre 2026, les exportations du Sénégal se chiffrent à 566,0 milliards de FCFA contre 711,1 milliards de...",
-   "url": "https://www.sikafinance.com/marches/senegal-le-solde-de-la-balance-commerciale-ressort-a-29-5-milliards-fcfa-en-septembre-2026_65527",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-05T13:49:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 2
   }
  ]
 }
