@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-11-30T22:00:25.351Z",
+ "updatedAt": "2026-11-30T22:15:27.687Z",
  "items": [
+  {
+   "id": "gn-1k85ddo",
+   "title": "Coris Bank CI boucle son OPV de 62,74 milliards FCFA en 2h30 à la BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWVp6dlJCNFFWcU8tN1ZhLVRHczZqZ1pkdERuT2pnbjNjUUlkZjNhS2J3U05FTE5MczcxOE1nakVvUjJFQjlMX1NOR3NHdzg5ZXpqUGNYWG1MX3ZDR1NpMk1ZNUhyTWluam1FVjlrRkFPLXVnbm1hejQ2Q2ttVmJaUW45V0pHVElmXzEzRklCY0VOempYNWtrZGlpNTRQQVc2MTlTRA?oc=5",
+   "image": null,
+   "source": "Africtelegraph",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T22:06:42.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "new",
+   "tries": 1
+  },
   {
    "id": "gn-1sxl0ne",
    "title": "Coris Bank Côte d’Ivoire : 62,7 milliards FCFA raflés en un matin",
@@ -4304,20 +4320,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-06T17:28:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65560",
-   "title": "Congo : Plus de 1 132 milliards FCFA d'emprunts et de titres publics programmés en 2027",
-   "summary": "La République du Congo entend s'appuyer largement sur le marché des titres publics de la zone CEMAC pour financer son b...",
-   "url": "https://www.sikafinance.com/marches/congo-plus-de-1-132-milliards-fcfa-d-emprunts-et-de-titres-publics-programmes-en-2027_65560",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-06T16:32:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
