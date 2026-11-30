@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T09:30:20.861Z",
+ "updatedAt": "2026-11-30T09:45:23.896Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,30 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66021",
+   "title": "Classement des dix principaux pays producteurs d'or en Afrique",
+   "summary": "Le continent africain consolide sa place de leader sur le marché mondial de l'or, porté par une production dynamique répartie entre plusieurs nations clés.",
+   "body": [
+    "L'industrie aurifère africaine continue de gagner en influence à l'échelle internationale. Ce secteur, autrefois concentré entre les mains de quelques acteurs historiques, voit désormais sa production se diversifier à travers le continent.",
+    "Le paysage minier actuel est marqué par dix pays qui se distinguent comme les plus grands producteurs d'or en Afrique. Cette dynamique souligne le rôle prépondérant des ressources minières dans l'économie régionale."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66021",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-11-30T09:33:00Z",
+   "writtenAt": "2026-11-30T09:45:23.894Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/afrique-quels-sont-les-10-premiers-pays-producteurs-dor-sur-le-continent-_66021",
+    "title": "Afrique : Quels sont les 10 premiers pays producteurs d’or sur le continent ?"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66020",
@@ -3776,30 +3800,6 @@
     "name": "Financial Afrik",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS2lKSVVfcnAyVGNhY3M4NVVIU0k1OXY2bTR0YUxHQUdLTmlQRUpHMTRacHNrZHhGZktfcmtOOTFiNmxST09fX0E0SjZBaVJ6b2dSd1dfQ0l6ck9kZFp3M1NDTm9Ed2MxYUNiVTQyT3VLcVlMQzk1Ml9JeEVmLUtRNUdsc3FwVnAwcklSZGVHMDNHQnRZS0tWV19JU3VWemdTTENWQ1BsU2EtV25ESWFLMnloSkF1MkR4VDhCdktGQzNLRllieDNKRGNn?oc=5",
     "title": "La quotidienne des marchés financiers africains : à la BRVM, la pression vendeuse l’emporte"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-3oyq41",
-   "title": "BRVM : les indices en légère baisse malgré une activité soutenue ce lundi",
-   "summary": "Le marché financier régional a entamé la semaine sur une note de repli, malgré un volume de transactions dépassant les 2,48 milliards FCFA.",
-   "body": [
-    "La séance de cotation de ce lundi 17 novembre 2026 s'est soldée par une orientation baissière pour les principaux indicateurs de la Bourse régionale des valeurs mobilières. Ce léger recul intervient dans un contexte de forte activité sur le marché.",
-    "En effet, les échanges ont atteint un niveau significatif, totalisant plus de 2,48 milliards FCFA. Cette dynamique des transactions n'a toutefois pas suffi à maintenir les indices dans le vert lors de cette première journée de la semaine."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-3oyq41",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-17T21:05:00.000Z",
-   "writtenAt": "2026-11-18T00:55:20.359Z",
-   "symbols": [],
-   "origin": {
-    "name": "Pressafrik",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSmhaOWwtUXlFTHUzTTRaeVN0TlVzUGFmcFE2am52YjRTUHBieUpZQ18weWNYLXJsT1FkTmRMTVlhVmFGNGdNNkk0eFJWOXBGRVJPb0Q4TFlfdWpLQUFvM3RhNjE1RGNXTnB3d3FqTWFScGxidzRuTnRqZ183UXkyVXBBTkJpVzR3XzBvV3VnLWdfZG1vNTVITG1LRmpBUG9sWFBfSTV3eWh1bW05U3RCLW9RRXVmT0lmdzlmTEZkZ1ZpbU85RU1ITWdwRVZQVFlvTHcxSUd1R1BmRVA2VklYc3E3YktaX1BHcW1kTWllVQ?oc=5",
-    "title": "​BRVM : léger repli des principaux indices au démarrage de la semaine, malgré plus de 2,48 milliards FCFA échangés"
    },
    "rewritten": true
   }

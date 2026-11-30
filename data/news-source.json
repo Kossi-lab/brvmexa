@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-11-30T09:30:20.852Z",
+ "updatedAt": "2026-11-30T09:45:23.895Z",
  "items": [
+  {
+   "id": "sika-66021",
+   "title": "Afrique : Quels sont les 10 premiers pays producteurs d’or sur le continent ?",
+   "summary": "L'Afrique renforce progressivement sa position dans l'industrie aurifère mondiale. Longtemps dominée par quelques grand...",
+   "url": "https://www.sikafinance.com/marches/afrique-quels-sont-les-10-premiers-pays-producteurs-dor-sur-le-continent-_66021",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-11-30T09:33:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66020",
    "title": "Côte d’Ivoire : Yango veut faire de son application un nouveau canal pour les annonceurs",
@@ -4299,20 +4313,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1kamwte",
-   "title": "La BRVM reporte à 2027 le lancement de son marché de produits dérivés",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFU0dDNPMG5vdlVhXzZfV2NqWGNtSWV0amVLdXA5RVh4MVlydGVWcFJjdk83LWdmaUtiQnQta1ZKenliamVpbnhYQ2NqYkVHTzd4YWQ5UHhYMGFGX1pCbW44cmxFS3gwOXktelZ3Tm92VWZ5cWdRbmI4bGFvNGhKTmdmXzIxQzc3OTlXM1BBZ2t1VmU4RFlPYlpGMXE2cjNqWF9TdFJmLS1vNmwyOV81SjVpNV9va1lqa1NQUXNEc2FQVUdmZFVfZQ?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-05T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
