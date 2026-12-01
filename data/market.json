@@ -1,43 +1,43 @@
 {
- "updatedAt": "2026-12-01T12:45:13.912Z",
+ "updatedAt": "2026-12-01T12:48:09.477Z",
  "sessionDate": "2026-12-01",
- "sessionTime": "12:30",
+ "sessionTime": "12:45",
  "source": "brvm.org",
- "transactionsValue": 2606529425,
- "capitalisationActions": 18231960443375,
+ "transactionsValue": 2655575460,
+ "capitalisationActions": 18264516790440,
  "capitalisationBonds": 13431297115331,
- "advancing": 24,
- "declining": 12,
- "unchanged": 12,
- "totalVolume": 575815,
+ "advancing": 29,
+ "declining": 9,
+ "unchanged": 10,
+ "totalVolume": 647090,
  "gainers": [
   {
    "symbol": "CBIBF",
    "shortName": "Coris Bank International",
    "close": 27735,
    "change": 7.5,
-   "volume": 292
-  },
-  {
-   "symbol": "BOAC",
-   "shortName": "BOA Côte d’Ivoire",
-   "close": 11285,
-   "change": 7.48,
-   "volume": 1655
+   "volume": 299
   },
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
    "close": 8440,
    "change": 7.45,
-   "volume": 12944
+   "volume": 14944
   },
   {
    "symbol": "SAFC",
    "shortName": "SAFCA CI",
    "close": 3545,
    "change": 7.42,
-   "volume": 1623
+   "volume": 1624
+  },
+  {
+   "symbol": "BOAC",
+   "shortName": "BOA Côte d’Ivoire",
+   "close": 11275,
+   "change": 7.38,
+   "volume": 1672
   },
   {
    "symbol": "BICB",
@@ -53,35 +53,35 @@
    "shortName": "SETAO CI",
    "close": 2175,
    "change": -7.45,
-   "volume": 1750
+   "volume": 1760
   },
   {
-   "symbol": "NEIC",
-   "shortName": "NEI-CEDA CI",
-   "close": 1545,
-   "change": -7.21,
-   "volume": 822
+   "symbol": "SIVC",
+   "shortName": "Erium CI",
+   "close": 1175,
+   "change": -7.11,
+   "volume": 4386
   },
   {
    "symbol": "LNBB",
    "shortName": "Loterie Nationale du Bénin",
    "close": 3625,
    "change": -5.72,
-   "volume": 56
+   "volume": 57
   },
   {
    "symbol": "SDSC",
    "shortName": "Africa Global Logistics CI",
    "close": 2600,
    "change": -4.59,
-   "volume": 199
+   "volume": 209
   },
   {
-   "symbol": "SIVC",
-   "shortName": "Erium CI",
-   "close": 1210,
-   "change": -4.35,
-   "volume": 1011
+   "symbol": "NEIC",
+   "shortName": "NEI-CEDA CI",
+   "close": 1600,
+   "change": -3.9,
+   "volume": 823
   }
  ],
  "mostActive": [
@@ -90,35 +90,35 @@
    "shortName": "Sonatel",
    "close": 3670,
    "change": 1.94,
-   "volume": 66867
+   "volume": 68485
   },
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
    "close": 8440,
    "change": 7.45,
-   "volume": 12944
+   "volume": 14944
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
    "close": 36500,
    "change": 1.39,
-   "volume": 1552
+   "volume": 1590
   },
   {
    "symbol": "BOAM",
    "shortName": "BOA Mali",
-   "close": 5500,
-   "change": 0,
-   "volume": 5430
+   "close": 5550,
+   "change": 0.91,
+   "volume": 5522
   },
   {
-   "symbol": "BOAS",
-   "shortName": "BOA Sénégal",
-   "close": 7615,
-   "change": 1.53,
-   "volume": 2930
+   "symbol": "ETIT",
+   "shortName": "Ecobank Transnational (ETI)",
+   "close": 50,
+   "change": 0,
+   "volume": 501277
   }
  ]
 }
