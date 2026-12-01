@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 1er décembre 2026
 
-> Script généré automatiquement le 2026-12-01 à 12:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (594 mots).
+> Script généré automatiquement le 2026-12-01 à 13:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (598 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Coris Bank CI : l'OPV qui redonne du souffle aux indices de la BR
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 465 points, en hausse de 2,0 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 2,0 %, et le BRVM Prestige en hausse de 1,6 %.
-Sur l’ensemble de la séance, 24 actions ont progressé, 12 ont reculé et 12 sont restées stables.
-Côté activité, environ 2,6 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 2,9 %, tandis que les Industriels ferme la marche, en baisse de 4,0 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 466 points, en hausse de 2,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 2,1 %, et le BRVM Prestige en hausse de 1,6 %.
+Sur l’ensemble de la séance, 29 actions ont progressé, 9 ont reculé et 10 sont restées stables.
+Côté activité, environ 2,7 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 3,2 %, tandis que les Industriels ferme la marche, en baisse de 3,8 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Coris Bank International gagne 7,5 % à 27 735 francs CFA.
-Suivent BOA Côte d’Ivoire, en hausse de 7,5 %, et Bridge Bank Group CI, en hausse de 7,5 %.
-En bas du tableau, SETAO CI cède 7,5 %, NEI-CEDA CI 7,2 % et Loterie Nationale du Bénin 5,7 %.
-La valeur la plus échangée du jour est Sonatel, avec 66 867 titres, à 3 670 francs CFA, en hausse de 1,9 %.
+Suivent Bridge Bank Group CI, en hausse de 7,5 %, et SAFCA CI, en hausse de 7,4 %.
+En bas du tableau, SETAO CI cède 7,5 %, Erium CI 7,1 % et Loterie Nationale du Bénin 5,7 %.
+La valeur la plus échangée du jour est Sonatel, avec 68 485 titres, à 3 670 francs CFA, en hausse de 1,9 %.
 À noter aussi : Bridge Bank Group CI, très échangée, progresse de 7,5 %.
 
 ## 2:00 · L’actualité du jour
@@ -38,8 +38,8 @@ Après une période de repli, le marché financier régional renoue avec une dyn
 Ce regain d'activité est directement lié à l'annonce d'une offre publique de vente (OPV) concernant Coris Bank International. Cette opération financière majeure a suffi à insuffler un nouvel élan, permettant aux investisseurs de retrouver une confiance qui semblait s'effriter ces derniers jours.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Ghana : La menace cyber pèse sur le secteur financier et alourdit les coûts opérationnels. Le secteur financier ghanéen fait face à une recrudescence de cyberattaques sophistiquées, entraînant des pertes financières importantes et des mesures restrictives de la part de la Banque centrale.
 Nigeria : 1,75 million de téléphones contrefaits identifiés par le régulateur. La Commission nigériane des communications a mis en place un système de contrôle des appareils mobiles pour lutter contre la prolifération des terminaux contrefaits, clonés ou volés sur le marché national.
-Unilever Côte d'Ivoire : une situation atypique sur le marché boursier. La récente modification du contrôle d'Unilever Côte d'Ivoire met en lumière une structure de capital singulière au sein de la BRVM, marquée par un flottant extrêmement réduit.
 
 ## 3:15 · Le mot de la fin
 

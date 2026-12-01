@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T12:45:21.724Z",
+ "updatedAt": "2026-12-01T13:00:30.645Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,30 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66057",
+   "title": "Ghana : La menace cyber pèse sur le secteur financier et alourdit les coûts opérationnels",
+   "summary": "Le secteur financier ghanéen fait face à une recrudescence de cyberattaques sophistiquées, entraînant des pertes financières importantes et des mesures restrictives de la part de la Banque centrale.",
+   "body": [
+    "Entre janvier et septembre 2026, l'Autorité de cybersécurité du Ghana (CSA) a comptabilisé 4 938 incidents numériques. Ces attaques ont engendré des pertes financières estimées à 209,7 millions de cédis ghanéens, soit environ 17,62 millions USD ou 10,61 milliards FCFA. Ce bilan représente une hausse significative, dépassant de neuf fois les pertes totales enregistrées sur l'année 2025.",
+    "Face à cette situation, la Banque du Ghana a instauré des plafonds sur les transactions bancaires et les services de mobile money. Le gouverneur de l'institution a souligné l'émergence d'attaques coordonnées via des agents d'intelligence artificielle, une menace qui préoccupe également les régulateurs au Nigeria et en Inde. Cette vague d'incidents impose désormais aux acteurs financiers locaux des coûts supplémentaires liés au renforcement de la sécurité et à la gestion des perturbations opérationnelles."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66057",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-01T12:40:00Z",
+   "writtenAt": "2026-12-01T13:00:30.642Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/ghana-la-crise-bancaire-risque-dalourdir-le-cout-des-cyberattaques-deja-estime-a-plus-de-17-millions-usd_66057",
+    "title": "Ghana : La crise bancaire risque d’alourdir le coût des cyberattaques déjà estimé à plus de 17 millions USD"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66052",
@@ -3792,31 +3816,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04a2FES05hTmtBQk4tOGt5WTU0M0IzTl9DLUlmaDNPOVFwX0w1QzZwM3V3Nk9pNklRcUxCVWVmaFFkUjRJeXp6Q3JRMlRLNTdmMHlrb2JXVmxWVy1Pei04WHBBclBXZw?oc=5",
     "title": "Bank of Africa - Benin (BOAB) — BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65851",
-   "title": "Transport aérien : la demande mondiale en baisse en septembre 2026, l'Afrique progresse",
-   "summary": "Malgré un recul global du trafic aérien de passagers en septembre 2026, l'Afrique enregistre une forte progression de sa demande internationale.",
-   "body": [
-    "Au cours du mois de septembre 2026, la demande mondiale de passagers aériens a enregistré un repli de 0,5 % sur un an, d'après les chiffres communiqués par l'Association internationale du transport aérien (IATA). Cette baisse globale s'explique principalement par les difficultés rencontrées sur les marchés nord-américain et moyen-oriental, ainsi que par un ralentissement du trafic domestique.",
-    "En revanche, le continent africain tire son épingle du jeu en affichant une croissance de 8 % de sa demande internationale, juste derrière l'Amérique latine qui progresse de 8,2 %. Néanmoins, l'offre de sièges sur le continent a progressé plus rapidement, de 8,8 %, ce qui a conduit à une diminution de 0,6 point du coefficient de remplissage pour s'établir à 74,8 %.",
-    "À l'échelle internationale, l'Europe progresse de 1,8 % avec un taux d'occupation de 86,1 %, tandis que l'Asie-Pacifique gagne 0,7 % et que le Moyen-Orient recule de 7,5 %. Pour les prochains mois, l'IATA anticipe des capacités supérieures à celles de 2025, bien que la croissance reste inégale en raison des incertitudes géopolitiques et du coût du carburant."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65851",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T17:46:00Z",
-   "writtenAt": "2026-11-19T18:00:58.117Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/transport-aerien-alors-que-la-demande-mondiale-de-passagers-recule-de-0-5-en-septembre-lafrique-affiche-une-croissance-de-8_65851",
-    "title": "Transport aérien : Alors que la demande mondiale de passagers recule de 0,5% en septembre, l’Afrique affiche une croissance de 8%"
    },
    "rewritten": true
   }

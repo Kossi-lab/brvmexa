@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-01T12:45:21.722Z",
+ "updatedAt": "2026-12-01T13:00:30.643Z",
  "items": [
+  {
+   "id": "sika-66057",
+   "title": "Ghana : La crise bancaire risque d’alourdir le coût des cyberattaques déjà estimé à plus de 17 millions USD",
+   "summary": "Les cyberattaques qui ont perturbé le secteur financier ghanéen fin novembre 2026 interviennent dans un contexte déjà l...",
+   "url": "https://www.sikafinance.com/marches/ghana-la-crise-bancaire-risque-dalourdir-le-cout-des-cyberattaques-deja-estime-a-plus-de-17-millions-usd_66057",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-01T12:40:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66052",
    "title": "Nigeria : 1,75 million de téléphones de contrefaçon détectés par le régulateur",
@@ -4312,20 +4326,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-09T11:43:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65581",
-   "title": "SIKA COMMODITIES WEEKLY 44 : Le Brent décroche de 12 % sur un pari de paix non signé",
-   "summary": "Le pétrole a dominé les matières premières cette semaine. Le Brent a décroché de 12 % en cinq séances, les marchés anti...",
-   "url": "https://www.sikafinance.com/marches/sika-commodities-weekly-44-le-brent-decroche-de-12-sur-un-pari-de-paix-non-signe_65581",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-09T09:55:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
