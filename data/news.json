@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T11:30:34.370Z",
+ "updatedAt": "2026-12-01T11:45:48.312Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -39,6 +39,32 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/nigeria-1-75-million-de-telephones-de-contrefacon-detectes-par-le-regulateur_66052",
     "title": "Nigeria : 1,75 million de téléphones de contrefaçon détectés par le régulateur"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66053",
+   "title": "Unilever Côte d'Ivoire : une situation atypique sur le marché boursier",
+   "summary": "La récente modification du contrôle d'Unilever Côte d'Ivoire met en lumière une structure de capital singulière au sein de la BRVM, marquée par un flottant extrêmement réduit.",
+   "body": [
+    "La société Unilever Côte d'Ivoire présente une configuration inhabituelle à la Bourse régionale des valeurs mobilières. À la suite d'un changement de contrôle, le flottant de l'entreprise est tombé à un niveau très bas, atteignant seulement 0,22 %.",
+    "Cette donnée soulève des interrogations sur la nature actuelle de la cotation de la valeur. Cette situation atypique place l'entreprise dans une position particulière au sein du marché financier régional en ce mois de décembre 2026."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66053",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-01T11:22:00Z",
+   "writtenAt": "2026-12-01T11:45:48.307Z",
+   "symbols": [
+    "UNLC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-avec-un-flottant-a-0-22--unilever-ci-est-elle-toujours-une-action-cotee-_66053",
+    "title": "BRVM : Avec un flottant à 0,22 %, Unilever CI est-elle toujours une action cotée ?"
    },
    "rewritten": true
   },
@@ -3791,30 +3817,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/transport-aerien-alors-que-la-demande-mondiale-de-passagers-recule-de-0-5-en-septembre-lafrique-affiche-une-croissance-de-8_65851",
     "title": "Transport aérien : Alors que la demande mondiale de passagers recule de 0,5% en septembre, l’Afrique affiche une croissance de 8%"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65849",
-   "title": "Lancement de SIREXE Invest pour dynamiser le financement des projets énergétiques",
-   "summary": "Le ministre ivoirien Mamadou Sangafowa-Coulibaly a inauguré SIREXE Invest, une plateforme dédiée à la mise en relation entre investisseurs et porteurs de projets miniers, pétroliers et énergétiques.",
-   "body": [
-    "Dévoilé le 19 novembre 2026 à Abidjan, ce dispositif vise à lever les freins à l'investissement en améliorant la transparence et la documentation des dossiers. Pour cette première édition, 54 rencontres d'affaires sont prévues, ciblant exclusivement des initiatives issues de Côte d'Ivoire et du Botswana.",
-    "La plateforme offre un espace sécurisé où les promoteurs contrôlent l'accès à leurs données confidentielles. L'objectif est d'adapter les solutions de financement, qu'il s'agisse de prêts ou de partenariats, aux besoins spécifiques de chaque projet. Le service restera opérationnel après l'événement pour assurer un suivi des échanges et accompagner les entreprises locales dans leur développement."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65849",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T17:03:00Z",
-   "writtenAt": "2026-11-19T17:31:47.677Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/sirexe-2026-sangafowa-coulibaly-lance--sirexe-invest--pour-rapprocher-projets-et-capitaux_65849",
-    "title": "SIREXE 2026 : Sangafowa-Coulibaly lance ''SIREXE Invest'' pour rapprocher projets et capitaux"
    },
    "rewritten": true
   }

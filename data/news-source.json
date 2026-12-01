@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T11:30:34.368Z",
+ "updatedAt": "2026-12-01T11:45:48.310Z",
  "items": [
   {
    "id": "sika-66052",
@@ -12,6 +12,22 @@
    "premium": false,
    "publishedAt": "2026-12-01T11:24:00Z",
    "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66053",
+   "title": "BRVM : Avec un flottant à 0,22 %, Unilever CI est-elle toujours une action cotée ?",
+   "summary": "Le changement de contrôle d'Unilever Côte d'Ivoire révèle une configuration atypique sur le marché financier...",
+   "url": "https://www.sikafinance.com/marches/brvm-avec-un-flottant-a-0-22--unilever-ci-est-elle-toujours-une-action-cotee-_66053",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-01T11:22:00Z",
+   "symbols": [
+    "UNLC"
+   ],
    "status": "done",
    "tries": 1
   },
@@ -4310,20 +4326,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-09T09:55:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65580",
-   "title": "Côte d’Ivoire : La centrale thermique d’Atinkou porte la capacité électrique nationale à 3 337 MW",
-   "summary": "Inaugurée le 6 novembre à Jacqueville, la centrale thermique à cycle combiné de plus de 390 MW représente un investisse...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-la-centrale-thermique-datinkou-porte-la-capacite-electrique-nationale-a-3-337-mw_65580",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-09T09:43:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
