@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-01T14:30:19.641Z",
+ "updatedAt": "2026-12-01T14:33:11.630Z",
  "sessionDate": "2026-12-01",
- "sessionTime": "14:15",
+ "sessionTime": "14:30",
  "source": "brvm.org",
- "transactionsValue": 2935797040,
- "capitalisationActions": 18334055583725,
+ "transactionsValue": 3033499605,
+ "capitalisationActions": 18351850877300,
  "capitalisationBonds": 13433802177761,
- "advancing": 30,
- "declining": 10,
+ "advancing": 33,
+ "declining": 7,
  "unchanged": 8,
- "totalVolume": 756726,
+ "totalVolume": 790912,
  "gainers": [
   {
    "symbol": "CBIBF",
@@ -19,18 +19,11 @@
    "volume": 313
   },
   {
-   "symbol": "BOAC",
-   "shortName": "BOA Côte d’Ivoire",
-   "close": 11280,
-   "change": 7.43,
-   "volume": 1716
-  },
-  {
    "symbol": "SAFC",
    "shortName": "SAFCA CI",
    "close": 3545,
    "change": 7.42,
-   "volume": 1839
+   "volume": 1988
   },
   {
    "symbol": "CABC",
@@ -38,6 +31,13 @@
    "close": 2685,
    "change": 7.4,
    "volume": 1456
+  },
+  {
+   "symbol": "BOAC",
+   "shortName": "BOA Côte d’Ivoire",
+   "close": 11270,
+   "change": 7.33,
+   "volume": 1952
   },
   {
    "symbol": "BICB",
@@ -74,30 +74,30 @@
    "shortName": "Erium CI",
    "close": 1225,
    "change": -3.16,
-   "volume": 4861
+   "volume": 4896
   },
   {
    "symbol": "TTLC",
    "shortName": "TotalEnergies Marketing CI",
    "close": 2900,
    "change": -2.03,
-   "volume": 1176
+   "volume": 1345
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3685,
-   "change": 2.36,
-   "volume": 84055
+   "close": 3680,
+   "change": 2.22,
+   "volume": 99124
   },
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
    "close": 8195,
    "change": 4.33,
-   "volume": 18533
+   "volume": 18979
   },
   {
    "symbol": "SGBC",
@@ -111,14 +111,14 @@
    "shortName": "Société Ivoirienne de Banque",
    "close": 7420,
    "change": 3.06,
-   "volume": 6409
+   "volume": 6609
   },
   {
    "symbol": "BOAS",
    "shortName": "BOA Sénégal",
-   "close": 7585,
-   "change": 1.13,
-   "volume": 5361
+   "close": 7615,
+   "change": 1.53,
+   "volume": 5983
   }
  ]
 }
