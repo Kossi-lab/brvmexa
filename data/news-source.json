@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-01T14:00:30.940Z",
+ "updatedAt": "2026-12-01T14:16:54.419Z",
  "items": [
+  {
+   "id": "sika-66061",
+   "title": "Cynthia WODIÉ, fondatrice du forum de l’image et de la réputation : ‘’L’image, c’est ce que l’on montre, c'est la perception ,on peut la soigner''",
+   "summary": "Cynthia WODIÉ, fondatrice du forum de l'image et de la réputation : L'image, c'est ce que l'on montre, c'es...",
+   "url": "https://www.sikafinance.com/marches/cynthia-wodie-fondatrice-du-forum-de-limage-et-de-la-reputation-limage-cest-ce-que-lon-montre-c-est-la-perception-on-peut-la-soigner-_66061",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-01T13:55:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66057",
    "title": "Ghana : La crise bancaire risque d’alourdir le coût des cyberattaques déjà estimé à plus de 17 millions USD",
@@ -288,20 +302,6 @@
    "tries": 1
   },
   {
-   "id": "sika-66038",
-   "title": "BRVM : L'OPV de Coris CI ravive les couleurs du marché",
-   "summary": "Après plus de dix séances consécutives dans le rouge, la BRVM entame la semaine sur une note positive. Les principaux i...",
-   "url": "https://www.sikafinance.com/marches/brvm-l-opv-de-coris-ci-ravive-les-couleurs-du-marche_66038",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-30T16:43:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-77vec1",
    "title": "BRVM : Coris Bank International Côte d’Ivoire boucle une OPV de 62,7 milliards FCFA en 2 h 30",
    "summary": null,
@@ -330,6 +330,20 @@
    "symbols": [
     "CBIBF"
    ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1yaqym2",
+   "title": "BRVM : L'OPV de Coris CI ravive les couleurs du marché",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUZJLWVaUmkyZjBoLWJrRXpzMUZSZ1NLQlpMWTZoT3BQMHEtNmJrOF9YY2RzMFR1Z0l0WU9qRG54bjBQRzdmXzJBamJsNzlhTWZwN1hOUExObFNET3ZubmdSTGh6VUdmMlo3d2RCalZZMUdRQW16OElpSWNnR1NHU2xTLWdwQlI3Zzl4MWYwT0d0ZmdNcnF5dElR?oc=5",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T15:43:08.000Z",
+   "symbols": [],
    "status": "done",
    "tries": 1
   },
@@ -4312,20 +4326,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-09T11:56:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65586",
-   "title": "Côte d’Ivoire : CODIVAL célèbre 50 ans d’activité sous le signe de la confiance et de l’innovation",
-   "summary": "Ce 5 novembre 2026, dans une salle spécialement décorée aux couleurs de son cinquantenaire, CODIVAL a réuni ses clients...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-codival-celebre-50-ans-dactivite-sous-le-signe-de-la-confiance-et-de-linnovation_65586",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-09T11:43:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
