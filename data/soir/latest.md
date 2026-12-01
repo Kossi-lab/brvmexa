@@ -1,6 +1,6 @@
 # BRVMexa Soir — mardi 1er décembre 2026
 
-> Script généré automatiquement le 2026-12-01 à 12:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-01 à 12:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (593 mots).
 
 ## 0:00 · Générique
@@ -17,18 +17,18 @@ Et à la une : Coris Bank CI : l'OPV qui redonne du souffle aux indices de la BR
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 463 points, en hausse de 1,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,4 %, et le BRVM Prestige en hausse de 1,0 %.
-Sur l’ensemble de la séance, 25 actions ont progressé, 12 ont reculé et 11 sont restées stables.
-Côté activité, environ 662 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 2,6 %, tandis que les Industriels ferme la marche, en baisse de 4,3 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 463 points, en hausse de 1,6 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,6 %, et le BRVM Prestige en hausse de 1,1 %.
+Sur l’ensemble de la séance, 27 actions ont progressé, 9 ont reculé et 12 sont restées stables.
+Côté activité, environ 2,6 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 2,8 %, tandis que les Industriels ferme la marche, en baisse de 4,3 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Coris Bank International gagne 7,5 % à 27 735 francs CFA.
 Suivent Bridge Bank Group CI, en hausse de 7,5 %, et SAFCA CI, en hausse de 7,4 %.
 En bas du tableau, SETAO CI cède 7,5 %, Sicable CI 7,0 % et Loterie Nationale du Bénin 5,7 %.
-La valeur la plus échangée du jour est Sonatel, avec 63 038 titres, à 3 670 francs CFA, en hausse de 1,9 %.
+La valeur la plus échangée du jour est Sonatel, avec 65 501 titres, à 3 670 francs CFA, en hausse de 1,9 %.
 À noter aussi : Bridge Bank Group CI, très échangée, progresse de 7,5 %.
 
 ## 2:00 · L’actualité du jour
