@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-01T16:00:33.050Z",
+ "updatedAt": "2026-12-01T16:15:25.349Z",
  "items": [
+  {
+   "id": "sika-66064",
+   "title": "Nigeria : Les actions de la raffinerie Dangote flambent de 20% pour leur première cotation",
+   "summary": "La raffinerie du milliardaire Aliko Dangote a signé une entrée spectaculaire à la bourse du Nigeria. Dès sa première sé...",
+   "url": "https://www.sikafinance.com/marches/nigeria-les-actions-de-la-raffinerie-dangote-flambent-de-20-pour-leur-premiere-cotation_66064",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-01T16:04:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-xziv2a",
    "title": "AFINHAB réussit la double cotation de son 2e Social Bond à la BRVM et à la Bourse de Luxembourg",
@@ -4312,20 +4326,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-09T14:24:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65593",
-   "title": "Air Côte d’Ivoire lance le Club, un cercle très fermé réservé à ses voyageurs les plus fidèles",
-   "summary": "Lancé le 6 novembre 2026 au Palais WIA, le Club Air Côte d'Ivoire réunit, sur invitation uniquement, une communau...",
-   "url": "https://www.sikafinance.com/marches/air-cote-divoire-lance-le-club-un-cercle-tres-ferme-reserve-a-ses-voyageurs-les-plus-fideles_65593",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-09T14:12:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T16:00:33.052Z",
+ "updatedAt": "2026-12-01T16:15:25.351Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,31 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66064",
+   "title": "Entrée en bourse historique pour la raffinerie Dangote au Nigeria",
+   "summary": "La raffinerie Dangote a fait une entrée remarquée à la bourse nigériane, s'imposant comme la première capitalisation du marché après une levée de fonds record.",
+   "body": [
+    "Ce 1er décembre, la raffinerie du milliardaire Aliko Dangote a réalisé une introduction en bourse spectaculaire. Après avoir ouvert à 525 nairas, le titre a clôturé à 629 nairas, enregistrant une progression de 20%. Cette opération, la plus importante jamais vue sur le continent, a permis de lever 2 798 milliards de nairas, soit environ 2,05 milliards de dollars. Avec une valorisation proche de 48 milliards de dollars, l'entreprise devient la première capitalisation boursière du Nigeria.",
+    "L'engouement populaire a été massif, avec 3,7 millions de demandes de souscription, majoritairement issues d'investisseurs particuliers. Pour favoriser cette accessibilité, le seuil minimal avait été fixé à 10 actions, soit environ 4 dollars. Face à une demande atteignant 4,3 milliards de dollars, l'entreprise a dû augmenter son volume de titres de 30%. En parallèle, la direction a annoncé un dividende total de 2 050 milliards de nairas pour les actionnaires enregistrés avant le 15 janvier.",
+    "Située près de Lagos, cette infrastructure stratégique, capable de traiter 700 000 barils par jour, joue un rôle clé dans la souveraineté énergétique du Nigeria. Depuis son lancement en 2024, elle permet au pays de réduire sa dépendance aux importations de carburants tout en renforçant ses capacités d'exportation, profitant ainsi des tensions géopolitiques mondiales pour accroître ses débouchés."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66064",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-01T16:04:00Z",
+   "writtenAt": "2026-12-01T16:15:25.348Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/nigeria-les-actions-de-la-raffinerie-dangote-flambent-de-20-pour-leur-premiere-cotation_66064",
+    "title": "Nigeria : Les actions de la raffinerie Dangote flambent de 20% pour leur première cotation"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-xziv2a",
@@ -3790,31 +3815,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/sirexe-2026-pour-schneider-electric-la-fiabilite-de-lenergie-conditionne-lindustrialisation_65860",
     "title": "SIREXE 2026 : Pour Schneider Electric, la fiabilité de l’énergie conditionne l’industrialisation"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65858",
-   "title": "Gaz naturel : la Côte d’Ivoire, le Bénin et le Togo s'unissent pour sécuriser leurs approvisionnements",
-   "summary": "La Côte d’Ivoire, le Bénin et le Togo ont signé un accord de coopération gazière lors du SIREXE 2026 pour mutualiser leurs ressources, avec le soutien financier de la Banque mondiale.",
-   "body": [
-    "Réunis à Abidjan lors du Salon international des ressources extractives et énergétiques (SIREXE 2026), les représentants de la Côte d’Ivoire, du Bénin et du Togo ont acté un protocole d’accord pour structurer un marché gazier commun. Ce projet, qui fait suite à un sommet régional tenu en décembre 2025, bénéficie de l'appui de la Banque mondiale via un programme de coopération doté de 140 millions de dollars, soit environ 80 milliards FCFA.",
-    "L'objectif principal est de sécuriser l'approvisionnement en gaz naturel, indispensable au fonctionnement des centrales thermiques face à une demande en électricité en forte hausse. En regroupant leurs besoins, les trois nations espèrent optimiser les coûts d'achat de gaz naturel liquéfié (GNL) et partager les investissements nécessaires aux infrastructures de stockage et de transport.",
-    "Pour la Côte d'Ivoire, ce rapprochement s'inscrit dans une stratégie de développement de ses gisements offshore, tels que Baleine et Calao, tout en renforçant son positionnement de hub énergétique. Un groupe de travail tripartite a été mis en place pour définir les solutions les plus compétitives et favoriser une meilleure intégration énergétique sous-régionale."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65858",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-20T10:22:00Z",
-   "writtenAt": "2026-11-20T10:30:22.198Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/sirexegaz-la-cote-divoire-le-benin-et-le-togo-posent-les-bases-dun-marche-regional_65858",
-    "title": "SIREXE/Gaz : La Côte d’Ivoire, le Bénin et le Togo posent les bases d’un marché régional"
    },
    "rewritten": true
   }
