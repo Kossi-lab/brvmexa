@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-01T16:15:25.349Z",
+ "updatedAt": "2026-12-01T16:30:27.632Z",
  "items": [
+  {
+   "id": "sika-66066",
+   "title": "Coris Bank International Sénégal accompagne RYSAMM Holding S.A dans l’acquisition des actifs d’Oryx Energies SA",
+   "summary": "Coris Bank International Sénégal (CBI Sénégal) et RYSAMM Holding S.A ont procédé ce jour à la signature d'une co...",
+   "url": "https://www.sikafinance.com/marches/coris-bank-international-senegal-accompagne-rysamm-holding-sa-dans-lacquisition-des-actifs-doryx-energies-sa_66066",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-01T16:13:00Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66064",
    "title": "Nigeria : Les actions de la raffinerie Dangote flambent de 20% pour leur première cotation",
@@ -4312,20 +4328,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-09T15:58:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65594",
-   "title": "Afrique : la BAD ouvre les candidatures à ses bourses de master et de doctorat pour 2027 en Chine",
-   "summary": "Les étudiants africains souhaitant se spécialiser dans les domaines de l'économie bleue, des sciences marines et ...",
-   "url": "https://www.sikafinance.com/marches/afrique-la-bad-ouvre-les-candidatures-a-ses-bourses-de-master-et-de-doctorat-pour-2027-en-chine_65594",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-09T14:24:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 1er décembre 2026
 
-> Script généré automatiquement le 2026-12-01 à 16:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (570 mots).
+> Script généré automatiquement le 2026-12-01 à 16:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (568 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Après une période de repli, le marché financier régional renoue avec une dyn
 Ce regain d'activité est directement lié à l'annonce d'une offre publique de vente (OPV) concernant Coris Bank International. Cette opération financière majeure a suffi à insuffler un nouvel élan, permettant aux investisseurs de retrouver une confiance qui semblait s'effriter ces derniers jours.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+CBI Sénégal finance le rachat des actifs d'Oryx Energies par RYSAMM Holding. Coris Bank International Sénégal soutient RYSAMM Holding dans l'acquisition des activités locales d'Oryx Energies, une opération stratégique évaluée à près de 46 milliards FCFA.
 Entrée en bourse historique pour la raffinerie Dangote au Nigeria. La raffinerie Dangote a fait une entrée remarquée à la bourse nigériane, s'imposant comme la première capitalisation du marché après une levée de fonds record.
-AFINHAB concrétise la double cotation de son second Social Bond à Abidjan et Luxembourg. AFINHAB a introduit son deuxième Social Bond sur la BRVM et la place boursière de Luxembourg, marquant une nouvelle étape pour ses obligations durables.
 
 ## 3:15 · Le mot de la fin
 

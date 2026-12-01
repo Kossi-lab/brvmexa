@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T16:15:25.351Z",
+ "updatedAt": "2026-12-01T16:30:27.634Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,32 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66066",
+   "title": "CBI Sénégal finance le rachat des actifs d'Oryx Energies par RYSAMM Holding",
+   "summary": "Coris Bank International Sénégal soutient RYSAMM Holding dans l'acquisition des activités locales d'Oryx Energies, une opération stratégique évaluée à près de 46 milliards FCFA.",
+   "body": [
+    "La banque Coris Bank International Sénégal (CBI Sénégal) a officialisé ce 1er décembre 2026 un accord de financement avec RYSAMM Holding S.A. Ce partenariat facilite la reprise des actifs d'Oryx Energies au Sénégal, faisant suite à une opération de rachat par les dirigeants Moussa Diao et Hervé Bouvet via un Management Buy Out (MBO).",
+    "D'un montant global avoisinant les 46 milliards FCFA, cette transaction permet à RYSAMM Holding de prendre le contrôle de cinq structures clés : Oryx Energies Sénégal S.A, Oryx Gaz Sénégal S.A, Sen Terminal Pétrolier S.A, Petroleum Terminals of Senegal et Terangaz S.A. Ce mouvement stratégique renforce la position du groupe dans le stockage et la distribution de produits pétroliers et gaziers tout en assurant la pérennité des emplois locaux."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66066",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-01T16:13:00Z",
+   "writtenAt": "2026-12-01T16:30:27.631Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/coris-bank-international-senegal-accompagne-rysamm-holding-sa-dans-lacquisition-des-actifs-doryx-energies-sa_66066",
+    "title": "Coris Bank International Sénégal accompagne RYSAMM Holding S.A dans l’acquisition des actifs d’Oryx Energies SA"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66064",
@@ -3790,31 +3816,6 @@
     "name": "Seneweb",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOG5JLUtLUGJqb0x1SFAwZVQ5Qk1XRUFLd2xwZWE3d2FNWENVak9Ed0VSTE92dzVyTF9Gd1ktVGZibWFOS3NUc1VCVDdpZFRITnA5QU1iNWowQ3Y2WTV2TE1CcFczU0RMdFJXZmZzVGJiZ254STIzRVQyY3hNWTVoa0Y2Vm5fUDk0SXhJNEZvVTdEcXJtLVFGS1lURE4xaGxIX3I2TzV2WVJ1c3JFMXAwdjFOS2JBWWpPd05jTEMtSDEtYzRWb1V2Ymg0WWpBd2Y5RExocUhYRTM?oc=5",
     "title": "Premier Agri Green Bond de l’UEMOA : SWAMI AGRI franchit une étape historique à la BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65860",
-   "title": "SIREXE 2026 : Schneider Electric mise sur la fiabilité énergétique pour l'industrie africaine",
-   "summary": "Le Salon international des ressources extractives et de l'énergie, qui se tient à Abidjan, souligne l'importance cruciale d'une alimentation électrique stable pour soutenir le développement industriel du continent.",
-   "body": [
-    "Le Salon international des ressources extractives et de l'énergie (SIREXE), ouvert ce mercredi au Parc des expositions d'Abidjan, met en lumière les défis liés à l'alimentation des sites industriels. Pour Schneider Electric, présent à l'événement, la croissance économique africaine repose sur une énergie non seulement disponible, mais surtout fiable et maîtrisée, afin d'éviter les pertes de production liées aux coupures.",
-    "Face à une demande en électricité en hausse constante sur le continent, le groupe prône le déploiement d'infrastructures intelligentes. En combinant électrification, automatisation et digitalisation, Schneider Electric propose des solutions permettant aux exploitants de mieux piloter leur consommation et d'anticiper les pannes, transformant ainsi l'efficacité énergétique en un véritable levier de compétitivité pour les entreprises.",
-    "Lors d'un panel tenu le jeudi 19 novembre, Rabie Hamze, Directeur général de Schneider Electric pour l'Afrique centrale et de l'Ouest francophone, a insisté sur la nécessité d'une meilleure compréhension des flux énergétiques pour soutenir les secteurs miniers et industriels. Le salon se déroule jusqu'au dimanche 22 novembre."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65860",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-20T11:12:00Z",
-   "writtenAt": "2026-11-20T11:30:27.821Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/sirexe-2026-pour-schneider-electric-la-fiabilite-de-lenergie-conditionne-lindustrialisation_65860",
-    "title": "SIREXE 2026 : Pour Schneider Electric, la fiabilité de l’énergie conditionne l’industrialisation"
    },
    "rewritten": true
   }
