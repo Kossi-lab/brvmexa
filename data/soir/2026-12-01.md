@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 1er décembre 2026
 
-> Script généré automatiquement le 2026-12-01 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (570 mots).
+> Script généré automatiquement le 2026-12-01 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (576 mots).
 
 ## 0:00 · Générique
 
@@ -11,24 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 1er décembre 2026.
 Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
-Bridge Bank Group CI signe la meilleure performance du jour.
+Coris Bank International signe la meilleure performance du jour.
 Et à la une : Coris Bank CI : l'OPV qui redonne du souffle aux indices de la BRVM.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 461 points, en hausse de 1,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,0 %, et le BRVM Prestige en hausse de 0,8 %.
-Sur l’ensemble de la séance, 24 actions ont progressé, 11 ont reculé et 13 sont restées stables.
-Côté activité, environ 232 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 1,9 %, tandis que les Industriels ferme la marche, en baisse de 1,0 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 462 points, en hausse de 1,3 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,2 %, et le BRVM Prestige en hausse de 1,1 %.
+Sur l’ensemble de la séance, 24 actions ont progressé, 14 ont reculé et 10 sont restées stables.
+Côté activité, environ 269 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 1,8 %, tandis que les Industriels ferme la marche, en baisse de 3,1 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Bridge Bank Group CI gagne 7,5 % à 8 440 francs CFA.
-Suivent SAFCA CI, en hausse de 7,4 %, et NSIA Banque CI, en hausse de 6,7 %.
-En bas du tableau, SETAO CI cède 7,5 %, Sicable CI 7,4 % et NEI-CEDA CI 7,2 %.
-La valeur la plus échangée du jour est Sonatel, avec 31 153 titres, à 3 630 francs CFA, en hausse de 0,8 %.
+Dans le haut du tableau, Coris Bank International gagne 7,5 % à 27 735 francs CFA.
+Suivent SAFCA CI, en hausse de 7,4 %, et Bridge Bank Group CI, en hausse de 7,4 %.
+En bas du tableau, NEI-CEDA CI cède 7,2 %, Sicable CI 7,2 % et Loterie Nationale du Bénin 5,7 %.
+La valeur la plus échangée du jour est Sonatel, avec 34 413 titres, à 3 630 francs CFA, en hausse de 0,8 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ Après une période de repli, le marché financier régional renoue avec une dyn
 Ce regain d'activité est directement lié à l'annonce d'une offre publique de vente (OPV) concernant Coris Bank International. Cette opération financière majeure a suffi à insuffler un nouvel élan, permettant aux investisseurs de retrouver une confiance qui semblait s'effriter ces derniers jours.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-AFINHAB marque l'histoire avec une double cotation à la BRVM et à Luxembourg. La société AFINHAB franchit une étape stratégique en lançant une double cotation simultanée sur la Bourse régionale des valeurs mobilières et la Bourse de Luxembourg.
-Actualité de la société Onatel Burkina Faso sur le marché boursier régional. La société Onatel Burkina Faso, cotée à la BRVM, fait l'objet d'un suivi boursier en ce début de mois de décembre 2026.
+SIREXE 2026 : Vers une intégration régionale des infrastructures énergétiques et minières. Réunis à Abidjan le 18 novembre, des ministres africains et la BAD ont acté une coopération renforcée pour développer des infrastructures transnationales, levier clé de l'industrialisation du continent.
+Coopération stratégique entre les Caisses de dépôts de Côte d’Ivoire et du Sénégal. Les Caisses de dépôts et consignations ivoirienne et sénégalaise ont officialisé un partenariat technique et opérationnel pour renforcer leurs synergies et leurs impacts économiques.
 
 ## 3:15 · Le mot de la fin
 
