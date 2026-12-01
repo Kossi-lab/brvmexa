@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 30 novembre 2026
 
-> Script généré automatiquement le 2026-12-01 à 08:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (582 mots).
+> Script généré automatiquement le 2026-12-01 à 08:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (575 mots).
 
 ## 0:00 · Générique
 
@@ -39,7 +39,7 @@ Les annonceurs disposent désormais de formats variés pour toucher une audience
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
 Coris Bank Côte d’Ivoire lance une opération boursière rapide. La filiale ivoirienne du groupe Coris Bank a initié une offre publique de vente express sur le marché financier régional.
-Succès record pour l'introduction en bourse de Coris Bank CI à la BRVM. L'offre publique de vente de Coris Bank CI a été clôturée en un temps record de 2h30, permettant de mobiliser 62,74 milliards FCFA sur le marché financier régional.
+Actualité de la société Onatel Burkina Faso sur le marché boursier régional. La société Onatel Burkina Faso, cotée à la BRVM, fait l'objet d'un suivi boursier en ce début de mois de décembre 2026.
 
 ## 3:15 · Le mot de la fin
 
