@@ -1,6 +1,6 @@
 # BRVMexa Soir — mardi 1er décembre 2026
 
-> Script généré automatiquement le 2026-12-01 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-01 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (570 mots).
 
 ## 0:00 · Générique
@@ -10,26 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 1er décembre 2026.
-Au programme ce soir : une BRVM en hausse.
+Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
 Bridge Bank Group CI signe la meilleure performance du jour.
 Et à la une : Coris Bank CI : l'OPV qui redonne du souffle aux indices de la BRVM.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 460 points, en hausse de 0,9 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,8 %, et le BRVM Prestige en hausse de 0,5 %.
-Sur l’ensemble de la séance, 18 actions ont progressé, 12 ont reculé et 18 sont restées stables.
-Côté activité, environ 184 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 2,0 %, tandis que les Industriels ferme la marche, en baisse de 1,0 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 461 points, en hausse de 1,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,0 %, et le BRVM Prestige en hausse de 0,8 %.
+Sur l’ensemble de la séance, 24 actions ont progressé, 11 ont reculé et 13 sont restées stables.
+Côté activité, environ 232 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 1,9 %, tandis que les Industriels ferme la marche, en baisse de 1,0 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Bridge Bank Group CI gagne 7,5 % à 8 440 francs CFA.
-Suivent SAFCA CI, en hausse de 7,4 %, et BIIC Bénin, en hausse de 7,0 %.
+Suivent SAFCA CI, en hausse de 7,4 %, et NSIA Banque CI, en hausse de 6,7 %.
 En bas du tableau, SETAO CI cède 7,5 %, Sicable CI 7,4 % et NEI-CEDA CI 7,2 %.
-La valeur la plus échangée du jour est Sonatel, avec 23 404 titres, à 3 600 francs CFA, stable.
-À noter aussi : BOA Niger, très échangée, recule de 6,3 %.
+La valeur la plus échangée du jour est Sonatel, avec 31 153 titres, à 3 630 francs CFA, en hausse de 0,8 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -38,8 +37,8 @@ Après une période de repli, le marché financier régional renoue avec une dyn
 Ce regain d'activité est directement lié à l'annonce d'une offre publique de vente (OPV) concernant Coris Bank International. Cette opération financière majeure a suffi à insuffler un nouvel élan, permettant aux investisseurs de retrouver une confiance qui semblait s'effriter ces derniers jours.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+AFINHAB marque l'histoire avec une double cotation à la BRVM et à Luxembourg. La société AFINHAB franchit une étape stratégique en lançant une double cotation simultanée sur la Bourse régionale des valeurs mobilières et la Bourse de Luxembourg.
 Actualité de la société Onatel Burkina Faso sur le marché boursier régional. La société Onatel Burkina Faso, cotée à la BRVM, fait l'objet d'un suivi boursier en ce début de mois de décembre 2026.
-L'intelligence artificielle transforme les services financiers dans les pays émergents. Les institutions financières des pays émergents intègrent massivement l'intelligence artificielle pour optimiser leurs services et lutter contre la fraude, tout en faisant face à de nouveaux défis de régulation.
 
 ## 3:15 · Le mot de la fin
 

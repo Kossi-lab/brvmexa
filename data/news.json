@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T10:15:24.794Z",
+ "updatedAt": "2026-12-01T10:30:32.523Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,30 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-11qcu2d",
+   "title": "AFINHAB marque l'histoire avec une double cotation à la BRVM et à Luxembourg",
+   "summary": "La société AFINHAB franchit une étape stratégique en lançant une double cotation simultanée sur la Bourse régionale des valeurs mobilières et la Bourse de Luxembourg.",
+   "body": [
+    "Ce 1er décembre 2026, l'entreprise AFINHAB a officialisé le début de sa double cotation. Cette opération inédite permet à la société d'être présente simultanément sur le marché financier de l'UEMOA et sur la place boursière luxembourgeoise.",
+    "Cette initiative marque un tournant pour l'émetteur, renforçant ainsi sa visibilité internationale tout en consolidant ses liens avec les investisseurs régionaux et européens."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-11qcu2d",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-01T08:46:08.000Z",
+   "writtenAt": "2026-12-01T10:30:32.520Z",
+   "symbols": [],
+   "origin": {
+    "name": "Financial Afrik",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYlN6NlE1WGVnYjRiOHFWcFFYZHVjVWZUX2x6eHRpZ0lfZFN2anc4ODRxRHI0LWxTV1lvYkFabmcwSlJlRnl4QkhDLWxlQlVqNVhqMzhoc0ZSWFU3ZWdDa3lBZlBzSDg5SjVqZURHdlRzQUNNTDZNQ094OGloS0lJZDhueU5sYS1KTnF5UjVrelNuUXV0dnFGUUxrM3NKR1JLYTB4cURRSUY2cFNvVmpwWmpYb1hCRzU0dGgzUmdKbml2UQ?oc=5",
+    "title": "BRVM : AFINHAB inaugure une double cotation historique avec la Bourse de Luxembourg"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-9b110a",
@@ -3797,30 +3821,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/togo-letat-porte-a-34-milliards-fcfa-les-subventions-aux-carburants-pour-limiter-la-hausse-des-prix-a-la-pompe_65845",
     "title": "Togo : L’État porte à 34 milliards FCFA les subventions aux carburants pour limiter la hausse des prix à la pompe"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65842",
-   "title": "La BAD soutient la construction d'une cimenterie bas carbone en Côte d'Ivoire",
-   "summary": "Le Groupe de la Banque africaine de développement finance à hauteur de 20 millions d'euros un projet industriel de CIMECI visant à produire du ciment localement avec une empreinte carbone réduite.",
-   "body": [
-    "Le Groupe de la Banque africaine de développement (BAD) a validé un apport de 20 millions d'euros au profit de Ciments écologiques de Côte d'Ivoire (CIMECI), filiale du Groupe YESHI. Ce financement est destiné à l'édification d'un complexe industriel à Attingué, au nord d'Abidjan, spécialisé dans la fabrication de ciment à faible empreinte carbone grâce à la technologie LC3, qui substitue une partie du clinker par de l'argile calcinée.",
-    "L'infrastructure comprendra une unité de broyage d'une capacité de 500 000 tonnes et une installation de production d'argile calcinée de 350 000 tonnes par an. En privilégiant des matières premières locales, ce projet ambitionne de réduire la dépendance aux importations de clinker, de soutenir le secteur de la construction ivoirien et de favoriser une industrialisation plus respectueuse de l'environnement."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65842",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T15:04:00Z",
-   "writtenAt": "2026-11-19T15:15:21.796Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-la-bad-finance-a-hauteur-de-20-millions-deuros-une-usine-de-ciment-a-faible-empreinte-carbone_65842",
-    "title": "Côte d’Ivoire : La BAD finance à hauteur de 20 millions d’euros une usine de ciment à faible empreinte carbone"
    },
    "rewritten": true
   }
