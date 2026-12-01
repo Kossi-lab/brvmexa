@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 1er décembre 2026
 
-> Script généré automatiquement le 2026-12-01 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (576 mots).
+> Script généré automatiquement le 2026-12-01 à 10:46 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (577 mots).
 
 ## 0:00 · Générique
 
@@ -38,7 +38,7 @@ Ce regain d'activité est directement lié à l'annonce d'une offre publique de 
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
 SIREXE 2026 : Vers une intégration régionale des infrastructures énergétiques et minières. Réunis à Abidjan le 18 novembre, des ministres africains et la BAD ont acté une coopération renforcée pour développer des infrastructures transnationales, levier clé de l'industrialisation du continent.
-Coopération stratégique entre les Caisses de dépôts de Côte d’Ivoire et du Sénégal. Les Caisses de dépôts et consignations ivoirienne et sénégalaise ont officialisé un partenariat technique et opérationnel pour renforcer leurs synergies et leurs impacts économiques.
+Coopération stratégique entre les Caisses des Dépôts de Côte d’Ivoire et du Sénégal. Les Caisses des Dépôts et Consignations ivoirienne et sénégalaise ont officialisé un partenariat technique et opérationnel le 30 novembre à Dakar pour renforcer leurs synergies.
 
 ## 3:15 · Le mot de la fin
 
