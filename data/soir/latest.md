@@ -1,6 +1,6 @@
 # BRVMexa Soir — lundi 30 novembre 2026
 
-> Script généré automatiquement le 2026-12-01 à 06:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-01 à 07:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (582 mots).
 
 ## 0:00 · Générique
