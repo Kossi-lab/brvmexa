@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 30 novembre 2026
 
-> Script généré automatiquement le 2026-12-01 à 03:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (596 mots).
+> Script généré automatiquement le 2026-12-01 à 03:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (582 mots).
 
 ## 0:00 · Générique
 
@@ -38,8 +38,8 @@ Le groupe Yango diversifie ses activités en Côte d'Ivoire avec le lancement de
 Les annonceurs disposent désormais de formats variés pour toucher une audience active : bannières sur l'écran d'accueil, publicités durant le suivi des trajets, ou encore personnalisation des icônes de véhicules sur la carte. Cette offre vise à intégrer la marque au cœur de l'expérience quotidienne des utilisateurs.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Coris Bank Côte d’Ivoire lance une opération boursière rapide. La filiale ivoirienne du groupe Coris Bank a initié une offre publique de vente express sur le marché financier régional.
 Succès record pour l'introduction en bourse de Coris Bank CI à la BRVM. L'offre publique de vente de Coris Bank CI a été clôturée en un temps record de 2h30, permettant de mobiliser 62,74 milliards FCFA sur le marché financier régional.
-Coris Bank Côte d’Ivoire : une levée de fonds de 62,7 milliards FCFA réalisée en une matinée. La filiale ivoirienne du groupe Coris Bank a réussi une opération financière majeure en mobilisant 62,7 milliards FCFA sur le marché financier en seulement quelques heures.
 
 ## 3:15 · Le mot de la fin
 

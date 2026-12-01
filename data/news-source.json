@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-01T03:15:21.396Z",
+ "updatedAt": "2026-12-01T03:30:28.362Z",
  "items": [
+  {
+   "id": "gn-9b110a",
+   "title": "Bourse : Coris Bank Côte d’Ivoire signe une offre publique de vente éclair",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeTJGUkxVajhEV0tEQ1cyNDRWWDNZcG9rcTUwTzZvamRUaEpkLVkxNTgtakJBdnFhZ0xLTHg4T0xPZHo5aHByY2txRThwUFJxZ2N4dzlSUFpRazRFQk1nME12ZTlSbGtsdlRjQ0pobXF5RG94SUs1cVNtaWtqRkhPTUlBWTNQOC1PRGVfNU9mMFZTVzRraHdmcHc3bFlJd2s?oc=5",
+   "image": null,
+   "source": "Forbes Afrique",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-01T03:28:00.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1k85ddo",
    "title": "Coris Bank CI boucle son OPV de 62,74 milliards FCFA en 2h30 à la BRVM",
@@ -4308,20 +4324,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-06T17:51:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65564",
-   "title": "Fonds pour l’énergie durable en Afrique : 405 millions USD engagés pour catalyser près de 40 milliards USD d’investissements",
-   "summary": "Le Fonds pour l'énergie durable en Afrique (SEFA), administré par la Banque africaine de développement (BAD), entend jo...",
-   "url": "https://www.sikafinance.com/marches/fonds-pour-lenergie-durable-en-afrique-405-millions-usd-engages-pour-catalyser-pres-de-40-milliards-usd-dinvestissements_65564",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-06T17:49:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
