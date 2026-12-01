@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 1er décembre 2026
 
-> Script généré automatiquement le 2026-12-01 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (427 mots).
+> Script généré automatiquement le 2026-12-01 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (570 mots).
 
 ## 0:00 · Générique
 
@@ -10,17 +10,26 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 1er décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
+Au programme ce soir : une BRVM en hausse.
+Bridge Bank Group CI signe la meilleure performance du jour.
 Et à la une : Coris Bank CI : l'OPV qui redonne du souffle aux indices de la BRVM.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 456 points, stable.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
-Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 460 points, en hausse de 0,9 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,8 %, et le BRVM Prestige en hausse de 0,5 %.
+Sur l’ensemble de la séance, 18 actions ont progressé, 12 ont reculé et 18 sont restées stables.
+Côté activité, environ 184 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 2,0 %, tandis que les Industriels ferme la marche, en baisse de 1,0 %.
 
 ## 1:15 · Le palmarès
+
+Dans le haut du tableau, Bridge Bank Group CI gagne 7,5 % à 8 440 francs CFA.
+Suivent SAFCA CI, en hausse de 7,4 %, et BIIC Bénin, en hausse de 7,0 %.
+En bas du tableau, SETAO CI cède 7,5 %, Sicable CI 7,4 % et NEI-CEDA CI 7,2 %.
+La valeur la plus échangée du jour est Sonatel, avec 23 404 titres, à 3 600 francs CFA, stable.
+À noter aussi : BOA Niger, très échangée, recule de 6,3 %.
 
 ## 2:00 · L’actualité du jour
 
