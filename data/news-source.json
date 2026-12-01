@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-01T11:15:31.143Z",
+ "updatedAt": "2026-12-01T11:30:34.368Z",
  "items": [
+  {
+   "id": "sika-66052",
+   "title": "Nigeria : 1,75 million de téléphones de contrefaçon détectés par le régulateur",
+   "summary": "Lors d'un point de presse tenu à Lagos le vendredi 27 novembre, la Commission nigériane des communications (NCC) a anno...",
+   "url": "https://www.sikafinance.com/marches/nigeria-1-75-million-de-telephones-de-contrefacon-detectes-par-le-regulateur_66052",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-01T11:24:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66051",
    "title": "Afrique de l’Ouest : Près de la moitié des poissons consommés provient de l’extérieur",
@@ -13,7 +27,7 @@
    "publishedAt": "2026-12-01T10:46:00Z",
    "symbols": [],
    "status": "new",
-   "tries": 2
+   "tries": 3
   },
   {
    "id": "sika-66050",
@@ -4311,22 +4325,6 @@
    "premium": false,
    "publishedAt": "2026-11-09T09:43:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65579",
-   "title": "BRVM / Semaine 44 : SMB CI triomphe dans un marché globalement baissier",
-   "summary": "La BRVM termine la semaine du 2 novembre sur une note négative, effaçant le rebond observé précédemment. Le mouv...",
-   "url": "https://www.sikafinance.com/marches/brvm-semaine-44-smb-ci-triomphe-dans-un-marche-globalement-baissier_65579",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-09T09:30:00Z",
-   "symbols": [
-    "SMBC"
-   ],
    "status": "done",
    "tries": 1
   }

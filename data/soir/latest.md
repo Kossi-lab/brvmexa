@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 1er décembre 2026
 
-> Script généré automatiquement le 2026-12-01 à 11:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (575 mots).
+> Script généré automatiquement le 2026-12-01 à 11:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (579 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Après une période de repli, le marché financier régional renoue avec une dyn
 Ce regain d'activité est directement lié à l'annonce d'une offre publique de vente (OPV) concernant Coris Bank International. Cette opération financière majeure a suffi à insuffler un nouvel élan, permettant aux investisseurs de retrouver une confiance qui semblait s'effriter ces derniers jours.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Nigeria : 1,75 million de téléphones contrefaits identifiés par le régulateur. La Commission nigériane des communications a mis en place un système de contrôle des appareils mobiles pour lutter contre la prolifération des terminaux contrefaits, clonés ou volés sur le marché national.
 SIREXE 2026 : Vers une intégration régionale des infrastructures énergétiques et minières. Réunis à Abidjan le 18 novembre, des ministres africains et la BAD ont acté une coopération renforcée pour développer des infrastructures transnationales, levier clé de l'industrialisation du continent.
-Coopération stratégique entre les Caisses des Dépôts de Côte d’Ivoire et du Sénégal. Les Caisses des Dépôts et Consignations ivoirienne et sénégalaise ont officialisé un partenariat technique et opérationnel le 30 novembre à Dakar pour renforcer leurs synergies.
 
 ## 3:15 · Le mot de la fin
 
