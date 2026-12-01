@@ -1,7 +1,7 @@
-# BRVMexa Soir — lundi 30 novembre 2026
+# BRVMexa Soir — mardi 1er décembre 2026
 
-> Script généré automatiquement le 2026-12-01 à 09:01 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (466 mots).
+> Script généré automatiquement le 2026-12-01 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (427 mots).
 
 ## 0:00 · Générique
 
@@ -9,37 +9,32 @@
 
 ## 0:10 · Les titres
 
-Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 30 novembre 2026.
-Au programme ce soir : une BRVM en hausse.
-Coris Bank International signe la meilleure performance du jour.
-Et dans l’actualité : Coris Bank Côte d’Ivoire lance une opération boursière rapide.
+Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 1er décembre 2026.
+Au programme ce soir : une BRVM quasiment stable.
+Et à la une : Coris Bank CI : l'OPV qui redonne du souffle aux indices de la BRVM.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 456 points, en hausse de 0,6 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,6 %, et le BRVM Prestige en hausse de 0,3 %.
-Sur l’ensemble de la séance, 21 actions ont progressé, 23 ont reculé et 4 sont restées stables.
-Côté activité, environ 2,4 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 2,6 %, tandis que les Industriels ferme la marche, en baisse de 1,2 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 456 points, stable.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
+Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Coris Bank International gagne 7,5 % à 25 800 francs CFA.
-Suivent Servair Abidjan, en hausse de 6,0 %, et SAFCA CI, en hausse de 5,9 %.
-En bas du tableau, Erium CI cède 7,3 %, NEI-CEDA CI 6,5 % et NSIA Banque CI 6,2 %.
-La valeur la plus échangée du jour est Sonatel, avec 112 228 titres, à 3 600 francs CFA, en hausse de 0,7 %.
-À noter aussi : Onatel Burkina Faso, très échangée, recule de 5,1 %.
-
 ## 2:00 · L’actualité du jour
 
-Dans l’actualité du jour :
-Coris Bank Côte d’Ivoire lance une opération boursière rapide. La filiale ivoirienne du groupe Coris Bank a initié une offre publique de vente express sur le marché financier régional.
+Notre sujet principal ce soir : Coris Bank CI : l'OPV qui redonne du souffle aux indices de la BRVM.
+Après une période de repli, le marché financier régional renoue avec une dynamique positive ce 1er décembre 2026. Cette embellie est portée par l'opération sur le titre Coris Bank International.
+Ce regain d'activité est directement lié à l'annonce d'une offre publique de vente (OPV) concernant Coris Bank International. Cette opération financière majeure a suffi à insuffler un nouvel élan, permettant aux investisseurs de retrouver une confiance qui semblait s'effriter ces derniers jours.
+Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
+En bref :
 Actualité de la société Onatel Burkina Faso sur le marché boursier régional. La société Onatel Burkina Faso, cotée à la BRVM, fait l'objet d'un suivi boursier en ce début de mois de décembre 2026.
+L'intelligence artificielle transforme les services financiers dans les pays émergents. Les institutions financières des pays émergents intègrent massivement l'intelligence artificielle pour optimiser leurs services et lutter contre la fraude, tout en faisant face à de nouveaux défis de régulation.
 
 ## 3:15 · Le mot de la fin
 
-Le mot du jour : « horizon de placement ». C’est la durée pendant laquelle vous comptez garder votre argent investi. En bourse, plus l’horizon est long, plus on peut traverser les baisses passagères ; l’argent dont on a besoin à court terme ne devrait pas y être placé.
+Le mot du jour : « épargne régulière ». C’est investir un petit montant à intervalles réguliers plutôt qu’une grosse somme d’un coup. Cela lisse le prix d’achat dans le temps. L’outil d’épargne de l’application BRVMexa permet de le simuler.
 
 ## 3:35 · BRVMexa, partout avec vous
 

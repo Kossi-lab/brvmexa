@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-01T09:00:54.781Z",
+ "updatedAt": "2026-12-01T09:15:26.007Z",
  "items": [
+  {
+   "id": "gn-nqc1a9",
+   "title": "BTP : SETAO réduit ses pertes de 27 % à fin septembre 2026",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdl9hdHRnM3VBUE9wUG1hUWlKX1otaWlRaHRZU0JfNXFFVFJPdElTaEEyMkhCVnd6eDMzV1Z4S1pkYkhWX3VMRmpUeHd3QTg2RXhUd05rQ1lnUWw2djVneWNpVkQ5aWliX3ljeWVrVE5VZk9iSHN4cVFua0NpMVhlQXpqMzNWR1BCajlHbjVZWW9KVlBhQ1EyRDZNZkRXdw?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-01T08:59:39.000Z",
+   "symbols": [
+    "STAC"
+   ],
+   "status": "new",
+   "tries": 1
+  },
   {
    "id": "gn-9b110a",
    "title": "Bourse : Coris Bank Côte d’Ivoire signe une offre publique de vente éclair",
@@ -11,6 +27,22 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-01T03:28:00.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-12fqo2j",
+   "title": "BRVM : l’OPV de Coris Bank CI relance les indices après une série de séances dans le rouge",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXFCdXJkN3hWaVgyU1d3aDh1OU9vSk9aazVUcFp2eTRZRTE1YjNLWUdjYkVNT1dwZU54V2lzcm0tSzVCaXBJTl9BMWY2Ulh5TzJYc2EtLUNuUUMxQVQzZlJoQ04tczZtTnlBN2dRMTBHVXFXTFM5a3BBVDBmX0UxRkc0dnpnMENfYjNQS3o2N1pHWGFtVXBsbDdtRThKMElWMENhenBseUhXVEE1ZExfN3Z2WEF3N3Y1T3c?oc=5",
+   "image": null,
+   "source": "Capmad",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-01T03:02:00.000Z",
    "symbols": [
     "CBIBF"
    ],
@@ -45,22 +77,6 @@
    "publishedAt": "2026-12-01T02:12:57.000Z",
    "symbols": [
     "BBGC"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-12fqo2j",
-   "title": "BRVM : l’OPV de Coris Bank CI relance les indices après une série de séances dans le rouge",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXFCdXJkN3hWaVgyU1d3aDh1OU9vSk9aazVUcFp2eTRZRTE1YjNLWUdjYkVNT1dwZU54V2lzcm0tSzVCaXBJTl9BMWY2Ulh5TzJYc2EtLUNuUUMxQVQzZlJoQ04tczZtTnlBN2dRMTBHVXFXTFM5a3BBVDBmX0UxRkc0dnpnMENfYjNQS3o2N1pHWGFtVXBsbDdtRThKMElWMENhenBseUhXVEE1ZExfN3Z2WEF3N3Y1T3c?oc=5",
-   "image": null,
-   "source": "Capmad",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-01T00:34:00.000Z",
-   "symbols": [
-    "CBIBF"
    ],
    "status": "done",
    "tries": 1
@@ -4315,20 +4331,6 @@
    ],
    "status": "new",
    "tries": 0
-  },
-  {
-   "id": "gn-4806ig",
-   "title": "Afrique : la BRVM et d'autres bourses du continent sollicitées pour élargir l'accès à l'IPO de Dangote Refinery",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVVRKdzF1M2llaXlFWTZRMldDYUxUMzlELVgxUXFybHotcndSUHBBcUkzcERtNXdyXzN0akZnLXkwdUxTM0NDVWk3T2stUV9mRGRhN2hwSGd4ZjhuMU1rSDRHaHY1WXA2ZXVnTWdxOGN4YzBjanExOXhSY1lvWG1aNGZ4Q0tjZWY3QmdLV2JsS052dWtuSURSaXQxWnU2Q3BqTUVZT05BMHMtdzhUZFFUVkdmNkxYbmcxZFNTMFZ0RjVrOFhydkJYLVNUOUpId1k?oc=5",
-   "image": null,
-   "source": "Energies Media",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-07T08:00:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
   }
  ]
 }
