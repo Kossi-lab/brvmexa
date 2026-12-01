@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T08:45:24.539Z",
+ "updatedAt": "2026-12-01T09:00:54.783Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -67,6 +67,32 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
     "title": "Onatel Burkina Faso (ONTBF) — BRVM"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-12fqo2j",
+   "title": "BRVM : L'offre publique de vente de Coris Bank CI redonne des couleurs aux indices",
+   "summary": "Après plusieurs journées de repli, les indices de la Bourse régionale des valeurs mobilières repartent à la hausse grâce à l'opération sur le titre Coris Bank CI.",
+   "body": [
+    "Le marché financier régional renoue avec une dynamique positive. Après avoir enchaîné plusieurs séances de baisse, les indices de la BRVM ont inversé la tendance ce 1er décembre 2026.",
+    "Ce regain d'activité est porté par l'offre publique de vente (OPV) concernant Coris Bank CI, qui permet au marché de retrouver des couleurs après une période marquée par le pessimisme des investisseurs."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-12fqo2j",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-01T00:34:00.000Z",
+   "writtenAt": "2026-12-01T09:00:54.780Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "origin": {
+    "name": "Capmad",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXFCdXJkN3hWaVgyU1d3aDh1OU9vSk9aazVUcFp2eTRZRTE1YjNLWUdjYkVNT1dwZU54V2lzcm0tSzVCaXBJTl9BMWY2Ulh5TzJYc2EtLUNuUUMxQVQzZlJoQ04tczZtTnlBN2dRMTBHVXFXTFM5a3BBVDBmX0UxRkc0dnpnMENfYjNQS3o2N1pHWGFtVXBsbDdtRThKMElWMENhenBseUhXVEE1ZExfN3Z2WEF3N3Y1T3c?oc=5",
+    "title": "BRVM : l’OPV de Coris Bank CI relance les indices après une série de séances dans le rouge"
    },
    "rewritten": true
   },
@@ -3795,31 +3821,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-la-bad-finance-a-hauteur-de-20-millions-deuros-une-usine-de-ciment-a-faible-empreinte-carbone_65842",
     "title": "Côte d’Ivoire : La BAD finance à hauteur de 20 millions d’euros une usine de ciment à faible empreinte carbone"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65840",
-   "title": "Climat : La BAD accroît ses investissements pour les alertes précoces en Afrique",
-   "summary": "La BAD intensifie ses financements pour étendre les systèmes d'alerte climatique en Afrique, où la couverture reste insuffisante face aux risques météorologiques.",
-   "body": [
-    "La Banque africaine de développement (BAD) prévoit d'accroître ses investissements pour déployer des dispositifs d'alerte précoce à travers le continent. Cette stratégie a été soulignée par Marie-Laure Akin-Olugbade, vice-présidente principale de l'institution, à l'occasion de la COP31 d'Antalya en Turquie, alors que 40 % seulement des nations africaines bénéficient actuellement de telles infrastructures multirisques.",
-    "L'urgence de ces interventions est illustrée par les bilans de l'Organisation météorologique mondiale, qui fait état de plus de 3 000 décès et de 13 millions de personnes touchées par des événements climatiques extrêmes sur le continent en 2025. Pour y répondre, la BAD s'appuie sur plusieurs leviers, incluant le Guichet d'action climatique et son portefeuille initial de 321,75 millions de dollars destiné à 41 projets dans 12 pays, ainsi que les programmes ClimDev-Afrique et ADRiFi.",
-    "Plusieurs nations profitent déjà de ces initiatives concrètes, telles que la Côte d'Ivoire avec le déploiement de stations agroclimatiques, la Sierra Leone pour la modernisation des alertes à Freetown, ou encore une enveloppe de 35 millions de dollars dédiée à la Corne de l'Afrique. Au-delà de 2027, la institution compte s'appuyer sur la Nouvelle architecture financière africaine pour le développement (NAFAD) afin de mobiliser de nouveaux capitaux publics et privés."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65840",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T14:27:00Z",
-   "writtenAt": "2026-11-19T15:00:59.585Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/afrique-la-bad-mobilise-ses-financements-pour-renforcer-la-protection-contre-les-catastrophes-climatiques_65840",
-    "title": "Afrique : La BAD mobilise ses financements pour renforcer la protection contre les catastrophes climatiques"
    },
    "rewritten": true
   }

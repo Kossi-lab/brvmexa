@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 30 novembre 2026
 
-> Script généré automatiquement le 2026-12-01 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (575 mots).
+> Script généré automatiquement le 2026-12-01 à 09:01 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (466 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 30 novembre 2026.
 Au programme ce soir : une BRVM en hausse.
 Coris Bank International signe la meilleure performance du jour.
-Et à la une : Publicité digitale : Yango lance son offre Yango Ads en Côte d'Ivoire.
+Et dans l’actualité : Coris Bank Côte d’Ivoire lance une opération boursière rapide.
 
 ## 0:30 · La séance
 
@@ -33,11 +33,7 @@ La valeur la plus échangée du jour est Sonatel, avec 112 228 titres, à 3 600 
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : Publicité digitale : Yango lance son offre Yango Ads en Côte d'Ivoire.
-Le groupe Yango diversifie ses activités en Côte d'Ivoire avec le lancement de Yango Ads, une solution publicitaire intégrée à son application mobile pour cibler les utilisateurs lors de leurs déplacements.
-Les annonceurs disposent désormais de formats variés pour toucher une audience active : bannières sur l'écran d'accueil, publicités durant le suivi des trajets, ou encore personnalisation des icônes de véhicules sur la carte. Cette offre vise à intégrer la marque au cœur de l'expérience quotidienne des utilisateurs.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
 Coris Bank Côte d’Ivoire lance une opération boursière rapide. La filiale ivoirienne du groupe Coris Bank a initié une offre publique de vente express sur le marché financier régional.
 Actualité de la société Onatel Burkina Faso sur le marché boursier régional. La société Onatel Burkina Faso, cotée à la BRVM, fait l'objet d'un suivi boursier en ce début de mois de décembre 2026.
 
