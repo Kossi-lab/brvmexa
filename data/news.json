@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T16:30:27.634Z",
+ "updatedAt": "2026-12-01T16:46:14.119Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,62 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66068",
+   "title": "Mali et Chine : les échanges commerciaux atteignent un sommet historique de 2 milliards USD",
+   "summary": "Le volume des transactions commerciales entre le Mali et la Chine a connu une progression spectaculaire de près de 80 % sur les neuf premiers mois de l'année 2026.",
+   "body": [
+    "Les relations économiques sino-maliennes ont franchi un palier significatif. Au terme des trois premiers trimestres de 2026, la valeur cumulée des échanges entre les deux pays a dépassé la barre des 2 milliards de dollars américains.",
+    "Cette dynamique commerciale affiche une croissance robuste de presque 80 % par rapport à la période précédente. Ce bond souligne l'intensification des flux d'affaires entre Bamako et Pékin au cours de l'année en cours."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66068",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-01T16:36:00Z",
+   "writtenAt": "2026-12-01T16:45:43.598Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/mali-les-echanges-commerciaux-avec-la-chine-franchissent-les-2-milliards-usd-en-hausse-de-pres-de-80-en-9-mois_66068",
+    "title": "Mali : Les échanges commerciaux avec la Chine franchissent les 2 milliards USD, en hausse de près de 80% en 9 mois"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66067",
+   "title": "La BRVM enregistre une progression marquée portée par Orange Côte d'Ivoire",
+   "summary": "La Bourse régionale des valeurs mobilières a clôturé la séance du 1er décembre sur une dynamique haussière vigoureuse, portée par une majorité de titres en hausse et une activité soutenue.",
+   "body": [
+    "La séance de ce mardi a été marquée par une accélération notable des indices boursiers. Le BRVM-Composite a progressé de 2,79 % pour atteindre 468,75 points, tandis que le BRVM-30 et le BRVM-Prestige ont gagné respectivement 2,82 % et 2,34 %. Cette tendance positive a concerné 35 des 41 valeurs ayant fait l'objet de transactions, avec cinq titres enregistrant des gains supérieurs à 7 %.",
+    "Orange Côte d'Ivoire a joué un rôle moteur en augmentant la capitalisation boursière de 90,39 milliards FCFA. Parmi les meilleures performances, Coris Bank International BF s'est distinguée avec une hausse de 7,50 % à 27 735 FCFA, suivie par SAFCA Côte d'Ivoire et SICABLE CI. En parallèle, les replis, comme celui d'Africa Global Logistics Côte d'Ivoire (-7,16 %), sont restés isolés.",
+    "Le volume total des échanges s'est élevé à 1,16 milliard FCFA. L'action Sonatel Sénégal a été la plus active de la journée, totalisant 361 millions FCFA de transactions, ce qui représente plus de 31 % du montant global négocié sur le marché."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66067",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-01T16:33:00Z",
+   "writtenAt": "2026-12-01T16:46:14.114Z",
+   "symbols": [
+    "CABC",
+    "CBIBF",
+    "ORAC",
+    "SAFC",
+    "SDSC",
+    "SNTS"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-orange-ci-donne-le-tempo-a-une-seance-largement-haussiere_66067",
+    "title": "BRVM : Orange CI donne le tempo à une séance largement haussière"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66066",
@@ -3768,54 +3824,6 @@
     "name": "Financial Afrik",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa2pQX2dCbldEblRYRUVXRHhkaUFzV0w3U2V3NXlZSTl1ZnV6ODBVbDNURFdTN2Ixei01enFjV25MRU1iXzhQcmtuY0VudlpHSzFpemJ1c0VnNWVKTDhxR25BdjVzNFIzUmw1UDdmTHN2a1d3cWI2V2h4YXpBX2djdGZFOFh0dEd4ZzI0bHJZUW9Td3hIRzRSUFQ2RUswckZVR2c?oc=5",
     "title": "Coris Bank Côte d’Ivoire ouvre 20 % de son capital au public"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1bai590",
-   "title": "La BRVM plaide pour la mobilisation de 4 000 milliards de dollars d'actifs africains",
-   "summary": "La Bourse régionale des valeurs mobilières exhorte à exploiter les ressources financières du continent pour soutenir son développement économique.",
-   "body": [
-    "Le 20 novembre 2026, la Bourse régionale des valeurs mobilières (BRVM) a mis en avant la nécessité stratégique de capter les actifs africains. L'institution vise une mobilisation globale de 4 000 milliards de dollars pour répondre aux besoins de financement du continent.",
-    "Cette initiative souligne l'importance d'orienter l'épargne et les capitaux locaux vers des projets de croissance. En s'appuyant sur ces ressources internes, la place boursière cherche à renforcer l'autonomie financière et le dynamisme économique des pays africains."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1bai590",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T12:34:21.000Z",
-   "writtenAt": "2026-11-20T12:45:36.625Z",
-   "symbols": [],
-   "origin": {
-    "name": "Financial Afrik",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWWZ1ZS1OWUxHVnNtZXFqWlVLcFQ1b04yNEVpV2llMThyUmxobm5ETkM4a0p5V3BWUjFBaGZmdVBxY1V5RFBhSkJUZDZlX2RlYkJDdE9DVUxvNV94MjBPbXJYNkRtaktYaTF5bncxckxMYi13TmhjZTd3T1dLelQ1M2p5N0tMRUpYX1lrRDNFOG1SblpKV28tZHBkOF93dWZ0clZ2LWxaTmZvczBLMlBJUHZ0OXR3b0ZGUnNOd3FMamNBblQxQ1EzREJoT0dFSzFSQy0yVXZR?oc=5",
-    "title": "Financement de l’Afrique : la BRVM appelle à mobiliser 4 000 milliards de dollars d’actifs africains"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-2p1cl9",
-   "title": "SWAMI AGRI réalise une première historique avec un Agri Green Bond à la BRVM",
-   "summary": "La société SWAMI AGRI marque l'histoire de la Bourse régionale des valeurs mobilières en émettant le tout premier emprunt obligataire vert agricole de la zone UEMOA.",
-   "body": [
-    "Ce 20 novembre 2026, SWAMI AGRI a franchi une étape majeure pour le financement du secteur agricole au sein de l'Union économique et monétaire ouest-africaine. L'entreprise a officiellement lancé le premier Agri Green Bond sur le marché financier régional.",
-    "Cette opération inédite à la BRVM souligne l'engagement de l'émetteur en faveur du développement durable. Elle ouvre une nouvelle voie pour le financement des projets agricoles respectueux de l'environnement dans l'espace UEMOA."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-2p1cl9",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T11:51:23.000Z",
-   "writtenAt": "2026-11-21T01:45:18.834Z",
-   "symbols": [],
-   "origin": {
-    "name": "Seneweb",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOG5JLUtLUGJqb0x1SFAwZVQ5Qk1XRUFLd2xwZWE3d2FNWENVak9Ed0VSTE92dzVyTF9Gd1ktVGZibWFOS3NUc1VCVDdpZFRITnA5QU1iNWowQ3Y2WTV2TE1CcFczU0RMdFJXZmZzVGJiZ254STIzRVQyY3hNWTVoa0Y2Vm5fUDk0SXhJNEZvVTdEcXJtLVFGS1lURE4xaGxIX3I2TzV2WVJ1c3JFMXAwdjFOS2JBWWpPd05jTEMtSDEtYzRWb1V2Ymg0WWpBd2Y5RExocUhYRTM?oc=5",
-    "title": "Premier Agri Green Bond de l’UEMOA : SWAMI AGRI franchit une étape historique à la BRVM"
    },
    "rewritten": true
   }

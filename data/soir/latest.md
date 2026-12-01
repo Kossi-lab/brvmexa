@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 1er décembre 2026
 
-> Script généré automatiquement le 2026-12-01 à 16:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (568 mots).
+> Script généré automatiquement le 2026-12-01 à 16:46 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (577 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Après une période de repli, le marché financier régional renoue avec une dyn
 Ce regain d'activité est directement lié à l'annonce d'une offre publique de vente (OPV) concernant Coris Bank International. Cette opération financière majeure a suffi à insuffler un nouvel élan, permettant aux investisseurs de retrouver une confiance qui semblait s'effriter ces derniers jours.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Mali et Chine : les échanges commerciaux atteignent un sommet historique de 2 milliards USD. Le volume des transactions commerciales entre le Mali et la Chine a connu une progression spectaculaire de près de 80 % sur les neuf premiers mois de l'année 2026.
 CBI Sénégal finance le rachat des actifs d'Oryx Energies par RYSAMM Holding. Coris Bank International Sénégal soutient RYSAMM Holding dans l'acquisition des activités locales d'Oryx Energies, une opération stratégique évaluée à près de 46 milliards FCFA.
-Entrée en bourse historique pour la raffinerie Dangote au Nigeria. La raffinerie Dangote a fait une entrée remarquée à la bourse nigériane, s'imposant comme la première capitalisation du marché après une levée de fonds record.
 
 ## 3:15 · Le mot de la fin
 

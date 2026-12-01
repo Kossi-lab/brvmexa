@@ -1,6 +1,36 @@
 {
- "updatedAt": "2026-12-01T16:30:27.632Z",
+ "updatedAt": "2026-12-01T16:46:14.116Z",
  "items": [
+  {
+   "id": "sika-66068",
+   "title": "Mali : Les échanges commerciaux avec la Chine franchissent les 2 milliards USD, en hausse de près de 80% en 9 mois",
+   "summary": "Le partenariat économique entre le Mali et la Chine franchit un nouveau cap. Cette accélération traduit le renforcement...",
+   "url": "https://www.sikafinance.com/marches/mali-les-echanges-commerciaux-avec-la-chine-franchissent-les-2-milliards-usd-en-hausse-de-pres-de-80-en-9-mois_66068",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-01T16:36:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66067",
+   "title": "BRVM : Orange CI donne le tempo à une séance largement haussière",
+   "summary": "La BRVM signe une reprise particulièrement vigoureuse pour cette deuxième séance de la semaine. Après avoir renoué avec...",
+   "url": "https://www.sikafinance.com/marches/brvm-orange-ci-donne-le-tempo-a-une-seance-largement-haussiere_66067",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-01T16:33:00Z",
+   "symbols": [
+    "ORAC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66066",
    "title": "Coris Bank International Sénégal accompagne RYSAMM Holding S.A dans l’acquisition des actifs d’Oryx Energies SA",
@@ -4301,34 +4331,6 @@
    "symbols": [
     "SNTS"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65599",
-   "title": "Guinée équatoriale : Comment les États-Unis sont passés de la 14e à la 1re place des clients de Malabo avec 670 milliards FCFA d'achats",
-   "summary": "Les États-Unis ont réalisé une percée spectaculaire dans le commerce extérieur de la Guinée équatoriale en 2025. ...",
-   "url": "https://www.sikafinance.com/marches/guinee-equatoriale-comment-les-etats-unis-sont-passes-de-la-14e-a-la-1re-place-des-clients-de-malabo-avec-670-milliards-fcfa-d-achats_65599",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-09T16:41:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65597",
-   "title": "Santé et IA : Orange Cyber Connect diagnostique les enjeux vitaux de la protection des données médicales",
-   "summary": "Organisée à Orange Village le jeudi 5 novembre 2026 autour du thème ‘'Penser comme un hacker à l'ère de l'IA'', l...",
-   "url": "https://www.sikafinance.com/marches/sante-et-ia-orange-cyber-connect-diagnostique-les-enjeux-vitaux-de-la-protection-des-donnees-medicales_65597",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-09T15:58:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
