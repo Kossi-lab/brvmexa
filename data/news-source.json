@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-01T17:45:35.403Z",
+ "updatedAt": "2026-12-01T18:00:38.284Z",
  "items": [
+  {
+   "id": "sika-66070",
+   "title": "Satellites contre opérateurs terrestres : 220 milliards USD au cœur de la bataille des télécoms africaines",
+   "summary": "L'arrivée des constellations de satellites en orbite basse (LEO) crée des frictions avec les opérateurs terrestres afri...",
+   "url": "https://www.sikafinance.com/marches/satellites-contre-operateurs-terrestres-220-milliards-usd-au-c%C5%93ur-de-la-bataille-des-telecoms-africaines_66070",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-01T17:53:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66068",
    "title": "Mali : Les échanges commerciaux avec la Chine franchissent les 2 milliards USD, en hausse de près de 80% en 9 mois",
@@ -118,6 +132,22 @@
    "tries": 1
   },
   {
+   "id": "gn-nqc1a9",
+   "title": "BTP : SETAO réduit ses pertes de 27 % à fin septembre 2026",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdl9hdHRnM3VBUE9wUG1hUWlKX1otaWlRaHRZU0JfNXFFVFJPdElTaEEyMkhCVnd6eDMzV1Z4S1pkYkhWX3VMRmpUeHd3QTg2RXhUd05rQ1lnUWw2djVneWNpVkQ5aWliX3ljeWVrVE5VZk9iSHN4cVFua0NpMVhlQXpqMzNWR1BCajlHbjVZWW9KVlBhQ1EyRDZNZkRXdw?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-01T12:27:07.000Z",
+   "symbols": [
+    "STAC"
+   ],
+   "status": "new",
+   "tries": 3
+  },
+  {
    "id": "sika-66052",
    "title": "Nigeria : 1,75 million de téléphones de contrefaçon détectés par le régulateur",
    "summary": "Lors d'un point de presse tenu à Lagos le vendredi 27 novembre, la Commission nigériane des communications (NCC) a anno...",
@@ -204,22 +234,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-nqc1a9",
-   "title": "BTP : SETAO réduit ses pertes de 27 % à fin septembre 2026",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdl9hdHRnM3VBUE9wUG1hUWlKX1otaWlRaHRZU0JfNXFFVFJPdElTaEEyMkhCVnd6eDMzV1Z4S1pkYkhWX3VMRmpUeHd3QTg2RXhUd05rQ1lnUWw2djVneWNpVkQ5aWliX3ljeWVrVE5VZk9iSHN4cVFua0NpMVhlQXpqMzNWR1BCajlHbjVZWW9KVlBhQ1EyRDZNZkRXdw?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-01T08:59:39.000Z",
-   "symbols": [
-    "STAC"
-   ],
-   "status": "new",
-   "tries": 3
   },
   {
    "id": "gn-11qcu2d",
@@ -4315,22 +4329,6 @@
    "premium": true,
    "publishedAt": "2026-11-09T17:14:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65600",
-   "title": "BRVM : Sonatel rebondit avec le marché malgré la prépondérance des baisses",
-   "summary": "La BRVM ouvre la semaine sur un contraste. Alors que ses trois principaux indices terminent dans le vert, une large maj...",
-   "url": "https://www.sikafinance.com/marches/brvm-sonatel-rebondit-avec-le-marche-malgre-la-preponderance-des-baisses_65600",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-09T16:44:00Z",
-   "symbols": [
-    "SNTS"
-   ],
    "status": "done",
    "tries": 1
   }

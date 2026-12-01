@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T17:45:35.406Z",
+ "updatedAt": "2026-12-01T18:00:38.286Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,30 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66070",
+   "title": "Concurrence accrue dans les télécoms africaines : un marché de 220 milliards USD en jeu",
+   "summary": "L'essor des constellations de satellites en orbite basse bouscule le secteur des télécommunications en Afrique, intensifiant la rivalité avec les opérateurs terrestres traditionnels sur un marché évalué à 220 milliards USD.",
+   "body": [
+    "Le paysage des télécommunications sur le continent africain connaît une mutation profonde avec le déploiement croissant des satellites en orbite basse, dits LEO. Cette technologie nouvelle entre désormais en compétition directe avec les infrastructures terrestres établies, au sein d'un secteur dont la valeur est estimée à 220 milliards USD.",
+    "Cette dynamique concurrentielle soulève des enjeux stratégiques majeurs pour les acteurs locaux. La montée en puissance de ces solutions satellitaires redéfinit les rapports de force et les modèles économiques au sein de l'écosystème numérique africain."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66070",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-01T17:53:00Z",
+   "writtenAt": "2026-12-01T18:00:38.283Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/satellites-contre-operateurs-terrestres-220-milliards-usd-au-c%C5%93ur-de-la-bataille-des-telecoms-africaines_66070",
+    "title": "Satellites contre opérateurs terrestres : 220 milliards USD au cœur de la bataille des télécoms africaines"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66068",
@@ -3798,32 +3822,6 @@
     "name": "AGENCE ECOFIN",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ3JlYnM2RXpSTXpjNEJZUU9tR2NiVWJvdWJrb3prWlFFdi11YmxLZ0NNckVXSjY0ZFNlYTNHcTIzd3lYNHZnZlJhMHZfVmRzRE5kOG5HOHlOV2hrVWVLVVNWNTF1TVdHNi1KblVsU18xbG9CLUNGeGZCalBrdlQyemQ5N0Q5X2ZuMUxKSEtrNlV4anVtLWVsVDVPYjl3dU1oeGVOOHcxYVhTLW55cWJFOUdwUFctWWZ5dnRaM2lZSEVpeGRiRGsxbkwxeTZadmdhYUFyNXVn?oc=5",
     "title": "BRVM : Coris Bank CI ouvre son capital aux investisseurs dès le lundi 30 novembre"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-tujd66",
-   "title": "Coris Bank Côte d’Ivoire lance une ouverture de capital de 20 % au public",
-   "summary": "La filiale ivoirienne du groupe bancaire Coris Bank annonce l'ouverture de 20 % de son capital social aux investisseurs lors d'une opération publique.",
-   "body": [
-    "L'établissement financier Coris Bank Côte d'Ivoire a officialisé, ce 20 novembre 2026, sa décision d'ouvrir une part significative de son actionnariat au grand public. Cette opération porte sur la mise sur le marché de 20 % de son capital.",
-    "Cette initiative marque une étape importante pour la banque, permettant aux investisseurs de prendre part à son développement. Les détails relatifs aux modalités de cette ouverture de capital seront suivis de près par les acteurs du marché financier régional."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-tujd66",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T14:52:33.000Z",
-   "writtenAt": "2026-11-20T16:45:42.187Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Financial Afrik",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa2pQX2dCbldEblRYRUVXRHhkaUFzV0w3U2V3NXlZSTl1ZnV6ODBVbDNURFdTN2Ixei01enFjV25MRU1iXzhQcmtuY0VudlpHSzFpemJ1c0VnNWVKTDhxR25BdjVzNFIzUmw1UDdmTHN2a1d3cWI2V2h4YXpBX2djdGZFOFh0dEd4ZzI0bHJZUW9Td3hIRzRSUFQ2RUswckZVR2c?oc=5",
-    "title": "Coris Bank Côte d’Ivoire ouvre 20 % de son capital au public"
    },
    "rewritten": true
   }
