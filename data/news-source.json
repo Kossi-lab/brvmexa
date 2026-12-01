@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-01T14:45:24.889Z",
+ "updatedAt": "2026-12-01T15:00:26.385Z",
  "items": [
+  {
+   "id": "sika-66062",
+   "title": "Logement : AFINHAB réalise une première avec la double cotation de son emprunt de 40 milliards FCFA à Abidjan et à Luxembourg",
+   "summary": "AFINHAB, institution financière régionale spécialisée dans le financement du logement dans l'espace UEMOA, a pro...",
+   "url": "https://www.sikafinance.com/marches/logement-afinhab-realise-une-premiere-avec-la-double-cotation-de-son-emprunt-de-40-milliards-fcfa-a-abidjan-et-a-luxembourg_66062",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-01T14:40:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66061",
    "title": "Cynthia WODIÉ, fondatrice du forum de l’image et de la réputation : ‘’L’image, c’est ce que l’on montre, c'est la perception ,on peut la soigner...''",
@@ -142,7 +156,7 @@
    "source": "Financial Afrik",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-01T08:46:08.000Z",
+   "publishedAt": "2026-12-01T08:57:10.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4312,20 +4326,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-09T14:05:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65587",
-   "title": "Gilles Thierry Beugré, DG de l’ANSUT : ‘’Chaque franc engagé doit produire un résultat mesurable’’",
-   "summary": "Gilles Thierry Beugré, Directeur Général de l'Agence nationale du service universel des télécommunications/TIC (ANSUT) :...",
-   "url": "https://www.sikafinance.com/marches/gilles-thierry-beugre-dg-de-lansut-chaque-franc-engage-doit-produire-un-resultat-mesurable_65587",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-09T11:56:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

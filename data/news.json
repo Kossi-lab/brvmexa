@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T14:45:24.891Z",
+ "updatedAt": "2026-12-01T15:00:26.387Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,31 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66062",
+   "title": "AFINHAB réalise une première historique avec une double cotation à Abidjan et Luxembourg",
+   "summary": "L'institution financière a procédé à la double cotation d'un emprunt social de 40 milliards FCFA sur la BRVM et la Bourse de Luxembourg.",
+   "body": [
+    "Ce mardi 1er décembre, AFINHAB a introduit son obligation sociale baptisée ‘'Social Bond AFINHAB 6,00 % 2026-2041'' sur la Bourse Régionale des Valeurs Mobilières et la Bourse de Luxembourg. Cette initiative représente une première en Afrique de l'Ouest pour un titre social admis de concert sur une place régionale et une bourse internationale. L'emprunt, d'une durée de 15 ans avec un différé d'un an et un rendement annuel de 6 %, a attiré près de 60 milliards FCFA de souscriptions pour un objectif initial de 40 milliards FCFA, affichant un taux de couverture de 150 %.",
+    "Cette double cotation permet à l'organisme de s'appuyer sur le marché unifié des huit pays de l'UEMOA tout en s'exposant aux investisseurs internationaux via la plateforme Luxembourg Green Exchange. L'ensemble des fonds récoltés sera affecté au refinancement de prêts hypothécaires résidentiels par l'intermédiaire des banques locales, afin d'élargir l'accès à l'habitat pour les populations aux revenus modestes et intermédiaires de la région.",
+    "Bénéficiant d'une notation AAA de Bloomfield et de la mention SQS1 de Moody's, l'opération a été menée par Société Générale Capital Securities Afrique de l'Ouest et FGI. Fondée en 2010 sous l'impulsion de la BCEAO, de la BOAD et de l'AMF-UMOA, et anciennement dénommée CRRH-UEMOA, l'institution poursuit ainsi son engagement de longue date en faveur du secteur immobilier ouest-africain."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66062",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-01T14:40:00Z",
+   "writtenAt": "2026-12-01T15:00:26.384Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/logement-afinhab-realise-une-premiere-avec-la-double-cotation-de-son-emprunt-de-40-milliards-fcfa-a-abidjan-et-a-luxembourg_66062",
+    "title": "Logement : AFINHAB réalise une première avec la double cotation de son emprunt de 40 milliards FCFA à Abidjan et à Luxembourg"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66061",
@@ -3790,30 +3815,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-controverse-autour-de-la-legalite-de-lacte-de-mise-en-vigueur-de-la-lfr-2026_65856",
     "title": "Sénégal : Controverse autour de la ‘’légalité’’ de l’acte de mise en vigueur de la LFR 2026"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65855",
-   "title": "AFG Bank Côte d'Ivoire ambitionne de devenir un acteur clé du financement minier local",
-   "summary": "Trois ans après son lancement, AFG Bank Côte d'Ivoire souhaite passer du rôle de simple prêteur à celui d'arrangeur de financements pour le secteur aurifère ivoirien.",
-   "body": [
-    "Lors du salon SIREXE 2026, la direction d'AFG Bank Côte d'Ivoire a exprimé sa volonté de structurer les levées de fonds pour les projets miniers nationaux. Jusqu'à présent, ces investissements massifs, comme celui de 148 milliards FCFA accordé récemment à Resolute Mining pour la mine de Doropo, étaient majoritairement orchestrés depuis des places financières internationales comme Londres ou Toronto. La banque, dirigée par Daniel Touré depuis septembre 2024, entend désormais capter ces opérations grâce à son expertise et à sa solidité financière.",
-    "Avec un bilan de 1 373,7 milliards FCFA à fin 2025, l'établissement mise sur son maillage territorial et son « Mining Desk » dédié pour accompagner les opérateurs. Cette stratégie est renforcée par l'appartenance de la banque au groupe Atlantic, également présent dans l'exploitation minière. Alors que la Côte d'Ivoire accroît sa production aurifère, AFG Bank cherche à démontrer que le système bancaire local, fort de 31 199 milliards FCFA d'actifs, est capable de soutenir durablement le développement de cette industrie stratégique."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65855",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-20T09:35:00Z",
-   "writtenAt": "2026-11-20T09:45:30.363Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/or-ivoirien-afg-bank-veut-que-la-mine-se-finance-a-abidjan_65855",
-    "title": "Or ivoirien : AFG Bank veut que la mine se finance à Abidjan"
    },
    "rewritten": true
   }

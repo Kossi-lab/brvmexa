@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 1er décembre 2026
 
-> Script généré automatiquement le 2026-12-01 à 14:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (574 mots).
+> Script généré automatiquement le 2026-12-01 à 15:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (566 mots).
 
 ## 0:00 · Générique
 
@@ -17,17 +17,17 @@ Et à la une : Coris Bank CI : l'OPV qui redonne du souffle aux indices de la BR
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 468 points, en hausse de 2,6 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 2,7 %, et le BRVM Prestige en hausse de 1,9 %.
-Sur l’ensemble de la séance, 33 actions ont progressé, 7 ont reculé et 8 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 469 points, en hausse de 2,8 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 2,8 %, et le BRVM Prestige en hausse de 2,3 %.
+Sur l’ensemble de la séance, 35 actions ont progressé, 6 ont reculé et 7 sont restées stables.
 Côté activité, environ 3,0 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 3,3 %, tandis que les Industriels ferme la marche, en baisse de 2,7 %.
+Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 3,3 %, tandis que les Industriels ferme la marche, en baisse de 3,8 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Coris Bank International gagne 7,5 % à 27 735 francs CFA.
 Suivent SAFCA CI, en hausse de 7,4 %, et Sicable CI, en hausse de 7,4 %.
-En bas du tableau, Africa Global Logistics CI cède 4,6 %, NEI-CEDA CI 3,9 % et Filtisac CI 3,7 %.
+En bas du tableau, Africa Global Logistics CI cède 7,2 %, NEI-CEDA CI 3,9 % et Erium CI 3,2 %.
 La valeur la plus échangée du jour est Sonatel, avec 99 124 titres, à 3 680 francs CFA, en hausse de 2,2 %.
 
 ## 2:00 · L’actualité du jour
@@ -37,8 +37,8 @@ Après une période de repli, le marché financier régional renoue avec une dyn
 Ce regain d'activité est directement lié à l'annonce d'une offre publique de vente (OPV) concernant Coris Bank International. Cette opération financière majeure a suffi à insuffler un nouvel élan, permettant aux investisseurs de retrouver une confiance qui semblait s'effriter ces derniers jours.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+AFINHAB réalise une première historique avec une double cotation à Abidjan et Luxembourg. L'institution financière a procédé à la double cotation d'un emprunt social de 40 milliards FCFA sur la BRVM et la Bourse de Luxembourg.
 Abidjan accueille la deuxième édition du Forum de l'Image et de la Réputation le 10 décembre. Le Forum de l'Image et de la Réputation (FIREP) se tiendra le 10 décembre 2026 à Abidjan.
-Ghana : La menace cyber pèse sur le secteur financier et alourdit les coûts opérationnels. Le secteur financier ghanéen fait face à une recrudescence de cyberattaques sophistiquées, entraînant des pertes financières importantes et des mesures restrictives de la part de la Banque centrale.
 
 ## 3:15 · Le mot de la fin
 
