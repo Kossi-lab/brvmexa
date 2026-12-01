@@ -35,7 +35,8 @@ const FIXTURE_MAP = [
   [/news\.google\.com/, 'google-news.xml'],
 ];
 
-export async function fetchText(url, { retries = 3, timeout = 30000 } = {}) {
+// 5 essais, attente croissante (5 s, 10 s, 20 s, 30 s) : brvm.org renvoie parfois 503 pendant une minute.
+export async function fetchText(url, { retries = 5, timeout = 20000 } = {}) {
   if (FIXTURES) {
     const hit = FIXTURE_MAP.find(([re]) => re.test(url));
     if (!hit) throw new Error(`${url} : pas de page de test`);
@@ -55,7 +56,7 @@ export async function fetchText(url, { retries = 3, timeout = 30000 } = {}) {
       return await res.text();
     } catch (e) {
       lastErr = e;
-      await new Promise((r) => setTimeout(r, 2000 * (i + 1)));
+      if (i < retries - 1) await new Promise((r) => setTimeout(r, Math.min(30000, 5000 * 2 ** i)));
     }
   }
   throw new Error(`${url} : ${lastErr?.message}`);
@@ -101,7 +102,7 @@ export async function updateMarket({ quick = false, quotesHtml: given } = {}) {
   }
   if (!quick) for (const [id, label] of Object.entries(SECTORS)) {
     try {
-      for (const q of parseQuotes(await fetchText(`${BRVM}/cours-actions/${id}`))) sectorOf[q.symbol] = label;
+      for (const q of parseQuotes(await fetchText(`${BRVM}/cours-actions/${id}`, { retries: 2 }))) sectorOf[q.symbol] = label;
     } catch (e) { log('secteur', id, 'ignoré :', e.message); }
   }
 
