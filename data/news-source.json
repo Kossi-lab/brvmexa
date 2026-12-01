@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-01T15:15:26.461Z",
+ "updatedAt": "2026-12-01T15:30:34.988Z",
  "items": [
+  {
+   "id": "gn-xziv2a",
+   "title": "AFINHAB réussit la double cotation de son 2e Social Bond à la BRVM et à la Bourse de Luxembourg",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX1pYUmxEQWFQT3N2cXBlQWF1SG9rZVZqS2JjeGtPN05SczFrMGpvTkxCWHRZQWJjR0tuR09icDVtWXNHeHVCTExXaFhPem80MWM2Mi1qWXozZ3F4c0taUDVqR2tSYmdnSmdqbzdxV0ZJZGtxalZLYTlEbXF6SzBKREZuNXRzOHlWT3Vla2lNZUJ3bmFTeTR4dmtDSXgtcTAwc19FMHhIT0VyX2ZIRnFpM0xIWlFoMmxuSXg5SXB6UnRTNkx6TTJ5amlncnZ4dzRnUDJfZVlzVDRXSUE5TW1wNUdaQ3dkckxmWEhv?oc=5",
+   "image": null,
+   "source": "AGENCE ECOFIN",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-01T15:08:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66062",
    "title": "Logement : AFINHAB réalise une première avec la double cotation de son emprunt de 40 milliards FCFA à Abidjan et à Luxembourg",
@@ -4312,20 +4326,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-09T14:12:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65592",
-   "title": "Côte d’Ivoire : L’Internet fixe franchit pour la première fois le cap du million d’abonnés avec l’arrivée de Starlink",
-   "summary": "Le marché ivoirien de l'internet fixe franchit pour la première fois le seuil du million d'abonnés. Au troisième trimes...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-linternet-fixe-franchit-pour-la-premiere-fois-le-cap-du-million-dabonnes-avec-larrivee-de-starlink_65592",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-09T14:05:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

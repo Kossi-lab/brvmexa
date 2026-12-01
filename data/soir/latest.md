@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 1er décembre 2026
 
-> Script généré automatiquement le 2026-12-01 à 15:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (566 mots).
+> Script généré automatiquement le 2026-12-01 à 15:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (571 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Après une période de repli, le marché financier régional renoue avec une dyn
 Ce regain d'activité est directement lié à l'annonce d'une offre publique de vente (OPV) concernant Coris Bank International. Cette opération financière majeure a suffi à insuffler un nouvel élan, permettant aux investisseurs de retrouver une confiance qui semblait s'effriter ces derniers jours.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+AFINHAB concrétise la double cotation de son second Social Bond à Abidjan et Luxembourg. AFINHAB a introduit son deuxième Social Bond sur la BRVM et la place boursière de Luxembourg, marquant une nouvelle étape pour ses obligations durables.
 AFINHAB réalise une première historique avec une double cotation à Abidjan et Luxembourg. L'institution financière a procédé à la double cotation d'un emprunt social de 40 milliards FCFA sur la BRVM et la Bourse de Luxembourg.
-Abidjan accueille la deuxième édition du Forum de l'Image et de la Réputation le 10 décembre. Le Forum de l'Image et de la Réputation (FIREP) se tiendra le 10 décembre 2026 à Abidjan.
 
 ## 3:15 · Le mot de la fin
 

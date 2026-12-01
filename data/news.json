@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T15:15:26.469Z",
+ "updatedAt": "2026-12-01T15:30:34.990Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,30 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-xziv2a",
+   "title": "AFINHAB concrétise la double cotation de son second Social Bond à Abidjan et Luxembourg",
+   "summary": "AFINHAB a introduit son deuxième Social Bond sur la BRVM et la place boursière de Luxembourg, marquant une nouvelle étape pour ses obligations durables.",
+   "body": [
+    "La société AFINHAB vient de finaliser l'opération de double cotation de son deuxième Social Bond. Ce titre financier est désormais accessible simultanément sur le marché financier régional de l'UEMOA et sur la Bourse de Luxembourg.",
+    "Cette initiative témoigne de la volonté de l'émetteur de diversifier ses sources de financement tout en renforçant sa visibilité auprès des investisseurs internationaux et régionaux pour des projets à impact social."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-xziv2a",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-01T15:08:00.000Z",
+   "writtenAt": "2026-12-01T15:30:34.988Z",
+   "symbols": [],
+   "origin": {
+    "name": "AGENCE ECOFIN",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX1pYUmxEQWFQT3N2cXBlQWF1SG9rZVZqS2JjeGtPN05SczFrMGpvTkxCWHRZQWJjR0tuR09icDVtWXNHeHVCTExXaFhPem80MWM2Mi1qWXozZ3F4c0taUDVqR2tSYmdnSmdqbzdxV0ZJZGtxalZLYTlEbXF6SzBKREZuNXRzOHlWT3Vla2lNZUJ3bmFTeTR4dmtDSXgtcTAwc19FMHhIT0VyX2ZIRnFpM0xIWlFoMmxuSXg5SXB6UnRTNkx6TTJ5amlncnZ4dzRnUDJfZVlzVDRXSUE5TW1wNUdaQ3dkckxmWEhv?oc=5",
+    "title": "AFINHAB réussit la double cotation de son 2e Social Bond à la BRVM et à la Bourse de Luxembourg"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66062",
@@ -3791,30 +3815,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/sirexegaz-la-cote-divoire-le-benin-et-le-togo-posent-les-bases-dun-marche-regional_65858",
     "title": "SIREXE/Gaz : La Côte d’Ivoire, le Bénin et le Togo posent les bases d’un marché régional"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65856",
-   "title": "Sénégal : La mise en vigueur de la LFR 2026 au cœur d'un débat juridique",
-   "summary": "La promulgation par décret de la Loi de finances rectificative 2026 au Sénégal suscite une vive controverse entre l'opposition et le gouvernement sur sa conformité constitutionnelle.",
-   "body": [
-    "La mise en application par décret présidentiel de la Loi de finances rectificative (LFR) 2026 fait l'objet de vives contestations. Des figures politiques, dont le député Amadou Bâ, ainsi que le constitutionnaliste Ngouda Mboup, remettent en cause la légalité de cette procédure. Ils soutiennent que le Président de la République ne dispose pas des prérogatives nécessaires pour valider un projet de loi préalablement rejeté par l'Assemblée nationale le 3 novembre 2026.",
-    "Face à ces critiques, le gouvernement défend sa position en s'appuyant sur l'article 68 de la Constitution. Selon les autorités, le projet, déposé le 18 septembre 2026, n'ayant pas fait l'objet d'un vote définitif dans le délai imparti de 60 jours, son entrée en vigueur par décret est conforme aux textes. L'exécutif précise que cette mesure vise à garantir la continuité du fonctionnement des institutions et le respect des engagements financiers de l'État."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65856",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-20T09:57:00Z",
-   "writtenAt": "2026-11-20T10:00:29.564Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/senegal-controverse-autour-de-la-legalite-de-lacte-de-mise-en-vigueur-de-la-lfr-2026_65856",
-    "title": "Sénégal : Controverse autour de la ‘’légalité’’ de l’acte de mise en vigueur de la LFR 2026"
    },
    "rewritten": true
   }
