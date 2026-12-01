@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 1er décembre 2026
 
-> Script généré automatiquement le 2026-12-01 à 13:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (597 mots).
+> Script généré automatiquement le 2026-12-01 à 13:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (599 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Coris Bank CI : l'OPV qui redonne du souffle aux indices de la BR
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 467 points, en hausse de 2,4 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 2,4 %, et le BRVM Prestige en hausse de 1,8 %.
-Sur l’ensemble de la séance, 31 actions ont progressé, 9 ont reculé et 8 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 466 points, en hausse de 2,3 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 2,2 %, et le BRVM Prestige en hausse de 1,5 %.
+Sur l’ensemble de la séance, 31 actions ont progressé, 8 ont reculé et 9 sont restées stables.
 Côté activité, environ 2,8 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 3,1 %, tandis que les Industriels ferme la marche, en baisse de 5,4 %.
+Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 2,8 %, tandis que les Industriels ferme la marche, en baisse de 4,6 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Coris Bank International gagne 7,5 % à 27 735 francs CFA.
 Suivent BOA Côte d’Ivoire, en hausse de 7,5 %, et SAFCA CI, en hausse de 7,4 %.
-En bas du tableau, SETAO CI cède 7,5 %, NEI-CEDA CI 7,2 % et Africa Global Logistics CI 7,2 %.
-La valeur la plus échangée du jour est Sonatel, avec 75 970 titres, à 3 685 francs CFA, en hausse de 2,4 %.
+En bas du tableau, NEI-CEDA CI cède 7,2 %, Africa Global Logistics CI 7,2 % et Loterie Nationale du Bénin 5,7 %.
+La valeur la plus échangée du jour est Sonatel, avec 81 445 titres, à 3 685 francs CFA, en hausse de 2,4 %.
 À noter aussi : Bridge Bank Group CI, très échangée, progresse de 5,7 %.
 
 ## 2:00 · L’actualité du jour
