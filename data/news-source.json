@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T00:15:20.449Z",
+ "updatedAt": "2026-12-01T00:30:36.363Z",
  "items": [
   {
    "id": "gn-1k85ddo",
@@ -152,20 +152,6 @@
    ],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1pitp5t",
-   "title": "BRVM : Coris Holding boucle en 2 h 30 la vente de 20 % de sa banque ivoirienne",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSjdvVVp0Q3NrNHpUQlRsVlJJakY5YnRzWGRsVWxpdG9IclYtelkyX1JCQnNTLUlNczI3U2xnQlpZWFFRc2xrNWMxUEQyNVNHeTB0YktTUjB0akNGM0R2RW00akgyMzZRYXJwQW80OWRlcHZxUnU5dUNtY3FXNU81TFpBdXFkUWxtcktwVFlTVjBnMk93X3pIRXdJUQ?oc=5",
-   "image": null,
-   "source": "EcoMatin",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-30T16:19:10.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 3
   },
   {
    "id": "sika-66037",
@@ -356,6 +342,20 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1pitp5t",
+   "title": "BRVM : Coris Holding boucle en 2 h 30 la vente de 20 % de sa banque ivoirienne",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSjdvVVp0Q3NrNHpUQlRsVlJJakY5YnRzWGRsVWxpdG9IclYtelkyX1JCQnNTLUlNczI3U2xnQlpZWFFRc2xrNWMxUEQyNVNHeTB0YktTUjB0akNGM0R2RW00akgyMzZRYXJwQW80OWRlcHZxUnU5dUNtY3FXNU81TFpBdXFkUWxtcktwVFlTVjBnMk93X3pIRXdJUQ?oc=5",
+   "image": null,
+   "source": "EcoMatin",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T07:19:10.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 3
   },
   {
    "id": "gn-16ubuh2",
