@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-01T12:15:18.103Z",
+ "updatedAt": "2026-12-01T12:18:08.331Z",
  "sessionDate": "2026-12-01",
- "sessionTime": "12:01",
+ "sessionTime": "12:15",
  "source": "brvm.org",
- "transactionsValue": 661908640,
- "capitalisationActions": 18148361461460,
- "capitalisationBonds": 13438863483011,
- "advancing": 25,
- "declining": 12,
- "unchanged": 11,
- "totalVolume": 528751,
+ "transactionsValue": 2575982135,
+ "capitalisationActions": 18168937304125,
+ "capitalisationBonds": 13431297115331,
+ "advancing": 27,
+ "declining": 9,
+ "unchanged": 12,
+ "totalVolume": 567760,
  "gainers": [
   {
    "symbol": "CBIBF",
    "shortName": "Coris Bank International",
    "close": 27735,
    "change": 7.5,
-   "volume": 261
+   "volume": 291
   },
   {
    "symbol": "BBGC",
@@ -35,16 +35,16 @@
   {
    "symbol": "BICB",
    "shortName": "BIIC Bénin",
-   "close": 7550,
-   "change": 7.02,
-   "volume": 1546
+   "close": 7555,
+   "change": 7.09,
+   "volume": 1556
   },
   {
-   "symbol": "BNBC",
-   "shortName": "Bernabé CI",
-   "close": 1795,
-   "change": 5.59,
-   "volume": 124
+   "symbol": "NSBC",
+   "shortName": "NSIA Banque CI",
+   "close": 16000,
+   "change": 6.67,
+   "volume": 251
   }
  ],
  "losers": [
@@ -53,7 +53,7 @@
    "shortName": "SETAO CI",
    "close": 2175,
    "change": -7.45,
-   "volume": 1705
+   "volume": 1750
   },
   {
    "symbol": "CABC",
@@ -74,7 +74,7 @@
    "shortName": "Africa Global Logistics CI",
    "close": 2600,
    "change": -4.59,
-   "volume": 177
+   "volume": 189
   },
   {
    "symbol": "SIVC",
@@ -90,7 +90,7 @@
    "shortName": "Sonatel",
    "close": 3670,
    "change": 1.94,
-   "volume": 63038
+   "volume": 65501
   },
   {
    "symbol": "BBGC",
@@ -104,21 +104,21 @@
    "shortName": "Société Générale CI",
    "close": 36500,
    "change": 1.39,
-   "volume": 1520
+   "volume": 1535
   },
   {
    "symbol": "BOAM",
    "shortName": "BOA Mali",
-   "close": 5455,
-   "change": -0.82,
-   "volume": 3868
+   "close": 5550,
+   "change": 0.91,
+   "volume": 4677
   },
   {
    "symbol": "ETIT",
    "shortName": "Ecobank Transnational (ETI)",
    "close": 50,
    "change": 0,
-   "volume": 404575
+   "volume": 436949
   }
  ]
 }
