@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-01T14:45:17.167Z",
+ "updatedAt": "2026-12-01T14:48:26.986Z",
  "sessionDate": "2026-12-01",
- "sessionTime": "14:30",
+ "sessionTime": "14:45",
  "source": "brvm.org",
- "transactionsValue": 3033499605,
- "capitalisationActions": 18351850877300,
+ "transactionsValue": 3041174805,
+ "capitalisationActions": 18381904703300,
  "capitalisationBonds": 13433802177761,
- "advancing": 33,
- "declining": 7,
- "unchanged": 8,
- "totalVolume": 790912,
+ "advancing": 35,
+ "declining": 6,
+ "unchanged": 7,
+ "totalVolume": 791891,
  "gainers": [
   {
    "symbol": "CBIBF",
@@ -51,23 +51,16 @@
   {
    "symbol": "SDSC",
    "shortName": "Africa Global Logistics CI",
-   "close": 2600,
-   "change": -4.59,
-   "volume": 670
+   "close": 2530,
+   "change": -7.16,
+   "volume": 1070
   },
   {
    "symbol": "NEIC",
    "shortName": "NEI-CEDA CI",
    "close": 1600,
    "change": -3.9,
-   "volume": 919
-  },
-  {
-   "symbol": "FTSC",
-   "shortName": "Filtisac CI",
-   "close": 1300,
-   "change": -3.7,
-   "volume": 3856
+   "volume": 1172
   },
   {
    "symbol": "SIVC",
@@ -82,6 +75,13 @@
    "close": 2900,
    "change": -2.03,
    "volume": 1345
+  },
+  {
+   "symbol": "CFAC",
+   "shortName": "CFAO Motors CI",
+   "close": 1140,
+   "change": -1.72,
+   "volume": 9960
   }
  ],
  "mostActive": [
@@ -102,9 +102,9 @@
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 36000,
-   "change": 0,
-   "volume": 2968
+   "close": 37000,
+   "change": 2.78,
+   "volume": 3120
   },
   {
    "symbol": "SIBC",
