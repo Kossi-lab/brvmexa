@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T11:00:54.392Z",
+ "updatedAt": "2026-12-01T11:15:31.146Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -578,6 +578,32 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOeHZUeF9idG4yNlJfSDVyQzhMVGNxeGVBajJ3VjBtOFlxLTNnR1YzUFVqMWp5bkhFNjg4Nk9vNUVfUGh6S25hajFDYlVQeEx4ZmRxMlRLdUhtUS1nbDRkblNueFgtbHJwb0NzQ1hoR2diSkpabUx2MmQ4WERIc2VFMkpQbUNkOUVlY3NiVTJvWjUtZThkcWp0ejZkQ05RNFllbVlTS19lUWZIWjFsZTZrTVBWNFRtcm1GTWpkMXpZcDNsamVlTjd4aUtjTUVmR3hneS1LbUVId0NTWWJkY19KV0drcnhKVE1mZmpBQlZDMXgwa2M0N0RleGNtU19qMVkzYnc?oc=5",
     "title": "L'introduction en bourse de Coris Bank, d'un montant de 105 millions de dollars, à la BRVM bat tous les records : la vente des actions s'est conclue en quelques heures"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-xzkme3",
+   "title": "Coris Bank International CI réalise l'OPV la plus rapide de l'histoire de la BRVM",
+   "summary": "La filiale ivoirienne de Coris Bank International a clôturé son opération publique de vente en un temps record de deux heures et trente minutes.",
+   "body": [
+    "La séance du 30 novembre 2026 restera marquée dans les annales de la Bourse régionale des valeurs mobilières. Coris Bank International CI a en effet bouclé son opération publique de vente (OPV) avec une célérité inédite sur le marché financier régional.",
+    "Il n'aura fallu que deux heures et trente minutes pour que l'opération soit finalisée. Cette performance constitue désormais le record de rapidité pour une opération de ce type au sein de la place boursière ouest-africaine."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-xzkme3",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T11:25:22.000Z",
+   "writtenAt": "2026-12-01T11:15:31.143Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOczFmQUNUcDQyZXlBdXNWRXVMbUpYQ0RYaXFJWFowU3RCdWxxZkxjcDJBd0puV3Jfd3JhRFg4ZzVEZmpGX3hoVkVzdVdBdHNlUGJtcV81c1VMSkg2Z3N6aG80YngyZjZ4cl9UeENaME1PcTY5VGN1dV9RUDNsQWdWWXB6WVlmeGFpcEV2WjFUY3lhSUVlNkRoT29fWnZTZEFPRHZZVnNmVC1mY2JrZzRMZFAtTVlKMWhwTklnWU81YkV3enJDZURV?oc=5",
+    "title": "Coris Bank International CI signe l’OPV la plus rapide de l’histoire de la BRVM en 2h 30"
    },
    "rewritten": true
   },
@@ -3797,30 +3823,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-les-500-points-cedent-face-a-un-marche-hesitant_65848",
     "title": "BRVM : Les 500 points cèdent face à un marché hésitant"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65847",
-   "title": "BGFIBank Côte d'Ivoire sécurise 100 millions d'euros pour la filière cacao",
-   "summary": "BGFIBank Côte d'Ivoire a finalisé un crédit syndiqué de 100 millions d'euros pour soutenir les exportateurs ivoiriens durant la campagne cacaoyère en cours.",
-   "body": [
-    "La banque BGFIBank Côte d'Ivoire a annoncé, le 19 novembre 2026, la mise en place d'une ligne de financement de 100 millions d'euros, équivalant à 65,6 milliards FCFA. Ce crédit syndiqué d'une durée d'un an, structuré par l'institution britannique Crown Agents Bank, est destiné à accompagner les exportateurs locaux dans leurs opérations d'achat, de stockage et de transport des fèves de cacao.",
-    "Cette opération financière intervient alors que la campagne de commercialisation actuelle se déroule dans un contexte de prix aux producteurs en repli de 57 % par rapport à l'ouverture de la saison précédente. Outre Crown Agents Bank, le pool bancaire mobilisé pour cette transaction comprend la BADEA, la British Arab Commercial Bank, Ecobank International, Frontclear et la branche parisienne de The Access Bank UK."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65847",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T16:28:00Z",
-   "writtenAt": "2026-11-19T16:45:36.311Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/bgfibank-cote-divoire-mobilise-100-millions-deuros-pour-financer-la-campagne-cacao_65847",
-    "title": "BGFIBank Côte d’Ivoire mobilise 100 millions d’euros pour financer la campagne cacao"
    },
    "rewritten": true
   }

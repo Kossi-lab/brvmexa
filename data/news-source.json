@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T11:00:54.389Z",
+ "updatedAt": "2026-12-01T11:15:31.143Z",
  "items": [
   {
    "id": "sika-66051",
@@ -13,7 +13,7 @@
    "publishedAt": "2026-12-01T10:46:00Z",
    "symbols": [],
    "status": "new",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "sika-66050",
@@ -391,8 +391,8 @@
    "symbols": [
     "CBIBF"
    ],
-   "status": "new",
-   "tries": 1
+   "status": "done",
+   "tries": 2
   },
   {
    "id": "sika-66026",
