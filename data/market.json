@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-01T13:30:19.205Z",
+ "updatedAt": "2026-12-01T13:33:11.401Z",
  "sessionDate": "2026-12-01",
- "sessionTime": "13:15",
+ "sessionTime": "13:30",
  "source": "brvm.org",
- "transactionsValue": 2754250395,
- "capitalisationActions": 18305469330765,
+ "transactionsValue": 2837625760,
+ "capitalisationActions": 18291150199065,
  "capitalisationBonds": 13426235810081,
  "advancing": 31,
- "declining": 9,
- "unchanged": 8,
- "totalVolume": 672232,
+ "declining": 8,
+ "unchanged": 9,
+ "totalVolume": 691642,
  "gainers": [
   {
    "symbol": "CBIBF",
@@ -30,31 +30,24 @@
    "shortName": "SAFCA CI",
    "close": 3545,
    "change": 7.42,
-   "volume": 1835
+   "volume": 1836
   },
   {
    "symbol": "UNXC",
    "shortName": "Uniwax CI",
    "close": 1815,
    "change": 7.4,
-   "volume": 2068
+   "volume": 2223
   },
   {
    "symbol": "BICB",
    "shortName": "BIIC Bénin",
    "close": 7560,
    "change": 7.16,
-   "volume": 1735
+   "volume": 1749
   }
  ],
  "losers": [
-  {
-   "symbol": "STAC",
-   "shortName": "SETAO CI",
-   "close": 2175,
-   "change": -7.45,
-   "volume": 5459
-  },
   {
    "symbol": "NEIC",
    "shortName": "NEI-CEDA CI",
@@ -81,7 +74,14 @@
    "shortName": "Erium CI",
    "close": 1200,
    "change": -5.14,
-   "volume": 4702
+   "volume": 4784
+  },
+  {
+   "symbol": "FTSC",
+   "shortName": "Filtisac CI",
+   "close": 1300,
+   "change": -3.7,
+   "volume": 2856
   }
  ],
  "mostActive": [
@@ -90,35 +90,35 @@
    "shortName": "Sonatel",
    "close": 3685,
    "change": 2.36,
-   "volume": 75970
+   "volume": 81445
   },
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
    "close": 8300,
    "change": 5.67,
-   "volume": 16582
+   "volume": 17648
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 36610,
-   "change": 1.69,
-   "volume": 1642
+   "close": 36000,
+   "change": 0,
+   "volume": 2642
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
-   "close": 7300,
-   "change": 1.39,
-   "volume": 5265
+   "close": 7290,
+   "change": 1.25,
+   "volume": 5415
   },
   {
    "symbol": "SLBC",
    "shortName": "Solibra CI",
    "close": 36000,
    "change": 4.35,
-   "volume": 924
+   "volume": 931
   }
  ]
 }
