@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-01T14:16:54.419Z",
+ "updatedAt": "2026-12-01T14:30:27.329Z",
  "items": [
   {
    "id": "sika-66061",
-   "title": "Cynthia WODIÉ, fondatrice du forum de l’image et de la réputation : ‘’L’image, c’est ce que l’on montre, c'est la perception ,on peut la soigner''",
+   "title": "Cynthia WODIÉ, fondatrice du forum de l’image et de la réputation : ‘’L’image, c’est ce que l’on montre, c'est la perception ,on peut la soigner...''",
    "summary": "Cynthia WODIÉ, fondatrice du forum de l'image et de la réputation : L'image, c'est ce que l'on montre, c'es...",
    "url": "https://www.sikafinance.com/marches/cynthia-wodie-fondatrice-du-forum-de-limage-et-de-la-reputation-limage-cest-ce-que-lon-montre-c-est-la-perception-on-peut-la-soigner-_66061",
    "image": null,
@@ -823,8 +823,8 @@
    "symbols": [
     "SPHC"
    ],
-   "status": "new",
-   "tries": 0
+   "status": "skip",
+   "tries": 1
   },
   {
    "id": "gn-wlw5cj",
