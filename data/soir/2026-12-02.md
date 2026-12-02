@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 2 décembre 2026
 
-> Script généré automatiquement le 2026-12-02 à 15:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (584 mots).
+> Script généré automatiquement le 2026-12-02 à 15:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (577 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Le changement de contrôle d'Unilever Côte d'Ivoire laisse le marché avec un f
 Cette concentration massive laisse une part infime aux investisseurs du marché, le flottant – c'est-à-dire la portion des actions réellement disponible à la négociation en bourse – ne représentant plus que 0,22 %. À la dernière séance, le titre UNLC affichait un cours de 38 850 FCFA, sans variation enregistrée.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Côte d’Ivoire : 2 869 milliards FCFA pour la nouvelle phase du PJGouv. L'exécutif ivoirien mobilise 2 869,4 milliards FCFA pour financer le Programme Jeunesse sur la période 2026-2030, ciblant plus de cinq millions de bénéficiaires.
 Niger : Un budget record de 3 429 milliards FCFA programmé pour l'exercice 2027. Le Niger s'apprête à porter son budget de l'État à 3 429,21 milliards FCFA en 2027, affichant une hausse de 15 % portée notamment par le pétrole et l'agriculture.
-Mali : L'AGEFAU renforce sa participation au capital de la BMS-SA pour 2027. L'Agence malienne de gestion du fonds d'accès universel a validé un budget de 58,7 milliards FCFA pour 2027, incluant une montée au capital de la BMS-SA et divers projets numériques.
 
 ## 3:15 · Le mot de la fin
 
