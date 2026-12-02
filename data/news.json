@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T09:30:26.226Z",
+ "updatedAt": "2026-12-02T09:46:49.555Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,30 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66076",
+   "title": "Sénégal : fin du gel des importations de bananes dès le 1er décembre 2026",
+   "summary": "Le gouvernement sénégalais autorise à nouveau l'importation de bananes afin de stabiliser l'approvisionnement du marché national face à une baisse saisonnière de la production locale.",
+   "body": [
+    "En vigueur depuis le 29 juin 2026, l'interdiction d'importer des bananes a été levée ce 1er décembre. Cette mesure initiale visait à protéger les revenus des producteurs locaux et à favoriser la consommation nationale. Selon l'Agence de Régulation des Marchés (ARM), cette stratégie a permis d'écouler 50 000 tonnes de bananes locales entre juillet et novembre 2026. Toutefois, face à une diminution des disponibilités de production en fin d'année, l'État a instauré un comité de suivi pour réguler les importations tout en préservant l'équilibre du marché.",
+    "La filière banane affiche une progression notable, avec une production de plantain estimée à 115 000 tonnes en 2026, contre 105 000 tonnes l'année précédente. Plus largement, le Sénégal intensifie ses investissements agricoles, le budget dédié à la campagne ayant progressé de 90 milliards FCFA en cinq ans pour atteindre 130 milliards FCFA sur la période 2025-2026. Ces efforts concernent diverses cultures, notamment l'oignon, dont la production 2026 devrait générer un excédent de 100 000 tonnes par rapport aux besoins nationaux."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66076",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T09:25:00Z",
+   "writtenAt": "2026-12-02T09:46:49.551Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/senegal-le-gel-des-importations-de-banane-leve-a-partir-du-1er-decembre-2026_66076",
+    "title": "Sénégal : Le gel des importations de banane levé à partir du 1er décembre 2026"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66074",
@@ -3787,39 +3811,6 @@
     "name": "L'economiste du faso",
     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdDc5WDN0QUc1TzBoNGdkV2dRLUYtM1Z4RElaemVhNWJiVTR2bVV0RDRpRFJGY1RramxDVHhQSnZ3dWJCMXdJS3o5c1U1WGE2UTRVYl9temJ5ODVXd3QyQjdwLVlrbWJuazU0QzJqWlZtdmtwSWw3M0pEOFBjczJSYURRQ2FXSWsyYXFzNXo1ZmFfMjFLNzg4Z1FINXREN1p3NW1QZy1WdnJ3ZFlYVDlRNnVsODItbHJoTFNzeHpkWXllUmZPR1NRUlIwY3lIZkJYc0VwUVd2bDM3Rm9OWjBZVnQ4eElkb1RhbzBGRHUtVzZEekZUQ05PQkxyV1dVSWYyWlUw?oc=5",
     "title": "Coris Bank International Côte d’Ivoire prépare son introduction à la BRVM à travers une offre publique de vente de 20 % de son capital"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65864",
-   "title": "BRVM : Les indices clôturent en baisse malgré une balance des variations équilibrée",
-   "summary": "La séance du 20 novembre 2026 s'est soldée par un repli des indices boursiers, pénalisés par la contre-performance du titre Sonatel Sénégal malgré une activité de marché soutenue.",
-   "body": [
-    "La journée de cotation a été marquée par une hésitation persistante des investisseurs, dans l'attente de deux prochaines introductions en Bourse. Bien que le nombre de titres en hausse soit strictement égal à celui des titres en baisse, soit 19 valeurs de chaque côté, les indices ont reculé : le BRVM-Composite perd 0,21 % à 492,89 points, le BRVM-30 baisse de 0,29 % à 238,73 points, et le BRVM-Prestige finit en léger recul de 0,03 % à 186,61 points.",
-    "La baisse de Sonatel Sénégal a pesé lourdement sur la capitalisation boursière, amputée de 50 milliards FCFA. Ce titre a concentré 2,98 milliards FCFA d'échanges, représentant 76,77 % du volume global de 3,89 milliards FCFA. Parmi les replis notables, SAFCA CI chute de 6,63 %, Coris Bank International BF de 4,66 % et Sucrivoire CI de 4,28 %.",
-    "À l'opposé, certaines valeurs ont enregistré des hausses significatives, portées par des mouvements d'achat ciblés. Unilever CI progresse de 7,37 %, Bank of Africa Niger gagne 6,51 % et Tractafric Motors CI s'apprécie de 6,29 %. Ces performances individuelles n'ont toutefois pas permis de compenser l'impact des poids lourds de la cote sur la tendance générale du marché."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65864",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-20T16:27:00Z",
-   "writtenAt": "2026-11-20T16:45:33.935Z",
-   "symbols": [
-    "BOAN",
-    "CBIBF",
-    "PRSC",
-    "SAFC",
-    "SCRC",
-    "SNTS",
-    "UNLC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-l-equilibre-des-variations-ne-suffit-pas-a-redresser-les-indices_65864",
-    "title": "BRVM : L'équilibre des variations ne suffit pas à redresser les indices"
    },
    "rewritten": true
   }
