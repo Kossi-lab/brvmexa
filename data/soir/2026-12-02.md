@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 2 décembre 2026
 
-> Script généré automatiquement le 2026-12-02 à 17:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (569 mots).
+> Script généré automatiquement le 2026-12-02 à 17:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (570 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Le changement de contrôle d'Unilever Côte d'Ivoire laisse le marché avec un f
 Cette concentration massive laisse une part infime aux investisseurs du marché, le flottant – c'est-à-dire la portion des actions réellement disponible à la négociation en bourse – ne représentant plus que 0,22 %. À la dernière séance, le titre UNLC affichait un cours de 38 850 FCFA, sans variation enregistrée.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+AFINHAB lève 40 milliards de FCFA sur le marché obligataire. AFINHAB a réussi une levée de fonds de 40 milliards de FCFA, élargissant par la même occasion sa base d'investisseurs internationaux.
 Sénégal et Woodside lancent des études pour une nouvelle phase à Sangomar. L'État sénégalais et Woodside Energy ont officialisé un accord pour étudier le potentiel d'une seconde phase de développement et la valorisation du gaz sur le champ pétrolier de Sangomar.
-Cinquième consécration consécutive pour Kouakou Anzoua Abissa au Choiseul 100 Africa. Kouakou Anzoua Abissa, directeur général d'Atlantic Group, intègre le classement Choiseul 100 Africa 2026 pour la cinquième année consécutive.
 
 ## 3:15 · Le mot de la fin
 

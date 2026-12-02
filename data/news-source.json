@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-02T17:15:28.029Z",
+ "updatedAt": "2026-12-02T17:30:33.758Z",
  "items": [
+  {
+   "id": "gn-hzzjrw",
+   "title": "AFINHAB mobilise 40 milliards de FCFA sur le marché obligataire et renforce son accès aux investisseurs internationaux",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSW52YW42a1Q0aUhQdGlWVzRreHd1Q29MQ2JHLTRPNGstLVRLOGlsTmJXaEdRZ2VyZ1dBZXFsYWI1QlJCbm5aYzQxQ016UUdjS0Y4Q1QyNi1ucDNLbnYwZWRQM0JKQ2VERWNiSk82eGJmN1QwRTJBRFZYcFJVNVg2VFc5NDFiNGZaMUtrZFJHNU1aSExBaUdIRXdHamZfbUtGZEdMcmF4YlMzTG9Gcm12VV90UGw3dDE1eVpyLTVpa25Jc0RDUXk3ZUVDTHhlNHhRR05EUXBhZzNCVjRsOTJIYmplVUVsNDV4V1JvUnpxRGtabWM?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-02T17:19:47.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66099",
    "title": "Sénégal : Le gouvernement et Woodside vont mener des études pour le développement d’un champ supplémentaire de Sangomar",
@@ -4312,20 +4326,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-10T16:51:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65630",
-   "title": "BRVM : Le marché décroche de 1,74 %, les télécoms en première ligne",
-   "summary": "La BRVM termine la séance en nette baisse, avec un repli simultané de ses trois principaux indices. Le BRVM-Composite a...",
-   "url": "https://www.sikafinance.com/marches/brvm-le-marche-decroche-de-1-74--les-telecoms-en-premiere-ligne_65630",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-10T16:34:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
