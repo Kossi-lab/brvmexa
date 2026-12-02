@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T09:15:22.773Z",
+ "updatedAt": "2026-12-02T09:30:26.226Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,30 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66074",
+   "title": "Disparition de Warren Buffett : retour sur le parcours d'une légende de la finance",
+   "summary": "Le célèbre investisseur américain Warren Buffett s'est éteint le 1er décembre 2026 à l'âge de 96 ans, laissant derrière lui l'héritage d'une gestion rigoureuse et visionnaire au sein de Berkshire Hathaway.",
+   "body": [
+    "Surnommé l'Oracle d'Omaha, Warren Buffett a transformé Berkshire Hathaway, une ancienne entreprise textile, en un conglomérat pesant plus de 1 000 milliards de dollars. Son portefeuille diversifié, incluant des géants comme Apple, Coca-Cola ou American Express, illustre sa stratégie d'investissement dans la valeur, privilégiant des entreprises aux fondamentaux solides et aux perspectives durables.",
+    "Au-delà de ses performances financières, il laisse une philosophie axée sur la patience et la maîtrise des émotions face à la volatilité des marchés. Ayant préparé sa succession, il avait confié la direction générale à Greg Abel en 2025, tandis que son fils Howard Buffett assure désormais la présidence du conseil. Son engagement philanthropique, marqué par le don de 66 milliards de dollars et le lancement du « Giving Pledge », complète le portrait d'une figure majeure de l'économie mondiale."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66074",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T09:18:00Z",
+   "writtenAt": "2026-12-02T09:30:26.222Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/decede-a-96-ans-warren-buffett-loracle-domaha-laisse-un-heritage-de-plus-de-60-ans-de-discipline-boursiere_66074",
+    "title": "Décédé à 96 ans, Warren Buffett, l’Oracle d’Omaha, laisse un héritage de plus de 60 ans de discipline boursière"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66072",
@@ -3796,30 +3820,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-l-equilibre-des-variations-ne-suffit-pas-a-redresser-les-indices_65864",
     "title": "BRVM : L'équilibre des variations ne suffit pas à redresser les indices"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65863",
-   "title": "Abidjan : un projet immobilier de 13 milliards FCFA lancé au Plateau",
-   "summary": "L'Archidiocèse d'Abidjan et la SCI Innoplaza Center s'associent pour construire le Saint Joseph Innoplaza Center, un complexe mixte de 27 000 m² au cœur du quartier des affaires.",
-   "body": [
-    "Le projet Saint Joseph Innoplaza Center, dont le coût est estimé à 13 milliards FCFA, verra le jour au Plateau à Abidjan. Ce complexe immobilier mixte, fruit d'un bail emphytéotique de 45 ans signé le 18 novembre entre l'Archidiocèse d'Abidjan et la SCI Innoplaza Center, sera érigé sur un terrain appartenant à l'Église. Les travaux devraient s'étendre sur une période de deux ans.",
-    "L'ensemble immobilier, d'une surface utile de 27 000 m², comprendra un appart'hôtel premium de 85 unités, 8 000 m² de bureaux, ainsi qu'une galerie commerciale et des espaces de restauration. Porté par Innov Immobilier et MD Participations, ce programme mise sur une conception durable intégrant des terrasses végétalisées et un atrium central, tout en renforçant l'offre de services au sein du principal centre d'affaires ivoirien."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65863",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-20T15:26:00Z",
-   "writtenAt": "2026-11-20T16:01:18.467Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/immobilier-de-luxe-un-projet-de-13-milliards-fcfa-pour-installer-saint-joseph-innoplaza-center-au-c%C5%93ur-du-plateau_65863",
-    "title": "Immobilier de luxe : Un projet de 13 milliards FCFA pour installer SAINT JOSEPH INNOPLAZA CENTER au cœur du Plateau"
    },
    "rewritten": true
   }

@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 2 décembre 2026
 
-> Script généré automatiquement le 2026-12-02 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (440 mots).
+> Script généré automatiquement le 2026-12-02 à 09:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (439 mots).
 
 ## 0:00 · Générique
 
@@ -29,8 +29,8 @@ Le changement de contrôle d'Unilever Côte d'Ivoire laisse le marché avec un f
 Cette concentration massive laisse une part infime aux investisseurs du marché, le flottant – c'est-à-dire la portion des actions réellement disponible à la négociation en bourse – ne représentant plus que 0,22 %. À la dernière séance, le titre UNLC affichait un cours de 38 850 FCFA, sans variation enregistrée.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Disparition de Warren Buffett : retour sur le parcours d'une légende de la finance. Le célèbre investisseur américain Warren Buffett s'est éteint le 1er décembre 2026 à l'âge de 96 ans, laissant derrière lui l'héritage d'une gestion rigoureuse et visionnaire au sein de Berkshire Hathaway.
 Bilan boursier : Novembre marque une correction historique pour la BRVM. Le mois de novembre a été synonyme de repli marqué pour la Bourse régionale des valeurs mobilières, clôturant une période de forte volatilité sur les marchés financiers ouest-africains.
-Concurrence accrue dans les télécoms africaines : un marché de 220 milliards USD en jeu. L'essor des constellations de satellites en orbite basse bouscule le secteur des télécommunications en Afrique, intensifiant la rivalité avec les opérateurs terrestres traditionnels sur un marché évalué à 220 milliards USD.
 
 ## 3:15 · Le mot de la fin
 

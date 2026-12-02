@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-02T09:15:22.771Z",
+ "updatedAt": "2026-12-02T09:30:26.223Z",
  "items": [
+  {
+   "id": "sika-66074",
+   "title": "Décédé à 96 ans, Warren Buffett, l’Oracle d’Omaha, laisse un héritage de plus de 60 ans de discipline boursière",
+   "summary": "Le monde de la finance perd l'une de ses figures les plus emblématiques. Décédé le 1er décembre 2026 à 96 ans, Warren Bu...",
+   "url": "https://www.sikafinance.com/marches/decede-a-96-ans-warren-buffett-loracle-domaha-laisse-un-heritage-de-plus-de-60-ans-de-discipline-boursiere_66074",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T09:18:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66072",
    "title": "Novembre rouge à la BRVM : Les 5 chiffres qui expliquent une correction d’une ampleur inédite",
@@ -4313,22 +4327,6 @@
    "premium": false,
    "publishedAt": "2026-11-10T08:44:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65602",
-   "title": "NSIA Banque accueille la première visite du programme \" champions nationaux \"",
-   "summary": "NSIA Banque Côte d'Ivoire a reçu, ce lundi 2 novembre, M. Ibrahim Kalil KONATÉ, Ministre du Commerc...",
-   "url": "https://www.sikafinance.com/marches/nsia-banque-accueille-la-premiere-visite-du-programme-champions-nationaux-_65602",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-09T17:17:00Z",
-   "symbols": [
-    "NSBC"
-   ],
    "status": "done",
    "tries": 1
   }
