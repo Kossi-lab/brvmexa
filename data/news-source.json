@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T18:00:27.013Z",
+ "updatedAt": "2026-12-02T18:15:22.631Z",
  "items": [
   {
    "id": "gn-hzzjrw",
@@ -1429,6 +1429,22 @@
    "tries": 1
   },
   {
+   "id": "gn-131mbng",
+   "title": "Marché financier régional : Coris Bank International Bénin ouvre 20% de son capital au public",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pVEpSN0dNdEwwOHY5bkJEYjgzUDNvb2psT2hia1REWlZfdUprTnYtYTFUS2JVVTFUamZlRG9Bd2hsU1VZSGg1cmV6cHdHOXFtVTA0?oc=5",
+   "image": null,
+   "source": "leFaso.net - L'actualité au Burkina Faso",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-25T18:00:13.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "skip",
+   "tries": 1
+  },
+  {
    "id": "sika-65957",
    "title": "Afrique : L’OCDE et l’UA préconisent 93 milliards USD d’emprunts productifs pour réduire le poids de la dette",
    "summary": "Et si l'Afrique devait emprunter davantage pour sortir progressivement du piège de la dette ? C'est la thèse défendue p...",
@@ -1439,22 +1455,6 @@
    "premium": true,
    "publishedAt": "2026-11-25T17:42:00Z",
    "symbols": [],
-   "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "gn-131mbng",
-   "title": "Marché financier régional : Coris Bank International Bénin ouvre 20% de son capital au public",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pVEpSN0dNdEwwOHY5bkJEYjgzUDNvb2psT2hia1REWlZfdUprTnYtYTFUS2JVVTFUamZlRG9Bd2hsU1VZSGg1cmV6cHdHOXFtVTA0?oc=5",
-   "image": null,
-   "source": "leFaso.net - L'actualité au Burkina Faso",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-25T16:53:00.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
    "status": "skip",
    "tries": 1
   },
