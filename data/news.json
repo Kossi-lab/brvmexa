@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T11:45:52.757Z",
+ "updatedAt": "2026-12-02T12:00:31.875Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,30 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66083",
+   "title": "Le Congo mobilise 18,2 milliards FCFA sur le marché de la BEAC sans atteindre ses objectifs",
+   "summary": "Le Trésor public congolais a levé 18,2 milliards FCFA lors d'adjudications le 17 novembre 2026, affichant une amélioration de la participation des investisseurs malgré des objectifs de financement non totalement atteints.",
+   "body": [
+    "Le 17 novembre 2026, la République du Congo a sollicité le marché des titres publics de la BEAC pour deux opérations distinctes. Concernant les Bons du Trésor assimilables (BTA), le Trésor a retenu 9,9 milliards FCFA sur les 10 milliards recherchés, soit un taux de couverture de 98,8 %. Parallèlement, l'émission d'Obligations du Trésor assimilables (OTA) a permis de lever 8,3 milliards FCFA sur un objectif de 8,3 milliards, avec un taux de couverture de 99,9 %.",
+    "Ces résultats marquent un redressement notable par rapport aux adjudications précédentes, notamment celle du 15 septembre 2026 où le pays n'avait mobilisé que 19,1 milliards FCFA sur 35 milliards demandés. Malgré ce regain d'intérêt, le gouvernement congolais fait face à des défis structurels. En septembre dernier, les banques avaient exprimé leurs inquiétudes quant à leur forte exposition aux titres publics, ce qui pourrait limiter les futures capacités de financement de l'État sur le marché régional."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66083",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T11:46:00Z",
+   "writtenAt": "2026-12-02T12:00:31.872Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/le-congo-leve-18-2-milliards-fcfa-sur-le-marche-des-titres-publics-mais-echoue-une-nouvelle-fois-a-atteindre-sa-cible_66083",
+    "title": "Le Congo lève 18,2 milliards FCFA sur le marché des titres publics, mais échoue une nouvelle fois à atteindre sa cible."
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66080",
@@ -3783,32 +3807,6 @@
     "name": "Burkina24.com",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV2JreEl2OEQzSkxTY2Zxb0tweTk3YXc0MlFSNlpwWW4xbVppWDc5VUFKQmpXT3pvUEtTYjZIeG1pMmVZYlo1NUxVSFYxdjNaOURfc2tsT1pNUFl5di1jUGdwZEFzNWZid0g3V3hRajVlSFpJVXoxQkFvbWpGU1hPRm1wZzROSXdqM2k3UjBZS2Jmd1lrRkxSOHB5cjdCZkpzU0ROSUtRcGd3NnI3ODlfZmhaQU1OUDBXQXUzQUdBc1NtSlo2?oc=5",
     "title": "Côte d’Ivoire : Coris Bank International ouvre 20 % de son capital au public à 7 720 FCFA l’action"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65866",
-   "title": "Société Générale Côte d'Ivoire et SanlamAllianz célèbrent deux décennies du produit PRZ",
-   "summary": "Le Plan Retraite Zénith Performance (PRZ) fête ses 20 ans avec un encours de 49,38 milliards FCFA et plus de 72 000 contrats souscrits.",
-   "body": [
-    "Lancé en 2006, le Plan Retraite Zénith Performance (PRZ) est le fruit d'une collaboration entre Société Générale Côte d'Ivoire et SanlamAllianz Vie. Ce produit de bancassurance permet aux actifs de constituer une épargne progressive pour financer leurs vieux jours. À ce jour, le dispositif comptabilise 72 912 contrats pour un encours total de 49,38 milliards FCFA.",
-    "Lors d'une cérémonie organisée le 19 novembre 2026 à Abidjan, les partenaires ont souligné l'importance de cette solution dans la planification financière. Avec environ 400 000 clients actifs au sein de la banque, le potentiel de croissance reste significatif. Les deux institutions ambitionnent désormais de renforcer la sensibilisation autour de l'épargne de long terme pour accompagner davantage de clients dans la préparation de leur autonomie financière."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65866",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-20T16:52:00Z",
-   "writtenAt": "2026-11-20T17:15:23.754Z",
-   "symbols": [
-    "SGBC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-societe-generale-et-sanlamallianz-celebrent-les-20-ans-de-leur-produit-depargne-retraite-prz_65866",
-    "title": "Côte d’Ivoire : Société Générale et SanlamAllianz célèbrent les 20 ans de leur produit d’épargne retraite, PRZ"
    },
    "rewritten": true
   }
