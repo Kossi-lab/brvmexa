@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-02T13:00:31.913Z",
+ "updatedAt": "2026-12-02T13:03:20.665Z",
  "sessionDate": "2026-12-02",
- "sessionTime": "12:45",
+ "sessionTime": "13:01",
  "source": "brvm.org",
- "transactionsValue": 1357026663,
- "capitalisationActions": 18751186639850,
+ "transactionsValue": 1401700323,
+ "capitalisationActions": 18796657442370,
  "capitalisationBonds": 13437124078961,
- "advancing": 24,
- "declining": 14,
+ "advancing": 25,
+ "declining": 13,
  "unchanged": 10,
- "totalVolume": 888998,
+ "totalVolume": 939805,
  "gainers": [
   {
    "symbol": "CBIBF",
    "shortName": "Coris Bank International",
    "close": 29815,
    "change": 7.5,
-   "volume": 770
+   "volume": 772
   },
   {
    "symbol": "BICC",
@@ -35,9 +35,9 @@
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3940,
-   "change": 7.07,
-   "volume": 92974
+   "close": 3945,
+   "change": 7.2,
+   "volume": 96043
   },
   {
    "symbol": "FTSC",
@@ -51,9 +51,9 @@
   {
    "symbol": "STBC",
    "shortName": "SITAB CI",
-   "close": 20200,
-   "change": -6.05,
-   "volume": 8056
+   "close": 20205,
+   "change": -6.02,
+   "volume": 8339
   },
   {
    "symbol": "BNBC",
@@ -63,55 +63,55 @@
    "volume": 525
   },
   {
-   "symbol": "SDSC",
-   "shortName": "Africa Global Logistics CI",
-   "close": 2425,
-   "change": -4.15,
-   "volume": 1326
+   "symbol": "SCRC",
+   "shortName": "Sucrivoire CI",
+   "close": 1355,
+   "change": -3.9,
+   "volume": 11242
   },
   {
    "symbol": "BOAB",
    "shortName": "BOA Bénin",
    "close": 8205,
    "change": -2.32,
-   "volume": 1341
+   "volume": 1442
   },
   {
-   "symbol": "STAC",
-   "shortName": "SETAO CI",
-   "close": 2300,
-   "change": -1.5,
-   "volume": 593
+   "symbol": "BOAM",
+   "shortName": "BOA Mali",
+   "close": 5400,
+   "change": -1.82,
+   "volume": 13620
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3940,
-   "change": 7.07,
-   "volume": 92974
+   "close": 3945,
+   "change": 7.2,
+   "volume": 96043
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
    "close": 36950,
    "change": -0.14,
-   "volume": 8124
+   "volume": 8201
   },
   {
    "symbol": "STBC",
    "shortName": "SITAB CI",
-   "close": 20200,
-   "change": -6.05,
-   "volume": 8056
+   "close": 20205,
+   "change": -6.02,
+   "volume": 8339
   },
   {
    "symbol": "BOAM",
    "shortName": "BOA Mali",
-   "close": 5500,
-   "change": 0,
-   "volume": 13586
+   "close": 5400,
+   "change": -1.82,
+   "volume": 13620
   },
   {
    "symbol": "BOAC",
