@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T05:15:22.796Z",
+ "updatedAt": "2026-12-02T05:30:26.881Z",
  "items": [
   {
    "id": "gn-1lr0nmy",
@@ -2273,22 +2273,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1tppuot",
-   "title": "BRVM : Coris Bank CI ouvre son capital aux investisseurs dès le lundi 30 novembre",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ3JlYnM2RXpSTXpjNEJZUU9tR2NiVWJvdWJrb3prWlFFdi11YmxLZ0NNckVXSjY0ZFNlYTNHcTIzd3lYNHZnZlJhMHZfVmRzRE5kOG5HOHlOV2hrVWVLVVNWNTF1TVdHNi1KblVsU18xbG9CLUNGeGZCalBrdlQyemQ5N0Q5X2ZuMUxKSEtrNlV4anVtLWVsVDVPYjl3dU1oeGVOOHcxYVhTLW55cWJFOUdwUFctWWZ5dnRaM2lZSEVpeGRiRGsxbkwxeTZadmdhYUFyNXVn?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T14:55:00.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-tujd66",
    "title": "Coris Bank Côte d’Ivoire ouvre 20 % de son capital au public",
    "summary": null,
@@ -2399,6 +2383,22 @@
    "premium": false,
    "publishedAt": "2026-11-20T09:35:00Z",
    "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1tppuot",
+   "title": "BRVM : Coris Bank CI ouvre son capital aux investisseurs dès le lundi 30 novembre",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ3JlYnM2RXpSTXpjNEJZUU9tR2NiVWJvdWJrb3prWlFFdi11YmxLZ0NNckVXSjY0ZFNlYTNHcTIzd3lYNHZnZlJhMHZfVmRzRE5kOG5HOHlOV2hrVWVLVVNWNTF1TVdHNi1KblVsU18xbG9CLUNGeGZCalBrdlQyemQ5N0Q5X2ZuMUxKSEtrNlV4anVtLWVsVDVPYjl3dU1oeGVOOHcxYVhTLW55cWJFOUdwUFctWWZ5dnRaM2lZSEVpeGRiRGsxbkwxeTZadmdhYUFyNXVn?oc=5",
+   "image": null,
+   "source": "AGENCE ECOFIN",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-20T08:00:00.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
    "status": "done",
    "tries": 1
   },
