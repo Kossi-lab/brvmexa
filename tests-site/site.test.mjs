@@ -111,8 +111,14 @@ test('certificat HTTPS valide encore au moins 14 jours', { skip: !EN_LIGNE }, as
   assert.ok(jours > 14, `le certificat expire dans ${jours.toFixed(0)} jours`);
 });
 
-test('nom de domaine renouvelé encore au moins 30 jours', { skip: !EN_LIGNE }, async () => {
-  const r = await fetch('https://rdap.verisign.com/com/v1/domain/brvmexa.com');
+test('nom de domaine renouvelé encore au moins 30 jours', { skip: !EN_LIGNE }, async (t) => {
+  // Le registre Verisign coupe parfois la connexion (ECONNRESET) : 3 essais, puis on saute
+  // le test au lieu d'échouer, car il est rejoué toutes les 6 heures.
+  let r;
+  for (let i = 0; i < 3 && !r; i++) {
+    try { r = await fetch('https://rdap.verisign.com/com/v1/domain/brvmexa.com', { signal: AbortSignal.timeout(20000) }); }
+    catch (e) { if (i < 2) await new Promise((ok) => setTimeout(ok, 5000 * (i + 1))); else return t.skip(`registre RDAP injoignable : ${e.cause?.code || e.message}`); }
+  }
   assert.equal(r.status, 200);
   const ev = (await r.json()).events.find((e) => e.eventAction === 'expiration');
   const jours = (Date.parse(ev.eventDate) - Date.now()) / 864e5;
