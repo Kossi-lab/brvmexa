@@ -1,6 +1,6 @@
 # BRVMexa Soir — mercredi 2 décembre 2026
 
-> Script généré automatiquement le 2026-12-02 à 11:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-02 à 11:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (595 mots).
 
 ## 0:00 · Générique
@@ -18,17 +18,17 @@ Et à la une : Unilever CI : le défi de la liquidité avec un flottant réduit 
 
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 474 points, en hausse de 1,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,2 %, et le BRVM Prestige en hausse de 0,9 %.
-Sur l’ensemble de la séance, 24 actions ont progressé, 14 ont reculé et 10 sont restées stables.
-Côté activité, environ 654 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 4,5 %, tandis que la Consommation de base ferme la marche, en baisse de 0,8 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,1 %, et le BRVM Prestige en hausse de 0,8 %.
+Sur l’ensemble de la séance, 24 actions ont progressé, 13 ont reculé et 11 sont restées stables.
+Côté activité, environ 693 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 4,6 %, tandis que la Consommation de base ferme la marche, en baisse de 0,8 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Coris Bank International gagne 7,5 % à 29 815 francs CFA.
-Suivent Filtisac CI, en hausse de 7,4 %, et CIE Côte d’Ivoire, en hausse de 6,7 %.
+Suivent Uniwax CI, en hausse de 7,3 %, et CIE Côte d’Ivoire, en hausse de 6,9 %.
 En bas du tableau, Tractafric Motors CI cède 6,5 %, Solibra CI 2,8 % et SITAB CI 2,3 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 7 233 titres, à 36 500 francs CFA, en baisse de 1,4 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 7 451 titres, à 36 900 francs CFA, en baisse de 0,3 %.
 À noter aussi : Coris Bank International, très échangée, progresse de 7,5 %.
 
 ## 2:00 · L’actualité du jour
