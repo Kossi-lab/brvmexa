@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 2 décembre 2026
 
-> Script généré automatiquement le 2026-12-02 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (579 mots).
+> Script généré automatiquement le 2026-12-02 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (593 mots).
 
 ## 0:00 · Générique
 
@@ -11,24 +11,25 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 2 décembre 2026.
 Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
-Sonatel signe la meilleure performance du jour.
+Coris Bank International signe la meilleure performance du jour.
 Et à la une : Unilever CI : le défi de la liquidité avec un flottant réduit à 0,22 %.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 471 points, en hausse de 0,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,6 %, et le BRVM Prestige en hausse de 0,5 %.
-Sur l’ensemble de la séance, 13 actions ont progressé, 3 ont reculé et 32 sont restées stables.
-Côté activité, environ 105 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 1,2 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 0,2 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 474 points, en hausse de 1,0 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,0 %, et le BRVM Prestige en hausse de 0,5 %.
+Sur l’ensemble de la séance, 17 actions ont progressé, 10 ont reculé et 21 sont restées stables.
+Côté activité, environ 374 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 3,4 %, tandis que les Industriels ferme la marche, en baisse de 0,8 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Sonatel gagne 1,9 % à 3 750 francs CFA.
-Suivent BOA Mali, en hausse de 1,7 %, et Sicable CI, en hausse de 1,5 %.
-En bas du tableau, Loterie Nationale du Bénin cède 1,3 %, Sucrivoire CI 1,1 % et BOA Côte d’Ivoire 0,6 %.
-La valeur la plus échangée du jour est Sonatel, avec 10 483 titres, à 3 750 francs CFA, en hausse de 1,9 %.
+Dans le haut du tableau, Coris Bank International gagne 7,5 % à 29 815 francs CFA.
+Suivent BICI Côte d’Ivoire, en hausse de 6,4 %, et CIE Côte d’Ivoire, en hausse de 4,7 %.
+En bas du tableau, SETAO CI cède 7,5 %, Bernabé CI 4,5 % et Nestlé CI 1,6 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 4 961 titres, à 37 000 francs CFA, stable.
+À noter aussi : Coris Bank International, très échangée, progresse de 7,5 %.
 
 ## 2:00 · L’actualité du jour
 
