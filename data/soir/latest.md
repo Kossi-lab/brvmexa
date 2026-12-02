@@ -1,6 +1,6 @@
 # BRVMexa Soir — mercredi 2 décembre 2026
 
-> Script généré automatiquement le 2026-12-02 à 14:02 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-02 à 14:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (570 mots).
 
 ## 0:00 · Générique
@@ -17,18 +17,18 @@ Et à la une : Unilever CI : le défi de la liquidité avec un flottant réduit 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 481 points, en hausse de 2,6 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 2,6 %, et le BRVM Prestige en hausse de 2,0 %.
-Sur l’ensemble de la séance, 26 actions ont progressé, 12 ont reculé et 10 sont restées stables.
-Côté activité, environ 1,6 milliards de francs CFA ont été échangés aujourd’hui.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en hausse de 2,3 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 2,5 %, et le BRVM Prestige en hausse de 1,6 %.
+Sur l’ensemble de la séance, 25 actions ont progressé, 11 ont reculé et 12 sont restées stables.
+Côté activité, environ 1,7 milliards de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour les Services publics, en hausse de 5,0 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Coris Bank International gagne 7,5 % à 29 815 francs CFA.
 Suivent Solibra CI, en hausse de 7,5 %, et Filtisac CI, en hausse de 7,4 %.
-En bas du tableau, SETAO CI cède 7,5 %, BOA Niger 6,4 % et Bernabé CI 4,5 %.
-La valeur la plus échangée du jour est Sonatel, avec 99 395 titres, à 3 945 francs CFA, en hausse de 7,2 %.
+En bas du tableau, SETAO CI cède 7,5 %, BOA Niger 6,6 % et Bernabé CI 4,5 %.
+La valeur la plus échangée du jour est Sonatel, avec 101 851 titres, à 3 945 francs CFA, en hausse de 7,2 %.
 
 ## 2:00 · L’actualité du jour
 
