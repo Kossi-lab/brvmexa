@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 2 décembre 2026
 
-> Script généré automatiquement le 2026-12-02 à 09:46 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (439 mots).
+> Script généré automatiquement le 2026-12-02 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (579 mots).
 
 ## 0:00 · Générique
 
@@ -10,17 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 2 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
+Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
+Sonatel signe la meilleure performance du jour.
 Et à la une : Unilever CI : le défi de la liquidité avec un flottant réduit à 0,22 %.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 469 points, stable.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
-Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 471 points, en hausse de 0,5 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,6 %, et le BRVM Prestige en hausse de 0,5 %.
+Sur l’ensemble de la séance, 13 actions ont progressé, 3 ont reculé et 32 sont restées stables.
+Côté activité, environ 105 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 1,2 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 0,2 %.
 
 ## 1:15 · Le palmarès
+
+Dans le haut du tableau, Sonatel gagne 1,9 % à 3 750 francs CFA.
+Suivent BOA Mali, en hausse de 1,7 %, et Sicable CI, en hausse de 1,5 %.
+En bas du tableau, Loterie Nationale du Bénin cède 1,3 %, Sucrivoire CI 1,1 % et BOA Côte d’Ivoire 0,6 %.
+La valeur la plus échangée du jour est Sonatel, avec 10 483 titres, à 3 750 francs CFA, en hausse de 1,9 %.
 
 ## 2:00 · L’actualité du jour
 
