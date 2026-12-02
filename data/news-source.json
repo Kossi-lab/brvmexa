@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-02T18:15:22.631Z",
+ "updatedAt": "2026-12-02T18:31:10.018Z",
  "items": [
+  {
+   "id": "sika-66100",
+   "title": "La Loterie Nationale du Bénin réalise chiffre d’affaires record à fin septembre 2026",
+   "summary": "Portée par le dynamisme des paris en ligne et une réduction sensible de ses charges d'exploitation, la Loterie Nationale...",
+   "url": "https://www.sikafinance.com/marches/la-loterie-nationale-du-benin-realise-chiffre-daffaires-record-a-fin-septembre-2026_66100",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T18:16:00Z",
+   "symbols": [
+    "LNBB"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-hzzjrw",
    "title": "AFINHAB mobilise 40 milliards de FCFA sur le marché obligataire et renforce son accès aux investisseurs internationaux",
@@ -4312,20 +4328,6 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-11-10T17:23:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65632",
-   "title": "Sénégal : L’IFC s’allie à Tolbi pour faciliter l’accès au financement de 2 millions d’agriculteurs d’ici 2030",
-   "summary": "L'accès au financement et aux marchés demeure un défi majeur pour les petits exploitants agricoles en Afrique de l'Oues...",
-   "url": "https://www.sikafinance.com/marches/senegal-lifc-sallie-a-tolbi-pour-faciliter-lacces-au-financement-de-2-millions-dagriculteurs-dici-2030_65632",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-10T16:51:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
