@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T16:30:54.422Z",
+ "updatedAt": "2026-12-02T16:45:31.988Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,38 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66097",
+   "title": "La BRVM prolonge sa dynamique haussière avec une troisième séance consécutive",
+   "summary": "Portée par Solibra, Coris Bank et Sonatel, la Bourse régionale signe une troisième séance de hausse consécutive, soutenue par 27 valeurs en progression.",
+   "body": [
+    "La Bourse régionale poursuit sa embellie pour la troisième journée d'affilée, confirmant l'emprise des acheteurs sur le marché. Parmi les 40 titres ayant fluctué, 27 affichent une hausse tandis que 13 se replient. Cette tendance positive propulse le BRVM-Composite en progression de 2,49 % à 480,43 points. Le BRVM-30 s'adjuge 2,52 % à 232,79 points et le BRVM-Prestige gagne 1,78 % à 179,63 points.",
+    "Au sommet du classement, Solibra Côte d'Ivoire et Coris Bank International Burkina Faso s'imposent en tête avec une augmentation identique de 7,50 %, s'établissant respectivement à 38 700 FCFA et 29 815 FCFA. BICI Côte d'Ivoire suit de près avec un bond de 7,39 % à 30 605 FCFA. De son côté, Sonatel Sénégal progresse de 7,34 % à 3 950 FCFA, injectant 270 milliards de FCFA de plus dans la capitalisation globale.",
+    "Du côté des baisses, les mouvements demeurent limités. SETAO Côte d'Ivoire subit la correction la plus lourde de la journée en perdant 7,28 % à 2 165 FCFA, suivie par LNB (-5,06 % à 3 655 FCFA) et SMB Côte d'Ivoire (-2,86 % à 17 000 FCFA). Les transactions globales atteignent 1,71 milliard de FCFA, dont 402,58 millions concentrés sur le titre Sonatel Sénégal."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66097",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T16:33:00Z",
+   "writtenAt": "2026-12-02T16:45:31.986Z",
+   "symbols": [
+    "BICC",
+    "CBIBF",
+    "LNBB",
+    "SLBC",
+    "SNTS",
+    "STAC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-le-marche-confirme-son-reveil-solibra-et-coris-bf-en-vedette_66097",
+    "title": "BRVM : Le marché confirme son réveil, Solibra et Coris BF en vedette"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66096",
@@ -3778,30 +3810,6 @@
     "name": "AIP - Agence Ivoirienne de Presse",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLXhZeV9mb21ndzYtV3JlOFhiSno0cHl5SlpFRWRHdnl0cDdnRV9XWDRJZ0lodjVIZC15WVVFQU1EOHJSRGt3aW9FMGxtNTV1aWxOT3VnWTh3SlBVYkJxLVJrNldrN2NfQUswNmx5ajU5cW9fS1JaSHhSS0JpWkU0SUhvRWgyd0dHbHdLX0oxdllOb3ZvMWFGREZnSzJIc01wQldHOHF0QVZjSEtvRlloSGNWLXNqblR2ZWNDeG5pT0JxWkVVaXgzdg?oc=5",
     "title": "Côte d’Ivoire-AIP/ Un groupe bancaire ouvre 20 % de son capital aux investisseurs pour son introduction à la BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1i0i1wv",
-   "title": "Une institution financière lance une ouverture de capital de 20 % sur le marché",
-   "summary": "Une entité financière a annoncé ce 21 novembre 2026 l'ouverture d'une partie de son actionnariat au grand public, portant sur 20 % de son capital social.",
-   "body": [
-    "Le vendredi 21 novembre 2026, une institution financière a officialisé une opération d'ouverture de son capital. Cette démarche stratégique prévoit la mise sur le marché de 20 % de ses parts sociales à destination des investisseurs.",
-    "Cette décision marque une étape importante pour l'établissement, qui permet ainsi au public d'entrer dans son actionnariat. Les détails opérationnels de cette ouverture de capital seront suivis avec attention par les acteurs du marché financier."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1i0i1wv",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-21T15:54:00.000Z",
-   "writtenAt": "2026-11-23T21:00:27.695Z",
-   "symbols": [],
-   "origin": {
-    "name": "FratMat",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYy1ZSGFjdTZUZHVTdDluakp0UjA4OUpzdWVtR2RGSGJkYlBCRU0zMDlhR0JwdUo0bEE3YVVuTjNnaE9aOXQ5Y0pNZnRJS1ZWYXM2b3Nwc0JhSU5TRmpOdkR2Q205T08tOW5qaDdpY2Y5Q3pFYlVXTEVvcW0zVGl0NDdqSlpUVUxNREw0WFB3WXMtcVRGdDJpTV9uS04tUGZUcndNNkR2U3lvMzNkWERYRDVuV1JwUUd4?oc=5",
-    "title": "Bourse : Une institution financière ouvre 20 % de son capital au public"
    },
    "rewritten": true
   }

@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-02T16:30:54.418Z",
+ "updatedAt": "2026-12-02T16:45:31.986Z",
  "items": [
+  {
+   "id": "sika-66097",
+   "title": "BRVM : Le marché confirme son réveil, Solibra et Coris BF en vedette",
+   "summary": "La BRVM confirme son réveil en poursuivant le mouvement de reprise engagé en début de semaine. Pour cette troisième séa...",
+   "url": "https://www.sikafinance.com/marches/brvm-le-marche-confirme-son-reveil-solibra-et-coris-bf-en-vedette_66097",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T16:33:00Z",
+   "symbols": [
+    "SLBC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66096",
    "title": "Côte d’Ivoire : Kouakou Anzoua Abissa, DG d’Atlantic Group, distingué pour la 5e année consécutive dans le Choiseul 100 Africa",
@@ -4310,20 +4326,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-10T16:08:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65629",
-   "title": "Nigeria : Un projet pour connecter son marché financier à ceux de l’UEMOA et du Ghana",
-   "summary": "Le Nigeria veut faciliter les investissements entre les marchés financiers d'Afrique de l'Ouest en permettant aux inves...",
-   "url": "https://www.sikafinance.com/marches/nigeria-un-projet-pour-connecter-son-marche-financier-a-ceux-de-luemoa-et-du-ghana_65629",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-10T16:05:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
