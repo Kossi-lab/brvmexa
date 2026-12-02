@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T16:15:25.638Z",
+ "updatedAt": "2026-12-02T16:30:54.422Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,56 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66096",
+   "title": "Cinquième consécration consécutive pour Kouakou Anzoua Abissa au Choiseul 100 Africa",
+   "summary": "Kouakou Anzoua Abissa, directeur général d'Atlantic Group, intègre le classement Choiseul 100 Africa 2026 pour la cinquième année consécutive.",
+   "body": [
+    "Le directeur général d'Atlantic Group, Kouakou Anzoua Abissa, a une nouvelle fois été retenu dans le classement Choiseul 100 Africa 2026. Cette présence renouvelée pour la cinquième année consécutive met en avant ce jeune dirigeant parmi les acteurs économiques appelés à influencer la transformation du continent. Cette sélection indépendante recense les talents de moins de 40 ans dont l'activité soutient les dynamiques d'affaires en Afrique.",
+    "Cette reconnaissance s'inscrit dans une série de distinctions obtenues par le responsable ivoirien au cours de l'année 2026. Il avait en effet été désigné meilleur manager dans le domaine des banques et assurances en Côte d'Ivoire au mois de mars, avant d'être honoré en juin en tant que jeune talent à l'occasion des cinquante ans de l'ESCA.",
+    "En réaction à cette nouvelle distinction, le dirigeant a tenu à associer l'ensemble des équipes du conglomérat panafricain à ce succès. Il a également salué l'appui et la vision du président-fondateur Koné Dossongui ainsi que le soutien des vice-présidents, soulignant l'importance du travail collectif au sein des filiales bancaires, assurantielles, industrielles et minières du groupe."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66096",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T16:18:00Z",
+   "writtenAt": "2026-12-02T16:30:36.745Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-kouakou-anzoua-abissa-dg-datlantic-group-distingue-pour-la-5e-annee-consecutive-dans-le-choiseul-100-africa_66096",
+    "title": "Côte d’Ivoire : Kouakou Anzoua Abissa, DG d’Atlantic Group, distingué pour la 5e année consécutive dans le Choiseul 100 Africa"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66095",
+   "title": "Cybersécurité en Afrique : près de 9 entreprises sur 10 prévoient des hausses de budgets en 2027",
+   "summary": "Une étude récente révèle que la grande majorité des entreprises africaines s'apprête à accroitre ses investissements en cybersécurité pour 2027, plaçant la protection des données au cœur de leurs priorités.",
+   "body": [
+    "D'après une récente enquête internationale menée auprès d'environ 4 000 dirigeants à travers le globe, dont 182 décideurs du continent, près de neuf organisations africaines sur dix prévoient d'augmenter leurs allocations financières dédiées à la protection informatique à l'horizon 2027. Cette orientation stratégique est notamment motivée par de récents incidents survenus dans le secteur financier ghanéen, liés à des attaques orchestrées par des essaims d'agents dotés d'intelligence artificielle. Ainsi, la préservation et la fiabilité des informations constituent le premier poste d'attention pour 55 % des répondants locaux, devançant l'optimisation technologique (42 %) et la conformité réglementaire (41 %).",
+    "Malgré ces ambitions financières, les dispositifs opérationnels restent inégaux sur le terrain. Si la moitié des structures ont instauré des mécanismes contre la perte de données, seules 28 % disposent de solutions pour les identifier et les classer avec précision. Par ailleurs, 48 % des entreprises ciblent la sécurité du cloud et autant optent pour des architectures hybrides ou multi-fournisseurs afin d'atténuer les risques d'interruption. Du côté des menaces liées à l'intelligence artificielle, les attaques adverses, l'empoisonnement des données, les bots et les deepfakes provoquent de vives inquiétudes, conduisant 36 % des sociétés à maintenir une validation humaine obligatoire pour chaque action automatisée.",
+    "Enfin, bien que 51 % des patrons placent les risques numériques de manière permanente à l'agenda de leur conseil d'administration, la mesure concrète de ces enjeux reste perfectible. Un quart seulement des décideurs africains estiment que les indicateurs de sécurité sont véritablement corrulés à la performance commerciale et aux choix stratégiques globaux."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66095",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T16:09:00Z",
+   "writtenAt": "2026-12-02T16:30:54.416Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/neuf-entreprises-africaines-sur-10-prevoient-daugmenter-leurs-depenses-de-cybersecurite-en-2027_66095",
+    "title": "Neuf entreprises africaines sur 10 prévoient d’augmenter leurs dépenses de cybersécurité en 2027"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66092",
@@ -3752,58 +3802,6 @@
     "name": "FratMat",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYy1ZSGFjdTZUZHVTdDluakp0UjA4OUpzdWVtR2RGSGJkYlBCRU0zMDlhR0JwdUo0bEE3YVVuTjNnaE9aOXQ5Y0pNZnRJS1ZWYXM2b3Nwc0JhSU5TRmpOdkR2Q205T08tOW5qaDdpY2Y5Q3pFYlVXTEVvcW0zVGl0NDdqSlpUVUxNREw0WFB3WXMtcVRGdDJpTV9uS04tUGZUcndNNkR2U3lvMzNkWERYRDVuV1JwUUd4?oc=5",
     "title": "Bourse : Une institution financière ouvre 20 % de son capital au public"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1y9w9h",
-   "title": "Coris Bank CI lance son introduction en bourse avec une offre à 7 720 FCFA",
-   "summary": "La filiale ivoirienne du groupe Coris Bank entame son processus d'entrée sur le marché financier régional en proposant 20 % de son capital au public.",
-   "body": [
-    "Le marché financier de l'UEMOA accueille une nouvelle opération d'envergure. Coris Bank CI a officiellement annoncé son introduction à la Bourse régionale des valeurs mobilières (BRVM), mettant en vente 20 % de ses parts sociales.",
-    "Les investisseurs intéressés par cette opération peuvent acquérir les titres de l'établissement bancaire au prix unitaire de 7 720 FCFA. Cette mise sur le marché marque une étape significative pour la présence de la banque au sein de la cote officielle."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1y9w9h",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-21T12:17:20.000Z",
-   "writtenAt": "2026-11-21T12:30:19.012Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Afrique sur 7",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObjE3Y3hZYkdHa2d1ZUx6SHNJNGNwRk5wLVY4eDhJV0dvekwwdGJVNlEwVjMtQV9meFVlUjJmcEl4MzNTQTMyVElLMTBDOTk4VzEwT0g0UGp3QVRpZnJhWlpSQ1BUNVA2NGYzUEotVzZrZkoya1c3Q2Z6QnVBZ1VpTTAycmozUQ?oc=5",
-    "title": "Introduction en bourse : Coris Bank CI vend 20 % à 7 720 FCFA"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-xovbr8",
-   "title": "Coris Bank Côte d’Ivoire cède 20 % de son capital pour 62,74 milliards FCFA",
-   "summary": "Coris Bank Côte d'Ivoire réalise une cession majeure en vendant 20 % de ses parts pour un montant global de 62,74 milliards de FCFA.",
-   "body": [
-    "La filiale ivoirienne du groupe bancaire Coris vient de finaliser une opération financière d'envergure en cédant une participation de 20 % dans son capital social.",
-    "Cette transaction s'est conclue pour un montant total de 62,74 milliards de FCFA, marquant une étape importante pour la structure sur le plan financier."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-xovbr8",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-21T11:06:20.000Z",
-   "writtenAt": "2026-11-21T11:30:43.442Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Africtelegraph",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdnpObzUtVmg0RXlpWGhKOGczZFdmUTlDcGJBUHFvakdTVF9Beld2VmtIQnpXekI0NUFEMzhIQWR0QUZ0Vzgycjl6NHZkZm13Y1VueVJMTzQxdHZNTHBOWGcxTE9BYXZpRjdfQ2VPNXNaY2ZtWk9qQkN2T2ZGblplc3FPSGVzdUhDUWVOelJSV3c1TkF3MG5DWkM3MWpfOTBCRkRuMktSaw?oc=5",
-    "title": "Coris Bank Côte d’Ivoire cède 20 % de son capital pour 62,74 milliards FCFA"
    },
    "rewritten": true
   }

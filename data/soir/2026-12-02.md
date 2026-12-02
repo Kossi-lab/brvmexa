@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 2 décembre 2026
 
-> Script généré automatiquement le 2026-12-02 à 16:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (577 mots).
+> Script généré automatiquement le 2026-12-02 à 16:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (575 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Le changement de contrôle d'Unilever Côte d'Ivoire laisse le marché avec un f
 Cette concentration massive laisse une part infime aux investisseurs du marché, le flottant – c'est-à-dire la portion des actions réellement disponible à la négociation en bourse – ne représentant plus que 0,22 %. À la dernière séance, le titre UNLC affichait un cours de 38 850 FCFA, sans variation enregistrée.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-Côte d’Ivoire : 2 869 milliards FCFA pour la nouvelle phase du PJGouv. L'exécutif ivoirien mobilise 2 869,4 milliards FCFA pour financer le Programme Jeunesse sur la période 2026-2030, ciblant plus de cinq millions de bénéficiaires.
-Niger : Un budget record de 3 429 milliards FCFA programmé pour l'exercice 2027. Le Niger s'apprête à porter son budget de l'État à 3 429,21 milliards FCFA en 2027, affichant une hausse de 15 % portée notamment par le pétrole et l'agriculture.
+Cinquième consécration consécutive pour Kouakou Anzoua Abissa au Choiseul 100 Africa. Kouakou Anzoua Abissa, directeur général d'Atlantic Group, intègre le classement Choiseul 100 Africa 2026 pour la cinquième année consécutive.
+Cybersécurité en Afrique : près de 9 entreprises sur 10 prévoient des hausses de budgets en 2027. Une étude récente révèle que la grande majorité des entreprises africaines s'apprête à accroitre ses investissements en cybersécurité pour 2027, plaçant la protection des données au cœur de leurs priorités.
 
 ## 3:15 · Le mot de la fin
 
