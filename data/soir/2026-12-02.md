@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 2 décembre 2026
 
-> Script généré automatiquement le 2026-12-02 à 13:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (583 mots).
+> Script généré automatiquement le 2026-12-02 à 13:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (597 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Unilever CI : le défi de la liquidité avec un flottant réduit 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en hausse de 2,2 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 2,2 %, et le BRVM Prestige en hausse de 1,9 %.
-Sur l’ensemble de la séance, 26 actions ont progressé, 13 ont reculé et 9 sont restées stables.
-Côté activité, environ 1,4 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 5,0 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en hausse de 2,5 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 2,5 %, et le BRVM Prestige en hausse de 2,1 %.
+Sur l’ensemble de la séance, 27 actions ont progressé, 10 ont reculé et 11 sont restées stables.
+Côté activité, environ 1,5 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 5,0 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 0,2 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Coris Bank International gagne 7,5 % à 29 815 francs CFA.
-Suivent BICI Côte d’Ivoire, en hausse de 7,4 %, et Erium CI, en hausse de 7,4 %.
-En bas du tableau, SITAB CI cède 6,0 %, Bernabé CI 4,5 % et Sucrivoire CI 3,9 %.
-La valeur la plus échangée du jour est Sonatel, avec 97 319 titres, à 3 945 francs CFA, en hausse de 7,2 %.
+Suivent Solibra CI, en hausse de 7,5 %, et Filtisac CI, en hausse de 7,4 %.
+En bas du tableau, SETAO CI cède 7,5 %, SITAB CI 6,0 % et Loterie Nationale du Bénin 5,1 %.
+La valeur la plus échangée du jour est Sonatel, avec 98 856 titres, à 3 945 francs CFA, en hausse de 7,2 %.
 À noter aussi : SITAB CI, très échangée, recule de 6,0 %.
 
 ## 2:00 · L’actualité du jour
