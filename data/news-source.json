@@ -1,6 +1,34 @@
 {
- "updatedAt": "2026-12-02T12:00:31.873Z",
+ "updatedAt": "2026-12-02T12:15:34.996Z",
  "items": [
+  {
+   "id": "sika-66084",
+   "title": "Afrique : Ces pays où les bénéfices des entreprises sont les plus taxés",
+   "summary": "Du Tchad à la Tunisie, l'écart atteint 20 points entre les pays africains les plus taxés et ceux qui affichent les taux ...",
+   "url": "https://www.sikafinance.com/marches/afrique-ces-pays-ou-les-benefices-des-entreprises-sont-les-plus-taxes_66084",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-02T11:58:00Z",
+   "symbols": [],
+   "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "sika-66085",
+   "title": "Sénégal : Endeavour Mining découvre un gisement de 63 tonnes d’or",
+   "summary": "Le potentiel aurifère du Sénégal continue de se renforcer. Le groupe minier canadien Endeavour Mining a annoncé, ce 2 d...",
+   "url": "https://www.sikafinance.com/marches/senegal-endeavour-mining-decouvre-un-gisement-de-63-tonnes-dor_66085",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T11:52:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66083",
    "title": "Le Congo lève 18,2 milliards FCFA sur le marché des titres publics, mais échoue une nouvelle fois à atteindre sa cible.",
@@ -4296,34 +4324,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-10T11:59:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65616",
-   "title": "À Abidjan, THE FINTECH EVENT mise sur les partenariats pour faire grandir les fintechs francophones",
-   "summary": "Le mobile money a changé les habitudes de paiement en Afrique francophone et donné aux opérateurs une place centrale da...",
-   "url": "https://www.sikafinance.com/marches/a-abidjan-the-fintech-event-mise-sur-les-partenariats-pour-faire-grandir-les-fintechs-francophones_65616",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-10T10:52:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 2
-  },
-  {
-   "id": "sika-65614",
-   "title": "Politiques publiques : La Côte d’Ivoire deuxième au classement CPIA",
-   "summary": "La Côte d'Ivoire occupe la deuxième place du Classement annuel des politiques publiques établi par la Banque mond...",
-   "url": "https://www.sikafinance.com/marches/politiques-publiques-la-cote-divoire-deuxieme-au-classement-cpia_65614",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-10T09:50:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

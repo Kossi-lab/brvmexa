@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 2 décembre 2026
 
-> Script généré automatiquement le 2026-12-02 à 12:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (580 mots).
+> Script généré automatiquement le 2026-12-02 à 12:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (577 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 2 décembre 2026.
-Au programme ce soir : une BRVM en hausse.
+Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
 Coris Bank International signe la meilleure performance du jour.
 Et à la une : Unilever CI : le défi de la liquidité avec un flottant réduit à 0,22 %.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 475 points, en hausse de 1,4 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,6 %, et le BRVM Prestige en hausse de 1,1 %.
-Sur l’ensemble de la séance, 24 actions ont progressé, 16 ont reculé et 8 sont restées stables.
-Côté activité, environ 915 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 5,0 %, tandis que la Consommation de base ferme la marche, en baisse de 0,5 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en hausse de 2,3 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 2,2 %, et le BRVM Prestige en hausse de 2,0 %.
+Sur l’ensemble de la séance, 27 actions ont progressé, 13 ont reculé et 8 sont restées stables.
+Côté activité, environ 1,2 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 4,6 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 0,01 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Coris Bank International gagne 7,5 % à 29 815 francs CFA.
-Suivent CIE Côte d’Ivoire, en hausse de 7,0 %, et NEI-CEDA CI, en hausse de 6,3 %.
-En bas du tableau, Tractafric Motors CI cède 6,5 %, Bernabé CI 4,5 % et Sucrivoire CI 4,3 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 7 693 titres, à 36 950 francs CFA, en baisse de 0,1 %.
+Suivent BICI Côte d’Ivoire, en hausse de 7,4 %, et Sonatel, en hausse de 7,2 %.
+En bas du tableau, Tractafric Motors CI cède 6,5 %, Bernabé CI 4,5 % et SITAB CI 2,3 %.
+La valeur la plus échangée du jour est Sonatel, avec 80 486 titres, à 3 945 francs CFA, en hausse de 7,2 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ Le changement de contrôle d'Unilever Côte d'Ivoire laisse le marché avec un f
 Cette concentration massive laisse une part infime aux investisseurs du marché, le flottant – c'est-à-dire la portion des actions réellement disponible à la négociation en bourse – ne représentant plus que 0,22 %. À la dernière séance, le titre UNLC affichait un cours de 38 850 FCFA, sans variation enregistrée.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Sénégal : importante découverte aurifère pour Endeavour Mining. Endeavour Mining a mis au jour un gisement de 62,5 tonnes d'or au Sénégal, augmentant de 39 % les ressources du complexe de Sabodala-Massawa.
 Le Congo mobilise 18,2 milliards FCFA sur le marché de la BEAC sans atteindre ses objectifs. Le Trésor public congolais a levé 18,2 milliards FCFA lors d'adjudications le 17 novembre 2026, affichant une amélioration de la participation des investisseurs malgré des objectifs de financement non totalement atteints.
-Mali : le projet aurifère Kandiolé-Nord de Roscan Gold obtient son permis d'exploitation. La société canadienne Roscan Gold a reçu l'aval des autorités maliennes pour exploiter le projet aurifère de Kandiolé-Nord, un investissement estimé à 218,7 millions de dollars.
 
 ## 3:15 · Le mot de la fin
 

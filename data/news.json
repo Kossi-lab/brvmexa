@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T12:00:31.875Z",
+ "updatedAt": "2026-12-02T12:15:34.998Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,31 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66085",
+   "title": "Sénégal : importante découverte aurifère pour Endeavour Mining",
+   "summary": "Endeavour Mining a mis au jour un gisement de 62,5 tonnes d'or au Sénégal, augmentant de 39 % les ressources du complexe de Sabodala-Massawa.",
+   "body": [
+    "Le secteur minier sénégalais enregistre une nouvelle avancée notable avec l'annonce par le groupe canadien Endeavour Mining d'un gisement aurifère estimé à 62,5 tonnes en ressources indiquées, complété par 9,6 tonnes supplémentaires. Située sur le projet Kawsara Main dans la région de Kédougou, cette découverte profite d'une localisation proche de la surface et des infrastructures existantes du complexe de Sabodala-Massawa.",
+    "Ces nouveaux volumes permettent de porter les ressources mesurées et indiquées du site à environ 224 tonnes d'or, marquant une progression de 39 % par rapport au précédent bilan. Les forages d'exploration se poursuivront en 2027, avec une étude de préfaisabilité et une première estimation des réserves attendues au cours du second semestre de la même année.",
+    "Le complexe de Sabodala-Massawa est opéré par Endeavour Mining, qui détient une participation de 90 %, le solde étant détenu par l'État du Sénégal. Les analyses devront confirmer l'opportunité d'exploiter ce gisement à ciel ouvert en utilisant l'usine de traitement déjà en service sur le site."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66085",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T11:52:00Z",
+   "writtenAt": "2026-12-02T12:15:34.995Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/senegal-endeavour-mining-decouvre-un-gisement-de-63-tonnes-dor_66085",
+    "title": "Sénégal : Endeavour Mining découvre un gisement de 63 tonnes d’or"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66083",
@@ -3781,32 +3806,6 @@
     "name": "BENIN WEB TV",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZEZuNUdqWE5iUU1GT1dwZVpFN3ZONzFXSHVHU3FGUS1mMFQ4cFNSUzV0UVNMMUF3XzB1UFlBOHZYLXhRWTJJSW05bE00S3VSTFZVR2hFei14aWlFbUVLLTNBNU8wNFVfTTNoeTFpNk9HUEdxdDRGZk1WZDBtd3d3Y3dPVGZCbmU5XzhkWlZybkFqUVRuUll1bFlNc0xOd0Zi?oc=5",
     "title": "BRVM : Coris Bank Côte d’Ivoire vend 20 % de son capital dès le 30 novembre"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-gcnnja",
-   "title": "Coris Bank International Côte d'Ivoire lance une offre publique de 20 % de son capital",
-   "summary": "La filiale ivoirienne de Coris Bank International entame son ouverture au public en proposant 20 % de ses parts sociales sur le marché boursier.",
-   "body": [
-    "L'établissement bancaire Coris Bank International Côte d'Ivoire a officialisé l'ouverture de 20 % de son capital social aux investisseurs. Cette opération financière, annoncée ce 20 novembre 2026, permet au grand public d'entrer dans l'actionnariat de la banque.",
-    "Le prix de souscription a été fixé à 7 720 FCFA par action. Cette démarche marque une étape significative pour la présence de l'institution sur la place financière régionale."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-gcnnja",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T17:02:41.000Z",
-   "writtenAt": "2026-11-20T18:45:44.794Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Burkina24.com",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV2JreEl2OEQzSkxTY2Zxb0tweTk3YXc0MlFSNlpwWW4xbVppWDc5VUFKQmpXT3pvUEtTYjZIeG1pMmVZYlo1NUxVSFYxdjNaOURfc2tsT1pNUFl5di1jUGdwZEFzNWZid0g3V3hRajVlSFpJVXoxQkFvbWpGU1hPRm1wZzROSXdqM2k3UjBZS2Jmd1lrRkxSOHB5cjdCZkpzU0ROSUtRcGd3NnI3ODlfZmhaQU1OUDBXQXUzQUdBc1NtSlo2?oc=5",
-    "title": "Côte d’Ivoire : Coris Bank International ouvre 20 % de son capital au public à 7 720 FCFA l’action"
    },
    "rewritten": true
   }
