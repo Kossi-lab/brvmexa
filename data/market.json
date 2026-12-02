@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-02T14:30:20.992Z",
+ "updatedAt": "2026-12-02T14:33:22.002Z",
  "sessionDate": "2026-12-02",
- "sessionTime": "14:15",
+ "sessionTime": "14:30",
  "source": "brvm.org",
- "transactionsValue": 1667864639,
- "capitalisationActions": 18763472364240,
+ "transactionsValue": 1714057869,
+ "capitalisationActions": 18785093922840,
  "capitalisationBonds": 13437124078961,
- "advancing": 23,
- "declining": 13,
- "unchanged": 12,
- "totalVolume": 1031038,
+ "advancing": 25,
+ "declining": 15,
+ "unchanged": 8,
+ "totalVolume": 1057549,
  "gainers": [
   {
    "symbol": "CBIBF",
@@ -23,37 +23,37 @@
    "shortName": "Solibra CI",
    "close": 38700,
    "change": 7.5,
-   "volume": 566
-  },
-  {
-   "symbol": "FTSC",
-   "shortName": "Filtisac CI",
-   "close": 1450,
-   "change": 7.41,
-   "volume": 4153
+   "volume": 567
   },
   {
    "symbol": "SIVC",
    "shortName": "Erium CI",
    "close": 1315,
    "change": 7.35,
-   "volume": 2001
+   "volume": 2013
+  },
+  {
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 3950,
+   "change": 7.34,
+   "volume": 105019
   },
   {
    "symbol": "UNXC",
    "shortName": "Uniwax CI",
-   "close": 1835,
-   "change": 7.31,
-   "volume": 1783
+   "close": 1830,
+   "change": 7.02,
+   "volume": 2010
   }
  ],
  "losers": [
   {
    "symbol": "STAC",
    "shortName": "SETAO CI",
-   "close": 2160,
-   "change": -7.49,
-   "volume": 908
+   "close": 2165,
+   "change": -7.28,
+   "volume": 958
   },
   {
    "symbol": "BOAN",
@@ -70,34 +70,34 @@
    "volume": 525
   },
   {
-   "symbol": "SMBC",
-   "shortName": "SMB CI",
-   "close": 16800,
-   "change": -4,
-   "volume": 321
-  },
-  {
    "symbol": "BOABF",
    "shortName": "BOA Burkina Faso",
    "close": 7200,
    "change": -3.36,
    "volume": 7033
+  },
+  {
+   "symbol": "SMBC",
+   "shortName": "SMB CI",
+   "close": 17000,
+   "change": -2.86,
+   "volume": 354
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3945,
-   "change": 7.2,
-   "volume": 101851
+   "close": 3950,
+   "change": 7.34,
+   "volume": 105019
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 36600,
-   "change": -1.08,
-   "volume": 8500
+   "close": 36615,
+   "change": -1.04,
+   "volume": 8504
   },
   {
    "symbol": "STBC",
@@ -107,18 +107,18 @@
    "volume": 8359
   },
   {
-   "symbol": "BOAM",
-   "shortName": "BOA Mali",
-   "close": 5500,
-   "change": 0,
-   "volume": 14273
-  },
-  {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 13700,
    "change": 0,
-   "volume": 5695
+   "volume": 6321
+  },
+  {
+   "symbol": "BOAM",
+   "shortName": "BOA Mali",
+   "close": 5555,
+   "change": 1,
+   "volume": 14835
   }
  ]
 }
