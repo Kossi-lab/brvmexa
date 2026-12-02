@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T17:00:41.921Z",
+ "updatedAt": "2026-12-02T17:15:28.032Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,31 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66099",
+   "title": "Sénégal et Woodside lancent des études pour une nouvelle phase à Sangomar",
+   "summary": "L'État sénégalais et Woodside Energy ont officialisé un accord pour étudier le potentiel d'une seconde phase de développement et la valorisation du gaz sur le champ pétrolier de Sangomar.",
+   "body": [
+    "À l'occasion de la conférence MSGBC Oil, Gas & Power qui s'est tenue à Dakar, le gouvernement sénégalais et l'entreprise Woodside Energy ont officialisé une Déclaration conjointe. Cet accord, paraphé ce mercredi 2 décembre 2026, consolide l'alliance entre les différents acteurs et fait suite au lancement réussi de la première phase de production de Sangomar en juin 2024.",
+    "Les deux partenaires prévoient de mener conjointement des analyses techniques et commerciales pour déterminer la faisabilité d'une phase 2 et les options de monétisation du gaz. Ces travaux viseront à maximiser l'extraction des hydrocarbures tout en soutenant la stratégie industrielle et d'indépendance énergétique du pays. Le ministre de l'Énergie et du Pétrole, Dr Abdourahmane Diouf, a souligné la volonté de faire de cette exploitation un moteur de croissance et d'emploi, en lien avec les ambitions de PETROSEN.",
+    "Du côté de Woodside Energy, le vice-président pour le Sénégal, Clive Jones, a salué les résultats de la première année pleine d'exploitation en 2025, marquée par un volume de 36,1 millions de barils extraits, surpassant les attentes initiales. Les signataires précisent toutefois que ce texte demeure non contraignant : de futures décisions d'investissement resteront conditionnées par de nouvelles analyses, des accords définitifs et l'obtention des validations réglementaires requises."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66099",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T16:49:00Z",
+   "writtenAt": "2026-12-02T17:15:28.029Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/senegal-le-gouvernement-et-woodside-vont-mener-des-etudes-pour-le-developpement-dun-champ-supplementaire-de-sangomar_66099",
+    "title": "Sénégal : Le gouvernement et Woodside vont mener des études pour le développement d’un champ supplémentaire de Sangomar"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66097",
@@ -3786,30 +3811,6 @@
     "name": "Sika Finance",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc1pCZ2NzYUhPWW9VZTJiaXI4czhoNk5rYVZtb2g5SExyM3ZTQTluSHU2TzBpbnBHeEMwaHNmT3hqZ3VFVnY0c3FlTFNzakNKdXlRRk1yNElCTEZvUHEzYmM3WEVPZ0tSNlNEa0JCMmc0YkNYSjFtVEVGVjB5RE85UUNkQ05JYmlfbHJ5TlFzRU1DWVY5NVN6cUFMaDhreHAzQ1BGNHlZOUZoeUlfay1QbGJONEVLX2xmdmthamwtb3Z4ZkJubzhlWGJjRkNmM1U2bFB1aA?oc=5",
     "title": "Le Groupe Coris met en vente 20% du capital de Coris Bank Côte d’Ivoire avant son entrée à la BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1x1c30v",
-   "title": "Un groupe bancaire ivoirien annonce son introduction en bourse à la BRVM",
-   "summary": "Une institution bancaire basée en Côte d'Ivoire s'apprête à faire son entrée sur le marché financier régional en cédant 20 % de son capital au public.",
-   "body": [
-    "Le paysage financier de la zone UEMOA s'apprête à accueillir un nouvel acteur coté. Un groupe bancaire opérant en Côte d'Ivoire a officiellement fait part de son intention de s'introduire à la Bourse régionale des valeurs mobilières (BRVM).",
-    "Cette opération stratégique se traduira par l'ouverture de 20 % du capital de l'établissement aux investisseurs. Cette démarche marque une étape importante dans le développement boursier de cet acteur bancaire ivoirien."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1x1c30v",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-21T16:49:32.000Z",
-   "writtenAt": "2026-11-21T17:30:21.046Z",
-   "symbols": [],
-   "origin": {
-    "name": "AIP - Agence Ivoirienne de Presse",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLXhZeV9mb21ndzYtV3JlOFhiSno0cHl5SlpFRWRHdnl0cDdnRV9XWDRJZ0lodjVIZC15WVVFQU1EOHJSRGt3aW9FMGxtNTV1aWxOT3VnWTh3SlBVYkJxLVJrNldrN2NfQUswNmx5ajU5cW9fS1JaSHhSS0JpWkU0SUhvRWgyd0dHbHdLX0oxdllOb3ZvMWFGREZnSzJIc01wQldHOHF0QVZjSEtvRlloSGNWLXNqblR2ZWNDeG5pT0JxWkVVaXgzdg?oc=5",
-    "title": "Côte d’Ivoire-AIP/ Un groupe bancaire ouvre 20 % de son capital aux investisseurs pour son introduction à la BRVM"
    },
    "rewritten": true
   }
