@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-02T11:00:20.743Z",
+ "updatedAt": "2026-12-02T11:03:29.676Z",
  "sessionDate": "2026-12-02",
- "sessionTime": "10:45",
+ "sessionTime": "11:01",
  "source": "brvm.org",
- "transactionsValue": 653640990,
- "capitalisationActions": 18589504013595,
- "capitalisationBonds": 13438409728961,
+ "transactionsValue": 693160971,
+ "capitalisationActions": 18581314347003,
+ "capitalisationBonds": 13437124078961,
  "advancing": 24,
- "declining": 14,
- "unchanged": 10,
- "totalVolume": 289110,
+ "declining": 13,
+ "unchanged": 11,
+ "totalVolume": 317888,
  "gainers": [
   {
    "symbol": "CBIBF",
@@ -19,32 +19,32 @@
    "volume": 663
   },
   {
-   "symbol": "FTSC",
-   "shortName": "Filtisac CI",
-   "close": 1450,
-   "change": 7.41,
-   "volume": 2774
+   "symbol": "UNXC",
+   "shortName": "Uniwax CI",
+   "close": 1835,
+   "change": 7.31,
+   "volume": 698
   },
   {
    "symbol": "CIEC",
    "shortName": "CIE Côte d’Ivoire",
-   "close": 4590,
-   "change": 6.74,
-   "volume": 877
+   "close": 4595,
+   "change": 6.86,
+   "volume": 1166
   },
   {
    "symbol": "NEIC",
    "shortName": "NEI-CEDA CI",
    "close": 1700,
    "change": 6.25,
-   "volume": 509
+   "volume": 515
   },
   {
-   "symbol": "UNXC",
-   "shortName": "Uniwax CI",
-   "close": 1815,
-   "change": 6.14,
-   "volume": 597
+   "symbol": "BNBC",
+   "shortName": "Bernabé CI",
+   "close": 1895,
+   "change": 5.57,
+   "volume": 309
   }
  ],
  "losers": [
@@ -58,16 +58,16 @@
   {
    "symbol": "SLBC",
    "shortName": "Solibra CI",
-   "close": 35005,
-   "change": -2.76,
-   "volume": 151
+   "close": 35010,
+   "change": -2.75,
+   "volume": 156
   },
   {
    "symbol": "STBC",
    "shortName": "SITAB CI",
    "close": 21000,
    "change": -2.33,
-   "volume": 304
+   "volume": 314
   },
   {
    "symbol": "ONTBF",
@@ -77,41 +77,41 @@
    "volume": 115
   },
   {
-   "symbol": "SDCC",
-   "shortName": "SODECI",
-   "close": 10100,
-   "change": -1.42,
-   "volume": 299
+   "symbol": "ETIT",
+   "shortName": "Ecobank Transnational (ETI)",
+   "close": 49,
+   "change": -2,
+   "volume": 225484
   }
  ],
  "mostActive": [
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 36500,
-   "change": -1.35,
-   "volume": 7233
+   "close": 36900,
+   "change": -0.27,
+   "volume": 7451
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3780,
-   "change": 2.72,
-   "volume": 40573
+   "close": 3800,
+   "change": 3.26,
+   "volume": 43890
   },
   {
    "symbol": "BOAC",
    "shortName": "BOA Côte d’Ivoire",
    "close": 11300,
    "change": 0.27,
-   "volume": 2343
+   "volume": 2409
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
-   "close": 14000,
-   "change": 2.19,
-   "volume": 1604
+   "close": 13905,
+   "change": 1.5,
+   "volume": 1734
   },
   {
    "symbol": "CBIBF",
