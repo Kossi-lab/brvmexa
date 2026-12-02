@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-02T15:00:27.123Z",
+ "updatedAt": "2026-12-02T15:15:27.159Z",
  "items": [
+  {
+   "id": "sika-66090",
+   "title": "Berkshire Hathaway, l’empire de Warren Buffett, détient un trésor de guerre de 377 milliards USD",
+   "summary": "La disparition de Warren Buffett ouvre une nouvelle page dans l'histoire de Berkshire Hathaway, mais le conglomérat amér...",
+   "url": "https://www.sikafinance.com/marches/berkshire-hathaway-lempire-de-warren-buffett-detient-un-tresor-de-guerre-de-377-milliards-usd_66090",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T15:00:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66087",
    "title": "Niger : Le budget 2027 en hausse de 15%, atteignant un niveau record de 3 429 milliards FCFA",
@@ -4310,20 +4324,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-10T14:19:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65622",
-   "title": "Congo : 2 investisseurs restent en lice pour racheter Kore Potash et ses projets miniers",
-   "summary": "Le groupe minier Kore Potash, qui développe plusieurs projets de potasse en République du Congo, poursuit son processus...",
-   "url": "https://www.sikafinance.com/marches/congo-2-investisseurs-restent-en-lice-pour-racheter-kore-potash-et-ses-projets-miniers_65622",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-10T14:15:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

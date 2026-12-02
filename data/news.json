@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T15:00:27.125Z",
+ "updatedAt": "2026-12-02T15:15:27.162Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,32 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66090",
+   "title": "Berkshire Hathaway aborde l'ère post-Buffett avec une trésorerie record",
+   "summary": "Suite au décès de Warren Buffett à 96 ans, Berkshire Hathaway s'appuie sur un matelas de liquidités de 377,4 milliards de dollars et une gouvernance déjà préparée pour assurer sa transition.",
+   "body": [
+    "À la suite de la disparition de Warren Buffett à l'âge de 96 ans, la direction de Berkshire Hathaway est reprise par Greg Abel, tandis que Howard Buffett préside le conseil d'administration depuis septembre 2026. Cette transition anticipée a rassuré les marchés, l'action de catégorie B n'ayant baissé que de 0,35 % hors séance après l'annonce.",
+    "Le conglomérat dispose d'une imposante réserve financière de 377,4 milliards de dollars, principalement placée en bons du Trésor américain, surpassant la valeur de son portefeuille d'actions cotées fixé à 304 milliards de dollars fin septembre. Ce portefeuille reste dominé par Apple, American Express, Alphabet et Coca-Cola.",
+    "Les filiales du groupe, telles que GEICO, BNSF et Berkshire Hathaway Energy, ont affiché un résultat opérationnel de 12,7 milliards de dollars au troisième trimestre, en baisse de 5,8 % sur un an. Par ailleurs, la transmission des 182 140 actions de catégorie A de Warren Buffett vers des fondations familiales s'étalera jusqu'en 2034.",
+    "Pour les analystes, la capacité du nouveau dirigeant à employer cette vaste réserve de liquidités à travers des acquisitions judicieuses ou des rachats de titres sera déterminante pour soutenir la valeur de l'entreprise à moyen terme."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66090",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T15:00:00Z",
+   "writtenAt": "2026-12-02T15:15:27.159Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/berkshire-hathaway-lempire-de-warren-buffett-detient-un-tresor-de-guerre-de-377-milliards-usd_66090",
+    "title": "Berkshire Hathaway, l’empire de Warren Buffett, détient un trésor de guerre de 377 milliards USD"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66087",
@@ -3779,32 +3805,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TU9WZUExelpvaEV5MlVDV0Y5blVQalVYRmVkWXFWUVVvS3RZUXctR1dObXR5di1GeFoyc2lTN0dmNTgzbEpYVGtWdVpod0FrS0Jfc0hCcmZGTmhYakpnNEZWM3Nrdw?oc=5",
     "title": "Air Liquide Côte d'Ivoire (SIVC) — BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-hvpvxb",
-   "title": "Modalités de souscription à l'offre publique de vente de Coris Bank Côte d'Ivoire",
-   "summary": "Les investisseurs intéressés par l'offre publique de vente (OPV) de Coris Bank Côte d'Ivoire peuvent désormais consulter le guide pratique détaillant les procédures de souscription.",
-   "body": [
-    "La banque Coris Bank Côte d'Ivoire a rendu public un guide pratique destiné à accompagner les investisseurs souhaitant participer à son opération d'offre publique de vente (OPV). Ce document explicite les démarches nécessaires pour prendre part à cette opération financière.",
-    "Les personnes désireuses d'obtenir des informations sur les lieux et les méthodes de souscription sont invitées à se référer à ce guide. Il centralise les instructions essentielles pour faciliter la participation des épargnants à cette opération sur le marché financier."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-hvpvxb",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-21T09:12:16.000Z",
-   "writtenAt": "2026-11-21T09:15:40.144Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Financial Afrik",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRElnSFhxVTVnNHpoa2stS1hmR3VPQUE2azA0MmJDNG1uT3hrZU5kdks3VTZLdXg3T05jcVlQa1ZEZ2R6ckdUNU5XWDlybjRTMDRCNHR4NXM3TnlpUEFlUDNha1RkSXlkZXFwX0ZsUEVHMHdpYU1ZOVhrRUxjUE1nTENacWZubHVQcTBVY0RJRDN2OW90YlZsUC1UeE9VRTBfYWg0cUdBRXJiNF8xSVVPaUZfdDhVZw?oc=5",
-    "title": "Guide pratique : où et comment souscrire à l’OPV de Coris Bank Côte d’Ivoire ?"
    },
    "rewritten": true
   }
