@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 1er décembre 2026
 
-> Script généré automatiquement le 2026-12-02 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (582 mots).
+> Script généré automatiquement le 2026-12-02 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (477 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 1er décembre 2026.
 Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
 Coris Bank International signe la meilleure performance du jour.
-Et à la une : Coris Bank CI : l'OPV qui redonne du souffle aux indices de la BRVM.
+Et dans l’actualité : Bilan boursier : Novembre marque une correction historique pour la BRVM.
 
 ## 0:30 · La séance
 
@@ -32,11 +32,7 @@ La valeur la plus échangée du jour est Sonatel, avec 99 124 titres, à 3 680 f
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : Coris Bank CI : l'OPV qui redonne du souffle aux indices de la BRVM.
-Après une période de repli, le marché financier régional renoue avec une dynamique positive ce 1er décembre 2026. Cette embellie est portée par l'opération sur le titre Coris Bank International.
-Ce regain d'activité est directement lié à l'annonce d'une offre publique de vente (OPV) concernant Coris Bank International. Cette opération financière majeure a suffi à insuffler un nouvel élan, permettant aux investisseurs de retrouver une confiance qui semblait s'effriter ces derniers jours.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
 Bilan boursier : Novembre marque une correction historique pour la BRVM. Le mois de novembre a été synonyme de repli marqué pour la Bourse régionale des valeurs mobilières, clôturant une période de forte volatilité sur les marchés financiers ouest-africains.
 Concurrence accrue dans les télécoms africaines : un marché de 220 milliards USD en jeu. L'essor des constellations de satellites en orbite basse bouscule le secteur des télécommunications en Afrique, intensifiant la rivalité avec les opérateurs terrestres traditionnels sur un marché évalué à 220 milliards USD.
 
