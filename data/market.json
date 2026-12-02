@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-02T15:00:21.770Z",
+ "updatedAt": "2026-12-02T15:03:23.459Z",
  "sessionDate": "2026-12-02",
- "sessionTime": "14:45",
+ "sessionTime": "15:01",
  "source": "brvm.org",
- "transactionsValue": 1716804594,
+ "transactionsValue": 1716878684,
  "capitalisationActions": 18839978916490,
  "capitalisationBonds": 13437124078961,
  "advancing": 27,
  "declining": 13,
  "unchanged": 8,
- "totalVolume": 1058007,
+ "totalVolume": 1058012,
  "gainers": [
   {
    "symbol": "CBIBF",
@@ -111,7 +111,7 @@
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 13700,
    "change": 0,
-   "volume": 6321
+   "volume": 6324
   },
   {
    "symbol": "BOAM",

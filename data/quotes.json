@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-02T15:00:21.770Z",
+ "updatedAt": "2026-12-02T15:03:23.459Z",
  "sessionDate": "2026-12-02",
- "sessionTime": "14:45",
+ "sessionTime": "15:01",
  "source": "brvm.org",
  "items": [
   {
@@ -232,7 +232,7 @@
   {
    "symbol": "ECOC",
    "name": "ECOBANK COTE D'IVOIRE",
-   "volume": 6321,
+   "volume": 6324,
    "prevClose": 13700,
    "refPrice": 13700,
    "open": 13700,
@@ -307,7 +307,7 @@
   {
    "symbol": "NSBC",
    "name": "NSIA BANQUE COTE D'IVOIRE",
-   "volume": 1493,
+   "volume": 1495,
    "prevClose": 15950,
    "refPrice": 16500,
    "open": 16120,
