@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-02T13:00:38.304Z",
+ "updatedAt": "2026-12-02T13:16:55.759Z",
  "items": [
+  {
+   "id": "sika-66087",
+   "title": "Niger : Le budget 2027 en hausse de 15%, atteignant un niveau record de 3 429 milliards FCFA",
+   "summary": "Le gouvernement nigérien a arrêté le budget de l'État pour l'exercice 2027 à 3 429,21 milliards FCFA, en recette...",
+   "url": "https://www.sikafinance.com/marches/niger-le-budget-2027-en-hausse-de-15-atteignant-un-niveau-record-de-3-429-milliards-fcfa_66087",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T12:52:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66086",
    "title": "Mali : La montée au capital de l’AGEFAU dans la BMS-SA actée en marge d’un budget de 58,7 milliards FCFA",
@@ -4310,20 +4324,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-10T14:15:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65621",
-   "title": "La Fintech Send Chap lance ses services de transfert d’argent du Canada vers l’Afrique et la Chine",
-   "summary": "Une solution numérique portée par l'entrepreneur ivoirien Ange Philippe Oteyami, qui entend simplifier les transferts i...",
-   "url": "https://www.sikafinance.com/marches/la-fintech-send-chap-lance-ses-services-de-transfert-dargent-du-canada-vers-lafrique-et-la-chine_65621",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-10T13:50:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
