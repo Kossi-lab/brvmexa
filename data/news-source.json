@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-02T16:45:31.986Z",
+ "updatedAt": "2026-12-02T17:00:41.918Z",
  "items": [
+  {
+   "id": "sika-66099",
+   "title": "Sénégal : Le gouvernement et Woodside vont mener des études pour le développement d’un champ supplémentaire de Sangomar",
+   "summary": "Le gouvernement de la République du Sénégal et Woodside Energy, en sa qualité d'opérateur du champ de Sangomar,...",
+   "url": "https://www.sikafinance.com/marches/senegal-le-gouvernement-et-woodside-vont-mener-des-etudes-pour-le-developpement-dun-champ-supplementaire-de-sangomar_66099",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T16:49:00Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 1
+  },
   {
    "id": "sika-66097",
    "title": "BRVM : Le marché confirme son réveil, Solibra et Coris BF en vedette",
@@ -4312,20 +4326,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-10T16:34:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65627",
-   "title": "Congo : Dangote Cement porte sa part de marché à 73% grâce à une hausse de 11,9% de ses ventes",
-   "summary": "Le cimentier nigérian Dangote Cement renforce sa position sur le marché congolais. Selon ses résultats financiers publi...",
-   "url": "https://www.sikafinance.com/marches/congo-dangote-cement-porte-sa-part-de-marche-a-73-grace-a-une-hausse-de-11-9-de-ses-ventes_65627",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-10T16:08:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
