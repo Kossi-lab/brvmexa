@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 2 décembre 2026
 
-> Script généré automatiquement le 2026-12-02 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (593 mots).
+> Script généré automatiquement le 2026-12-02 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (580 mots).
 
 ## 0:00 · Générique
 
@@ -17,19 +17,18 @@ Et à la une : Unilever CI : le défi de la liquidité avec un flottant réduit 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 474 points, en hausse de 1,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,0 %, et le BRVM Prestige en hausse de 0,4 %.
-Sur l’ensemble de la séance, 18 actions ont progressé, 11 ont reculé et 19 sont restées stables.
-Côté activité, environ 469 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 5,0 %, tandis que les Industriels ferme la marche, en baisse de 0,6 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 474 points, en hausse de 1,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,0 %, et le BRVM Prestige en hausse de 0,6 %.
+Sur l’ensemble de la séance, 23 actions ont progressé, 12 ont reculé et 13 sont restées stables.
+Côté activité, environ 573 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 4,2 %, tandis que les Industriels ferme la marche, en baisse de 0,2 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Coris Bank International gagne 7,5 % à 29 815 francs CFA.
-Suivent BICI Côte d’Ivoire, en hausse de 7,4 %, et CIE Côte d’Ivoire, en hausse de 6,9 %.
-En bas du tableau, SETAO CI cède 7,5 %, Bernabé CI 4,5 % et Nestlé CI 1,6 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 6 067 titres, à 36 505 francs CFA, en baisse de 1,3 %.
-À noter aussi : Coris Bank International, très échangée, progresse de 7,5 %.
+Suivent Filtisac CI, en hausse de 7,4 %, et BICI Côte d’Ivoire, en hausse de 7,4 %.
+En bas du tableau, SETAO CI cède 7,5 %, Tractafric Motors CI 6,5 % et Bernabé CI 4,5 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 6 733 titres, à 36 500 francs CFA, en baisse de 1,4 %.
 
 ## 2:00 · L’actualité du jour
 
