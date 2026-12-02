@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T19:30:30.581Z",
+ "updatedAt": "2026-12-02T19:45:26.447Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -2006,6 +2006,32 @@
    "rewritten": true
   },
   {
+   "id": "gn-1bkqz72",
+   "title": "Actualité de la valeur Saph Côte d'Ivoire sur le marché boursier",
+   "summary": "La Société Africaine de Plantations d'Hévéas (SAPH) fait l'objet d'une mise à jour d'information ce 27 novembre 2026 sur la Bourse Régionale des Valeurs Mobilières.",
+   "body": [
+    "La place boursière régionale a publié ce jeudi 27 novembre 2026 une note concernant la société Saph Côte d'Ivoire, cotée sous le mnémonique SPHC.",
+    "Cette communication s'inscrit dans le cadre du suivi régulier des titres enregistrés à la cote de la BRVM, permettant aux investisseurs de prendre connaissance des dernières données relatives à cette entreprise spécialisée dans la filière hévéicole."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1bkqz72",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-27T08:00:00.000Z",
+   "writtenAt": "2026-12-02T19:45:26.444Z",
+   "symbols": [
+    "SPHC"
+   ],
+   "origin": {
+    "name": "Dabafinance",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVWZyMmlqQ1JyNjFwRnlINzU3WEp4VDh1Ykszano4RXU1TzJSa3RTaklKVWN1UTZDNllocVY4d05fcDNXdVN1M0pyWDE1RU9zS2xLSzN0UEtuZVE5RExzR1N5amN3QQ?oc=5",
+    "title": "Saph Côte d'Ivoire (SPHC) — BRVM"
+   },
+   "rewritten": true
+  },
+  {
    "id": "gn-1x5tkjz",
    "title": "BRVM : une baisse prolongée entraîne une perte de 4,9 milliards de dollars",
    "summary": "Le marché boursier régional a enregistré une série de dix séances consécutives de repli, provoquant une érosion significative de sa capitalisation boursière totale.",
@@ -3785,32 +3811,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-semaine-46-une-semaine-difficile-pour-43-valeurs_65878",
     "title": "BRVM / Semaine 46 : Une semaine difficile pour 43 valeurs"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65876",
-   "title": "Coris Bank Côte d’Ivoire lance son introduction en bourse avec une offre de 62,74 milliards FCFA",
-   "summary": "Le groupe Coris met en vente 20 % du capital de sa filiale ivoirienne en vue d'une première cotation à la BRVM prévue pour janvier 2027.",
-   "body": [
-    "Coris Bank International Côte d'Ivoire s'apprête à faire son entrée sur le compartiment Prestige de la BRVM. L'opération, présentée le 20 novembre à Abidjan, porte sur la cession de 8,16 millions d'actions par Coris Holding, représentant 20 % du capital de la banque. La période de souscription est fixée du 30 novembre au 4 décembre 2026, avec une première cotation espérée pour fin janvier 2027. Le prix unitaire est établi à 7 720 FCFA pour le public, tandis que les employés du groupe bénéficient d'un tarif préférentiel de 6 175 FCFA.",
-    "Cette introduction intervient après une année 2025 marquée par une forte croissance, avec un bénéfice net en hausse de 45,4 % à 24,5 milliards FCFA et un total bilan atteignant 1 323 milliards FCFA. La direction, portée par le directeur général Alassane Kaboré, mise sur un plan stratégique 2026-2030 visant à renforcer le réseau d'agences et à porter le taux de distribution des dividendes à 65 %. Si cette opération aboutit, elle précédera une démarche similaire pour Coris Bank Bénin, consolidant ainsi la présence du groupe sur le marché financier régional."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65876",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-23T09:23:00Z",
-   "writtenAt": "2026-11-23T09:45:19.455Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/le-groupe-coris-met-en-vente-20-du-capital-de-coris-bank-cote-divoire-avant-son-entree-a-la-brvm_65876",
-    "title": "Le Groupe Coris met en vente 20 % du capital de Coris Bank Côte d’Ivoire avant son entrée à la BRVM"
    },
    "rewritten": true
   }

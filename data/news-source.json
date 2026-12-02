@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T19:30:30.578Z",
+ "updatedAt": "2026-12-02T19:45:26.445Z",
  "items": [
   {
    "id": "sika-66100",
@@ -1197,6 +1197,22 @@
    "premium": false,
    "publishedAt": "2026-11-27T08:50:00Z",
    "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1bkqz72",
+   "title": "Saph Côte d'Ivoire (SPHC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVWZyMmlqQ1JyNjFwRnlINzU3WEp4VDh1Ykszano4RXU1TzJSa3RTaklKVWN1UTZDNllocVY4d05fcDNXdVN1M0pyWDE1RU9zS2xLSzN0UEtuZVE5RExzR1N5amN3QQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-27T08:00:00.000Z",
+   "symbols": [
+    "SPHC"
+   ],
    "status": "done",
    "tries": 1
   },
@@ -4314,20 +4330,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-10T17:37:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65634",
-   "title": "Fonction publique ivoirienne : 404 000 FCFA de salaire moyen, mais combien touchent réellement les hauts cadres ?",
-   "summary": "Dans l'administration publique ivoirienne, les rémunérations ont progressivement retrouvé une dynamique haussière après...",
-   "url": "https://www.sikafinance.com/marches/fonction-publique-ivoirienne-404-000-fcfa-de-salaire-moyen-mais-combien-touchent-reellement-les-hauts-cadres-_65634",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-10T17:23:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
