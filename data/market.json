@@ -1,124 +1,16 @@
 {
- "updatedAt": "2026-12-02T09:00:21.384Z",
- "sessionDate": "2026-12-01",
- "sessionTime": "22:45",
+ "updatedAt": "2026-12-02T09:03:26.894Z",
+ "sessionDate": "2026-12-02",
+ "sessionTime": "09:01",
  "source": "brvm.org",
- "transactionsValue": 3041174805,
+ "transactionsValue": 0,
  "capitalisationActions": 18381904703300,
  "capitalisationBonds": 13433802177761,
- "advancing": 35,
- "declining": 6,
- "unchanged": 7,
- "totalVolume": 791891,
- "gainers": [
-  {
-   "symbol": "CBIBF",
-   "shortName": "Coris Bank International",
-   "close": 27735,
-   "change": 7.5,
-   "volume": 313
-  },
-  {
-   "symbol": "SAFC",
-   "shortName": "SAFCA CI",
-   "close": 3545,
-   "change": 7.42,
-   "volume": 1988
-  },
-  {
-   "symbol": "CABC",
-   "shortName": "Sicable CI",
-   "close": 2685,
-   "change": 7.4,
-   "volume": 1456
-  },
-  {
-   "symbol": "BOAC",
-   "shortName": "BOA Côte d’Ivoire",
-   "close": 11270,
-   "change": 7.33,
-   "volume": 1952
-  },
-  {
-   "symbol": "BICB",
-   "shortName": "BIIC Bénin",
-   "close": 7555,
-   "change": 7.09,
-   "volume": 1827
-  }
- ],
- "losers": [
-  {
-   "symbol": "SDSC",
-   "shortName": "Africa Global Logistics CI",
-   "close": 2530,
-   "change": -7.16,
-   "volume": 1070
-  },
-  {
-   "symbol": "NEIC",
-   "shortName": "NEI-CEDA CI",
-   "close": 1600,
-   "change": -3.9,
-   "volume": 1172
-  },
-  {
-   "symbol": "SIVC",
-   "shortName": "Erium CI",
-   "close": 1225,
-   "change": -3.16,
-   "volume": 4896
-  },
-  {
-   "symbol": "TTLC",
-   "shortName": "TotalEnergies Marketing CI",
-   "close": 2900,
-   "change": -2.03,
-   "volume": 1345
-  },
-  {
-   "symbol": "CFAC",
-   "shortName": "CFAO Motors CI",
-   "close": 1140,
-   "change": -1.72,
-   "volume": 9960
-  }
- ],
- "mostActive": [
-  {
-   "symbol": "SNTS",
-   "shortName": "Sonatel",
-   "close": 3680,
-   "change": 2.22,
-   "volume": 99124
-  },
-  {
-   "symbol": "BBGC",
-   "shortName": "Bridge Bank Group CI",
-   "close": 8195,
-   "change": 4.33,
-   "volume": 18979
-  },
-  {
-   "symbol": "SGBC",
-   "shortName": "Société Générale CI",
-   "close": 37000,
-   "change": 2.78,
-   "volume": 3120
-  },
-  {
-   "symbol": "SIBC",
-   "shortName": "Société Ivoirienne de Banque",
-   "close": 7420,
-   "change": 3.06,
-   "volume": 6609
-  },
-  {
-   "symbol": "BOAS",
-   "shortName": "BOA Sénégal",
-   "close": 7615,
-   "change": 1.53,
-   "volume": 5983
-  }
- ]
+ "advancing": 0,
+ "declining": 0,
+ "unchanged": 48,
+ "totalVolume": 0,
+ "gainers": [],
+ "losers": [],
+ "mostActive": []
 }
