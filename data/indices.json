@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-02T13:15:16.081Z",
+ "updatedAt": "2026-12-02T13:18:20.197Z",
  "sessionDate": "2026-12-02",
- "sessionTime": "13:01",
+ "sessionTime": "13:15",
  "source": "brvm.org",
  "items": [
   {
@@ -9,8 +9,8 @@
    "name": "BRVM 30",
    "group": "main",
    "prevClose": 227.07,
-   "close": 232.16,
-   "change": 2.24,
+   "close": 232,
+   "change": 2.17,
    "ytd": 1.97
   },
   {
@@ -18,8 +18,8 @@
    "name": "BRVM Composite",
    "group": "main",
    "prevClose": 468.75,
-   "close": 479.32,
-   "change": 2.25,
+   "close": 479.04,
+   "change": 2.2,
    "ytd": 1.7
   },
   {
@@ -27,8 +27,8 @@
    "name": "BRVM Prestige",
    "group": "main",
    "prevClose": 176.48,
-   "close": 179.9,
-   "change": 1.94,
+   "close": 179.74,
+   "change": 1.85,
    "ytd": 1.47
   },
   {
@@ -36,8 +36,8 @@
    "name": "BRVM Principal",
    "group": "main",
    "prevClose": 324.99,
-   "close": 330.29,
-   "change": 1.63,
+   "close": 330.1,
+   "change": 1.57,
    "ytd": 0.78
   },
   {
@@ -45,8 +45,8 @@
    "name": "BRVM Consommation de Base",
    "group": "main",
    "prevClose": 239.58,
-   "close": 237.94,
-   "change": -0.68,
+   "close": 240.16,
+   "change": 0.24,
    "ytd": 1.51
   },
   {
@@ -63,8 +63,8 @@
    "name": "BRVM Énergie",
    "group": "main",
    "prevClose": 153.94,
-   "close": 154.3,
-   "change": 0.23,
+   "close": 155.28,
+   "change": 0.87,
    "ytd": -0.11
   },
   {
@@ -81,8 +81,8 @@
    "name": "BRVM Services Financiers",
    "group": "main",
    "prevClose": 212.75,
-   "close": 216.43,
-   "change": 1.73,
+   "close": 215.52,
+   "change": 1.3,
    "ytd": 0.56
   },
   {
@@ -90,8 +90,8 @@
    "name": "BRVM Services Publics",
    "group": "main",
    "prevClose": 191.29,
-   "close": 200.62,
-   "change": 4.88,
+   "close": 200.78,
+   "change": 4.96,
    "ytd": 3.3
   },
   {
@@ -108,8 +108,8 @@
    "name": "BRVM Composite Total Return",
    "group": "total_return",
    "prevClose": 188.9,
-   "close": 193.16,
-   "change": 2.26,
+   "close": 193.05,
+   "change": 2.2,
    "ytd": 1.7
   }
  ]
