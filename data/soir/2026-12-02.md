@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 2 décembre 2026
 
-> Script généré automatiquement le 2026-12-02 à 14:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (570 mots).
+> Script généré automatiquement le 2026-12-02 à 14:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (581 mots).
 
 ## 0:00 · Générique
 
@@ -17,11 +17,11 @@ Et à la une : Unilever CI : le défi de la liquidité avec un flottant réduit 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en hausse de 2,3 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 2,5 %, et le BRVM Prestige en hausse de 1,6 %.
-Sur l’ensemble de la séance, 25 actions ont progressé, 11 ont reculé et 12 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en hausse de 2,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 2,2 %, et le BRVM Prestige en hausse de 1,6 %.
+Sur l’ensemble de la séance, 23 actions ont progressé, 13 ont reculé et 12 sont restées stables.
 Côté activité, environ 1,7 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 5,0 %.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 4,0 %, tandis que les Industriels ferme la marche, en baisse de 0,7 %.
 
 ## 1:15 · Le palmarès
 
