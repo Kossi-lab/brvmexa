@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-02T03:30:31.633Z",
+ "updatedAt": "2026-12-02T03:45:24.709Z",
  "items": [
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-02T01:49:36.000Z",
+   "symbols": [
+    "ONTBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66070",
    "title": "Satellites contre opérateurs terrestres : 220 milliards USD au cœur de la bataille des télécoms africaines",
@@ -261,22 +277,6 @@
    "publishedAt": "2026-12-01T03:28:00.000Z",
    "symbols": [
     "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-01T02:38:40.000Z",
-   "symbols": [
-    "ONTBF"
    ],
    "status": "done",
    "tries": 1
