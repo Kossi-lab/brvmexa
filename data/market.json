@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-02T14:45:30.132Z",
+ "updatedAt": "2026-12-02T14:48:23.179Z",
  "sessionDate": "2026-12-02",
- "sessionTime": "14:30",
+ "sessionTime": "14:45",
  "source": "brvm.org",
- "transactionsValue": 1714057869,
- "capitalisationActions": 18785093922840,
+ "transactionsValue": 1716804594,
+ "capitalisationActions": 18839978916490,
  "capitalisationBonds": 13437124078961,
- "advancing": 25,
- "declining": 15,
+ "advancing": 27,
+ "declining": 13,
  "unchanged": 8,
- "totalVolume": 1057549,
+ "totalVolume": 1058007,
  "gainers": [
   {
    "symbol": "CBIBF",
@@ -26,6 +26,13 @@
    "volume": 567
   },
   {
+   "symbol": "BICC",
+   "shortName": "BICI Côte d’Ivoire",
+   "close": 30605,
+   "change": 7.39,
+   "volume": 376
+  },
+  {
    "symbol": "SIVC",
    "shortName": "Erium CI",
    "close": 1315,
@@ -37,14 +44,7 @@
    "shortName": "Sonatel",
    "close": 3950,
    "change": 7.34,
-   "volume": 105019
-  },
-  {
-   "symbol": "UNXC",
-   "shortName": "Uniwax CI",
-   "close": 1830,
-   "change": 7.02,
-   "volume": 2010
+   "volume": 105021
   }
  ],
  "losers": [
@@ -56,25 +56,11 @@
    "volume": 958
   },
   {
-   "symbol": "BOAN",
-   "shortName": "BOA Niger",
-   "close": 4205,
-   "change": -6.56,
-   "volume": 13663
-  },
-  {
-   "symbol": "BNBC",
-   "shortName": "Bernabé CI",
-   "close": 1715,
-   "change": -4.46,
-   "volume": 525
-  },
-  {
-   "symbol": "BOABF",
-   "shortName": "BOA Burkina Faso",
-   "close": 7200,
-   "change": -3.36,
-   "volume": 7033
+   "symbol": "LNBB",
+   "shortName": "Loterie Nationale du Bénin",
+   "close": 3655,
+   "change": -5.06,
+   "volume": 591
   },
   {
    "symbol": "SMBC",
@@ -82,6 +68,20 @@
    "close": 17000,
    "change": -2.86,
    "volume": 354
+  },
+  {
+   "symbol": "STBC",
+   "shortName": "SITAB CI",
+   "close": 21000,
+   "change": -2.33,
+   "volume": 8412
+  },
+  {
+   "symbol": "BOAB",
+   "shortName": "BOA Bénin",
+   "close": 8255,
+   "change": -1.73,
+   "volume": 1933
   }
  ],
  "mostActive": [
@@ -90,7 +90,7 @@
    "shortName": "Sonatel",
    "close": 3950,
    "change": 7.34,
-   "volume": 105019
+   "volume": 105021
   },
   {
    "symbol": "SGBC",
@@ -104,7 +104,7 @@
    "shortName": "SITAB CI",
    "close": 21000,
    "change": -2.33,
-   "volume": 8359
+   "volume": 8412
   },
   {
    "symbol": "ECOC",
