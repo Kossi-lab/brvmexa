@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-02T11:30:20.907Z",
+ "updatedAt": "2026-12-02T11:45:52.755Z",
  "items": [
+  {
+   "id": "sika-66080",
+   "title": "Mali : Roscan Gold obtient l’approbation pour une mine d’or de 219 millions USD",
+   "summary": "Le secteur aurifère malien pourrait accueillir un nouvel acteur industriel de taille. Il s'agit du canadien Roscan Gold...",
+   "url": "https://www.sikafinance.com/marches/mali-roscan-gold-obtient-lapprobation-pour-une-mine-dor-de-219-millions-usd_66080",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T11:25:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66078",
    "title": "Burkina : Près de 26 milliards FCFA investis dans un complexe industriel pour produire des équipements hydrauliques",
@@ -41,6 +55,22 @@
    "publishedAt": "2026-12-02T09:18:00Z",
    "symbols": [],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-wlw5cj",
+   "title": "Coris Bank International (CBIBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-02T09:17:53.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "skip",
    "tries": 1
   },
   {
@@ -262,22 +292,6 @@
    "symbols": [],
    "status": "new",
    "tries": 3
-  },
-  {
-   "id": "gn-wlw5cj",
-   "title": "Coris Bank International (CBIBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-01T10:40:09.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "skip",
-   "tries": 1
   },
   {
    "id": "sika-66050",
@@ -4310,20 +4324,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-10T09:41:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65611",
-   "title": "Sénégal : L’industrie et les services accusent un net repli en août 2026",
-   "summary": "Au Sénégal, la Direction de la prévision et des études économiques (DPEE) a publié, le 9 novembre 2026, sa note de conj...",
-   "url": "https://www.sikafinance.com/marches/senegal-lindustrie-et-les-services-accusent-un-net-repli-en-aout-2026_65611",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-10T09:39:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

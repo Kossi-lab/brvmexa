@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T11:30:20.916Z",
+ "updatedAt": "2026-12-02T11:45:52.757Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,30 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66080",
+   "title": "Mali : le projet aurifère Kandiolé-Nord de Roscan Gold obtient son permis d'exploitation",
+   "summary": "La société canadienne Roscan Gold a reçu l'aval des autorités maliennes pour exploiter le projet aurifère de Kandiolé-Nord, un investissement estimé à 218,7 millions de dollars.",
+   "body": [
+    "Le Conseil des ministres malien a officiellement validé, le 27 novembre 2026, l'octroi d'un permis d'exploitation à la filiale locale de Roscan Gold Corporation. Ce projet, situé dans la région de Kayes, nécessite un investissement initial de 218,7 millions de dollars, soit environ 127,3 milliards FCFA. L'entreprise doit désormais mobiliser les financements nécessaires pour débuter la construction des infrastructures minières.",
+    "Le site de Kandiolé-Nord, dont les travaux d'exploration ont débuté fin 2018, ambitionne de produire environ 835 000 onces d'or au total, avec une moyenne annuelle de 92 786 onces sur les quatre premières années. Le permis, accordé pour une durée maximale de douze ans, s'inscrit dans le cadre du Code minier de 2023, prévoyant une participation de l'État et d'investisseurs nationaux pouvant atteindre 35 % du capital de la société d'exploitation."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66080",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T11:25:00Z",
+   "writtenAt": "2026-12-02T11:45:52.754Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/mali-roscan-gold-obtient-lapprobation-pour-une-mine-dor-de-219-millions-usd_66080",
+    "title": "Mali : Roscan Gold obtient l’approbation pour une mine d’or de 219 millions USD"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66078",
@@ -3785,30 +3809,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-societe-generale-et-sanlamallianz-celebrent-les-20-ans-de-leur-produit-depargne-retraite-prz_65866",
     "title": "Côte d’Ivoire : Société Générale et SanlamAllianz célèbrent les 20 ans de leur produit d’épargne retraite, PRZ"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65865",
-   "title": "Le Congo s'allie au russe Geoscan pour moderniser l'exploration de son potentiel minier",
-   "summary": "La société Papagallo Congo Limited collabore avec le groupe Geoscan pour utiliser des drones dans l'évaluation des ressources minières congolaises, visant une meilleure efficacité opérationnelle et un transfert de compétences.",
-   "body": [
-    "Signé lors du Forum économique et humanitaire Russie-Afrique fin octobre 2026, ce partenariat entre Papagallo Congo Limited et Geoscan introduit l'usage de drones dans l'exploration géologique. Cette technologie vise à identifier avec précision les zones de minéralisation, optimisant ainsi les futures campagnes de forage tout en sécurisant les interventions humaines et en accélérant les délais d'exécution.",
-    "Le sous-sol congolais recèle des richesses importantes, estimées à 25 milliards de tonnes de fer, 3,2 milliards de tonnes de potasse et 2,2 millions de tonnes de cuivre. Alors que l'industrie minière ne représentait que 0,35 % du PIB en 2023, cette initiative inclut un volet de formation pour les experts locaux, afin de mieux valoriser ces ressources situées notamment dans la Lékoumou, la Sangha et le Kouilou."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65865",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-20T16:42:00Z",
-   "writtenAt": "2026-11-20T16:54:49.766Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/le-congo-sassocie-au-russe-geoscan-pour-mieux-evaluer-son-potentiel-minier_65865",
-    "title": "Le Congo s’associe au russe Geoscan pour mieux évaluer son potentiel minier"
    },
    "rewritten": true
   }
