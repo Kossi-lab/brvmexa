@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T10:15:23.776Z",
+ "updatedAt": "2026-12-02T10:30:25.868Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,30 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66078",
+   "title": "Burkina Faso : un complexe industriel de 26 milliards FCFA pour l'équipement hydraulique",
+   "summary": "Le Burkina Faso lance la construction d'un complexe industriel à Banankélédaga pour produire localement des équipements hydrauliques, visant à réduire la dépendance aux importations et soutenir l'irrigation nationale.",
+   "body": [
+    "Le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a officiellement lancé les travaux de la Société industrielle burkinabè de matériels hydrauliques (SOCIMAH). Situé sur 16 hectares à Banankélédaga, ce projet représente un investissement total de 25,73 milliards FCFA. L'objectif est de produire sur place des compteurs d'eau intelligents, des tubes en PVC et PEHD, ainsi que des systèmes de traitement de l'eau, afin de répondre aux besoins massifs de l'Office national de l'eau et de l'assainissement (ONEA) et du secteur agricole.",
+    "Le déploiement s'effectuera en deux phases entre 2026 et 2029. La première étape, dotée de 7,48 milliards FCFA, se concentrera sur l'assemblage de 150 000 compteurs annuels et la production de canalisations. La seconde phase, chiffrée à 18,25 milliards FCFA, ajoutera une fonderie et des unités d'injection plastique. Ce complexe, détenu à 70 % par l'État et à 30 % par des investisseurs privés, devrait créer 300 emplois directs tout en renforçant la souveraineté industrielle du pays."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66078",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T10:08:00Z",
+   "writtenAt": "2026-12-02T10:30:25.865Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/burkina-pres-de-26-milliards-fcfa-investis-dans-un-complexe-industriel-pour-produire-des-equipements-hydrauliques_66078",
+    "title": "Burkina : Près de 26 milliards FCFA investis dans un complexe industriel pour produire des équipements hydrauliques"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66076",
@@ -3785,32 +3809,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/le-congo-sassocie-au-russe-geoscan-pour-mieux-evaluer-son-potentiel-minier_65865",
     "title": "Le Congo s’associe au russe Geoscan pour mieux évaluer son potentiel minier"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-195c4m6",
-   "title": "Coris Bank International Côte d’Ivoire annonce son arrivée prochaine à la BRVM",
-   "summary": "La filiale ivoirienne de Coris Bank International prévoit de faire son entrée à la Bourse régionale des valeurs mobilières via une offre publique de vente portant sur 20 % de son capital.",
-   "body": [
-    "L'institution financière Coris Bank International Côte d’Ivoire s'apprête à franchir une étape majeure dans son développement. La banque a officiellement communiqué son intention de s'introduire sur le marché boursier régional.",
-    "Cette opération d'ouverture de capital se concrétisera par une offre publique de vente. À terme, 20 % des parts de la société seront proposées aux investisseurs sur la BRVM."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-195c4m6",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T16:35:52.000Z",
-   "writtenAt": "2026-11-20T16:45:24.395Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "L'economiste du faso",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdDc5WDN0QUc1TzBoNGdkV2dRLUYtM1Z4RElaemVhNWJiVTR2bVV0RDRpRFJGY1RramxDVHhQSnZ3dWJCMXdJS3o5c1U1WGE2UTRVYl9temJ5ODVXd3QyQjdwLVlrbWJuazU0QzJqWlZtdmtwSWw3M0pEOFBjczJSYURRQ2FXSWsyYXFzNXo1ZmFfMjFLNzg4Z1FINXREN1p3NW1QZy1WdnJ3ZFlYVDlRNnVsODItbHJoTFNzeHpkWXllUmZPR1NRUlIwY3lIZkJYc0VwUVd2bDM3Rm9OWjBZVnQ4eElkb1RhbzBGRHUtVzZEekZUQ05PQkxyV1dVSWYyWlUw?oc=5",
-    "title": "Coris Bank International Côte d’Ivoire prépare son introduction à la BRVM à travers une offre publique de vente de 20 % de son capital"
    },
    "rewritten": true
   }

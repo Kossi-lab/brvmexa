@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-02T10:15:23.775Z",
+ "updatedAt": "2026-12-02T10:30:25.866Z",
  "items": [
+  {
+   "id": "sika-66078",
+   "title": "Burkina : Près de 26 milliards FCFA investis dans un complexe industriel pour produire des équipements hydrauliques",
+   "summary": "Le Burkina Faso engage un nouveau chantier industriel dans le secteur de l'eau. En effet, les autorités du pays ont pro...",
+   "url": "https://www.sikafinance.com/marches/burkina-pres-de-26-milliards-fcfa-investis-dans-un-complexe-industriel-pour-produire-des-equipements-hydrauliques_66078",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T10:08:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66076",
    "title": "Sénégal : Le gel des importations de banane levé à partir du 1er décembre 2026",
@@ -4311,22 +4325,6 @@
    "premium": false,
    "publishedAt": "2026-11-10T09:39:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65608",
-   "title": "Côte d'Ivoire : NSIA Banque signe un partenariat avec l'Ordre des urbanistes pour accompagner les professionnels de l'urbanisme",
-   "summary": "NSIA Banque Côte d'Ivoire et l'Ordre National des Urbanistes de Côte d'Ivoire (ONUCI) ont signé ce jour une...",
-   "url": "https://www.sikafinance.com/marches/cote-d-ivoire-nsia-banque-signe-un-partenariat-avec-l-ordre-des-urbanistes-pour-accompagner-les-professionnels-de-l-urbanisme_65608",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-10T09:09:00Z",
-   "symbols": [
-    "NSBC"
-   ],
    "status": "done",
    "tries": 1
   }
