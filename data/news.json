@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T08:00:30.262Z",
+ "updatedAt": "2026-12-02T08:15:31.433Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,30 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66072",
+   "title": "Bilan boursier : Novembre marque une correction historique pour la BRVM",
+   "summary": "Le mois de novembre a été synonyme de repli marqué pour la Bourse régionale des valeurs mobilières, clôturant une période de forte volatilité sur les marchés financiers ouest-africains.",
+   "body": [
+    "Le marché financier régional a traversé une phase de turbulences inédite au cours du mois de novembre 2026. Malgré des signes de stabilisation observés durant les premiers jours, la tendance s'est rapidement inversée, entraînant une correction significative des indices.",
+    "Cette dynamique baissière, qualifiée de « novembre rouge », illustre la fragilité du parcours boursier récent. Les investisseurs ont dû faire face à une pression vendeuse persistante qui a durablement pesé sur les performances globales de la place financière à l'issue de cette période."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66072",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-02T07:35:00Z",
+   "writtenAt": "2026-12-02T08:15:31.431Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/novembre-rouge-a-la-brvm-les-5-chiffres-qui-expliquent-une-correction-dune-ampleur-inedite_66072",
+    "title": "Novembre rouge à la BRVM : Les 5 chiffres qui expliquent une correction d’une ampleur inédite"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66070",
@@ -3796,32 +3820,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/immobilier-de-luxe-un-projet-de-13-milliards-fcfa-pour-installer-saint-joseph-innoplaza-center-au-c%C5%93ur-du-plateau_65863",
     "title": "Immobilier de luxe : Un projet de 13 milliards FCFA pour installer SAINT JOSEPH INNOPLAZA CENTER au cœur du Plateau"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1tppuot",
-   "title": "Coris Bank CI : ouverture du capital à la Bourse régionale dès le 30 novembre",
-   "summary": "La filiale ivoirienne de Coris Bank s'apprête à faire son entrée sur le marché boursier régional. Les investisseurs pourront souscrire aux titres de la banque à compter de la fin du mois de novembre.",
-   "body": [
-    "Le marché financier de l'UEMOA s'apprête à accueillir une nouvelle opération d'envergure. Coris Bank Côte d'Ivoire a officiellement annoncé l'ouverture de son capital au public, une étape stratégique qui se concrétisera le lundi 30 novembre 2026.",
-    "Cette opération permettra aux investisseurs de la BRVM de prendre part au développement de l'institution bancaire. Les modalités de cette entrée en bourse marqueront une nouvelle étape dans la présence de l'établissement sur le marché financier régional."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1tppuot",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T14:55:00.000Z",
-   "writtenAt": "2026-11-20T15:00:30.488Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "AGENCE ECOFIN",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ3JlYnM2RXpSTXpjNEJZUU9tR2NiVWJvdWJrb3prWlFFdi11YmxLZ0NNckVXSjY0ZFNlYTNHcTIzd3lYNHZnZlJhMHZfVmRzRE5kOG5HOHlOV2hrVWVLVVNWNTF1TVdHNi1KblVsU18xbG9CLUNGeGZCalBrdlQyemQ5N0Q5X2ZuMUxKSEtrNlV4anVtLWVsVDVPYjl3dU1oeGVOOHcxYVhTLW55cWJFOUdwUFctWWZ5dnRaM2lZSEVpeGRiRGsxbkwxeTZadmdhYUFyNXVn?oc=5",
-    "title": "BRVM : Coris Bank CI ouvre son capital aux investisseurs dès le lundi 30 novembre"
    },
    "rewritten": true
   }

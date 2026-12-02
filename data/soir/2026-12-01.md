@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 1er décembre 2026
 
-> Script généré automatiquement le 2026-12-02 à 08:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (587 mots).
+> Script généré automatiquement le 2026-12-02 à 08:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (582 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Après une période de repli, le marché financier régional renoue avec une dyn
 Ce regain d'activité est directement lié à l'annonce d'une offre publique de vente (OPV) concernant Coris Bank International. Cette opération financière majeure a suffi à insuffler un nouvel élan, permettant aux investisseurs de retrouver une confiance qui semblait s'effriter ces derniers jours.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Bilan boursier : Novembre marque une correction historique pour la BRVM. Le mois de novembre a été synonyme de repli marqué pour la Bourse régionale des valeurs mobilières, clôturant une période de forte volatilité sur les marchés financiers ouest-africains.
 Concurrence accrue dans les télécoms africaines : un marché de 220 milliards USD en jeu. L'essor des constellations de satellites en orbite basse bouscule le secteur des télécommunications en Afrique, intensifiant la rivalité avec les opérateurs terrestres traditionnels sur un marché évalué à 220 milliards USD.
-Mali et Chine : les échanges commerciaux atteignent un sommet historique de 2 milliards USD. Le volume des transactions commerciales entre le Mali et la Chine a connu une progression spectaculaire de près de 80 % sur les neuf premiers mois de l'année 2026.
 
 ## 3:15 · Le mot de la fin
 

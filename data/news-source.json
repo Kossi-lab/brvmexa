@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-02T08:00:30.260Z",
+ "updatedAt": "2026-12-02T08:15:31.431Z",
  "items": [
+  {
+   "id": "sika-66072",
+   "title": "Novembre rouge à la BRVM : Les 5 chiffres qui expliquent une correction d’une ampleur inédite",
+   "summary": "Novembre aura profondément marqué le parcours de la BRVM. Après quelques tentatives de reprise en début de mois, la pla...",
+   "url": "https://www.sikafinance.com/marches/novembre-rouge-a-la-brvm-les-5-chiffres-qui-expliquent-une-correction-dune-ampleur-inedite_66072",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-02T07:35:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1lr0nmy",
    "title": "Onatel Burkina Faso (ONTBF) — BRVM",
@@ -4315,20 +4329,6 @@
    "symbols": [
     "NSBC"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65601",
-   "title": "UMOA : Abidjan rafle la majorité des profits bancaires, mais quelles banques gagnent le plus par franc encaissé ?",
-   "summary": "Abidjan concentre l'essentiel des profits bancaires de l'UEMOA, tandis que Dakar s'impose en challenger et que le Sahel ...",
-   "url": "https://www.sikafinance.com/marches/umoa-abidjan-rafle-la-majorite-des-profits-bancaires-mais-quelles-banques-gagnent-le-plus-par-franc-encaisse-_65601",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-09T17:14:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
