@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 3 décembre 2026
 
-> Script généré automatiquement le 2026-12-03 à 12:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (596 mots).
+> Script généré automatiquement le 2026-12-03 à 13:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (586 mots).
 
 ## 0:00 · Générique
 
@@ -10,26 +10,26 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 3 décembre 2026.
-Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
+Au programme ce soir : une BRVM en hausse.
 SODECI signe la meilleure performance du jour.
 Et à la une : Loterie Nationale du Bénin : une dynamique record portée par le numérique.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 488 points, en hausse de 1,6 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,7 %, et le BRVM Prestige en hausse de 1,8 %.
-Sur l’ensemble de la séance, 23 actions ont progressé, 14 ont reculé et 11 sont restées stables.
-Côté activité, environ 1,4 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 4,5 %, tandis que les Industriels ferme la marche, en baisse de 0,8 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 484 points, en hausse de 0,7 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,8 %, et le BRVM Prestige en hausse de 0,4 %.
+Sur l’ensemble de la séance, 20 actions ont progressé, 16 ont reculé et 12 sont restées stables.
+Côté activité, environ 1,5 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 6,2 %, tandis que les Industriels ferme la marche, en baisse de 1,1 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, SODECI gagne 7,4 % à 11 000 francs CFA.
-Suivent Bridge Bank Group CI, en hausse de 6,5 %, et CFAO Motors CI, en hausse de 5,8 %.
-En bas du tableau, BICI Côte d’Ivoire cède 5,9 %, Africa Global Logistics CI 2,0 % et Uniwax CI 1,6 %.
-La valeur la plus échangée du jour est Sonatel, avec 47 737 titres, à 4 100 francs CFA, en hausse de 3,8 %.
-À noter aussi : Bridge Bank Group CI, très échangée, progresse de 6,5 %.
+Suivent SETAO CI, en hausse de 6,2 %, et CFAO Motors CI, en hausse de 5,8 %.
+En bas du tableau, BOA Côte d’Ivoire cède 7,0 %, Onatel Burkina Faso 6,4 % et BICI Côte d’Ivoire 5,9 %.
+La valeur la plus échangée du jour est Sonatel, avec 49 310 titres, à 4 050 francs CFA, en hausse de 2,5 %.
+À noter aussi : Bridge Bank Group CI, très échangée, progresse de 5,3 %.
 
 ## 2:00 · L’actualité du jour
 
