@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 3 décembre 2026
 
-> Script généré automatiquement le 2026-12-03 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (594 mots).
+> Script généré automatiquement le 2026-12-03 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (567 mots).
 
 ## 0:00 · Générique
 
@@ -11,25 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 3 décembre 2026.
 Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
-Coris Bank International signe la meilleure performance du jour.
+CIE Côte d’Ivoire signe la meilleure performance du jour.
 Et à la une : Loterie Nationale du Bénin : une dynamique record portée par le numérique.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 485 points, en hausse de 0,9 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,0 %, et le BRVM Prestige en hausse de 0,4 %.
-Sur l’ensemble de la séance, 23 actions ont progressé, 6 ont reculé et 19 sont restées stables.
-Côté activité, environ 250 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 5,4 %, tandis que l’Énergie ferme la marche, en baisse de 0,3 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 485 points, en hausse de 1,0 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,1 %, et le BRVM Prestige en hausse de 1,1 %.
+Sur l’ensemble de la séance, 26 actions ont progressé, 7 ont reculé et 15 sont restées stables.
+Côté activité, environ 329 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 5,7 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Coris Bank International gagne 7,5 % à 32 050 francs CFA.
-Suivent CIE Côte d’Ivoire, en hausse de 7,5 %, et Loterie Nationale du Bénin, en hausse de 5,2 %.
-En bas du tableau, Bernabé CI cède 5,0 %, TotalEnergies Marketing CI 1,7 % et TotalEnergies Marketing Sénégal 1,4 %.
-La valeur la plus échangée du jour est Sonatel, avec 19 688 titres, à 3 980 francs CFA, en hausse de 0,8 %.
-À noter aussi : Coris Bank International, très échangée, progresse de 7,5 %.
+Dans le haut du tableau, CIE Côte d’Ivoire gagne 7,1 % à 4 660 francs CFA.
+Suivent BOA Sénégal, en hausse de 4,6 %, et Erium CI, en hausse de 4,6 %.
+En bas du tableau, Sucrivoire CI cède 6,5 %, TotalEnergies Marketing Sénégal 1,4 % et BOA Burkina Faso 1,3 %.
+La valeur la plus échangée du jour est Sonatel, avec 23 324 titres, à 4 040 francs CFA, en hausse de 2,3 %.
 
 ## 2:00 · L’actualité du jour
 
