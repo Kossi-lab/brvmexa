@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 3 décembre 2026
 
-> Script généré automatiquement le 2026-12-03 à 09:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (457 mots).
+> Script généré automatiquement le 2026-12-03 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (548 mots).
 
 ## 0:00 · Générique
 
@@ -10,17 +10,24 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 3 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
+Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
+Africa Global Logistics CI signe la meilleure performance du jour.
 Et à la une : Loterie Nationale du Bénin : une dynamique record portée par le numérique.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, stable.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
-Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en hausse de 0,5 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,5 %, et le BRVM Prestige en hausse de 0,6 %.
+Sur l’ensemble de la séance, 11 actions ont progressé, 0 ont reculé et 37 sont restées stables.
+Côté activité, environ 100 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Industriels, en hausse de 1,2 %.
 
 ## 1:15 · Le palmarès
+
+Dans le haut du tableau, Africa Global Logistics CI gagne 2,0 % à 2 550 francs CFA.
+Suivent CFAO Motors CI, en hausse de 1,8 %, et Sonatel, en hausse de 1,8 %.
+La valeur la plus échangée du jour est Sonatel, avec 9 094 titres, à 4 020 francs CFA, en hausse de 1,8 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -29,8 +36,8 @@ La Loterie Nationale du Bénin (LNB S.A.) affiche une santé financière robuste
 Cette tendance s'est nettement accélérée au cours du troisième trimestre, avec des ventes atteignant 28,01 milliards FCFA, marquant une hausse de 15,1 % sur un an. Plus impressionnant encore, la société a franchi, pour la première fois de son histoire, le seuil des 10 milliards FCFA de chiffre d'affaires mensuel en septembre, une performance réitérée en octobre et novembre.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-AFINHAB réalise une double cotation historique à la BRVM et à la Bourse de Luxembourg. L'institution AFINHAB marque une étape inédite en Afrique de l'Ouest en introduisant son second emprunt social simultanément sur les places boursières d'Abidjan et de Luxembourg.
-La BAD débloque 250 millions de dollars pour booster la mobilité verte en Afrique. La Banque africaine de développement lance la Facilité pour la mobilité verte en Afrique, dotée de 250 millions USD, pour stimuler les transports durables et attirer les investissements privés sur le continent.
+Forte progression du titre Sonatel à la Bourse régionale des valeurs mobilières. L'action Sonatel enregistre une hausse marquée ce 3 décembre 2026, s'approchant désormais du seuil symbolique des 4 000 FCFA.
+Le Niger clôture son programme avec le FMI et prépare un nouveau financement de 203 millions USD. Le FMI a validé le terme du programme FEC 2021-2026 avec le Niger, débloquant 33 millions USD.
 
 ## 3:15 · Le mot de la fin
 

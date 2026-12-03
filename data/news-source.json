@@ -1,6 +1,36 @@
 {
- "updatedAt": "2026-12-03T09:45:24.244Z",
+ "updatedAt": "2026-12-03T10:00:51.552Z",
  "items": [
+  {
+   "id": "gn-6nap9y",
+   "title": "BRVM : Sonatel bondit de 7,34 % et se rapproche des 4 000 FCFA",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVUd1Tk9jQjlHOWExNTFRZUZCRnNqZ1pFZVNPLWQtQWlxRGZXbXRaU0tkT3VwTlgxcy1kUkp1YURWeUhaSWpkR3B0T2NIdzZyNG5QVnNvdUZNWWdiU1BPWFh0anlLRWdyWTNZU0tNOVRWMnJOWWVIS25jX2NLVW1JSjViRkluMTZHUjFNUUxmVFhETkx5VUFtNERXelRxdEdsNVE?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-03T09:55:12.000Z",
+   "symbols": [
+    "SNTS"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66106",
+   "title": "Niger : Le FMI débloque 33 millions USD et prépare un nouveau programme de 203 millions USD",
+   "summary": "Le Niger tourne une page de sa coopération financière avec le Fonds monétaire international (FMI), sans pour autant des...",
+   "url": "https://www.sikafinance.com/marches/niger-le-fmi-debloque-33-millions-usd-et-prepare-un-nouveau-programme-de-203-millions-usd_66106",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-03T09:52:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-ydlc8p",
    "title": "AFINHAB réussit la double cotation de son deuxième Social Bond à la BRVM et à la Bourse de Luxembourg, une première en Afrique de l’Ouest",
@@ -4301,34 +4331,6 @@
    "symbols": [
     "BICB"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65643",
-   "title": "Le Ghana découvre des hydrocarbures dans un nouveau type de roche au large de ses côtes",
-   "summary": "Le Ghana dispose d'une nouvelle possibilité pour rechercher du pétrole et du gaz dans ses eaux offshore. Une compagnie ...",
-   "url": "https://www.sikafinance.com/marches/le-ghana-decouvre-des-hydrocarbures-dans-un-nouveau-type-de-roche-au-large-de-ses-cotes_65643",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-11T11:00:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65640",
-   "title": "Sénégal : Les prix à la consommation progressent de 1,6 % dans un contexte économique tendu",
-   "summary": "En octobre 2026, les prix à la consommation au Sénégal augmentent de 1,6 % en glissement annuel. Cette évolution résult...",
-   "url": "https://www.sikafinance.com/marches/senegal-les-prix-a-la-consommation-progressent-de-1-6-dans-un-contexte-economique-tendu_65640",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-11T10:15:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
