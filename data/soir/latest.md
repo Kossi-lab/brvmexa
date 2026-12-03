@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 3 décembre 2026
 
-> Script généré automatiquement le 2026-12-03 à 14:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (582 mots).
+> Script généré automatiquement le 2026-12-03 à 14:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (583 mots).
 
 ## 0:00 · Générique
 
@@ -11,24 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 3 décembre 2026.
 Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
-CIE Côte d’Ivoire signe la meilleure performance du jour.
+SETAO CI signe la meilleure performance du jour.
 Et à la une : Loterie Nationale du Bénin : une dynamique record portée par le numérique.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 1,3 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,4 %, et le BRVM Prestige en hausse de 1,1 %.
-Sur l’ensemble de la séance, 27 actions ont progressé, 11 ont reculé et 10 sont restées stables.
-Côté activité, environ 1,9 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 5,7 %, tandis que la Consommation de base ferme la marche, en baisse de 1,1 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 485 points, en hausse de 1,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,1 %, et le BRVM Prestige en hausse de 0,8 %.
+Sur l’ensemble de la séance, 28 actions ont progressé, 11 ont reculé et 9 sont restées stables.
+Côté activité, environ 2,0 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 4,9 %, tandis que la Consommation de base ferme la marche, en baisse de 0,7 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, CIE Côte d’Ivoire gagne 6,9 % à 4 650 francs CFA.
-Suivent SETAO CI, en hausse de 6,2 %, et Erium CI, en hausse de 5,7 %.
-En bas du tableau, SITAB CI cède 3,8 %, Sicable CI 3,2 % et Nestlé CI 2,3 %.
-La valeur la plus échangée du jour est Sonatel, avec 76 074 titres, à 4 080 francs CFA, en hausse de 3,3 %.
+Dans le haut du tableau, SETAO CI gagne 6,2 % à 2 300 francs CFA.
+Suivent CIE Côte d’Ivoire, en hausse de 5,8 %, et Erium CI, en hausse de 5,7 %.
+En bas du tableau, SAFCA CI cède 2,3 %, Nestlé CI 2,3 % et Africa Global Logistics CI 2,0 %.
+La valeur la plus échangée du jour est Sonatel, avec 76 408 titres, à 4 025 francs CFA, en hausse de 1,9 %.
 
 ## 2:00 · L’actualité du jour
 
