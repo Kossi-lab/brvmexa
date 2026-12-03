@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T22:45:22.341Z",
+ "updatedAt": "2026-12-03T23:00:29.550Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -343,6 +343,30 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-avec-400-000-tonnes-de-thon-en-transit-par-an-abidjan-conforte-son-statut-de-hub-halieutique-regional_66102",
     "title": "Côte d’Ivoire : Avec 400 000 tonnes de thon en transit par an, Abidjan conforte son statut de hub halieutique régional"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-jmxko0",
+   "title": "Mouvements boursiers : douze titres en évidence sur la BRVM et le NGX",
+   "summary": "La séance du 3 décembre 2026 est marquée par une activité significative sur douze valeurs cotées à la BRVM et au NGX.",
+   "body": [
+    "Le marché financier régional et le NGX enregistrent ce mercredi 3 décembre 2026 des fluctuations notables concernant douze titres. Ces mouvements témoignent d'une activité particulière sur ces deux places boursières.",
+    "Les investisseurs suivent avec attention l'évolution de ces valeurs, dont les variations animent la séance de cotation du jour."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-jmxko0",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-03T08:15:00.000Z",
+   "writtenAt": "2026-12-03T23:00:29.547Z",
+   "symbols": [],
+   "origin": {
+    "name": "Dabafinance",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTDUwY0dNelZHT3JNR2wwTlBvSTF4MEwweFU0a01MQ3hNZXVORkwwbjZRVzBNVXMwOHlQWVZNS1VQbjNmb045MnVYQTFCQjBFdDdnNU1KaEkzWGdvY0xmOXBzVHc2Xy1ORDA3THpXeVJldDZoTHBiRFg0SUlDcWFYdG5ONXY1UQ?oc=5",
+    "title": "Point Boursier : 12 valeurs affichent des mouvements notables sur la BRVM et le NGX"
    },
    "rewritten": true
   },
@@ -3781,30 +3805,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/energie-et-telecoms-comment-orange-ci-utilise-les-mini-grids-pour-apporter-electricite-et-internet-aux-localites-enclavees_65907",
     "title": "Énergie et télécoms : Comment Orange CI utilise les mini-grids pour apporter électricité et Internet aux localités enclavées"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65906",
-   "title": "Côte d’Ivoire : un partenariat pour former 105 femmes entrepreneures",
-   "summary": "L'African Guarantee Fund, FIN'Elle et HEC Paris lancent une nouvelle cohorte du programme HEC Stand Up pour soutenir l'entrepreneuriat féminin en Côte d'Ivoire.",
-   "body": [
-    "Le 5 novembre 2026, l'African Guarantee Fund, FIN'Elle et HEC Paris ont officialisé un partenariat à Abidjan pour déployer le programme certifiant HEC Stand Up. Cette initiative, qui s'inscrit dans le cadre du dispositif AFAWA de la Banque africaine de développement, vise à accompagner 105 femmes entrepreneures ivoiriennes. L'appel à candidatures pour cette nouvelle promotion a été ouvert le 10 novembre 2026.",
-    "Ce programme gratuit de 10 semaines, structuré en trois étapes, cherche à lever les obstacles structurels et financiers auxquels font face les dirigeantes de PME. Après une phase pilote réussie en 2025 ayant permis de certifier 15 femmes, les partenaires souhaitent désormais renforcer les compétences de gestion et l'accès au financement des entrepreneures locales pour favoriser leur autonomie économique."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65906",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-24T10:03:00Z",
-   "writtenAt": "2026-11-24T10:30:31.535Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-agf-finelle-et-hec-paris-sunissent-pour-former-105-femmes-entrepreneures_65906",
-    "title": "Côte d’Ivoire : AGF, FIN’Elle et HEC Paris s’unissent pour former 105 femmes entrepreneures"
    },
    "rewritten": true
   }

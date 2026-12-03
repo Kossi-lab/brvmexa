@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T22:45:22.338Z",
+ "updatedAt": "2026-12-03T23:00:29.548Z",
  "items": [
   {
    "id": "gn-pfcddy",
@@ -215,6 +215,20 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-12-03T08:36:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-jmxko0",
+   "title": "Point Boursier : 12 valeurs affichent des mouvements notables sur la BRVM et le NGX",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTDUwY0dNelZHT3JNR2wwTlBvSTF4MEwweFU0a01MQ3hNZXVORkwwbjZRVzBNVXMwOHlQWVZNS1VQbjNmb045MnVYQTFCQjBFdDdnNU1KaEkzWGdvY0xmOXBzVHc2Xy1ORDA3THpXeVJldDZoTHBiRFg0SUlDcWFYdG5ONXY1UQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-03T08:15:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4316,20 +4330,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-12T12:28:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65673",
-   "title": "Recherche scientifique : Avec seulement 82 chercheurs parmi l’élite mondiale, l’Afrique francophone subsaharienne fait moins que le Ghana",
-   "summary": "Egypte, Afrique du Sud, Nigeria, …, La carte des scientifiques africains les plus cités de la planète révèle un c...",
-   "url": "https://www.sikafinance.com/marches/recherche-scientifique-avec-seulement-82-chercheurs-parmi-lelite-mondiale-lafrique-francophone-subsaharienne-fait-moins-que-le-ghana_65673",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-12T12:16:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
