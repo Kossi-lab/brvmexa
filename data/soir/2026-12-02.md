@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 2 décembre 2026
 
-> Script généré automatiquement le 2026-12-03 à 08:46 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (552 mots).
+> Script généré automatiquement le 2026-12-03 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (440 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 2 décembre 2026.
 Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
 Coris Bank International signe la meilleure performance du jour.
-Et à la une : Unilever CI : le défi de la liquidité avec un flottant réduit à 0,22 %.
+Et dans l’actualité : Abidjan consolide sa position de plaque tournante du thon en Afrique de l'Ouest.
 
 ## 0:30 · La séance
 
@@ -32,11 +32,7 @@ La valeur la plus échangée du jour est Sonatel, avec 105 021 titres, à 3 950 
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : Unilever CI : le défi de la liquidité avec un flottant réduit à 0,22 %.
-Le changement de contrôle d'Unilever Côte d'Ivoire laisse le marché avec un flottant symbolique de 0,22 %. Cette configuration rare interroge sur la dynamique de l'action à la BRVM.
-Cette concentration massive laisse une part infime aux investisseurs du marché, le flottant – c'est-à-dire la portion des actions réellement disponible à la négociation en bourse – ne représentant plus que 0,22 %. À la dernière séance, le titre UNLC affichait un cours de 38 850 FCFA, sans variation enregistrée.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
 Abidjan consolide sa position de plaque tournante du thon en Afrique de l'Ouest. La capitale économique ivoirienne confirme son rôle stratégique dans le secteur halieutique régional en traitant un volume annuel de 400 000 tonnes de thon.
 La Loterie Nationale du Bénin affiche des résultats financiers en forte progression en 2026. La LNB S.
 
