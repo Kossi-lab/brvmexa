@@ -1,16 +1,88 @@
 {
- "updatedAt": "2026-12-03T09:45:13.757Z",
+ "updatedAt": "2026-12-03T09:48:06.968Z",
  "sessionDate": "2026-12-03",
- "sessionTime": "09:30",
+ "sessionTime": "09:45",
  "source": "brvm.org",
- "transactionsValue": 0,
- "capitalisationActions": 18839978916490,
+ "transactionsValue": 100115760,
+ "capitalisationActions": 18935220692300,
  "capitalisationBonds": 13387510898387,
- "advancing": 0,
+ "advancing": 11,
  "declining": 0,
- "unchanged": 48,
- "totalVolume": 0,
- "gainers": [],
+ "unchanged": 37,
+ "totalVolume": 124522,
+ "gainers": [
+  {
+   "symbol": "SDSC",
+   "shortName": "Africa Global Logistics CI",
+   "close": 2550,
+   "change": 2,
+   "volume": 20
+  },
+  {
+   "symbol": "CFAC",
+   "shortName": "CFAO Motors CI",
+   "close": 1150,
+   "change": 1.77,
+   "volume": 714
+  },
+  {
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 4020,
+   "change": 1.77,
+   "volume": 9094
+  },
+  {
+   "symbol": "FTSC",
+   "shortName": "Filtisac CI",
+   "close": 1450,
+   "change": 1.4,
+   "volume": 200
+  },
+  {
+   "symbol": "ABJC",
+   "shortName": "Servair Abidjan",
+   "close": 2585,
+   "change": 1.37,
+   "volume": 15
+  }
+ ],
  "losers": [],
- "mostActive": []
+ "mostActive": [
+  {
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 4020,
+   "change": 1.77,
+   "volume": 9094
+  },
+  {
+   "symbol": "ORAC",
+   "shortName": "Orange Côte d’Ivoire",
+   "close": 18940,
+   "change": 0,
+   "volume": 670
+  },
+  {
+   "symbol": "SIBC",
+   "shortName": "Société Ivoirienne de Banque",
+   "close": 7500,
+   "change": 0.13,
+   "volume": 1622
+  },
+  {
+   "symbol": "ECOC",
+   "shortName": "Ecobank Côte d’Ivoire",
+   "close": 13700,
+   "change": 0,
+   "volume": 450
+  },
+  {
+   "symbol": "ETIT",
+   "shortName": "Ecobank Transnational (ETI)",
+   "close": 50,
+   "change": 0,
+   "volume": 108511
+  }
+ ]
 }
