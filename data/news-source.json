@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T23:45:24.472Z",
+ "updatedAt": "2026-12-03T00:00:29.022Z",
  "items": [
   {
    "id": "sika-66100",
@@ -554,22 +554,6 @@
    "tries": 1
   },
   {
-   "id": "gn-12fqo2j",
-   "title": "BRVM : l’OPV de Coris Bank CI relance les indices après une série de séances dans le rouge",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXFCdXJkN3hWaVgyU1d3aDh1OU9vSk9aazVUcFp2eTRZRTE1YjNLWUdjYkVNT1dwZU54V2lzcm0tSzVCaXBJTl9BMWY2Ulh5TzJYc2EtLUNuUUMxQVQzZlJoQ04tczZtTnlBN2dRMTBHVXFXTFM5a3BBVDBmX0UxRkc0dnpnMENfYjNQS3o2N1pHWGFtVXBsbDdtRThKMElWMENhenBseUhXVEE1ZExfN3Z2WEF3N3Y1T3c?oc=5",
-   "image": null,
-   "source": "Capmad",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-01T03:02:00.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-pfcddy",
    "title": "Bridge Bank Group (BBGC) — BRVM",
    "summary": null,
@@ -581,6 +565,22 @@
    "publishedAt": "2026-12-01T02:12:57.000Z",
    "symbols": [
     "BBGC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-12fqo2j",
+   "title": "BRVM : l’OPV de Coris Bank CI relance les indices après une série de séances dans le rouge",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXFCdXJkN3hWaVgyU1d3aDh1OU9vSk9aazVUcFp2eTRZRTE1YjNLWUdjYkVNT1dwZU54V2lzcm0tSzVCaXBJTl9BMWY2Ulh5TzJYc2EtLUNuUUMxQVQzZlJoQ04tczZtTnlBN2dRMTBHVXFXTFM5a3BBVDBmX0UxRkc0dnpnMENfYjNQS3o2N1pHWGFtVXBsbDdtRThKMElWMENhenBseUhXVEE1ZExfN3Z2WEF3N3Y1T3c?oc=5",
+   "image": null,
+   "source": "Capmad",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-01T00:34:00.000Z",
+   "symbols": [
+    "CBIBF"
    ],
    "status": "done",
    "tries": 1
