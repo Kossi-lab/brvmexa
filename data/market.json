@@ -1,124 +1,16 @@
 {
- "updatedAt": "2026-12-03T09:00:30.379Z",
- "sessionDate": "2026-12-02",
- "sessionTime": "22:45",
+ "updatedAt": "2026-12-03T09:03:03.552Z",
+ "sessionDate": "2026-12-03",
+ "sessionTime": "09:01",
  "source": "brvm.org",
- "transactionsValue": 1716878684,
+ "transactionsValue": 0,
  "capitalisationActions": 18839978916490,
- "capitalisationBonds": 13437124078961,
- "advancing": 27,
- "declining": 13,
- "unchanged": 8,
- "totalVolume": 1058012,
- "gainers": [
-  {
-   "symbol": "CBIBF",
-   "shortName": "Coris Bank International",
-   "close": 29815,
-   "change": 7.5,
-   "volume": 952
-  },
-  {
-   "symbol": "SLBC",
-   "shortName": "Solibra CI",
-   "close": 38700,
-   "change": 7.5,
-   "volume": 567
-  },
-  {
-   "symbol": "BICC",
-   "shortName": "BICI Côte d’Ivoire",
-   "close": 30605,
-   "change": 7.39,
-   "volume": 376
-  },
-  {
-   "symbol": "SIVC",
-   "shortName": "Erium CI",
-   "close": 1315,
-   "change": 7.35,
-   "volume": 2013
-  },
-  {
-   "symbol": "SNTS",
-   "shortName": "Sonatel",
-   "close": 3950,
-   "change": 7.34,
-   "volume": 105021
-  }
- ],
- "losers": [
-  {
-   "symbol": "STAC",
-   "shortName": "SETAO CI",
-   "close": 2165,
-   "change": -7.28,
-   "volume": 958
-  },
-  {
-   "symbol": "LNBB",
-   "shortName": "Loterie Nationale du Bénin",
-   "close": 3655,
-   "change": -5.06,
-   "volume": 591
-  },
-  {
-   "symbol": "SMBC",
-   "shortName": "SMB CI",
-   "close": 17000,
-   "change": -2.86,
-   "volume": 354
-  },
-  {
-   "symbol": "STBC",
-   "shortName": "SITAB CI",
-   "close": 21000,
-   "change": -2.33,
-   "volume": 8412
-  },
-  {
-   "symbol": "BOAB",
-   "shortName": "BOA Bénin",
-   "close": 8255,
-   "change": -1.73,
-   "volume": 1933
-  }
- ],
- "mostActive": [
-  {
-   "symbol": "SNTS",
-   "shortName": "Sonatel",
-   "close": 3950,
-   "change": 7.34,
-   "volume": 105021
-  },
-  {
-   "symbol": "SGBC",
-   "shortName": "Société Générale CI",
-   "close": 36615,
-   "change": -1.04,
-   "volume": 8504
-  },
-  {
-   "symbol": "STBC",
-   "shortName": "SITAB CI",
-   "close": 21000,
-   "change": -2.33,
-   "volume": 8412
-  },
-  {
-   "symbol": "ECOC",
-   "shortName": "Ecobank Côte d’Ivoire",
-   "close": 13700,
-   "change": 0,
-   "volume": 6324
-  },
-  {
-   "symbol": "BOAM",
-   "shortName": "BOA Mali",
-   "close": 5555,
-   "change": 1,
-   "volume": 14835
-  }
- ]
+ "capitalisationBonds": 13387510898387,
+ "advancing": 0,
+ "declining": 0,
+ "unchanged": 48,
+ "totalVolume": 0,
+ "gainers": [],
+ "losers": [],
+ "mostActive": []
 }
