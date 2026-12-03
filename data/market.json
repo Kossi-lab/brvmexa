@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-03T15:00:18.880Z",
+ "updatedAt": "2026-12-03T15:03:30.867Z",
  "sessionDate": "2026-12-03",
- "sessionTime": "14:45",
+ "sessionTime": "15:01",
  "source": "brvm.org",
- "transactionsValue": 2038784805,
+ "transactionsValue": 2040055545,
  "capitalisationActions": 19043688154380,
  "capitalisationBonds": 13391247596867,
  "advancing": 25,
  "declining": 13,
  "unchanged": 10,
- "totalVolume": 1403778,
+ "totalVolume": 1404075,
  "gainers": [
   {
    "symbol": "STAC",
@@ -90,7 +90,7 @@
    "shortName": "Sonatel",
    "close": 4080,
    "change": 3.29,
-   "volume": 77756
+   "volume": 78041
   },
   {
    "symbol": "BBGC",
@@ -111,7 +111,7 @@
    "shortName": "Société Ivoirienne de Banque",
    "close": 7495,
    "change": 0.07,
-   "volume": 19443
+   "volume": 19453
   },
   {
    "symbol": "BOAC",

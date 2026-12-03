@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-03T15:00:18.880Z",
+ "updatedAt": "2026-12-03T15:03:30.867Z",
  "sessionDate": "2026-12-03",
- "sessionTime": "14:45",
+ "sessionTime": "15:01",
  "source": "brvm.org",
  "items": [
   {
@@ -307,7 +307,7 @@
   {
    "symbol": "NSBC",
    "name": "NSIA BANQUE COTE D'IVOIRE",
-   "volume": 1844,
+   "volume": 1846,
    "prevClose": 16495,
    "refPrice": 16495,
    "open": 16500,
@@ -517,7 +517,7 @@
   {
    "symbol": "SIBC",
    "name": "SOCIETE IVOIRIENNE DE BANQUE COTE D'IVOIRE",
-   "volume": 19443,
+   "volume": 19453,
    "prevClose": 7490,
    "refPrice": 7600,
    "open": 7500,
@@ -592,7 +592,7 @@
   {
    "symbol": "SNTS",
    "name": "SONATEL SENEGAL",
-   "volume": 77756,
+   "volume": 78041,
    "prevClose": 3950,
    "refPrice": 4000,
    "open": 4020,
