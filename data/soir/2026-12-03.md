@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 3 décembre 2026
 
-> Script généré automatiquement le 2026-12-03 à 14:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (581 mots).
+> Script généré automatiquement le 2026-12-03 à 15:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (584 mots).
 
 ## 0:00 · Générique
 
@@ -17,17 +17,17 @@ Et à la une : Loterie Nationale du Bénin : une dynamique record portée par le
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 488 points, en hausse de 1,6 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,8 %, et le BRVM Prestige en hausse de 1,6 %.
-Sur l’ensemble de la séance, 27 actions ont progressé, 12 ont reculé et 9 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 1,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,3 %, et le BRVM Prestige en hausse de 1,1 %.
+Sur l’ensemble de la séance, 25 actions ont progressé, 13 ont reculé et 10 sont restées stables.
 Côté activité, environ 2,0 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 4,3 %, tandis que les Industriels ferme la marche, en baisse de 0,9 %.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 4,3 %, tandis que la Consommation de base ferme la marche, en baisse de 1,4 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, SETAO CI gagne 6,2 % à 2 300 francs CFA.
 Suivent CFAO Motors CI, en hausse de 5,8 %, et Erium CI, en hausse de 5,7 %.
-En bas du tableau, Africa Global Logistics CI cède 3,6 %, SAFCA CI 2,3 % et Nestlé CI 2,3 %.
+En bas du tableau, Nestlé CI cède 5,9 %, TotalEnergies Marketing CI 4,8 % et Africa Global Logistics CI 3,6 %.
 La valeur la plus échangée du jour est Sonatel, avec 77 756 titres, à 4 080 francs CFA, en hausse de 3,3 %.
 
 ## 2:00 · L’actualité du jour
