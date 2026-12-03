@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T17:30:22.658Z",
+ "updatedAt": "2026-12-03T17:45:29.159Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66128",
+   "title": "Loftyinc Capital mobilise 60 millions USD pour propulser 20 startups africaines",
+   "summary": "Le fonds Alpha de Loftyinc Capital atteint 60 millions USD pour financer au moins 20 jeunes entreprises innovantes d'ici 2029.",
+   "body": [
+    "La société Loftyinc Capital a finalisé la levée de son fonds Alpha à hauteur de 60 millions USD, ce qui équivaut à environ 36,2 milliards FCFA. Cette ressource financière a pour ambition d'accompagner au moins 20 startups africaines prometteuses d'ici 2029, en facilitant leur transition entre la phase de lancement et l'obtention de tours de table ultérieurs.",
+    "Pour chaque investissement, la structure prévoit des montants moyens avoisinant 1 million USD, pouvant atteindre 2 millions USD pour les projets les plus rentables. De plus, 40 % de l'enveloppe totale sont mis de côté afin de financer des tours de suivi, ciblant des domaines clés comme la logistique, la mobilité urbaine, la cybersécurité et les services aux entreprises.",
+    "Initié en 2023, ce véhicule d'investissement rassemble désormais 38 commanditaires de renom, comprenant des fonds souverains et des institutions financières internationales. Cette enveloppe dépasse largement le précédent fonds de 14 millions USD, s'appuyant sur l'expérience d'un gestionnaire qui affiche déjà plus de 150 participations à son actif sur le continent."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66128",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-03T17:34:00Z",
+   "writtenAt": "2026-12-03T17:45:29.157Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/loftyinc-capital-leve-60-millions-usd-pour-financer-linnovation-africaine-dans-la-mobilite-la-logistique-et-la-cybersecurite_66128",
+    "title": "Loftyinc Capital lève 60 millions USD pour financer l’innovation africaine dans la mobilité, la logistique et la cybersécurité"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66125",
@@ -3780,30 +3805,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-agf-finelle-et-hec-paris-sunissent-pour-former-105-femmes-entrepreneures_65906",
     "title": "Côte d’Ivoire : AGF, FIN’Elle et HEC Paris s’unissent pour former 105 femmes entrepreneures"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-n56ksx",
-   "title": "Africa Diamond Invest reçoit l'approbation de sa grille tarifaire au Togo",
-   "summary": "La société Africa Diamond Invest a officiellement obtenu l'homologation de ses tarifs sur le marché togolais en ce mois de novembre 2026.",
-   "body": [
-    "Le régulateur a validé la structure tarifaire proposée par Africa Diamond Invest pour ses activités au Togo. Cette décision, actée le 24 novembre 2026, marque une étape administrative importante pour le développement des opérations de l'entreprise dans le pays.",
-    "Cette homologation permet désormais à la structure de déployer son offre commerciale en conformité avec les exigences réglementaires locales. Les investisseurs et partenaires suivent avec attention cette avancée qui encadre les conditions tarifaires de la société sur ce marché."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-n56ksx",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-24T09:42:00.000Z",
-   "writtenAt": "2026-11-24T11:00:32.256Z",
-   "symbols": [],
-   "origin": {
-    "name": "Togo First",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR1N1MURnVDdjb3YyWmJMemFDVXUwUF8yWGdOa0ZQVTJNaVJ1dTh3SF9vWlZXbjhrTWtSRC11bWM3WkFDa1pXbklSdkxVMTJaRVhHcUJfTmZ0OGtQYlJwejZ1QTFCam5QR1VWWi1TZDVpMFFsOFFWa1Zvcm9pd0xOajc4Zk1kZzRuTUR5NFJxQndzNU0xbGpGT1pwcFRpREhjOExtS1lBSVBOd1d5VlJRWVJlNTNmN3NlR0UwYkx4dXdQUjBqU0dj?oc=5",
-    "title": "Bourse : Africa Diamond Invest obtient l’homologation de ses tarifs au Togo"
    },
    "rewritten": true
   }
