@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T13:30:25.685Z",
+ "updatedAt": "2026-12-03T13:45:26.636Z",
  "items": [
   {
    "id": "sika-66109",
@@ -83,6 +83,20 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-12-03T08:36:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-8rreip",
+   "title": "Le Burkina Faso du capitaine Ibrahim Traoré engrange 30 milliards de FCFA sur UMOA-Titres",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb2RNQ0Ztc2l2Z2NIQ05NOUc3ejZEX3NrQ25rVW5YR0wxck9tYjF4eXluWUhKX20tYzJ3bTBCZkJ4bEJLVEl4UDVBal9TSm11Uk16ajl2a1RrSlpmZWF0dFlhWVkzMWRWTWEybEJlcFRtMEdnNG53VTBqR2tNbDhzcmVtb3JrQ3NRa2R1WHVtSkR6b2JuMUFLakd4b0NBVUo1U1hhaC1ORG16RTlCOVZZMTctVDVjemRiYlNNbExDcC1MZUJuU0tKRnNrdFk?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-03T07:52:01.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4314,20 +4328,6 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-11-11T12:03:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65648",
-   "title": "Financement du terrorisme : La Côte d’Ivoire renforce son bouclier financier après sa sortie de la liste grise du GAFI",
-   "summary": "Pour le vice-Premier ministre et ministre de la Défense, Téné Birahima Ouattara, le retrait de la Côte d'Ivoire d...",
-   "url": "https://www.sikafinance.com/marches/financement-du-terrorisme-la-cote-divoire-renforce-son-bouclier-financier-apres-sa-sortie-de-la-liste-grise-du-gafi_65648",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-11T12:02:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
