@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-03T21:00:33.081Z",
+ "updatedAt": "2026-12-03T21:15:25.760Z",
  "items": [
+  {
+   "id": "gn-pfcddy",
+   "title": "Bridge Bank Group (BBGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-03T19:30:34.000Z",
+   "symbols": [
+    "BBGC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66128",
    "title": "Loftyinc Capital lève 60 millions USD pour financer l’innovation africaine dans la mobilité, la logistique et la cybersécurité",
@@ -765,22 +781,6 @@
    "publishedAt": "2026-12-01T03:28:00.000Z",
    "symbols": [
     "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-pfcddy",
-   "title": "Bridge Bank Group (BBGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-01T02:12:57.000Z",
-   "symbols": [
-    "BBGC"
    ],
    "status": "done",
    "tries": 1
