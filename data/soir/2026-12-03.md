@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 3 décembre 2026
 
-> Script généré automatiquement le 2026-12-03 à 11:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (592 mots).
+> Script généré automatiquement le 2026-12-03 à 11:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (571 mots).
 
 ## 0:00 · Générique
 
@@ -17,19 +17,18 @@ Et à la une : Loterie Nationale du Bénin : une dynamique record portée par le
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 1,2 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,4 %, et le BRVM Prestige en hausse de 0,8 %.
-Sur l’ensemble de la séance, 24 actions ont progressé, 9 ont reculé et 15 sont restées stables.
-Côté activité, environ 759 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 3,1 %, tandis que l’Énergie ferme la marche, en baisse de 0,1 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 1,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,4 %, et le BRVM Prestige en hausse de 0,9 %.
+Sur l’ensemble de la séance, 27 actions ont progressé, 8 ont reculé et 13 sont restées stables.
+Côté activité, environ 916 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 3,1 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Coris Bank International gagne 6,9 % à 31 880 francs CFA.
+Dans le haut du tableau, Coris Bank International gagne 6,3 % à 31 700 francs CFA.
 Suivent SETAO CI, en hausse de 6,2 %, et Vivo Energy CI, en hausse de 5,1 %.
-En bas du tableau, TotalEnergies Marketing CI cède 1,9 %, Sucrivoire CI 1,8 % et TotalEnergies Marketing Sénégal 1,4 %.
-La valeur la plus échangée du jour est Sonatel, avec 28 333 titres, à 4 050 francs CFA, en hausse de 2,5 %.
-À noter aussi : Coris Bank International, très échangée, progresse de 6,9 %.
+En bas du tableau, BICI Côte d’Ivoire cède 6,4 %, BOA Niger 2,3 % et TotalEnergies Marketing CI 1,7 %.
+La valeur la plus échangée du jour est Sonatel, avec 33 116 titres, à 4 050 francs CFA, en hausse de 2,5 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -38,8 +37,8 @@ La Loterie Nationale du Bénin (LNB S.A.) affiche une santé financière robuste
 Cette tendance s'est nettement accélérée au cours du troisième trimestre, avec des ventes atteignant 28,01 milliards FCFA, marquant une hausse de 15,1 % sur un an. Plus impressionnant encore, la société a franchi, pour la première fois de son histoire, le seuil des 10 milliards FCFA de chiffre d'affaires mensuel en septembre, une performance réitérée en octobre et novembre.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Togo : La BOAD renforce son soutien à la mécanisation et à l'irrigation agricoles. La Banque ouest-africaine de développement accorde 45 milliards FCFA additionnels au Togo pour financer la troisième phase de son programme de modernisation agricole.
 Forte progression du titre Sonatel à la Bourse régionale des valeurs mobilières. L'action Sonatel enregistre une hausse marquée ce 3 décembre 2026, s'approchant désormais du seuil symbolique des 4 000 FCFA.
-Le Niger clôture son programme avec le FMI et prépare un nouveau financement de 203 millions USD. Le FMI a validé le terme du programme FEC 2021-2026 avec le Niger, débloquant 33 millions USD.
 
 ## 3:15 · Le mot de la fin
 

@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-03T11:00:29.143Z",
+ "updatedAt": "2026-12-03T11:15:25.062Z",
  "items": [
+  {
+   "id": "sika-66109",
+   "title": "Togo : La BOAD injecte 45 milliards FCFA supplémentaires dans la mécanisation et l’irrigation agricoles",
+   "summary": "Le financement de la modernisation agricole au Togo passe un nouveau cap. En effet, la Banque ouest-africaine de dévelo...",
+   "url": "https://www.sikafinance.com/marches/togo-la-boad-injecte-45-milliards-fcfa-supplementaires-dans-la-mecanisation-et-lirrigation-agricoles_66109",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-03T10:59:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-6nap9y",
    "title": "BRVM : Sonatel bondit de 7,34 % et se rapproche des 4 000 FCFA",
@@ -4315,22 +4329,6 @@
    "premium": false,
    "publishedAt": "2026-11-11T12:02:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65644",
-   "title": "BIIC Bénin : Le résultat net progresse de 64 % à fin septembre 2026",
-   "summary": "Les résultats du troisième trimestre 2026 de la Banque Internationale pour l'Industrie et le Commerce (BIIC) font resso...",
-   "url": "https://www.sikafinance.com/marches/biic-benin-le-resultat-net-progresse-de-64-a-fin-septembre-2026_65644",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-11T11:40:00Z",
-   "symbols": [
-    "BICB"
-   ],
    "status": "done",
    "tries": 1
   }

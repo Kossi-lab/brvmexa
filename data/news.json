@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T11:00:29.145Z",
+ "updatedAt": "2026-12-03T11:15:25.065Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,30 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66109",
+   "title": "Togo : La BOAD renforce son soutien à la mécanisation et à l'irrigation agricoles",
+   "summary": "La Banque ouest-africaine de développement accorde 45 milliards FCFA additionnels au Togo pour financer la troisième phase de son programme de modernisation agricole.",
+   "body": [
+    "Ce nouvel apport financier porte l'engagement total de la BOAD dans ce programme à 105 milliards FCFA. Cette enveloppe se décline en trois tranches successives, après des financements initiaux de 20 milliards et 40 milliards FCFA. Cette phase se concentre sur l'irrigation, avec l'aménagement de 530 hectares équipés de systèmes solaires, afin de réduire la dépendance aux aléas climatiques et d'accroître les rendements.",
+    "Le programme ambitionne de toucher 1,5 million de producteurs et de générer une production annuelle supplémentaire de 60 000 tonnes de riz. Pour assurer la pérennité des investissements, incluant les équipements mécaniques acquis lors des phases précédentes, des partenariats public-privé seront instaurés pour la gestion des Centres régionaux de mécanisation agricole."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66109",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-03T10:59:00Z",
+   "writtenAt": "2026-12-03T11:15:25.062Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/togo-la-boad-injecte-45-milliards-fcfa-supplementaires-dans-la-mecanisation-et-lirrigation-agricoles_66109",
+    "title": "Togo : La BOAD injecte 45 milliards FCFA supplémentaires dans la mécanisation et l’irrigation agricoles"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-6nap9y",
@@ -3786,32 +3810,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-perseus-mining-celebre-dix-ans-dactivites-et-rend-hommage-a-ses-partenaires_65887",
     "title": "Côte d’Ivoire : Perseus Mining célèbre dix ans d’activités et rend hommage à ses partenaires"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65881",
-   "title": "Coris Bank International Côte d'Ivoire annonce son introduction à la BRVM",
-   "summary": "La filiale ivoirienne du groupe Coris s'apprête à faire son entrée au compartiment Prestige de la BRVM via une offre publique de vente de 20% de son capital.",
-   "body": [
-    "Coris Bank International Côte d'Ivoire (CBI CI) a officialisé le 20 novembre 2026 son projet d'introduction en bourse. Cette opération, pilotée par Coris Bourse en tant qu'arrangeur, consiste en la cession de 8 160 000 actions, soit 20% du capital de l'établissement, pour une valeur totale de 62 743 056 000 FCFA. Les titres seront inscrits au compartiment Prestige de la BRVM sous le code ISIN CI0000010740.",
-    "La période de souscription est fixée du 30 novembre au 4 décembre 2026. Le prix de l'action est établi à 7 720 FCFA pour le grand public et à 6 175 FCFA pour le personnel du groupe. Présente sur le marché ivoirien depuis 2013, la banque a clôturé l'exercice 2025 avec un résultat net de 24,5 milliards FCFA et un total de bilan de 1 323 milliards FCFA. L'opération a reçu le visa de l'AMF-UMOA le 11 novembre 2026."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65881",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-23T12:48:00Z",
-   "writtenAt": "2026-11-23T11:00:25.534Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/coris-bank-international-ci-prepare-son-introduction-a-la-brvm-a-travers-une-offre-publique-de-vente-de-20-de-son-capital_65881",
-    "title": "Coris Bank International CI prépare son introduction à la BRVM à travers une offre publique de vente de 20% de son capital"
    },
    "rewritten": true
   }
