@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T06:30:31.128Z",
+ "updatedAt": "2026-12-03T06:45:23.706Z",
  "items": [
   {
    "id": "sika-66100",
@@ -1243,22 +1243,6 @@
    "tries": 1
   },
   {
-   "id": "sika-65982",
-   "title": "BRVM : NSIA Banque CI à contre-courant d'un marché sous pression",
-   "summary": "La BRVM poursuit sa spirale baissière ce jeudi 26 novembre, dans un marché où les vendeurs conservent largement ...",
-   "url": "https://www.sikafinance.com/marches/brvm-nsia-banque-ci-a-contre-courant-d-un-marche-sous-pression_65982",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-26T16:16:00Z",
-   "symbols": [
-    "NSBC"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "sika-65981",
    "title": "Côte d’Ivoire : 79% des recettes fiscales collectées par voie électronique en 2025",
    "summary": "En 2025, sur la plateforme fiscale e-impôts en Côte d'Ivoire, 85 404 contribuables ont réglé 2 843,6 millia...",
@@ -1283,6 +1267,22 @@
    "premium": false,
    "publishedAt": "2026-11-26T15:28:00Z",
    "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-w99dds",
+   "title": "BRVM : NSIA Banque CI à contre-courant d'un marché sous pression",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTU5wc01ubGV5dFM4WFFfNkZUaEM1c0pGV2htXzFJWERQaWR2RHRPSkFRX0pwMV90allENnJ5R0pZV2lOc0tlLWlfY2l0akJKaF9SSURkaVlsNjVseHR2U3Etb0pBNkUtS0JlYlF2dlNBdEEycXJ2VXhVXzhCMEIzalJtSTlmUVREc01XRWoxcUZhQllwY29xOWV2UkR4MGtjb3kxbVc2MA?oc=5",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-26T15:16:29.000Z",
+   "symbols": [
+    "NSBC"
+   ],
    "status": "done",
    "tries": 1
   },

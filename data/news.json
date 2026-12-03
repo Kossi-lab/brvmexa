@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T06:30:31.131Z",
+ "updatedAt": "2026-12-03T06:45:23.708Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -2185,6 +2185,32 @@
    "rewritten": true
   },
   {
+   "id": "gn-w99dds",
+   "title": "Performance boursière : NSIA Banque CI résiste à la tendance baissière de la BRVM",
+   "summary": "Alors que le marché financier régional affiche une dynamique globalement négative, le titre NSIA Banque CI parvient à se distinguer par une évolution contraire.",
+   "body": [
+    "Dans un contexte marqué par une pression vendeuse sur la Bourse régionale des valeurs mobilières ce 26 novembre 2026, l'action NSIA Banque CI réussit à maintenir une trajectoire divergente.",
+    "Cette résistance du titre bancaire intervient au moment où l'indice boursier subit des tensions baissières, soulignant une dynamique particulière pour cette valeur au sein de la cote."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-w99dds",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-26T15:16:29.000Z",
+   "writtenAt": "2026-12-03T06:45:23.705Z",
+   "symbols": [
+    "NSBC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTU5wc01ubGV5dFM4WFFfNkZUaEM1c0pGV2htXzFJWERQaWR2RHRPSkFRX0pwMV90allENnJ5R0pZV2lOc0tlLWlfY2l0akJKaF9SSURkaVlsNjVseHR2U3Etb0pBNkUtS0JlYlF2dlNBdEEycXJ2VXhVXzhCMEIzalJtSTlmUVREc01XRWoxcUZhQllwY29xOWV2UkR4MGtjb3kxbVc2MA?oc=5",
+    "title": "BRVM : NSIA Banque CI à contre-courant d'un marché sous pression"
+   },
+   "rewritten": true
+  },
+  {
    "id": "sika-65975",
    "title": "La raffinerie Dangote fera ses débuts à la Bourse de Lagos le 1er décembre 2026",
    "summary": "La raffinerie Dangote s'apprête à faire son entrée sur le Nigerian Exchange après une introduction en Bourse marquée par une forte demande des investisseurs.",
@@ -3787,30 +3813,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/sirexe-awards-2026-kone-petroci-et-biovea-en-tete-du-premier-palmares_65880",
     "title": "SIREXE Awards 2026 : Koné, Petroci et Biovea en tête du premier palmarès"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65878",
-   "title": "BRVM : Une dynamique baissière marquée pour 43 titres durant la 46ème semaine",
-   "summary": "Le marché financier régional a traversé une période délicate lors de la 46ème semaine de l'année, marquée par une correction touchant une large majorité de valeurs cotées.",
-   "body": [
-    "La Bourse régionale des valeurs mobilières a clôturé la semaine 46 sur une note négative. Au total, 43 valeurs ont subi des replis, illustrant la phase de correction actuelle qui traverse le marché.",
-    "Ce mouvement baissier s'inscrit dans la continuité des séances précédentes, confirmant une tendance au recul pour un nombre important d'actifs financiers cotés sur la place boursière ouest-africaine."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65878",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-23T09:33:00Z",
-   "writtenAt": "2026-11-23T10:01:06.401Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-semaine-46-une-semaine-difficile-pour-43-valeurs_65878",
-    "title": "BRVM / Semaine 46 : Une semaine difficile pour 43 valeurs"
    },
    "rewritten": true
   }
