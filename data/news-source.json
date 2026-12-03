@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-03T16:46:23.098Z",
+ "updatedAt": "2026-12-03T17:00:46.279Z",
  "items": [
+  {
+   "id": "sika-66125",
+   "title": "Nigeria : PetroChina injecte 500 millions USD dans le 1er projet de GNL flottant du pays",
+   "summary": "Le Nigeria passe un cap nouveau dans son ambition de devenir un acteur incontournable du marché mondial du gaz naturel ...",
+   "url": "https://www.sikafinance.com/marches/nigeria-petrochina-injecte-500-millions-usd-dans-le-1er-projet-de-gnl-flottant-du-pays_66125",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-03T16:51:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66123",
    "title": "L'industrie du cacao ivoirien vaut 1 660 milliards FCFA : Qui contrôle les usines ?",
@@ -4316,20 +4330,6 @@
    "publishedAt": "2026-11-11T17:49:00Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65657",
-   "title": "Recherche scientifique : Ces chercheurs ivoiriens les plus cotés au monde",
-   "summary": "Il fallait y penser. Dans la course mondiale à l'influence scientifique, on ne s'inscrit pas, on est inscrit. Nul dossi...",
-   "url": "https://www.sikafinance.com/marches/recherche-scientifique-ces-chercheurs-ivoiriens-les-plus-cotes-au-monde_65657",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-11T17:11:00Z",
-   "symbols": [],
-   "status": "skip",
    "tries": 1
   }
  ]
