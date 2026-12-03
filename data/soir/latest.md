@@ -1,7 +1,7 @@
-# BRVMexa Soir — mercredi 2 décembre 2026
+# BRVMexa Soir — jeudi 3 décembre 2026
 
-> Script généré automatiquement le 2026-12-03 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (440 mots).
+> Script généré automatiquement le 2026-12-03 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (439 mots).
 
 ## 0:00 · Générique
 
@@ -9,36 +9,32 @@
 
 ## 0:10 · Les titres
 
-Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 2 décembre 2026.
-Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
-Coris Bank International signe la meilleure performance du jour.
-Et dans l’actualité : Abidjan consolide sa position de plaque tournante du thon en Afrique de l'Ouest.
+Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 3 décembre 2026.
+Au programme ce soir : une BRVM quasiment stable.
+Et à la une : Loterie Nationale du Bénin : une dynamique record portée par le numérique.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en hausse de 2,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 2,5 %, et le BRVM Prestige en hausse de 1,8 %.
-Sur l’ensemble de la séance, 27 actions ont progressé, 13 ont reculé et 8 sont restées stables.
-Côté activité, environ 1,7 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 4,1 %, tandis que les Industriels ferme la marche, en baisse de 0,8 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, stable.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
+Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Coris Bank International gagne 7,5 % à 29 815 francs CFA.
-Suivent Solibra CI, en hausse de 7,5 %, et BICI Côte d’Ivoire, en hausse de 7,4 %.
-En bas du tableau, SETAO CI cède 7,3 %, Loterie Nationale du Bénin 5,1 % et SMB CI 2,9 %.
-La valeur la plus échangée du jour est Sonatel, avec 105 021 titres, à 3 950 francs CFA, en hausse de 7,3 %.
-
 ## 2:00 · L’actualité du jour
 
-Dans l’actualité du jour :
+Notre sujet principal ce soir : Loterie Nationale du Bénin : une dynamique record portée par le numérique.
+La Loterie Nationale du Bénin (LNB S.A.) affiche une santé financière robuste au troisième trimestre 2026. Cette performance est soutenue par l'essor des paris en ligne et une gestion rigoureuse des coûts opérationnels.
+Cette tendance s'est nettement accélérée au cours du troisième trimestre, avec des ventes atteignant 28,01 milliards FCFA, marquant une hausse de 15,1 % sur un an. Plus impressionnant encore, la société a franchi, pour la première fois de son histoire, le seuil des 10 milliards FCFA de chiffre d'affaires mensuel en septembre, une performance réitérée en octobre et novembre.
+Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
+En bref :
 Abidjan consolide sa position de plaque tournante du thon en Afrique de l'Ouest. La capitale économique ivoirienne confirme son rôle stratégique dans le secteur halieutique régional en traitant un volume annuel de 400 000 tonnes de thon.
-La Loterie Nationale du Bénin affiche des résultats financiers en forte progression en 2026. La LNB S.
+AFINHAB lève 40 milliards de FCFA sur le marché obligataire. AFINHAB a réussi une levée de fonds de 40 milliards de FCFA, élargissant par la même occasion sa base d'investisseurs internationaux.
 
 ## 3:15 · Le mot de la fin
 
-Le mot du jour : « compte titres ». C’est le compte ouvert auprès d’une SGI qui enregistre les actions et obligations que vous détenez. Il est différent de votre compte bancaire.
+Le mot du jour : « arnaque à l’investissement ». Méfiez-vous de toute personne qui promet des gains rapides et garantis. En bourse, aucun gain n’est garanti, et les ordres passent toujours par une SGI agréée, jamais par un numéro personnel.
 
 ## 3:35 · BRVMexa, partout avec vous
 
