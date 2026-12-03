@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-03T14:45:14.911Z",
+ "updatedAt": "2026-12-03T14:48:31.532Z",
  "sessionDate": "2026-12-03",
- "sessionTime": "14:30",
+ "sessionTime": "14:45",
  "source": "brvm.org",
- "transactionsValue": 2019662840,
- "capitalisationActions": 19145915599380,
- "capitalisationBonds": 13387512596867,
- "advancing": 27,
- "declining": 12,
- "unchanged": 9,
- "totalVolume": 1402213,
+ "transactionsValue": 2038784805,
+ "capitalisationActions": 19043688154380,
+ "capitalisationBonds": 13391247596867,
+ "advancing": 25,
+ "declining": 13,
+ "unchanged": 10,
+ "totalVolume": 1403778,
  "gainers": [
   {
    "symbol": "STAC",
@@ -33,21 +33,35 @@
    "volume": 3095
   },
   {
-   "symbol": "CBIBF",
-   "shortName": "Coris Bank International",
-   "close": 31500,
-   "change": 5.65,
-   "volume": 1521
-  },
-  {
    "symbol": "SHEC",
    "shortName": "Vivo Energy CI",
    "close": 1940,
    "change": 4.86,
    "volume": 910
+  },
+  {
+   "symbol": "CIEC",
+   "shortName": "CIE Côte d’Ivoire",
+   "close": 4560,
+   "change": 4.83,
+   "volume": 3217
   }
  ],
  "losers": [
+  {
+   "symbol": "NTLC",
+   "shortName": "Nestlé CI",
+   "close": 12040,
+   "change": -5.94,
+   "volume": 950
+  },
+  {
+   "symbol": "TTLC",
+   "shortName": "TotalEnergies Marketing CI",
+   "close": 2810,
+   "change": -4.75,
+   "volume": 3191
+  },
   {
    "symbol": "SDSC",
    "shortName": "Africa Global Logistics CI",
@@ -56,32 +70,18 @@
    "volume": 1988
   },
   {
+   "symbol": "BICC",
+   "shortName": "BICI Côte d’Ivoire",
+   "close": 29800,
+   "change": -2.63,
+   "volume": 524
+  },
+  {
    "symbol": "SAFC",
    "shortName": "SAFCA CI",
    "close": 3545,
    "change": -2.34,
    "volume": 6256
-  },
-  {
-   "symbol": "NTLC",
-   "shortName": "Nestlé CI",
-   "close": 12500,
-   "change": -2.34,
-   "volume": 744
-  },
-  {
-   "symbol": "SPHC",
-   "shortName": "SAPH CI",
-   "close": 7500,
-   "change": -1.96,
-   "volume": 3957
-  },
-  {
-   "symbol": "SLBC",
-   "shortName": "Solibra CI",
-   "close": 38000,
-   "change": -1.81,
-   "volume": 745
   }
  ],
  "mostActive": [
@@ -97,7 +97,7 @@
    "shortName": "Bridge Bank Group CI",
    "close": 8400,
    "change": -0.59,
-   "volume": 25554
+   "volume": 25564
   },
   {
    "symbol": "SGBC",
