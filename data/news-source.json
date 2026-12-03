@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T15:45:35.777Z",
+ "updatedAt": "2026-12-03T16:00:33.255Z",
  "items": [
   {
    "id": "sika-66118",
@@ -25,6 +25,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-03T10:59:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-oyz9ex",
+   "title": "9 infos des Bourses africaines : l'action Dangote Refinery perd 10% au lendemain de son introduction",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYnFocnNGbUwtMm80MG1ONWhfTW0yOGMwVzkzcTEySzdoVjg5WTBudlhILTZPS0JHemR2dDRNbVRiM1czVHBFMS15YVZWRExHWG42dEFyckFHa1N5bzl5bUJoY0VmUU1fZVFnS2JQWFJ2UkNxZFAxd3RwUFJXOEVReTFEX0kxNW9XZ2JVcDJRSzVuWlkyYzByOTdLQW1HMU5jVXdocHYyc1phdTJfQ1BBc2t5V0pHZ3hUcXQ3OVpnd0d1TTVzby1vY2NMcWJMZ21QbzN2Y1JR?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-03T10:00:14.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4314,20 +4328,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-11T13:57:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65647",
-   "title": "Côte d’Ivoire : El Niño menace de faire chuter la production de cacao jusqu’à 25%",
-   "summary": "La Côte d'Ivoire, premier producteur mondial de cacao, avec près de 40% de l'approvisionnement mondial, pour...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-el-ni%C3%B1o-menace-de-faire-chuter-la-production-de-cacao-jusqua-25_65647",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-11T12:10:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
