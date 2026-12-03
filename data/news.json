@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T16:15:25.582Z",
+ "updatedAt": "2026-12-03T16:30:27.777Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66120",
+   "title": "Le Nigeria lance un projet de 1,6 milliard de dollars pour étendre son réseau de fibre optique",
+   "summary": "Le pays le plus peuplé d'Afrique mobilise 1,6 milliard USD pour déployer 90 000 km de fibre optique supplémentaires et porter son réseau à 120 000 km d'ici 2030.",
+   "body": [
+    "Le Nigeria s'apprête à investir 1,6 milliard de dollars, l'équivalent de 929 milliards de francs CFA, dans l'agrandissement de son infrastructure numérique terrestre. Ce vaste plan vise à ajouter 90 000 kilomètres de lignes de fibre optique pour atteindre un total de 120 000 kilomètres à travers le pays.",
+    "Pour mener à bien ce chantier, une société dédiée baptisée Bridge Open Access Ltd. a été mise en place. L'État détiendra une part allant de 25 % à 49 % du capital, le reste étant financé par des acteurs privés. Des discussions sont menées avec des bailleurs internationaux tels que la Banque mondiale, la Banque africaine de développement et la Banque européenne pour la reconstruction et le développement, tandis qu'une sélection est en cours pour retenir environ six opérateurs télécoms parmi onze candidats.",
+    "Aujourd'hui, le réseau existant ne couvre qu'un quart des besoins de cette nation de près de 238 millions d'habitants, laissant plus de 20 millions de personnes sans accès adéquat à Internet. Les travaux permettront de faire progresser le taux de pénétration du haut débit jusqu'à 9 % d'ici 2030, tout en améliorant les connexions transfrontalières avec cinq pays voisins : le Tchad, le Niger, le Burkina Faso, le Cameroun et le Bénin.",
+    "Le calendrier de réalisation s'étendra par étapes, avec une première tranche de 3 187 kilomètres attendue pour septembre 2027, avant l'achèvement global du programme prévu à l'horizon 2030."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66120",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-03T16:17:00Z",
+   "writtenAt": "2026-12-03T16:30:27.772Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/nigeria-un-projet-de-1-6-milliard-usd-pour-etendre-le-reseau-de-fibre-optique-a-120-000-km_66120",
+    "title": "Nigeria : Un projet de 1,6 milliard USD pour étendre le réseau de fibre optique à 120 000 km"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66118",
@@ -3773,38 +3799,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/afrique-afreximbank-vise-240-milliards-deuros-daffacturage-pour-financer-les-pme_65896",
     "title": "Afrique : Afreximbank vise 240 milliards d’euros d’affacturage pour financer les PME"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65895",
-   "title": "BRVM : Chute généralisée des indices, la SIB seule valeur dans le vert",
-   "summary": "La bourse régionale a entamé la semaine en forte baisse, avec 40 titres en repli sur 41. La SIB est la seule action à enregistrer une hausse.",
-   "body": [
-    "Le marché financier régional a démarré la semaine dans le rouge vif, prolongeant le mouvement baissier de la semaine précédente. L'ensemble des indicateurs clés s'est nettement replié : le BRVM-Composite recule de 3,32 % à 476,54 points, le BRVM-30 perd 3,30 % à 230,86 points et le BRVM-Prestige décroche de 2,31 % à 182,29 points. Sur 41 valeurs ayant enregistré des mouvements de cours, 40 ont fini la séance en baisse.",
-    "La contraction du cours de Sonatel Sénégal a lourdement pesé sur la cote, amputant la capitalisation globale du marché de 140 milliards FCFA. Plusieurs sociétés ont d'ailleurs subi des décrochages supérieurs à 7 %. La plus forte baisse est signée Coris Bank International BF (-7,49 % à 25 445 FCFA), suivie de près par BOA Bénin (-7,48 % à 8 415 FCFA), NEI-CEDA (-7,37 % à 1 760 FCFA), BIIC (-7,33 % à 6 950 FCFA) et Nestlé CI (-7,03 % à 11 900 FCFA).",
-    "À l'encontre de cette tendance générale, la SIB s'impose comme la seule satisfaction du jour. Le titre progresse de 1,16 % pour s'établir à 8 295 FCFA, constituant l'unique progression de la séance. Du côté des volumes, les transactions globales ont totalisé 1,43 milliard FCFA. Sonatel Sénégal a concentré l'essentiel de l'attention des investisseurs avec 351,54 millions FCFA échangés, représentant 24,51 % de la valeur totale négociée."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65895",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-23T16:52:00Z",
-   "writtenAt": "2026-11-23T17:01:08.877Z",
-   "symbols": [
-    "BICB",
-    "BOAB",
-    "CBIBF",
-    "NEIC",
-    "NTLC",
-    "SNTS"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-la-sib-fait-figure-d-exception-dans-un-marche-en-repli_65895",
-    "title": "BRVM : La SIB fait figure d'exception dans un marché en repli"
    },
    "rewritten": true
   }
