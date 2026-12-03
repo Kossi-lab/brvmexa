@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T09:15:19.347Z",
+ "updatedAt": "2026-12-03T09:30:36.706Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,55 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-ydlc8p",
+   "title": "AFINHAB réalise une double cotation historique à la BRVM et à la Bourse de Luxembourg",
+   "summary": "L'institution AFINHAB marque une étape inédite en Afrique de l'Ouest en introduisant son second emprunt social simultanément sur les places boursières d'Abidjan et de Luxembourg.",
+   "body": [
+    "Ce 3 décembre 2026, AFINHAB a franchi une nouvelle étape stratégique avec le lancement de son deuxième « Social Bond ». Cette opération se distingue par une double cotation, une première pour un émetteur d'Afrique de l'Ouest, reliant ainsi la Bourse régionale des valeurs mobilières (BRVM) au marché luxembourgeois.",
+    "Cette initiative témoigne de la volonté de l'institution de diversifier ses canaux de financement tout en renforçant sa visibilité internationale. En choisissant de porter cet emprunt social sur deux places financières majeures, AFINHAB confirme son engagement dans le développement d'instruments financiers à impact."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-ydlc8p",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-03T09:20:03.000Z",
+   "writtenAt": "2026-12-03T09:30:27.165Z",
+   "symbols": [],
+   "origin": {
+    "name": "Financial Afrik",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVUtJSDVGSE5rQ2lVS0ZUQlg5cUl4SWNsY0NrVGZhLS1fTDNHSkF0T1hRaXhIMmFBenZZa2RrUDNNVUd4OFEwaUoxTy1VemVJZHkybERsWENJd1ZxamRrTW94UDV6QTB2ZVAxLVMzNWJwNTE4YnBVQkJ5d3ZGcEctMkFNanFlVVNHVFlITFhmWktwbDR6T1lEQTI3TkZmRm5KWmpHRERvVWd3aWgtRXNSNHNuZmhFZUhMVWhMMmFTUlRXSkloTkxoSE9NcmY0bF9qamVVSmZBN3N2YW11OGFEY3BBVUZTUTJIOFhlcllOazJOT25pRWpQSzBjTk9xaW1KWWd4SmFpTUdYZw?oc=5",
+    "title": "AFINHAB réussit la double cotation de son deuxième Social Bond à la BRVM et à la Bourse de Luxembourg, une première en Afrique de l’Ouest"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66104",
+   "title": "La BAD débloque 250 millions de dollars pour booster la mobilité verte en Afrique",
+   "summary": "La Banque africaine de développement lance la Facilité pour la mobilité verte en Afrique, dotée de 250 millions USD, pour stimuler les transports durables et attirer les investissements privés sur le continent.",
+   "body": [
+    "Face aux enjeux de l'urbanisation et de la dépendance aux énergies fossiles, la Banque africaine de développement (BAD) a approuvé une enveloppe de 250 millions de dollars (145 milliards FCFA) pour soutenir la Facilité pour la mobilité verte en Afrique (GMFA). Ce programme vise à encourager des solutions de transport moins carbonées, comme les véhicules électriques et les infrastructures de recharge, avec l'objectif de mobiliser au total près de 600 millions de dollars d'investissements.",
+    "Le dispositif, qui sera testé au Sénégal, au Nigeria, au Kenya, au Maroc, au Rwanda et en Afrique du Sud, repose sur un mécanisme de financement mixte. Il combine des investissements directs pour les projets et une assistance technique financée par plusieurs fonds partenaires. Cette stratégie cherche à réduire les risques pour les acteurs privés sur un marché dont le potentiel est estimé entre 90 et 100 milliards de dollars d'ici 2040.",
+    "Au-delà de l'impact environnemental, avec plus de 4 millions de tonnes de CO2 évitées, le projet mise sur le développement industriel local. La BAD prévoit la création de plus de 21 000 emplois, dont une part significative sera réservée aux jeunes et aux femmes, tout en favorisant l'émergence de compétences techniques liées à l'assemblage et à la maintenance de flottes de transport propres."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66104",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-03T09:06:00Z",
+   "writtenAt": "2026-12-03T09:30:36.702Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/afrique-la-bad-mobilise-jusqua-250-millions-usd-pour-soutenir-la-mobilite-verte_66104",
+    "title": "Afrique : La BAD mobilise jusqu’à 250 millions USD pour soutenir la mobilité verte"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66102",
@@ -3763,56 +3812,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/sirexe-awards-2026-petroci-holding-doublement-recompensee_65883",
     "title": "SIREXE Awards 2026 : PETROCI Holding doublement récompensée"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65882",
-   "title": "Marchés des matières premières : le robusta chute et le pétrole poursuit son repli",
-   "summary": "La 47e semaine de l'année a été marquée par une baisse généralisée des matières premières, le café robusta atteignant un plus bas de trois ans tandis que le pétrole subit un troisième recul hebdomadaire consécutif.",
-   "body": [
-    "Le café robusta a enregistré une chute de 9,7 % sur la semaine, clôturant à 2 881 dollars la tonne. Ce repli s'explique par une révision à la hausse de la production vietnamienne pour la campagne 2026/27, désormais estimée à 2,1 millions de tonnes, ainsi que par une activité spéculative accrue. Parallèlement, le cours du pétrole Brent a reculé de 3,4 % pour atteindre 92,57 dollars, sous l'effet d'un rapport de l'Agence internationale de l'énergie prévoyant un excédent d'offre mondial.",
-    "D'autres commodités ont également souffert, à l'image du sucre qui perd 7,5 % et de l'huile de palme qui recule de 7,3 % en raison de stocks malaisiens record. À l'inverse, le cacao et l'arabica ont fait preuve d'une meilleure résistance, affichant des baisses plus contenues de respectivement 0,7 % et 0,9 % sur la période."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65882",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-23T10:59:00Z",
-   "writtenAt": "2026-11-23T11:15:34.860Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/sika-commodities-weekly-46-le-robusta-tombe-a-un-plus-bas-de-plusieurs-annees_65882",
-    "title": "SIKA COMMODITIES WEEKLY 46 : Le robusta tombe à un plus bas de plusieurs années"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-16kqb1u",
-   "title": "Coris Bank International Côte d'Ivoire en route vers une introduction à la BRVM",
-   "summary": "La filiale ivoirienne de Coris Bank International s'apprête à faire son entrée sur le marché financier régional.",
-   "body": [
-    "La banque Coris Bank International Côte d'Ivoire a officiellement enclenché le processus pour rejoindre la Bourse régionale des valeurs mobilières (BRVM). Cette démarche stratégique s'effectue par le biais d'une offre publique.",
-    "L'annonce, rendue publique le 23 novembre 2026, marque une étape importante pour l'institution financière qui s'apprête ainsi à ouvrir son capital aux investisseurs du marché ouest-africain."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-16kqb1u",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-23T10:55:08.000Z",
-   "writtenAt": "2026-11-23T11:15:42.774Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYVd6eE1PWGVJcGxoTFlPUXlxVUdWc0p3WnhVTFdrTTJiZEJYbnRkbllBdXVjWVVySFBqMkd2ano1cDZweThJT1gxZjUzZlFRa25hencxeXVnbEdmZFo1NmFUOG9mRGVpUndGNll4Sm5JSEZGVjY2UGI3M2NmYW91NTZMWVdVX0doU0pnNERBZVBhcGtFQjJwdXdJOGVlY0hENUFYdHVjZTB2TVNnamk4LTZKb0dDaXpYdXh5NzJkNzJFWVljZGZxRGZkbzFqNVlYMVpOai1mS3d4cnVTOUVWUjgxRmVGblhmaWl3MDRScWtOU0NXRWc?oc=5",
-    "title": "Coris Bank International CI prépare son introduction à la BRVM à travers une off"
    },
    "rewritten": true
   }

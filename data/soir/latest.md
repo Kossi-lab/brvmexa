@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 3 décembre 2026
 
-> Script généré automatiquement le 2026-12-03 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (439 mots).
+> Script généré automatiquement le 2026-12-03 à 09:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (457 mots).
 
 ## 0:00 · Générique
 
@@ -29,8 +29,8 @@ La Loterie Nationale du Bénin (LNB S.A.) affiche une santé financière robuste
 Cette tendance s'est nettement accélérée au cours du troisième trimestre, avec des ventes atteignant 28,01 milliards FCFA, marquant une hausse de 15,1 % sur un an. Plus impressionnant encore, la société a franchi, pour la première fois de son histoire, le seuil des 10 milliards FCFA de chiffre d'affaires mensuel en septembre, une performance réitérée en octobre et novembre.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-Abidjan consolide sa position de plaque tournante du thon en Afrique de l'Ouest. La capitale économique ivoirienne confirme son rôle stratégique dans le secteur halieutique régional en traitant un volume annuel de 400 000 tonnes de thon.
-AFINHAB lève 40 milliards de FCFA sur le marché obligataire. AFINHAB a réussi une levée de fonds de 40 milliards de FCFA, élargissant par la même occasion sa base d'investisseurs internationaux.
+AFINHAB réalise une double cotation historique à la BRVM et à la Bourse de Luxembourg. L'institution AFINHAB marque une étape inédite en Afrique de l'Ouest en introduisant son second emprunt social simultanément sur les places boursières d'Abidjan et de Luxembourg.
+La BAD débloque 250 millions de dollars pour booster la mobilité verte en Afrique. La Banque africaine de développement lance la Facilité pour la mobilité verte en Afrique, dotée de 250 millions USD, pour stimuler les transports durables et attirer les investissements privés sur le continent.
 
 ## 3:15 · Le mot de la fin
 
