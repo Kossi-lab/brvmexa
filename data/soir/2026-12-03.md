@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 3 décembre 2026
 
-> Script généré automatiquement le 2026-12-03 à 16:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (592 mots).
+> Script généré automatiquement le 2026-12-03 à 16:46 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (598 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La Loterie Nationale du Bénin (LNB S.A.) affiche une santé financière robuste
 Cette tendance s'est nettement accélérée au cours du troisième trimestre, avec des ventes atteignant 28,01 milliards FCFA, marquant une hausse de 15,1 % sur un an. Plus impressionnant encore, la société a franchi, pour la première fois de son histoire, le seuil des 10 milliards FCFA de chiffre d'affaires mensuel en septembre, une performance réitérée en octobre et novembre.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Côte d'Ivoire : l'industrie du cacao pèse 1 660 milliards FCFA. L'industrie cacaoyère ivoirienne atteint une valeur de 1 660 milliards FCFA, alors que le pays cherche à renforcer sa position au-delà de la production brute.
 Le Nigeria lance un projet de 1,6 milliard de dollars pour étendre son réseau de fibre optique. Le pays le plus peuplé d'Afrique mobilise 1,6 milliard USD pour déployer 90 000 km de fibre optique supplémentaires et porter son réseau à 120 000 km d'ici 2030.
-Inauguration de l'usine de dessalement des Mamelles au Sénégal. Le président Bassirou Diomaye Faye a inauguré l'usine de dessalement des Mamelles, destinée à sécuriser l'approvisionnement en eau potable de Dakar.
 
 ## 3:15 · Le mot de la fin
 

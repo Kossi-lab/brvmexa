@@ -1,6 +1,36 @@
 {
- "updatedAt": "2026-12-03T16:30:27.773Z",
+ "updatedAt": "2026-12-03T16:46:23.098Z",
  "items": [
+  {
+   "id": "sika-66123",
+   "title": "L'industrie du cacao ivoirien vaut 1 660 milliards FCFA : Qui contrôle les usines ?",
+   "summary": "La Côte d'Ivoire ne veut plus seulement être le premier producteur mondial de fèves de cacao. Elle entend égaleme...",
+   "url": "https://www.sikafinance.com/marches/l-industrie-du-cacao-ivoirien-vaut-1-660-milliards-fcfa-qui-controle-les-usines-_66123",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-03T16:42:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66122",
+   "title": "BRVM : L'élan haussier se prolonge sous l'impulsion de Sonatel",
+   "summary": "Le courant acheteur reste porteur à la BRVM ce jeudi 3 décembre, inscrivant la séance dans le sillage de l'embellie obs...",
+   "url": "https://www.sikafinance.com/marches/brvm-l-elan-haussier-se-prolonge-sous-l-impulsion-de-sonatel_66122",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-03T16:32:00Z",
+   "symbols": [
+    "SNTS"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66120",
    "title": "Nigeria : Un projet de 1,6 milliard USD pour étendre le réseau de fibre optique à 120 000 km",
@@ -4300,36 +4330,6 @@
    "publishedAt": "2026-11-11T17:11:00Z",
    "symbols": [],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "sika-65655",
-   "title": "BRVM : SICABLE s'illustre dans une séance de reprise",
-   "summary": "La BRVM retrouve des couleurs après le repli marqué de la veille. Ses trois principaux indices renouent avec le vert, m...",
-   "url": "https://www.sikafinance.com/marches/brvm-sicable-s-illustre-dans-une-seance-de-reprise_65655",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-11T16:44:00Z",
-   "symbols": [
-    "CABC"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65654",
-   "title": "Youssouf Fadiga, DG de la BNI : '' Notre ambition est d'être un partenaire financier de référence des secteurs extractifs et énergétiques ''",
-   "summary": "Youssouf Fadiga, Directeur général de la BNI (Banque nationale d'investissement) : ''Notre ambition est d'être un parten...",
-   "url": "https://www.sikafinance.com/marches/youssouf-fadiga-dg-de-la-bni---notre-ambition-est-d-etre-un-partenaire-financier-de-reference-des-secteurs-extractifs-et-energetiques--_65654",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-11T16:08:00Z",
-   "symbols": [],
-   "status": "done",
    "tries": 1
   }
  ]
