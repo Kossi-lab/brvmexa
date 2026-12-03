@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T15:00:23.665Z",
+ "updatedAt": "2026-12-03T15:15:47.657Z",
  "items": [
   {
    "id": "pin-lemag-n1",
@@ -17,6 +17,31 @@
     "19 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66118",
+   "title": "Inauguration de l'usine de dessalement des Mamelles au Sénégal",
+   "summary": "Le président Bassirou Diomaye Faye a inauguré l'usine de dessalement des Mamelles, destinée à sécuriser l'approvisionnement en eau potable de Dakar.",
+   "body": [
+    "Le chef de l'État sénégalais, Bassirou Diomaye Faye, a inauguré le 3 décembre 2026 l'usine de dessalement d'eau de mer des Mamelles, au terme de plus de cinq années de chantier. Lancé sous l'administration précédente de Macky Sall, cet ouvrage pionnier dans le pays dispose actuellement d'un volume de production journalier de 50 000 mètres cubes, avec une perspective d'extension à 100 000 mètres cubes.",
+    "Cette nouvelle infrastructure a pour mission de sécuriser la desserte en eau de seize communes du département de Dakar, parmi lesquelles figurent Ouakam, Ngor, Yoff et les Almadies. Elle doit pallier les récurrentes difficultés d'approvisionnement et réduire la pression sur les sources conventionnelles, dans un contexte de forte croissance démographique et d'expansion urbaine.",
+    "Fonctionnant grâce à la technique de l'osmose inverse, le site intègre un mécanisme de récupération d'énergie de 46 %, estimé à environ 3,5 milliards de FCFA d'économies annuelles sur les charges opérationnelles. Le projet global comprend par ailleurs le renouvellement d'environ 420 kilomètres de canalisations."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66118",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-03T14:01:00Z",
+   "writtenAt": "2026-12-03T15:15:47.653Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/senegal-lusine-de-dessalement-deau-de-mer-des-mamelles-inauguree-apres-plus-de-5-ans-de-travaux_66118",
+    "title": "Sénégal : L’usine de dessalement d’eau de mer des Mamelles inaugurée après plus de 5 ans de travaux"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66109",
@@ -3784,32 +3809,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/telecoms-orange-cote-divoire-mise-sur-la-transparence-pour-consolider-la-confiance-des-consommateurs_65892",
     "title": "Télécoms : Orange Côte d’Ivoire mise sur la transparence pour consolider la confiance des consommateurs"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-i40t2e",
-   "title": "Coris Holding ajuste sa participation dans Coris Bank CI après l'OPV",
-   "summary": "À l'issue de l'offre publique de vente de Coris Bank CI, Coris Holding verra sa part dans le capital de la filiale évoluer pour atteindre 64,6 %.",
-   "body": [
-    "La structure Coris Holding s'apprête à modifier la répartition de son actionnariat au sein de Coris Bank CI. Cette opération intervient dans le cadre de l'offre publique de vente (OPV) lancée par l'établissement bancaire sur le marché financier régional.",
-    "Une fois ce processus finalisé, la participation de Coris Holding dans le capital de la banque sera ramenée à un niveau de 64,6 %."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-i40t2e",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-23T13:27:00.000Z",
-   "writtenAt": "2026-11-23T13:46:19.966Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "AGENCE ECOFIN",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQVpaTFJaa3BsMDR6NElvalBDQVZ6R3M4YXI0UE9VaTJRMUZtQ0R4TGdjMEdTVno4R1ZKSjlMWV9LQ1hOR3hBd2dfM1I5akp6eURWQU5ueE91RE10VXVZVzRfRWRKX3U5YjV6ZTB1bzhVcVB2clJxX1dtbjFBdl9uVEMyTmVDbUVfby1SM0MyLWluNWZOWHd0Slh5dGRhbElCZ0VSY2EtWHM4cG96V1Nha1F0cmQ1dXdYdHZnbzJZRmtKUGhXOEZyMmxEN19wbzNqcmZELWJQYw?oc=5",
-    "title": "BRVM : Coris Holding ramènera sa participation à 64,6 % après l’OPV de Coris Bank CI"
    },
    "rewritten": true
   }

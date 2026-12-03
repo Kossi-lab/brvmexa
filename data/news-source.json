@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-03T15:00:23.656Z",
+ "updatedAt": "2026-12-03T15:15:47.654Z",
  "items": [
+  {
+   "id": "sika-66118",
+   "title": "Sénégal : L’usine de dessalement d’eau de mer des Mamelles inaugurée après plus de 5 ans de travaux",
+   "summary": "Au Sénégal, après plus de cinq années de travaux, l'usine de dessalement d'eau de mer des Mamelles, a été inaugurée le ...",
+   "url": "https://www.sikafinance.com/marches/senegal-lusine-de-dessalement-deau-de-mer-des-mamelles-inauguree-apres-plus-de-5-ans-de-travaux_66118",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-03T14:01:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66109",
    "title": "Togo : La BOAD injecte 45 milliards FCFA supplémentaires dans la mécanisation et l’irrigation agricoles",
@@ -4314,20 +4328,6 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-11-11T12:10:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65646",
-   "title": "Nigeria : La raffinerie Dangote séduit les investisseurs avec 4,1 milliards USD de souscriptions à l’IPO",
-   "summary": "La raffinerie de Dangote ne se contente pas de bouleverser le paysage énergétique africain. Elle s'apprête également à ...",
-   "url": "https://www.sikafinance.com/marches/nigeria-la-raffinerie-dangote-seduit-les-investisseurs-avec-4-1-milliards-usd-de-souscriptions-a-lipo_65646",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-11T12:03:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 3 décembre 2026
 
-> Script généré automatiquement le 2026-12-03 à 15:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (584 mots).
+> Script généré automatiquement le 2026-12-03 à 15:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (583 mots).
 
 ## 0:00 · Générique
 
@@ -28,7 +28,7 @@ Du côté des secteurs, meilleur score pour les Services publics, en hausse de 4
 Dans le haut du tableau, SETAO CI gagne 6,2 % à 2 300 francs CFA.
 Suivent CFAO Motors CI, en hausse de 5,8 %, et Erium CI, en hausse de 5,7 %.
 En bas du tableau, Nestlé CI cède 5,9 %, TotalEnergies Marketing CI 4,8 % et Africa Global Logistics CI 3,6 %.
-La valeur la plus échangée du jour est Sonatel, avec 77 756 titres, à 4 080 francs CFA, en hausse de 3,3 %.
+La valeur la plus échangée du jour est Sonatel, avec 78 041 titres, à 4 080 francs CFA, en hausse de 3,3 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ La Loterie Nationale du Bénin (LNB S.A.) affiche une santé financière robuste
 Cette tendance s'est nettement accélérée au cours du troisième trimestre, avec des ventes atteignant 28,01 milliards FCFA, marquant une hausse de 15,1 % sur un an. Plus impressionnant encore, la société a franchi, pour la première fois de son histoire, le seuil des 10 milliards FCFA de chiffre d'affaires mensuel en septembre, une performance réitérée en octobre et novembre.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Inauguration de l'usine de dessalement des Mamelles au Sénégal. Le président Bassirou Diomaye Faye a inauguré l'usine de dessalement des Mamelles, destinée à sécuriser l'approvisionnement en eau potable de Dakar.
 Togo : La BOAD renforce son soutien à la mécanisation et à l'irrigation agricoles. La Banque ouest-africaine de développement accorde 45 milliards FCFA additionnels au Togo pour financer la troisième phase de son programme de modernisation agricole.
-Forte progression du titre Sonatel à la Bourse régionale des valeurs mobilières. L'action Sonatel enregistre une hausse marquée ce 3 décembre 2026, s'approchant désormais du seuil symbolique des 4 000 FCFA.
 
 ## 3:15 · Le mot de la fin
 
