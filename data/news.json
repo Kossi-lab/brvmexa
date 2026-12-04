@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T09:30:23.620Z",
+ "updatedAt": "2026-12-04T09:37:10.957Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66135",
+   "title": "Lancement de la deuxième saison du programme entrepreneurial Les Nouveaux Boss",
+   "summary": "La seconde édition de l'émission Les Nouveaux Boss débute ce 4 décembre 2026 sur TV5MONDE, offrant une vitrine internationale aux jeunes entrepreneurs africains.",
+   "body": [
+    "Dès ce vendredi 4 décembre 2026, TV5MONDE diffuse la nouvelle saison du concours panafricain Les Nouveaux Boss. Ce programme vise à propulser de jeunes créateurs d'entreprises en leur offrant une visibilité internationale et un accompagnement stratégique. Près d'un millier de candidats ont postulé pour cette édition, dont 40 ont été sélectionnés pour présenter leurs innovations dans des secteurs variés comme la fintech, l'agritech ou la santé.",
+    "Le jury, composé d'experts tels qu'A'Salfo, Régis Bamba et Evelyne Dioh Simpa, évaluera le potentiel de croissance des projets. Les candidats retenus intégreront La Station en Côte d'Ivoire pour bénéficier de mentorat et de masterclass. À l'issue du parcours, les finalistes présenteront leurs dossiers devant des investisseurs internationaux, avec l'ambition de transformer leurs idées en entreprises durables, à l'image de la première édition qui a permis aux participants de lever plus de 3 millions d'euros."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66135",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T09:17:00Z",
+   "writtenAt": "2026-12-04T09:37:10.954Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/un-jury-d-exception-a-la-recherche-des-futurs-leaders-africains_66135",
+    "title": "Un jury d'exception à la recherche des futurs leaders africains"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66132",
@@ -3777,33 +3801,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-laustralien-metalsgrove-identifie-7-cibles-auriferes-et-prepare-des-forages-des-2027_65915",
     "title": "Côte d’Ivoire : L’australien MetalsGrove identifie 7 cibles aurifères et prépare des forages dès 2027"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65914",
-   "title": "Côte d'Ivoire : le réseau électrique vise la certification ISO 24001 d'ici mars 2028 grâce au projet NEDA",
-   "summary": "Dans le cadre du projet NEDA, la Côte d'Ivoire ambitionne de faire certifier ses infrastructures électriques ISO 24001 d'ici mars 2028, tout en sécurisant sa transition numérique.",
-   "body": [
-    "D'ici mars 2028, le système électrique ivoirien entend obtenir la norme ISO 24001 pour la sécurité de ses installations stratégiques, ce qui constituerait une première sur le continent africain. Cette perspective a été mise en avant par Jean Marc Adjei, expert au Groupe de la Banque mondiale, lors du Salon international des ressources extractives et énergétiques tenu le 20 novembre 2026 à Abidjan. Pour prémunir le réseau des attaques informatiques liées à sa numérisation, les autorités ivoiriennes et l'institution financière ont développé une stratégie nationale de cybersécurité, matérialisée par des ajustements législatifs et la création d'une sous-direction spécialisée.",
-    "Cette modernisation repose sur le programme national d'électrification et d'accès numérique (NEDA), financé à hauteur de 400 millions de dollars US, dont 300 millions apportés par la Banque mondiale et 100 millions par l'État ivoirien. Le projet a déjà permis de déployer plus de 350 000 compteurs communicants. De plus, la numérisation complète des équipements de distribution dans le nord et l'ouest du pays offre aux techniciens de la Compagnie ivoirienne d'électricité la possibilité de superviser le réseau en temps réel et d'intervenir à distance pour réduire les coupures.",
-    "L'efficacité des réformes engagées permet également d'attirer des capitaux additionnels. L'Italie s'est engagée à apporter 150 millions de dollars US supplémentaires, tandis que d'autres partenaires préparent une enveloppe de 300 millions de dollars US pour soutenir les infrastructures énergétiques et digitales. Par ailleurs, des bailleurs comme la Banque africaine de développement, représentée par Jean Pierre Gashami, favorisent désormais une approche régionale globale intégrant l'énergie, le numérique et d'autres secteurs prioritaires."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65914",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-24T14:57:00Z",
-   "writtenAt": "2026-11-24T15:50:34.504Z",
-   "symbols": [
-    "CIEC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/energie-numerique-avant-mars-2028-la-cote-divoire-sera-le-1er-reseau-electrique-africain-certifie-iso-24001_65914",
-    "title": "Énergie numérique : ‘’Avant mars 2028, la Côte d’Ivoire sera le 1er réseau électrique africain certifié’’ ISO 24001"
    },
    "rewritten": true
   }

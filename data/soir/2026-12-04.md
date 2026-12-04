@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 4 décembre 2026
 
-> Script généré automatiquement le 2026-12-04 à 09:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (426 mots).
+> Script généré automatiquement le 2026-12-04 à 09:37 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (419 mots).
 
 ## 0:00 · Générique
 
@@ -29,8 +29,8 @@ La Bourse régionale poursuit sa dynamique positive ce jeudi 3 décembre. Porté
 Cette tendance favorable s'est traduite par une progression marquée des indicateurs de référence. Le BRVM-Composite a ainsi gagné 1,08 % pour atteindre 485,62 points, tandis que le BRVM-30 a progressé de 1,34 % à 235,92 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Lancement de la deuxième saison du programme entrepreneurial Les Nouveaux Boss. La seconde édition de l'émission Les Nouveaux Boss débute ce 4 décembre 2026 sur TV5MONDE, offrant une vitrine internationale aux jeunes entrepreneurs africains.
 Côte d’Ivoire : 60 milliards FCFA de l’AFD pour les transports et le climat. La Côte d'Ivoire et l'Agence française de développement ont signé deux accords de prêt totalisant 60 milliards FCFA pour moderniser les transports à Bouaké et renforcer la surveillance météorologique nationale.
-La BCEAO lance son programme de stages 2027 pour les étudiants de l'UMOA. La Banque centrale des États de l'Afrique de l'Ouest invite les étudiants en Master 2 à postuler pour son programme de stages 2027 avant le 31 décembre 2026.
 
 ## 3:15 · Le mot de la fin
 
