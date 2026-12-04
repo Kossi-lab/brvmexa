@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T07:19:10.448Z",
+ "updatedAt": "2026-12-04T07:30:23.110Z",
  "items": [
   {
    "id": "gn-pfcddy",
@@ -102,6 +102,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1bkqz72",
+   "title": "Saph Côte d'Ivoire (SPHC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVWZyMmlqQ1JyNjFwRnlINzU3WEp4VDh1Ykszano4RXU1TzJSa3RTaklKVWN1UTZDNllocVY4d05fcDNXdVN1M0pyWDE1RU9zS2xLSzN0UEtuZVE5RExzR1N5amN3QQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-03T14:10:14.000Z",
+   "symbols": [
+    "SPHC"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "sika-66118",
@@ -2743,20 +2759,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1645qsk",
-   "title": "La BRVM n'est pas PetronPay, et les arbres ne montent pas jusqu'au ciel",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3ZITU1GaUxYcmFjbVllMEloUHBBZG5GX3Jhb0Z0VnVNZmQ5RzlSdF9GQU1aclkzSmZwVnJXaG80Z2hFVHZSWGZ0VDNFQXRzUU9OWUlFTzdDYmhEdmJfRGJEcjBlbURzU1NLNVdqQnhGTWE4TE1KYmNEb2tqME1TZ01oWlVDZ25jdU1XU0RYQlJRWkMyNW05Yy1KU3M3NV90eUJkUmhiT2c0cllram44WkFMcVhwUQ?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T12:52:00.000Z",
-   "symbols": [],
-   "status": "skip",
-   "tries": 1
-  },
-  {
    "id": "gn-2p1cl9",
    "title": "Premier Agri Green Bond de l’UEMOA : SWAMI AGRI franchit une étape historique à la BRVM",
    "summary": null,
@@ -2838,6 +2840,20 @@
    "publishedAt": "2026-11-20T08:00:00.000Z",
    "symbols": [],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1645qsk",
+   "title": "La BRVM n'est pas PetronPay, et les arbres ne montent pas jusqu'au ciel",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3ZITU1GaUxYcmFjbVllMEloUHBBZG5GX3Jhb0Z0VnVNZmQ5RzlSdF9GQU1aclkzSmZwVnJXaG80Z2hFVHZSWGZ0VDNFQXRzUU9OWUlFTzdDYmhEdmJfRGJEcjBlbURzU1NLNVdqQnhGTWE4TE1KYmNEb2tqME1TZ01oWlVDZ25jdU1XU0RYQlJRWkMyNW05Yy1KU3M3NV90eUJkUmhiT2c0cllram44WkFMcVhwUQ?oc=5",
+   "image": null,
+   "source": "AGENCE ECOFIN",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-20T08:00:00.000Z",
+   "symbols": [],
+   "status": "skip",
    "tries": 1
   },
   {
@@ -4315,20 +4331,6 @@
    "symbols": [
     "SNTS"
    ],
-   "status": "new",
-   "tries": 0
-  },
-  {
-   "id": "gn-1kamwte",
-   "title": "La BRVM reporte à 2027 le lancement de son marché de produits dérivés",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFU0dDNPMG5vdlVhXzZfV2NqWGNtSWV0amVLdXA5RVh4MVlydGVWcFJjdk83LWdmaUtiQnQta1ZKenliamVpbnhYQ2NqYkVHTzd4YWQ5UHhYMGFGX1pCbW44cmxFS3gwOXktelZ3Tm92VWZ5cWdRbmI4bGFvNGhKTmdmXzIxQzc3OTlXM1BBZ2t1VmU4RFlPYlpGMXE2cjNqWF9TdFJmLS1vNmwyOV81SjVpNV9va1lqa1NQUXNEc2FQVUdmZFVfZQ?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-05T08:00:00.000Z",
-   "symbols": [],
    "status": "new",
    "tries": 0
   }
