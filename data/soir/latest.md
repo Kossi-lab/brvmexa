@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 4 décembre 2026
 
-> Script généré automatiquement le 2026-12-04 à 15:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (540 mots).
+> Script généré automatiquement le 2026-12-04 à 15:31 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (547 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La Bourse régionale poursuit sa dynamique positive ce jeudi 3 décembre. Porté
 Cette tendance favorable s'est traduite par une progression marquée des indicateurs de référence. Le BRVM-Composite a ainsi gagné 1,08 % pour atteindre 485,62 points, tandis que le BRVM-30 a progressé de 1,34 % à 235,92 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Cybersécurité : la Commission bancaire de l'UMOA impose de nouvelles normes aux institutions. À compter de janvier 2027, les établissements financiers de l'UMOA devront se doter d'une fonction cybersécurité dédiée et nommer un responsable de la sécurité des systèmes d'information (RSSI) sous 18 mois.
 Le nouveau pôle commercial de Gesco à Yopougon opérationnel en février 2027. Le chantier du marché de Gesco, financé à hauteur de 27 milliards FCFA par l'AFD, atteint 96% de réalisation.
-Coris Bank International CI : un engouement marqué auprès de 27 641 investisseurs. La filiale ivoirienne de Coris Bank International a suscité un vif intérêt sur le marché financier régional, mobilisant un total de 27 641 investisseurs.
 
 ## 3:15 · Le mot de la fin
 

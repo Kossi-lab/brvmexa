@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T15:15:36.783Z",
+ "updatedAt": "2026-12-04T15:31:09.901Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66149",
+   "title": "Cybersécurité : la Commission bancaire de l'UMOA impose de nouvelles normes aux institutions",
+   "summary": "À compter de janvier 2027, les établissements financiers de l'UMOA devront se doter d'une fonction cybersécurité dédiée et nommer un responsable de la sécurité des systèmes d'information (RSSI) sous 18 mois.",
+   "body": [
+    "La Commission bancaire de l'UMOA a adopté le 1er décembre 2026 une circulaire renforçant la protection numérique des banques, établissements de crédit et de paiement, ainsi que des holdings financières. Ce texte, applicable dès le 1er janvier 2027, exige la création d'une fonction cybersécurité indépendante de la direction informatique, dotée de ressources humaines et budgétaires propres. Chaque entité devra nommer un RSSI rattaché directement à la direction générale, avec une supervision finale assurée par le conseil d'administration.",
+    "Les institutions disposent d'un délai de 18 mois pour se conformer à ces nouvelles obligations. Elles devront notamment soumettre un plan de mise en conformité sous six mois et instaurer des protocoles stricts en cas d'incident, incluant des délais de notification rapides aux autorités. Le dispositif impose également des tests d'intrusion annuels, une sécurisation accrue des API et un encadrement rigoureux du recours aux prestataires externes et au cloud, face à une cybercriminalité en forte progression sur le continent africain."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66149",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T15:22:00Z",
+   "writtenAt": "2026-12-04T15:31:09.898Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/umoa-les-etablissements-financiers-ont-18-mois-des-janvier-2027-pour-creer-une-fonction-cybersecurite-et-nommer-un-rssi_66149",
+    "title": "UMOA : Les établissements financiers ont 18 mois, dès janvier 2027, pour créer une fonction cybersécurité et nommer un RSSI"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66148",
@@ -3759,32 +3783,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/souverainete-numerique-la-bad-debloque-750-000-usd-pour-doter-la-cedeao-dune-ambassade-regionale-des-donnees-en-sierra-leone_65927",
     "title": "Souveraineté numérique : La BAD débloque 750 000 USD pour doter la CEDEAO d’une ambassade régionale des données en Sierra Leone"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-oxc567",
-   "title": "Coris Bank Bénin lance une opération majeure sur le marché financier régional",
-   "summary": "Coris Bank Bénin procède à une ouverture de capital d'un montant de 19,19 milliards de FCFA sur le marché de la BRVM.",
-   "body": [
-    "La filiale béninoise du groupe bancaire Coris a initié une opération financière d'envergure sur la place boursière régionale. Cette levée de fonds, matérialisée par une ouverture de capital, atteint la valorisation globale de 19,19 milliards de FCFA.",
-    "Cette démarche offre de nouvelles opportunités de placement aux investisseurs désireux de positionner leurs liquidités sur le secteur bancaire ouest-africain, dans le cadre des transactions enregistrées sur le marché financier de l'UEMOA."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-oxc567",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-24T18:02:47.000Z",
-   "writtenAt": "2026-11-24T19:00:30.241Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Bénin Web TV",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oSkZkTUo4dXE0SDNrSmNHcHJIVnNxZXRTSVJmLTFkS1ZrMUdVbGxlQ1ZBTzhmZnJrU1V1VHZuVlVvRXJhYmxjM2xKMlp4TU9NLVlFZFo3aGdBZmY2ZFk3dlFfd29pMnR2OHg4amRB?oc=5",
-    "title": "BRVM : Coris Bank Bénin ouvre son capital pour 19,19 milliards FCFA"
    },
    "rewritten": true
   }
