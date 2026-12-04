@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 3 décembre 2026
 
-> Script généré automatiquement le 2026-12-04 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (596 mots).
+> Script généré automatiquement le 2026-12-04 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (481 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 3 décembre 2026.
 Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
 SETAO CI signe la meilleure performance du jour.
-Et à la une : Loterie Nationale du Bénin : une dynamique record portée par le numérique.
+Et dans l’actualité : Niger : Le FMI clôture son programme 2021-2026 et ouvre la voie à un nouveau cycle financier.
 
 ## 0:30 · La séance
 
@@ -32,11 +32,7 @@ La valeur la plus échangée du jour est Sonatel, avec 78 041 titres, à 4 080 f
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : Loterie Nationale du Bénin : une dynamique record portée par le numérique.
-La Loterie Nationale du Bénin (LNB S.A.) affiche une santé financière robuste au troisième trimestre 2026. Cette performance est soutenue par l'essor des paris en ligne et une gestion rigoureuse des coûts opérationnels.
-Cette tendance s'est nettement accélérée au cours du troisième trimestre, avec des ventes atteignant 28,01 milliards FCFA, marquant une hausse de 15,1 % sur un an. Plus impressionnant encore, la société a franchi, pour la première fois de son histoire, le seuil des 10 milliards FCFA de chiffre d'affaires mensuel en septembre, une performance réitérée en octobre et novembre.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
 Niger : Le FMI clôture son programme 2021-2026 et ouvre la voie à un nouveau cycle financier. Le FMI a validé le dernier examen du programme FEC avec le Niger, autorisant un décaissement de 33 millions de dollars tout en préparant un nouvel accord de 203 millions de dollars.
 Loftyinc Capital mobilise 60 millions USD pour propulser 20 startups africaines. Le fonds Alpha de Loftyinc Capital atteint 60 millions USD pour financer au moins 20 jeunes entreprises innovantes d'ici 2029.
 
