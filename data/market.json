@@ -1,16 +1,117 @@
 {
- "updatedAt": "2026-12-04T09:45:13.404Z",
+ "updatedAt": "2026-12-04T09:48:24.253Z",
  "sessionDate": "2026-12-04",
- "sessionTime": "09:30",
+ "sessionTime": "09:45",
  "source": "brvm.org",
- "transactionsValue": 0,
- "capitalisationActions": 19043688154380,
+ "transactionsValue": 94718665,
+ "capitalisationActions": 19070031680590,
  "capitalisationBonds": 13391247596867,
- "advancing": 0,
- "declining": 0,
- "unchanged": 48,
- "totalVolume": 0,
- "gainers": [],
- "losers": [],
- "mostActive": []
+ "advancing": 11,
+ "declining": 4,
+ "unchanged": 33,
+ "totalVolume": 127926,
+ "gainers": [
+  {
+   "symbol": "BOAC",
+   "shortName": "BOA Côte d’Ivoire",
+   "close": 11595,
+   "change": 1.76,
+   "volume": 53
+  },
+  {
+   "symbol": "SOGC",
+   "shortName": "SOGB CI",
+   "close": 7400,
+   "change": 1.37,
+   "volume": 58
+  },
+  {
+   "symbol": "STBC",
+   "shortName": "SITAB CI",
+   "close": 21000,
+   "change": 0.96,
+   "volume": 95
+  },
+  {
+   "symbol": "SIVC",
+   "shortName": "Erium CI",
+   "close": 1400,
+   "change": 0.72,
+   "volume": 86
+  },
+  {
+   "symbol": "SHEC",
+   "shortName": "Vivo Energy CI",
+   "close": 1950,
+   "change": 0.52,
+   "volume": 233
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "SDCC",
+   "shortName": "SODECI",
+   "close": 10450,
+   "change": -0.95,
+   "volume": 783
+  },
+  {
+   "symbol": "LNBB",
+   "shortName": "Loterie Nationale du Bénin",
+   "close": 3800,
+   "change": -0.52,
+   "volume": 596
+  },
+  {
+   "symbol": "SDSC",
+   "shortName": "Africa Global Logistics CI",
+   "close": 2405,
+   "change": -0.21,
+   "volume": 436
+  },
+  {
+   "symbol": "SAFC",
+   "shortName": "SAFCA CI",
+   "close": 3540,
+   "change": -0.14,
+   "volume": 2
+  }
+ ],
+ "mostActive": [
+  {
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 4085,
+   "change": 0.12,
+   "volume": 7727
+  },
+  {
+   "symbol": "SIBC",
+   "shortName": "Société Ivoirienne de Banque",
+   "close": 7500,
+   "change": 0.07,
+   "volume": 1696
+  },
+  {
+   "symbol": "SDCC",
+   "shortName": "SODECI",
+   "close": 10450,
+   "change": -0.95,
+   "volume": 783
+  },
+  {
+   "symbol": "BBGC",
+   "shortName": "Bridge Bank Group CI",
+   "close": 8400,
+   "change": 0,
+   "volume": 954
+  },
+  {
+   "symbol": "ETIT",
+   "shortName": "Ecobank Transnational (ETI)",
+   "close": 50,
+   "change": 0,
+   "volume": 113243
+  }
+ ]
 }
