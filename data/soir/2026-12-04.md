@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 4 décembre 2026
 
-> Script généré automatiquement le 2026-12-04 à 18:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (533 mots).
+> Script généré automatiquement le 2026-12-04 à 18:16 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (549 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La Bourse régionale poursuit sa dynamique positive ce jeudi 3 décembre. Porté
 Cette tendance favorable s'est traduite par une progression marquée des indicateurs de référence. Le BRVM-Composite a ainsi gagné 1,08 % pour atteindre 485,62 points, tandis que le BRVM-30 a progressé de 1,34 % à 235,92 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-NSIA Banque Côte d'Ivoire renforce son offre Trade Finance pour les PME ivoiriennes. Face à l'essor des échanges internationaux, NSIA Banque Côte d'Ivoire déploie des solutions de financement et de sécurisation adaptées aux besoins des PME locales.
-La French-African Foundation lance l'appel à candidatures pour son programme Young Leaders 2027. La French-African Foundation recrute 30 nouveaux profils pour son édition 2027.
+La fintech Daya lève 2,4 millions USD pour fluidifier les paiements Afrique-Asie. La startup nigériane Daya a bouclé un financement de 2,4 millions USD afin de simplifier les règlements internationaux entre l'Afrique et l'Asie grâce aux stablecoins.
+Robotique : La Chine domine le marché mondial des licornes en 2026. La Chine s'impose comme le leader incontesté de la robotique avec 22 nouvelles licornes créées en 2026, devançant largement les États-Unis dans ce secteur technologique en pleine effervescence.
 
 ## 3:15 · Le mot de la fin
 
