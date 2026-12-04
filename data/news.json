@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T12:45:22.123Z",
+ "updatedAt": "2026-12-04T13:00:33.862Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66140",
+   "title": "Succès record pour l'introduction en bourse de Coris Bank International Côte d'Ivoire",
+   "summary": "L'offre publique de vente de Coris Bank International Côte d'Ivoire a suscité un engouement massif, atteignant 149,1 milliards FCFA de souscriptions pour une clôture anticipée en seulement 2h30.",
+   "body": [
+    "L'opération, lancée le 30 novembre, a attiré 27 641 investisseurs, dépassant largement les attentes initiales. Avec 19,38 millions de titres demandés pour une offre de 8,16 millions d'actions, le taux de couverture a atteint 237,64 %. Cette forte demande a permis de mobiliser 149,1 milliards FCFA, alors que l'offre de départ était fixée à 62,74 milliards FCFA.",
+    "Le prix des actions était différencié, s'établissant à 7 720 FCFA pour le grand public et à 6 175 FCFA pour les employés du groupe. Grâce à un dispositif numérique efficace coordonné par Coris Bourse, l'opération a pu être finalisée prématurément. Les titres seront prochainement admis au compartiment Prestige de la BRVM, sous le code ISIN CI0000010740, après la validation finale de l'AMF-UMOA."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66140",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T12:53:00Z",
+   "writtenAt": "2026-12-04T13:00:33.859Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/coris-international-bank-cote-divoire-149-milliards-fcfa-mobilises-aupres-de-27-641-investisseurs-lors-de-lopv_66140",
+    "title": "Coris International Bank Côte d’Ivoire : 149 milliards FCFA mobilisés auprès de 27 641 investisseurs lors de l’OPV"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66138",
@@ -3770,32 +3796,6 @@
     "name": "BENIN WEB TV",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXBVNHhNY2tDdzRJUVhlSHVKMjFtcUp6NXZUSHdqbFkxQ0JiMFFVWWF6VFJWTDB6V2NBa3N5OVZDNTl6ZTdjWXhzT2lHTzB5ZkhqRm5rTXVjNm9XUkZIbG51NjlJT1BPZTRlRE9fUlVzbGFpcHBUQ1RGVmxzQ0cxMVJR?oc=5",
     "title": "BRVM : Coris Bank Bénin met 20 % de son capital en vente à 4 700 FCFA l’action"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1r6k7i4",
-   "title": "Coris Bank International Bénin lance son ouverture de capital au public",
-   "summary": "Coris Bank International au Bénin propose l'ouverture de son capital au grand public, avec une action fixée à 4 700 FCFA.",
-   "body": [
-    "La filiale béninoise de Coris Bank International a initié une opération financière d'envergure en proposant ses actions directement au public. Cette démarche permet aux investisseurs de participer au capital de l'établissement bancaire.",
-    "Pour cette opération annoncée le 24 novembre 2026, le prix unitaire d'une action a été établi à 4 700 FCFA, offrant ainsi une opportunité d'accessibilité aux épargnants désireux de placer leurs fonds dans le secteur bancaire régional."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1r6k7i4",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-24T16:53:10.000Z",
-   "writtenAt": "2026-11-24T19:00:53.652Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "La Nouvelle Tribune",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGZSRVhBcDVOYlVmZFducW5aX1JxLUtjQi10c2xSdG5yTTBiU0N3ZzJ4bXJ5cUhIMkhBajlJS3JndnRqVF9YQndwVmZHc3MxSnpvOWpFaE1WaHJTWGU2YlQyM3pnUTRTem1IS2c5d3hGQ25jQWE0Y25RVjZEZGZCcVY1cTRsdVBwZ21yRzhxM3JaZW5NOEFKcm03LTZJUVBMalFPVGhLbzlidU9WQUpfMWZqWnVqU1dFV3BiUjhn?oc=5",
-    "title": "Bénin : Coris Bank International ouvre son capital au public à partir de 4 700 FCFA"
    },
    "rewritten": true
   }
