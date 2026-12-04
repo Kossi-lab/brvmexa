@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T16:15:24.597Z",
+ "updatedAt": "2026-12-04T16:30:32.313Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66152",
+   "title": "La French-African Foundation lance l'appel à candidatures pour son programme Young Leaders 2027",
+   "summary": "La French-African Foundation recrute 30 nouveaux profils pour son édition 2027. Les candidats ont jusqu'au 16 décembre 2026 pour postuler à ce programme favorisant les échanges entre l'Afrique et la France.",
+   "body": [
+    "Le programme Young Leaders est ouvert aux décideurs âgés de 28 à 40 ans, qu'ils soient entrepreneurs, dirigeants, chercheurs ou acteurs de la société civile. Les candidats sélectionnés, issus de tout le continent africain et de France, bénéficieront de deux semaines d'immersion intensive, partagées entre le continent africain et Paris, afin de renforcer les réseaux et les partenariats stratégiques.",
+    "Le processus de sélection sera mené par un jury de haut niveau entre janvier et mi-février 2027. Ce dispositif, soutenu par des partenaires économiques et institutionnels tels que Danone, Orange, TotalEnergies et le ministère français de l'Europe et des Affaires étrangères, compte déjà plus de 300 membres au sein de son réseau."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66152",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T16:17:00Z",
+   "writtenAt": "2026-12-04T16:30:32.310Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/young-leaders-2027-la-french-african-foundation-a-la-recherche-de-30-nouveaux-talents_66152",
+    "title": "Young Leaders 2027 : La French-African Foundation à la recherche de 30 nouveaux talents"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66151",
@@ -3761,30 +3785,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/souverainete-numerique-la-bad-debloque-750-000-usd-pour-doter-la-cedeao-dune-ambassade-regionale-des-donnees-en-sierra-leone_65929",
     "title": "Souveraineté numérique : La BAD débloque 750 000 USD pour doter la CEDEAO d’une ambassade régionale des données en Sierra Leone"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65928",
-   "title": "SIREXE 2026 : Orange Cloud & Cyber Solutions renforce la sécurité du réseau électrique ivoirien",
-   "summary": "Lors du SIREXE 2026, Orange Cloud & Cyber Solutions a présenté ses stratégies de cybersécurité pour protéger la transformation numérique du secteur électrique national face aux risques d'intrusions informatiques.",
-   "body": [
-    "Le 20 novembre 2026, à l'occasion du Salon international des ressources extractives et énergétiques (SIREXE) à Abidjan, Ferdinand Tra, président d'Orange Cloud & Cyber Solutions (OCCS), a souligné l'importance de sécuriser les infrastructures énergétiques. Face à la numérisation croissante du réseau, qui compte désormais 5,2 millions d'abonnés et près de 4,9 millions de compteurs intelligents, l'opérateur propose des solutions de surveillance continue pour prévenir les cyberattaques sur les systèmes de pilotage et les données de consommation.",
-    "Pour répondre aux défis de cette transition industrielle, OCCS préconise l'usage de capteurs intelligents et d'un centre opérationnel actif en permanence. Cette approche permet une maintenance prédictive et une détection rapide des anomalies. Par ailleurs, la collaboration entre les secteurs de l'énergie et des télécommunications se renforce, notamment par la mutualisation des infrastructures physiques, comme les poteaux électriques, visant à optimiser les coûts et à consolider la résilience numérique du pays."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65928",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T08:32:00Z",
-   "writtenAt": "2026-11-25T08:45:26.495Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/sirexe-2026-electricite-ferdinand-tra-expose-les-solutions-avancees-de-cyberprotection-d-orange-cloud-cyber-solutions_65928",
-    "title": "SIREXE 2026 / Électricité : Ferdinand Tra expose les solutions avancées de cyberprotection d'Orange Cloud & Cyber Solutions"
    },
    "rewritten": true
   }

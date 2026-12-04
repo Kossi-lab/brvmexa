@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 4 décembre 2026
 
-> Script généré automatiquement le 2026-12-04 à 16:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (558 mots).
+> Script généré automatiquement le 2026-12-04 à 16:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (538 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La Bourse régionale poursuit sa dynamique positive ce jeudi 3 décembre. Porté
 Cette tendance favorable s'est traduite par une progression marquée des indicateurs de référence. Le BRVM-Composite a ainsi gagné 1,08 % pour atteindre 485,62 points, tandis que le BRVM-30 a progressé de 1,34 % à 235,92 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+La French-African Foundation lance l'appel à candidatures pour son programme Young Leaders 2027. La French-African Foundation recrute 30 nouveaux profils pour son édition 2027.
 Financement minier : NSIA Asset Management mise sur l'equity et les marchés de capitaux. Lors du SIREXE 2026, Franck Olivier Diagou a détaillé comment les sociétés de gestion d'actifs peuvent diversifier les sources de financement du secteur extractif en Afrique de l'Ouest.
-Cybersécurité : la Commission bancaire de l'UMOA impose de nouvelles normes aux institutions. À compter de janvier 2027, les établissements financiers de l'UMOA devront se doter d'une fonction cybersécurité dédiée et nommer un responsable de la sécurité des systèmes d'information (RSSI) sous 18 mois.
 
 ## 3:15 · Le mot de la fin
 

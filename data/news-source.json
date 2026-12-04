@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-04T16:15:24.595Z",
+ "updatedAt": "2026-12-04T16:30:32.310Z",
  "items": [
+  {
+   "id": "sika-66152",
+   "title": "Young Leaders 2027 : La French-African Foundation à la recherche de 30 nouveaux talents",
+   "summary": "Jusqu'au 16 décembre 2026, les talents issus du continent africain et de France sont invités à candidater à l'édition 2...",
+   "url": "https://www.sikafinance.com/marches/young-leaders-2027-la-french-african-foundation-a-la-recherche-de-30-nouveaux-talents_66152",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T16:17:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66151",
    "title": "SIREXE 2026 : ‘’Nous ne faisons pas de prêts, mais nous investissons en equity’’, Franck DIAGOU, Directeur Général de NSIA Asset Management",
@@ -4321,20 +4335,6 @@
    "symbols": [
     "ORGT"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65691",
-   "title": "Panne mondiale de Microsoft 365 : 70% des grandes entreprises exposées dans 74 pays",
-   "summary": "Une défaillance technique interne chez le géant informatique américain Microsoft paralyse ses services de messag...",
-   "url": "https://www.sikafinance.com/marches/panne-mondiale-de-microsoft-365-70-des-grandes-entreprises-exposees-dans-74-pays_65691",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-13T08:47:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
