@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 4 décembre 2026
 
-> Script généré automatiquement le 2026-12-04 à 11:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (554 mots).
+> Script généré automatiquement le 2026-12-04 à 11:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (551 mots).
 
 ## 0:00 · Générique
 
@@ -11,24 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 4 décembre 2026.
 Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
-Nestlé CI signe la meilleure performance du jour.
+Erium CI signe la meilleure performance du jour.
 Et à la une : BRVM : L'élan haussier se confirme sous l'impulsion de Sonatel.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 489 points, en hausse de 0,8 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,8 %, et le BRVM Prestige en hausse de 1,1 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 490 points, en hausse de 0,9 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,9 %, et le BRVM Prestige en hausse de 1,0 %.
 Sur l’ensemble de la séance, 23 actions ont progressé, 10 ont reculé et 15 sont restées stables.
-Côté activité, environ 319 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,8 %, tandis que les Industriels ferme la marche, en baisse de 0,5 %.
+Côté activité, environ 365 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,8 %, tandis que les Industriels ferme la marche, en baisse de 0,3 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Nestlé CI gagne 6,3 % à 12 800 francs CFA.
-Suivent Coris Bank International, en hausse de 5,0 %, et Erium CI, en hausse de 4,3 %.
-En bas du tableau, SETAO CI cède 5,4 %, Sucrivoire CI 4,3 % et Ecobank Transnational (ETI) 2,0 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 2 171 titres, à 37 300 francs CFA, en hausse de 0,8 %.
+Dans le haut du tableau, Erium CI gagne 7,2 % à 1 490 francs CFA.
+Suivent Nestlé CI, en hausse de 6,3 %, et Coris Bank International, en hausse de 4,5 %.
+En bas du tableau, SETAO CI cède 5,4 %, Sucrivoire CI 3,6 % et SAFCA CI 1,3 %.
+La valeur la plus échangée du jour est Sonatel, avec 20 937 titres, à 4 100 francs CFA, en hausse de 0,5 %.
 
 ## 2:00 · L’actualité du jour
 
