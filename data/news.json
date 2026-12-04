@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T10:00:35.493Z",
+ "updatedAt": "2026-12-04T10:15:29.777Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66136",
+   "title": "Lancement de la saison 2 de l'émission Les Nouveaux Boss sur TV5MONDE",
+   "summary": "Le programme panafricain Les Nouveaux Boss revient ce 4 décembre 2026 pour révéler les futurs entrepreneurs africains à fort potentiel devant un jury d'experts.",
+   "body": [
+    "Dès le vendredi 4 décembre 2026, la chaîne TV5MONDE diffuse la deuxième saison du concours Les Nouveaux Boss. Ce programme vise à offrir une visibilité internationale à des jeunes entrepreneurs africains issus de secteurs variés tels que la fintech, l'agritech ou la santé. Près d'un millier de candidats ont postulé, dont 40 ont été sélectionnés pour les phases éliminatoires.",
+    "Le jury, composé notamment d'A'Salfo, de Régis Bamba et d'Evelyne Dioh Simpa, évaluera le potentiel de croissance des projets. Les candidats retenus intégreront La Station en Côte d'Ivoire pour bénéficier d'un accompagnement personnalisé. À l'issue du parcours, dix finalistes présenteront leurs innovations devant des investisseurs internationaux, avec l'ambition de transformer leurs idées en entreprises structurantes pour l'économie africaine."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66136",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T10:01:00Z",
+   "writtenAt": "2026-12-04T10:15:29.775Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/un-jury-d-exception-a-la-recherche-des-futurs-leaders-africains_66136",
+    "title": "Un jury d'exception à la recherche des futurs leaders africains"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66135",
@@ -3776,31 +3800,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/nigeria-apres-la-forte-sursouscription-de-son-ipo-dangote-obtient-le-feu-vert-pour-augmenter-le-nombre-dactions-a-attribuer_65918",
     "title": "Nigeria : Après la forte sursouscription de son IPO, Dangote obtient le feu vert pour augmenter le nombre d’actions à attribuer"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65915",
-   "title": "Côte d’Ivoire : MetalsGrove s’apprête à forer sept cibles aurifères à Zuénoula dès 2027",
-   "summary": "L'entreprise australienne MetalsGrove Mining a décelé sept zones d'intérêt sur le projet d'or de Zuénoula et prévoit une campagne de forage début 2027.",
-   "body": [
-    "La phase de recherche s'accélère dans le centre-ouest de la Côte d'Ivoire. Le 23 novembre, l'explorateur australien MetalsGrove Mining a annoncé avoir repéré sept cibles à potentiel aurifère réparties sur quatre secteurs de sa concession de Zuénoula. Ces résultats font suite à des analyses de surface et à des sondages à faible profondeur ayant révélé la présence d'indices d'or dans les sols.",
-    "Afin d'évaluer la teneur réelle des roches et de vérifier la continuité de la minéralisation en profondeur, une campagne de forages sera engagée au début de l'année 2027. D'ici cette échéance, la compagnie entend approfondir ses prélèvements superficiels pour préciser l'emplacement des zones d'intervention. Pour l'heure, aucun calendrier détaillé ni enveloppe budgétaire n'ont été formalisés pour ces travaux à venir.",
-    "Ce projet couvre un périmètre d'environ 400 km², dont les droits sont initialement détenus par la société canadienne Stellar AfricaGold via sa filiale locale Aucrest. En prenant en charge le financement des opérations, MetalsGrove dispose d'une option pour monter progressivement jusqu'à 80 % du capital du projet. Aucun volume de ressources n'a toutefois été certifié à ce stade."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65915",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-24T15:01:00Z",
-   "writtenAt": "2026-11-24T15:49:09.529Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-laustralien-metalsgrove-identifie-7-cibles-auriferes-et-prepare-des-forages-des-2027_65915",
-    "title": "Côte d’Ivoire : L’australien MetalsGrove identifie 7 cibles aurifères et prépare des forages dès 2027"
    },
    "rewritten": true
   }

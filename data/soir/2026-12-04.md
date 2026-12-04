@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 4 décembre 2026
 
-> Script généré automatiquement le 2026-12-04 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (565 mots).
+> Script généré automatiquement le 2026-12-04 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (553 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 4 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de hausses que de baisses.
-BOA Côte d’Ivoire signe la meilleure performance du jour.
+Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
+Nestlé CI signe la meilleure performance du jour.
 Et à la une : BRVM : L'élan haussier se confirme sous l'impulsion de Sonatel.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 0,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige en hausse de 0,1 %.
-Sur l’ensemble de la séance, 11 actions ont progressé, 4 ont reculé et 33 sont restées stables.
-Côté activité, environ 95 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,3 %, tandis que les Services publics ferme la marche, en baisse de 0,3 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 488 points, en hausse de 0,5 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,5 %, et le BRVM Prestige en hausse de 0,7 %.
+Sur l’ensemble de la séance, 20 actions ont progressé, 8 ont reculé et 20 sont restées stables.
+Côté activité, environ 116 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,0 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 0,2 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, BOA Côte d’Ivoire gagne 1,8 % à 11 595 francs CFA.
-Suivent SOGB CI, en hausse de 1,4 %, et SITAB CI, en hausse de 1,0 %.
-En bas du tableau, SODECI cède 1,0 %, Loterie Nationale du Bénin 0,5 % et Africa Global Logistics CI 0,2 %.
-La valeur la plus échangée du jour est Sonatel, avec 7 727 titres, à 4 085 francs CFA, en hausse de 0,1 %.
+Dans le haut du tableau, Nestlé CI gagne 6,3 % à 12 800 francs CFA.
+Suivent Onatel Burkina Faso, en hausse de 5,0 %, et TotalEnergies Marketing CI, en hausse de 4,5 %.
+En bas du tableau, SETAO CI cède 7,0 %, Sucrivoire CI 3,9 % et Servair Abidjan 1,5 %.
+La valeur la plus échangée du jour est Sonatel, avec 8 830 titres, à 4 085 francs CFA, en hausse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ La Bourse régionale poursuit sa dynamique positive ce jeudi 3 décembre. Porté
 Cette tendance favorable s'est traduite par une progression marquée des indicateurs de référence. Le BRVM-Composite a ainsi gagné 1,08 % pour atteindre 485,62 points, tandis que le BRVM-30 a progressé de 1,34 % à 235,92 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Lancement de la saison 2 de l'émission Les Nouveaux Boss sur TV5MONDE. Le programme panafricain Les Nouveaux Boss revient ce 4 décembre 2026 pour révéler les futurs entrepreneurs africains à fort potentiel devant un jury d'experts.
 Lancement de la deuxième saison du programme entrepreneurial Les Nouveaux Boss. La seconde édition de l'émission Les Nouveaux Boss débute ce 4 décembre 2026 sur TV5MONDE, offrant une vitrine internationale aux jeunes entrepreneurs africains.
-Côte d’Ivoire : 60 milliards FCFA de l’AFD pour les transports et le climat. La Côte d'Ivoire et l'Agence française de développement ont signé deux accords de prêt totalisant 60 milliards FCFA pour moderniser les transports à Bouaké et renforcer la surveillance météorologique nationale.
 
 ## 3:15 · Le mot de la fin
 
