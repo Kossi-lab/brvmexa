@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-04T22:00:28.711Z",
+ "updatedAt": "2026-12-04T22:15:23.470Z",
  "items": [
+  {
+   "id": "gn-1up5jd1",
+   "title": "Le Sénégal lève 80 milliards de FCFA sur le marché de l’UMOA",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0F0MFU5ajZta0liclctVFZwM3FuYkZ4aF9sTWwtc3RpaFB1V0xSRklyWDBDbUZXaEpnc1gwUkVnb3hsVkdMWHVyU2NvMzd4Y0dYVng0dWN0d1VPSmFKdy1uN20tVHdOTklCQ2RKMjYyLVYtejdsc3VwcG5ISTJndWZVZlRFRmI1YjVPOFdGTGRfRFFXUGxESGo0MGt5MERFM0FOdA?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-04T22:03:36.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1os8mbb",
    "title": "Burkina Faso : La SA2IF mise sur les journalistes pour démocratiser l’investissement en Bourse",
@@ -4322,20 +4336,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-13T11:56:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65705",
-   "title": "PI-SPI : Les frais sont-ils vraiment de 0,8% ?",
-   "summary": "La PI-SPI, Plateforme interopérable du système de paiement instantané, est arrivée sur le terrain avec fracas, si bien q...",
-   "url": "https://www.sikafinance.com/marches/pi-spi-les-frais-sont-ils-vraiment-de-0-8-_65705",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-13T11:55:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
