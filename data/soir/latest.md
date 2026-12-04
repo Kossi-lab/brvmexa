@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 4 décembre 2026
 
-> Script généré automatiquement le 2026-12-04 à 21:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (547 mots).
+> Script généré automatiquement le 2026-12-04 à 21:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (545 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La Bourse régionale poursuit sa dynamique positive ce jeudi 3 décembre. Porté
 Cette tendance favorable s'est traduite par une progression marquée des indicateurs de référence. Le BRVM-Composite a ainsi gagné 1,08 % pour atteindre 485,62 points, tandis que le BRVM-30 a progressé de 1,34 % à 235,92 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+La SA2IF sensibilise les médias burkinabè à la culture boursière. La Société Africaine d'Intermédiation Financière (SA2IF) au Burkina Faso engage les journalistes pour mieux faire connaître le fonctionnement du marché boursier auprès du grand public.
 La Côte d’Ivoire atteint un niveau de développement humain record en 2026. Avec un indice de 0,590, la Côte d’Ivoire enregistre sa meilleure performance historique en matière de développement humain, se positionnant en tête des pays de l'UEMOA.
-La fintech Daya lève 2,4 millions USD pour fluidifier les paiements Afrique-Asie. La startup nigériane Daya a bouclé un financement de 2,4 millions USD afin de simplifier les règlements internationaux entre l'Afrique et l'Asie grâce aux stablecoins.
 
 ## 3:15 · Le mot de la fin
 

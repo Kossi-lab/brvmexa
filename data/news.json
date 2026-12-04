@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T21:00:43.736Z",
+ "updatedAt": "2026-12-04T21:15:24.994Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1os8mbb",
+   "title": "La SA2IF sensibilise les médias burkinabè à la culture boursière",
+   "summary": "La Société Africaine d'Intermédiation Financière (SA2IF) au Burkina Faso engage les journalistes pour mieux faire connaître le fonctionnement du marché boursier auprès du grand public.",
+   "body": [
+    "Dans une démarche visant à favoriser l'inclusion financière, la SA2IF a entrepris une initiative de formation destinée aux professionnels des médias. L'objectif est de vulgariser les mécanismes de l'investissement en Bourse au sein de la population burkinabè.",
+    "Cette collaboration avec la presse locale, annoncée le 4 décembre 2026, souligne la volonté de l'intermédiaire financier de démocratiser l'accès aux instruments boursiers. En s'appuyant sur les journalistes, la société espère améliorer la compréhension des enjeux liés aux marchés financiers régionaux."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1os8mbb",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-04T21:07:47.000Z",
+   "writtenAt": "2026-12-04T21:15:24.990Z",
+   "symbols": [],
+   "origin": {
+    "name": "Burkina24.com",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQk5iWl91RDNFTW9vSUxVNXp5ZWp6YkdGQ1dvTTJUenhLQnh4LXczWXB0N29OMGFna29TNi1JeExrVGVaZ0hTU05pQUEtU0NqM3ZlOEUwTU5xNmRKSTBxQnpCM3dSWkg0UGRTRWp1ZFQwQ3lWWlFjU25jNmRSWDl5ZXMwcUdvc3ROemxNMFA1SHFMR1B4UFRMcUI3ZkczUjVGVkpucE03bGZBOGFBTTZNS0JmUEdKejhPZnlRbTNhdWttTVE?oc=5",
+    "title": "Burkina Faso : La SA2IF mise sur les journalistes pour démocratiser l’investissement en Bourse"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66157",
@@ -3767,30 +3791,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/fintech-first-circle-capital-boucle-26-millions-usd-pour-propulser-24-pepites-africaines-en-phase-de-demarrage_65938",
     "title": "Fintech : First Circle Capital boucle 26 millions USD pour propulser 24 pépites africaines en phase de démarrage"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65936",
-   "title": "La BERD lance un dispositif complet pour soutenir le financement des PME en Côte d'Ivoire",
-   "summary": "La BERD déploie une offre intégrée en Côte d'Ivoire pour lever les obstacles financiers et opérationnels rencontrés par les PME, en collaboration avec la BAD.",
-   "body": [
-    "Face aux difficultés d'accès au crédit qui freinent les petites et moyennes entreprises ivoiriennes, la Banque européenne pour la reconstruction et le développement (BERD) a lancé, en 2026, un programme global. Ce dispositif combine des solutions de financement, telles que des lignes de crédit et des mécanismes de partage des risques via des partenaires locaux, avec un accompagnement technique visant à structurer la gestion des entreprises.",
-    "Au-delà du soutien financier, l'institution mise sur le renforcement des compétences et l'accès aux marchés. Le programme inclut des services de conseil opérationnel et l'extension du dispositif Star Venture pour accompagner les jeunes entreprises innovantes. Cette stratégie, présentée avec la Banque africaine de développement, ambitionne de dynamiser le secteur privé en s'appuyant sur une coopération renforcée entre acteurs financiers internationaux et locaux."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65936",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T10:22:00Z",
-   "writtenAt": "2026-11-25T10:45:19.828Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-la-berd-deploie-une-offre-integree-pour-faciliter-le-financement-et-la-croissance-des-pme_65936",
-    "title": "Côte d’Ivoire : La BERD déploie une offre intégrée pour faciliter le financement et la croissance des PME"
    },
    "rewritten": true
   }

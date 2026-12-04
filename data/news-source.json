@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-04T21:00:43.734Z",
+ "updatedAt": "2026-12-04T21:15:24.991Z",
  "items": [
+  {
+   "id": "gn-1os8mbb",
+   "title": "Burkina Faso : La SA2IF mise sur les journalistes pour démocratiser l’investissement en Bourse",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQk5iWl91RDNFTW9vSUxVNXp5ZWp6YkdGQ1dvTTJUenhLQnh4LXczWXB0N29OMGFna29TNi1JeExrVGVaZ0hTU05pQUEtU0NqM3ZlOEUwTU5xNmRKSTBxQnpCM3dSWkg0UGRTRWp1ZFQwQ3lWWlFjU25jNmRSWDl5ZXMwcUdvc3ROemxNMFA1SHFMR1B4UFRMcUI3ZkczUjVGVkpucE03bGZBOGFBTTZNS0JmUEdKejhPZnlRbTNhdWttTVE?oc=5",
+   "image": null,
+   "source": "Burkina24.com",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-04T21:07:47.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66158",
    "title": "Qui recrute le plus en Côte d’Ivoire ? Le classement des plus gros employeurs",
@@ -4322,20 +4336,6 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-11-13T11:55:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65707",
-   "title": "Sénégal : 2,07 millions de barils de pétrole commercialisés en octobre, signe d’une tendance baissière de la production",
-   "summary": "Au Sénégal, au cours du mois d'octobre 2026, deux (02) cargaisons de pétrole brut ont été expédiées et commercialisées ...",
-   "url": "https://www.sikafinance.com/marches/senegal-2-07-millions-de-barils-de-petrole-commercialises-en-octobre-signe-dune-tendance-baissiere-de-la-production_65707",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-13T11:51:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
