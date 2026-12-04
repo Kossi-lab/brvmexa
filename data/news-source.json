@@ -1,6 +1,34 @@
 {
- "updatedAt": "2026-12-04T09:00:22.709Z",
+ "updatedAt": "2026-12-04T09:15:30.997Z",
  "items": [
+  {
+   "id": "sika-66132",
+   "title": "Côte d’Ivoire : Près de 60 milliards FCFA de l’AFD pour la mobilité urbaine et la prévision des risques climatiques",
+   "summary": "La coopération financière entre la Côte d'Ivoire et la France passe un cap nouveau avec la mobilisation de 90 mil...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-pres-de-60-milliards-fcfa-de-lafd-pour-la-mobilite-urbaine-et-la-prevision-des-risques-climatiques_66132",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T09:06:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66133",
+   "title": "UEMOA : La BCEAO ouvre les candidatures à son programme de stages 2027",
+   "summary": "La Banque centrale des États de l'Afrique de l'Ouest (BCEAO) ouvre les candidatures à son programme de stages au...",
+   "url": "https://www.sikafinance.com/marches/uemoa-la-bceao-ouvre-les-candidatures-a-son-programme-de-stages-2027_66133",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T08:56:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66131",
    "title": "Niger : La fin du programme du FMI ouvre une nouvelle séquence financière",
@@ -4301,36 +4329,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "sika-65674",
-   "title": "La BAD et l’AFD renforcent leur alliance pour accélérer le financement des projets en Afrique",
-   "summary": "Le nouvel accord conclu pour la période 2026-2031 doit accroître les cofinancements et associer plus étroitement ...",
-   "url": "https://www.sikafinance.com/marches/la-bad-et-lafd-renforcent-leur-alliance-pour-accelerer-le-financement-des-projets-en-afrique_65674",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-12T12:28:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-zm54qj",
-   "title": "Les actions du BRVM reculent alors que la vague de ventes de Sonatel et la faiblesse des résultats pèsent sur le marché",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYzZIcVRCeVdQdDZoSU56V1lWNXRHU29rclJJWlFhRl9FemY4UUhXRS1KU1dVeG11NFlpZFl0bEU3YmdWRjNIQ0NNenE0RXJHNktqR0pvT1FPMkZaOGdFYU9HRl9ieEl2OGktcV9MZkt6M2VwSHBWY2xUSTR3QTFJT0VWV1NDQ0M0SFlUOG9VU0NydDdrVzF0dG1MUGVmVXpxNS14Sko3VWR5OERlUTRMSUN4NmRITmE1NTFoeVNHaU9yb0VJb2V1QVZQMk9oRk9DTkg1MXktRV95U3l2cmk4Y1pCX1NnUFNRVFBNTGllczE?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-07T08:00:00.000Z",
-   "symbols": [
-    "SNTS"
-   ],
-   "status": "new",
-   "tries": 0
   }
  ]
 }

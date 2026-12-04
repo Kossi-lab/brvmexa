@@ -1,7 +1,7 @@
-# BRVMexa Soir — jeudi 3 décembre 2026
+# BRVMexa Soir — vendredi 4 décembre 2026
 
-> Script généré automatiquement le 2026-12-04 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (481 mots).
+> Script généré automatiquement le 2026-12-04 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (426 mots).
 
 ## 0:00 · Générique
 
@@ -9,36 +9,32 @@
 
 ## 0:10 · Les titres
 
-Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 3 décembre 2026.
-Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
-SETAO CI signe la meilleure performance du jour.
-Et dans l’actualité : Niger : Le FMI clôture son programme 2021-2026 et ouvre la voie à un nouveau cycle financier.
+Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 4 décembre 2026.
+Au programme ce soir : une BRVM quasiment stable.
+Et à la une : BRVM : L'élan haussier se confirme sous l'impulsion de Sonatel.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 1,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,3 %, et le BRVM Prestige en hausse de 1,1 %.
-Sur l’ensemble de la séance, 25 actions ont progressé, 13 ont reculé et 10 sont restées stables.
-Côté activité, environ 2,0 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 4,3 %, tandis que la Consommation de base ferme la marche, en baisse de 1,4 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, stable.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
+Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, SETAO CI gagne 6,2 % à 2 300 francs CFA.
-Suivent CFAO Motors CI, en hausse de 5,8 %, et Erium CI, en hausse de 5,7 %.
-En bas du tableau, Nestlé CI cède 5,9 %, TotalEnergies Marketing CI 4,8 % et Africa Global Logistics CI 3,6 %.
-La valeur la plus échangée du jour est Sonatel, avec 78 041 titres, à 4 080 francs CFA, en hausse de 3,3 %.
-
 ## 2:00 · L’actualité du jour
 
-Dans l’actualité du jour :
-Niger : Le FMI clôture son programme 2021-2026 et ouvre la voie à un nouveau cycle financier. Le FMI a validé le dernier examen du programme FEC avec le Niger, autorisant un décaissement de 33 millions de dollars tout en préparant un nouvel accord de 203 millions de dollars.
-Loftyinc Capital mobilise 60 millions USD pour propulser 20 startups africaines. Le fonds Alpha de Loftyinc Capital atteint 60 millions USD pour financer au moins 20 jeunes entreprises innovantes d'ici 2029.
+Notre sujet principal ce soir : BRVM : L'élan haussier se confirme sous l'impulsion de Sonatel.
+La Bourse régionale poursuit sa dynamique positive ce jeudi 3 décembre. Portée par une large participation des investisseurs, la séance a été marquée par une progression significative des principaux indices.
+Cette tendance favorable s'est traduite par une progression marquée des indicateurs de référence. Le BRVM-Composite a ainsi gagné 1,08 % pour atteindre 485,62 points, tandis que le BRVM-30 a progressé de 1,34 % à 235,92 points.
+Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
+En bref :
+Côte d’Ivoire : 60 milliards FCFA de l’AFD pour les transports et le climat. La Côte d'Ivoire et l'Agence française de développement ont signé deux accords de prêt totalisant 60 milliards FCFA pour moderniser les transports à Bouaké et renforcer la surveillance météorologique nationale.
+La BCEAO lance son programme de stages 2027 pour les étudiants de l'UMOA. La Banque centrale des États de l'Afrique de l'Ouest invite les étudiants en Master 2 à postuler pour son programme de stages 2027 avant le 31 décembre 2026.
 
 ## 3:15 · Le mot de la fin
 
-Le mot du jour : « arnaque à l’investissement ». Méfiez-vous de toute personne qui promet des gains rapides et garantis. En bourse, aucun gain n’est garanti, et les ordres passent toujours par une SGI agréée, jamais par un numéro personnel.
+Le mot du jour : « dividende ». C’est la part du bénéfice qu’une société verse à ses actionnaires, en général une fois par an. Elle n’est jamais garantie : elle dépend des résultats et de la décision de l’assemblée générale.
 
 ## 3:35 · BRVMexa, partout avec vous
 
