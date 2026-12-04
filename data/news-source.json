@@ -1,6 +1,34 @@
 {
- "updatedAt": "2026-12-04T19:00:29.933Z",
+ "updatedAt": "2026-12-04T19:16:13.187Z",
  "items": [
+  {
+   "id": "sika-66158",
+   "title": "Qui recrute le plus en Côte d’Ivoire ? Le classement des plus gros employeurs",
+   "summary": "Le secteur privé continue de jouer un rôle déterminant dans la dynamique de l'emploi en Côte d'Ivoire. En r...",
+   "url": "https://www.sikafinance.com/marches/qui-recrute-le-plus-en-cote-divoire-le-classement-des-plus-gros-employeurs_66158",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-04T19:08:00Z",
+   "symbols": [],
+   "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "sika-66157",
+   "title": "Avec un IDH de 0,590, la Côte d’Ivoire signe sa meilleure performance historique depuis 1990",
+   "summary": "La Côte d'Ivoire franchit un nouveau palier dans sa trajectoire de développement humain. Dans un communiqué du mi...",
+   "url": "https://www.sikafinance.com/marches/avec-un-idh-de-0-590-la-cote-divoire-signe-sa-meilleure-performance-historique-depuis-1990_66157",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T19:04:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66156",
    "title": "Paiements Afrique-Asie : Une fintech nigériane lève 2,4 millions USD pour réduire les délais et les frais",
@@ -136,19 +164,19 @@
    "tries": 1
   },
   {
-   "id": "sika-66140",
+   "id": "gn-1d1qb7l",
    "title": "Coris Bank International Côte d’Ivoire : Une offre sursouscrite à 237,64% par 27 641 investisseurs lors de l’OPV",
-   "summary": "Le marché financier régional tient l'une de ses opérations les plus remarquables de l'année. Pour 8,16 millions d'actio...",
-   "url": "https://www.sikafinance.com/marches/coris-bank-international-cote-divoire-une-offre-sursouscrite-a-237-64-par-27-641-investisseurs-lors-de-lopv_66140",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNV2wwSnp5U0Q3Z19zSElTU1UzdGN0eGtLeGtkd2tZcVhaMFp6TnotMVZCMVQ4d0NSeS1LeEI1dFlpOU94dHRhQkE1SDhrbkRIc1VGd3hUT09iTFdfOWE5SlNGdmxFLS1YbjJzdEp5bU43ZHBVamR2WkNUcXBkQjh5aERGZU5xamxWSFh3NU94cWRRUmpKYVYxNzVlZ3k4WlhlTUhlU2tQc0JhSXBDS3IzUGJJdE9HV1BHV1RWTy1jNkhHNVhoTHpabmFjWXF4NklETElIODNSQzVpdW9pWTh2dkJ6cw?oc=5",
    "image": null,
    "source": "Sika Finance",
-   "category": "Marchés",
+   "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-04T12:53:00Z",
+   "publishedAt": "2026-12-04T11:53:52.000Z",
    "symbols": [
     "CBIBF"
    ],
-   "status": "done",
+   "status": "new",
    "tries": 1
   },
   {
@@ -4308,34 +4336,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-13T11:51:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65702",
-   "title": "CANEX WKND 2026 : 2 milliards USD pour capter la valeur des industries créatives africaines",
-   "summary": "La créativité africaine ne manque ni de talents ni de reconnaissance internationale. Ce qui lui fait encore défaut, c'e...",
-   "url": "https://www.sikafinance.com/marches/canex-wknd-2026-2-milliards-usd-pour-capter-la-valeur-des-industries-creatives-africaines_65702",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-13T11:27:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65701",
-   "title": "Nigeria : 145 nouveaux puits de pétrole autorisés depuis le début de l’année",
-   "summary": "Le Nigeria intensifie ses efforts pour accroître sa production pétrolière et renforcer sa sécurité énergétique. D...",
-   "url": "https://www.sikafinance.com/marches/nigeria-145-nouveaux-puits-de-petrole-autorises-depuis-le-debut-de-lannee_65701",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-13T11:07:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

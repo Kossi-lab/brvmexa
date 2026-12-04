@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T19:00:29.936Z",
+ "updatedAt": "2026-12-04T19:16:13.189Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66157",
+   "title": "La Côte d’Ivoire atteint un niveau de développement humain record en 2026",
+   "summary": "Avec un indice de 0,590, la Côte d’Ivoire enregistre sa meilleure performance historique en matière de développement humain, se positionnant en tête des pays de l'UEMOA.",
+   "body": [
+    "Selon le rapport 2026 du Programme des Nations Unies pour le développement (PNUD) publié le 4 décembre, la Côte d’Ivoire affiche un Indice de développement humain (IDH) de 0,590. Ce score, le plus élevé depuis 1990, permet au pays de devancer la moyenne de l'Afrique subsaharienne (0,578) et de se classer au 158e rang mondial sur 193 nations, marquant une progression de sept places depuis 2020.",
+    "Cette dynamique s'inscrit dans une tendance de long terme avec une hausse de 28,8 % de l'IDH entre 2010 et 2026. Les indicateurs clés témoignent de cette évolution : l'espérance de vie atteint désormais 62,3 ans, la durée de scolarisation s'établit à 12 ans et le revenu national brut par habitant s'élève à 6 687 dollars en parité de pouvoir d'achat. Le gouvernement ivoirien entend poursuivre ces efforts via le Plan national de développement 2026-2030, en ciblant prioritairement l'éducation, la réduction des inégalités et la gestion durable du capital naturel."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66157",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T19:04:00Z",
+   "writtenAt": "2026-12-04T19:16:05.120Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/avec-un-idh-de-0-590-la-cote-divoire-signe-sa-meilleure-performance-historique-depuis-1990_66157",
+    "title": "Avec un IDH de 0,590, la Côte d’Ivoire signe sa meilleure performance historique depuis 1990"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66156",
@@ -3767,32 +3791,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-la-berd-deploie-une-offre-integree-pour-faciliter-le-financement-et-la-croissance-des-pme_65936",
     "title": "Côte d’Ivoire : La BERD déploie une offre intégrée pour faciliter le financement et la croissance des PME"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1kct5ez",
-   "title": "Coris Bank International Bénin fait son entrée à la Bourse régionale des valeurs mobilières",
-   "summary": "Le groupe Coris poursuit son expansion boursière en introduisant sa filiale béninoise sur le marché financier régional, avec un prix d'action fixé à 4 700 FCFA.",
-   "body": [
-    "Après avoir déjà franchi le pas pour ses entités au Burkina Faso et en Côte d'Ivoire, le Groupe Coris élargit sa présence sur la BRVM. Cette nouvelle étape concerne la filiale du Bénin, qui rejoint désormais la cote officielle.",
-    "L'opération d'introduction en bourse de cette institution financière a été actée avec une valeur unitaire de 4 700 FCFA par titre. Cette décision marque une nouvelle phase de développement pour le groupe dans l'espace UEMOA."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1kct5ez",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-25T10:21:10.000Z",
-   "writtenAt": "2026-11-26T09:01:07.476Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdUlzeG1wWlhwNk1KV3dTcUJ5S0NnUGtBMWttaERacXVRQmJKcjB0aHBuVnE4dWJLaEFFeUtUZV9sdHlJOXpuWDJ2MTZqaVM1SC1ocVp4dEQ3VmlHTjNldjZWSjJKSm9TWG9sYW5Za3ZvaHN0ZWlNM2M2dG5tZG9mWHl2Zi1qQmhjSGRUbi1JcHYzcTlDN1AwMnUyV1lJSFVCZlF2c2xUZ3Z0UnBEUUhWTXI2NGVHMDNxeHN3anprUklHV2ZDTkpqTTh0QkxiMGNySHlNeF8zNHh6Yi1FN0JGV1RYTFozWHQ3dy1IblBDQk5Ddw?oc=5",
-    "title": "Après le Burkina Faso et la Côte d’Ivoire, le Groupe Coris introduit sa filiale béninoise à la BRVM à 4 700 FCFA l’action"
    },
    "rewritten": true
   }

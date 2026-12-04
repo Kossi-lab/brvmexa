@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 4 décembre 2026
 
-> Script généré automatiquement le 2026-12-04 à 19:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (549 mots).
+> Script généré automatiquement le 2026-12-04 à 19:16 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (547 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La Bourse régionale poursuit sa dynamique positive ce jeudi 3 décembre. Porté
 Cette tendance favorable s'est traduite par une progression marquée des indicateurs de référence. Le BRVM-Composite a ainsi gagné 1,08 % pour atteindre 485,62 points, tandis que le BRVM-30 a progressé de 1,34 % à 235,92 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+La Côte d’Ivoire atteint un niveau de développement humain record en 2026. Avec un indice de 0,590, la Côte d’Ivoire enregistre sa meilleure performance historique en matière de développement humain, se positionnant en tête des pays de l'UEMOA.
 La fintech Daya lève 2,4 millions USD pour fluidifier les paiements Afrique-Asie. La startup nigériane Daya a bouclé un financement de 2,4 millions USD afin de simplifier les règlements internationaux entre l'Afrique et l'Asie grâce aux stablecoins.
-Robotique : La Chine domine le marché mondial des licornes en 2026. La Chine s'impose comme le leader incontesté de la robotique avec 22 nouvelles licornes créées en 2026, devançant largement les États-Unis dans ce secteur technologique en pleine effervescence.
 
 ## 3:15 · Le mot de la fin
 
