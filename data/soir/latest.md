@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 4 décembre 2026
 
-> Script généré automatiquement le 2026-12-04 à 11:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (551 mots).
+> Script généré automatiquement le 2026-12-04 à 11:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (564 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : BRVM : L'élan haussier se confirme sous l'impulsion de Sonatel.
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 490 points, en hausse de 0,9 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,9 %, et le BRVM Prestige en hausse de 1,0 %.
-Sur l’ensemble de la séance, 23 actions ont progressé, 10 ont reculé et 15 sont restées stables.
-Côté activité, environ 365 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,8 %, tandis que les Industriels ferme la marche, en baisse de 0,3 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 488 points, en hausse de 0,6 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,6 %, et le BRVM Prestige en hausse de 0,5 %.
+Sur l’ensemble de la séance, 24 actions ont progressé, 13 ont reculé et 11 sont restées stables.
+Côté activité, environ 445 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 2,2 %, tandis que les Télécommunications ferme la marche, en baisse de 0,5 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Erium CI gagne 7,2 % à 1 490 francs CFA.
-Suivent Nestlé CI, en hausse de 6,3 %, et Coris Bank International, en hausse de 4,5 %.
-En bas du tableau, SETAO CI cède 5,4 %, Sucrivoire CI 3,6 % et SAFCA CI 1,3 %.
-La valeur la plus échangée du jour est Sonatel, avec 20 937 titres, à 4 100 francs CFA, en hausse de 0,5 %.
+Suivent Nestlé CI, en hausse de 6,3 %, et Vivo Energy CI, en hausse de 4,6 %.
+En bas du tableau, SETAO CI cède 4,4 %, Tractafric Motors CI 4,0 % et Sucrivoire CI 3,6 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 3 418 titres, à 37 370 francs CFA, en hausse de 1,0 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ La Bourse régionale poursuit sa dynamique positive ce jeudi 3 décembre. Porté
 Cette tendance favorable s'est traduite par une progression marquée des indicateurs de référence. Le BRVM-Composite a ainsi gagné 1,08 % pour atteindre 485,62 points, tandis que le BRVM-30 a progressé de 1,34 % à 235,92 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Sénégal : le prix du kilogramme d'arachide maintenu à 305 FCFA pour la campagne 2026-2027. La campagne de commercialisation de l'arachide a débuté au Sénégal le 3 décembre 2026, avec un prix au producteur fixé à 305 FCFA le kilogramme et un encadrement strict des opérations.
 Lancement de la saison 2 de l'émission Les Nouveaux Boss sur TV5MONDE. Le programme panafricain Les Nouveaux Boss revient ce 4 décembre 2026 pour révéler les futurs entrepreneurs africains à fort potentiel devant un jury d'experts.
-Lancement de la deuxième saison du programme entrepreneurial Les Nouveaux Boss. La seconde édition de l'émission Les Nouveaux Boss débute ce 4 décembre 2026 sur TV5MONDE, offrant une vitrine internationale aux jeunes entrepreneurs africains.
 
 ## 3:15 · Le mot de la fin
 

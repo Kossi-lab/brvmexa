@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T11:15:20.743Z",
+ "updatedAt": "2026-12-04T11:30:23.705Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66137",
+   "title": "Sénégal : le prix du kilogramme d'arachide maintenu à 305 FCFA pour la campagne 2026-2027",
+   "summary": "La campagne de commercialisation de l'arachide a débuté au Sénégal le 3 décembre 2026, avec un prix au producteur fixé à 305 FCFA le kilogramme et un encadrement strict des opérations.",
+   "body": [
+    "Lancée officiellement le 3 décembre 2026, la nouvelle saison de collecte de l'arachide au Sénégal se poursuivra jusqu'au 15 avril 2027. Un arrêté ministériel a reconduit le prix plancher de 305 FCFA par kilogramme, un tarif auquel s'ajouteront les frais de collecte définis par le Comité national interprofessionnel de l'arachide (Cnia). Toute transaction effectuée en dessous de ce seuil est interdite et expose les contrevenants à des sanctions légales.",
+    "Le dispositif mis en place impose une traçabilité rigoureuse, incluant l'obligation de criblage des graines et l'utilisation de lettres de voiture pour tout transport. Les collecteurs devront opérer exclusivement dans des points agréés, identifiés par un numéro unique, et transmettre des rapports hebdomadaires sur leurs activités. Par ailleurs, les exportations sont réservées aux opérateurs autorisés, sous réserve de contrôles de conformité et du respect des procédures de rapatriement des devises."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66137",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T11:18:00Z",
+   "writtenAt": "2026-12-04T11:30:23.703Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/senegal-le-kilogramme-darachide-fixe-a-305-fcfa-pour-la-campagne-de-commercialisation-2026-2027_66137",
+    "title": "Sénégal : Le kilogramme d’arachide fixé à 305 FCFA pour la campagne de commercialisation 2026-2027"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66136",
@@ -3775,31 +3799,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/massetou-traore-nommee-directrice-generale-de-credaf-group_65920",
     "title": "Massetou Traoré nommée Directrice générale de CREDAF GROUP"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65918",
-   "title": "Nigeria : Dangote obtient le feu vert pour augmenter son offre boursière",
-   "summary": "Le régulateur nigérian a validé l'augmentation du nombre d'actions de l'IPO de Dangote Petroleum Refinery pour répondre à une forte sursouscription.",
-   "body": [
-    "L'introduction en Bourse de Dangote Petroleum Refinery, lancée le 14 septembre 2026 au prix unitaire de 525 nairas, a rencontré un vif succès auprès du public. À la clôture de la période de souscription le 27 octobre 2026, l'offre a fait l'objet d'une forte sursouscription, drainant 3,78 millions de participants pour une demande globale de 11,15 milliards d'actions.",
-    "Face à cette demande représentant environ 5 850 milliards de nairas, soit près de 2,7 fois la cible initiale, l'émetteur a sollicité l'autorité de régulation du marché financier. Le 23 novembre 2026, la Securities and Exchange Commission a ainsi validé un plan de répartition réhaussé à 5,196 milliards d'actions, contre 4,1 milliards prévus au départ.",
-    "Cette validation permet de distribuer un volume total évalué à environ 2 728 milliards de nairas. Le mécanisme de distribution accorde l'intégralité des titres demandés aux petits porteurs, tandis que les souscriptions portant sur plus de 10 millions d'actions subissent des réductions avant l'inscription prochaine des titres à la Nigerian Exchange."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65918",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-24T16:01:00Z",
-   "writtenAt": "2026-11-24T16:30:45.181Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/nigeria-apres-la-forte-sursouscription-de-son-ipo-dangote-obtient-le-feu-vert-pour-augmenter-le-nombre-dactions-a-attribuer_65918",
-    "title": "Nigeria : Après la forte sursouscription de son IPO, Dangote obtient le feu vert pour augmenter le nombre d’actions à attribuer"
    },
    "rewritten": true
   }

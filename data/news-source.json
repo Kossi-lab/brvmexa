@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-04T11:15:20.740Z",
+ "updatedAt": "2026-12-04T11:30:23.703Z",
  "items": [
+  {
+   "id": "sika-66137",
+   "title": "Sénégal : Le kilogramme d’arachide fixé à 305 FCFA pour la campagne de commercialisation 2026-2027",
+   "summary": "Au Sénégal, la campagne de commercialisation de l'arachide 2026-2027, s'est ouverte ce 3 décembre 2026. Selon un...",
+   "url": "https://www.sikafinance.com/marches/senegal-le-kilogramme-darachide-fixe-a-305-fcfa-pour-la-campagne-de-commercialisation-2026-2027_66137",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T11:18:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66136",
    "title": "Un jury d'exception à la recherche des futurs leaders africains",
@@ -4315,22 +4329,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-zm54qj",
-   "title": "Les actions du BRVM reculent alors que la vague de ventes de Sonatel et la faiblesse des résultats pèsent sur le marché",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYzZIcVRCeVdQdDZoSU56V1lWNXRHU29rclJJWlFhRl9FemY4UUhXRS1KU1dVeG11NFlpZFl0bEU3YmdWRjNIQ0NNenE0RXJHNktqR0pvT1FPMkZaOGdFYU9HRl9ieEl2OGktcV9MZkt6M2VwSHBWY2xUSTR3QTFJT0VWV1NDQ0M0SFlUOG9VU0NydDdrVzF0dG1MUGVmVXpxNS14Sko3VWR5OERlUTRMSUN4NmRITmE1NTFoeVNHaU9yb0VJb2V1QVZQMk9oRk9DTkg1MXktRV95U3l2cmk4Y1pCX1NnUFNRVFBNTGllczE?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-07T08:00:00.000Z",
-   "symbols": [
-    "SNTS"
-   ],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
