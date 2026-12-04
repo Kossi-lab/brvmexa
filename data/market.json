@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-04T12:15:29.195Z",
+ "updatedAt": "2026-12-04T12:21:29.532Z",
  "sessionDate": "2026-12-04",
- "sessionTime": "12:01",
+ "sessionTime": "12:15",
  "source": "brvm.org",
- "transactionsValue": 563066665,
- "capitalisationActions": 19125934685908,
+ "transactionsValue": 578870445,
+ "capitalisationActions": 19148619826030,
  "capitalisationBonds": 13391258096993,
- "advancing": 23,
- "declining": 13,
- "unchanged": 12,
- "totalVolume": 970176,
+ "advancing": 20,
+ "declining": 14,
+ "unchanged": 14,
+ "totalVolume": 976095,
  "gainers": [
   {
    "symbol": "SIVC",
@@ -26,34 +26,34 @@
    "volume": 203
   },
   {
-   "symbol": "SHEC",
-   "shortName": "Vivo Energy CI",
-   "close": 2025,
-   "change": 4.38,
-   "volume": 801
-  },
-  {
    "symbol": "BOABF",
    "shortName": "BOA Burkina Faso",
    "close": 7800,
    "change": 4,
-   "volume": 859
+   "volume": 860
   },
   {
    "symbol": "TTLC",
    "shortName": "TotalEnergies Marketing CI",
    "close": 2920,
    "change": 3.91,
-   "volume": 636
+   "volume": 663
+  },
+  {
+   "symbol": "BICC",
+   "shortName": "BICI Côte d’Ivoire",
+   "close": 30900,
+   "change": 3.69,
+   "volume": 9
   }
  ],
  "losers": [
   {
    "symbol": "SAFC",
    "shortName": "SAFCA CI",
-   "close": 3300,
-   "change": -6.91,
-   "volume": 469
+   "close": 3305,
+   "change": -6.77,
+   "volume": 477
   },
   {
    "symbol": "STAC",
@@ -70,18 +70,18 @@
    "volume": 482
   },
   {
-   "symbol": "BOAS",
-   "shortName": "BOA Sénégal",
-   "close": 7700,
-   "change": -3.63,
-   "volume": 1222
+   "symbol": "SCRC",
+   "shortName": "Sucrivoire CI",
+   "close": 1380,
+   "change": -1.43,
+   "volume": 3047
   },
   {
-   "symbol": "ETIT",
-   "shortName": "Ecobank Transnational (ETI)",
-   "close": 49,
-   "change": -2,
-   "volume": 894570
+   "symbol": "TTLS",
+   "shortName": "TotalEnergies Marketing Sénégal",
+   "close": 3550,
+   "change": -1.25,
+   "volume": 4129
   }
  ],
  "mostActive": [
@@ -90,35 +90,35 @@
    "shortName": "Sonatel",
    "close": 4090,
    "change": 0.25,
-   "volume": 33327
+   "volume": 33660
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 37370,
-   "change": 1,
-   "volume": 3462
+   "close": 37015,
+   "change": 0.04,
+   "volume": 3597
   },
   {
    "symbol": "ETIT",
    "shortName": "Ecobank Transnational (ETI)",
-   "close": 49,
-   "change": -2,
-   "volume": 894570
+   "close": 50,
+   "change": 0,
+   "volume": 898418
   },
   {
    "symbol": "ORAC",
    "shortName": "Orange Côte d’Ivoire",
    "close": 19350,
    "change": 0,
-   "volume": 1369
+   "volume": 1373
   },
   {
    "symbol": "NSBC",
    "shortName": "NSIA Banque CI",
-   "close": 16525,
-   "change": 0.18,
-   "volume": 1487
+   "close": 16500,
+   "change": 0.03,
+   "volume": 1521
   }
  ]
 }
