@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 4 décembre 2026
 
-> Script généré automatiquement le 2026-12-04 à 09:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (419 mots).
+> Script généré automatiquement le 2026-12-04 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (565 mots).
 
 ## 0:00 · Générique
 
@@ -10,17 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 4 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
+Au programme ce soir : une BRVM quasiment stable, avec nettement plus de hausses que de baisses.
+BOA Côte d’Ivoire signe la meilleure performance du jour.
 Et à la une : BRVM : L'élan haussier se confirme sous l'impulsion de Sonatel.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, stable.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
-Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 0,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige en hausse de 0,1 %.
+Sur l’ensemble de la séance, 11 actions ont progressé, 4 ont reculé et 33 sont restées stables.
+Côté activité, environ 95 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,3 %, tandis que les Services publics ferme la marche, en baisse de 0,3 %.
 
 ## 1:15 · Le palmarès
+
+Dans le haut du tableau, BOA Côte d’Ivoire gagne 1,8 % à 11 595 francs CFA.
+Suivent SOGB CI, en hausse de 1,4 %, et SITAB CI, en hausse de 1,0 %.
+En bas du tableau, SODECI cède 1,0 %, Loterie Nationale du Bénin 0,5 % et Africa Global Logistics CI 0,2 %.
+La valeur la plus échangée du jour est Sonatel, avec 7 727 titres, à 4 085 francs CFA, en hausse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 
