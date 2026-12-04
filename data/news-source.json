@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-04T11:45:27.553Z",
+ "updatedAt": "2026-12-04T12:00:24.636Z",
  "items": [
+  {
+   "id": "sika-66138",
+   "title": "Côte d’Ivoire : L’abonnement à Claude AI d’Anthropic taxé à 18%",
+   "summary": "Les utilisateurs professionnels et particuliers résidant en Côte d'Ivoire constatent une hausse directe du co&uci...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-labonnement-a-claude-ai-danthropic-taxe-a-18_66138",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-04T11:47:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66137",
    "title": "Sénégal : Le kilogramme d’arachide fixé à 305 FCFA pour la campagne de commercialisation 2026-2027",
@@ -4312,20 +4326,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-12T14:51:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65680",
-   "title": "Côte d’Ivoire : 40 ans après sa création, PETROCI va ouvrir au public les portes de son laboratoire stratégique lors du SIREXE",
-   "summary": "Créé en 1986, le Centre d'analyses et de recherche de PETROCI, habituellement réservée aux professionnels ouvrira ses p...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-40-ans-apres-sa-creation-petroci-va-ouvrir-au-public-les-portes-de-son-laboratoire-strategique-lors-du-sirexe_65680",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-12T14:38:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
