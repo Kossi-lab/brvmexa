@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-04T12:30:22.280Z",
+ "updatedAt": "2026-12-04T12:33:29.341Z",
  "sessionDate": "2026-12-04",
- "sessionTime": "12:15",
+ "sessionTime": "12:30",
  "source": "brvm.org",
  "items": [
   {
@@ -9,8 +9,8 @@
    "name": "BRVM 30",
    "group": "main",
    "prevClose": 235.92,
-   "close": 236.92,
-   "change": 0.42,
+   "close": 236.49,
+   "change": 0.24,
    "ytd": 1.97
   },
   {
@@ -18,8 +18,8 @@
    "name": "BRVM Composite",
    "group": "main",
    "prevClose": 485.62,
-   "close": 488.3,
-   "change": 0.55,
+   "close": 487.41,
+   "change": 0.37,
    "ytd": 1.7
   },
   {
@@ -27,8 +27,8 @@
    "name": "BRVM Prestige",
    "group": "main",
    "prevClose": 181.67,
-   "close": 182.79,
-   "change": 0.62,
+   "close": 181.21,
+   "change": -0.25,
    "ytd": 1.47
   },
   {
@@ -36,8 +36,8 @@
    "name": "BRVM Principal",
    "group": "main",
    "prevClose": 333.11,
-   "close": 335.35,
-   "change": 0.67,
+   "close": 336.45,
+   "change": 1,
    "ytd": 0.78
   },
   {
@@ -45,8 +45,8 @@
    "name": "BRVM Consommation de Base",
    "group": "main",
    "prevClose": 240.81,
-   "close": 243.82,
-   "change": 1.25,
+   "close": 243.76,
+   "change": 1.23,
    "ytd": 1.51
   },
   {
@@ -63,8 +63,8 @@
    "name": "BRVM Énergie",
    "group": "main",
    "prevClose": 155.73,
-   "close": 158.09,
-   "change": 1.52,
+   "close": 156.79,
+   "change": 0.68,
    "ytd": -0.11
   },
   {
@@ -72,8 +72,8 @@
    "name": "BRVM Industriels",
    "group": "main",
    "prevClose": 185.45,
-   "close": 184.84,
-   "change": -0.33,
+   "close": 184.11,
+   "change": -0.72,
    "ytd": 0.12
   },
   {
@@ -81,8 +81,8 @@
    "name": "BRVM Services Financiers",
    "group": "main",
    "prevClose": 216.69,
-   "close": 218.26,
-   "change": 0.72,
+   "close": 217.49,
+   "change": 0.37,
    "ytd": 0.56
   },
   {
@@ -108,8 +108,8 @@
    "name": "BRVM Composite Total Return",
    "group": "total_return",
    "prevClose": 195.7,
-   "close": 196.78,
-   "change": 0.55,
+   "close": 196.42,
+   "change": 0.37,
    "ytd": 1.7
   }
  ]
