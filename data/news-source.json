@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-04T15:00:50.320Z",
+ "updatedAt": "2026-12-04T15:15:36.781Z",
  "items": [
+  {
+   "id": "sika-66148",
+   "title": "Marché de Gesco : Avec 27 milliards FCFA d’investissement, Yopougon attend l’ouverture de son nouveau pôle commercial en février 2027",
+   "summary": "Le marché de Gesco, à Abidjan-Yopougon, est désormais à quelques semaines de sa mise en exploitation. Avec un taux d'av...",
+   "url": "https://www.sikafinance.com/marches/marche-de-gesco-avec-27-milliards-fcfa-dinvestissement-yopougon-attend-louverture-de-son-nouveau-pole-commercial-en-fevrier-2027_66148",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T15:09:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-hiog97",
    "title": "Marché financier régional : Coris Bank International CI attire 27 641 investisseurs",
@@ -44,8 +58,8 @@
    "premium": false,
    "publishedAt": "2026-12-04T11:53:52.000Z",
    "symbols": [],
-   "status": "new",
-   "tries": 2
+   "status": "done",
+   "tries": 3
   },
   {
    "id": "sika-66138",
@@ -4318,20 +4332,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-13T08:00:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65690",
-   "title": "BRVM : Les banques portent leurs bénéfices à plus de 680 milliards FCFA à fin septembre 2026",
-   "summary": "À fin septembre 2026, les banques cotées à la BRVM affichent une progression globalement favorable de leurs perf...",
-   "url": "https://www.sikafinance.com/marches/brvm-les-banques-portent-leurs-benefices-a-plus-de-680-milliards-fcfa-a-fin-septembre-2026_65690",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-13T07:35:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

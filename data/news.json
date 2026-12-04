@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T15:00:50.322Z",
+ "updatedAt": "2026-12-04T15:15:36.783Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66148",
+   "title": "Le nouveau pôle commercial de Gesco à Yopougon opérationnel en février 2027",
+   "summary": "Le chantier du marché de Gesco, financé à hauteur de 27 milliards FCFA par l'AFD, atteint 96% de réalisation. Ce projet stratégique vise à moderniser la distribution alimentaire à Abidjan dès février 2027.",
+   "body": [
+    "Le projet du marché de Gesco, situé à Yopougon, entre dans sa phase finale avec un taux d'avancement de 96% au 30 novembre 2026. Financé par l'Agence française de développement (AFD) via un prêt souverain de 27 milliards FCFA, cet équipement vise à restructurer le commerce de gros et de détail dans l'Ouest d'Abidjan en évitant aux transporteurs de traverser les zones urbaines denses.",
+    "L'infrastructure s'étend sur 7 hectares et pourra accueillir 3 000 commerçants. Le site comprendra des espaces spécialisés, des chambres froides, une zone commerciale pour des services bancaires, ainsi que des équipements sociaux comme une crèche et un pavillon dédié à l'alphabétisation des femmes. La mise en service officielle est prévue pour février 2027, sous une gestion annoncée comme professionnelle."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66148",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T15:09:00Z",
+   "writtenAt": "2026-12-04T15:15:27.997Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/marche-de-gesco-avec-27-milliards-fcfa-dinvestissement-yopougon-attend-louverture-de-son-nouveau-pole-commercial-en-fevrier-2027_66148",
+    "title": "Marché de Gesco : Avec 27 milliards FCFA d’investissement, Yopougon attend l’ouverture de son nouveau pôle commercial en février 2027"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-hiog97",
@@ -66,6 +90,30 @@
    "origin": {
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/coris-international-bank-cote-divoire-149-milliards-fcfa-mobilises-aupres-de-27-641-investisseurs-lors-de-lopv_66140",
+    "title": "Coris International Bank Côte d’Ivoire : 149 milliards FCFA mobilisés auprès de 27 641 investisseurs lors de l’OPV"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-15lsqwl",
+   "title": "Coris International Bank Côte d'Ivoire lève 149 milliards FCFA sur le marché",
+   "summary": "L'Offre Publique de Vente de Coris International Bank Côte d'Ivoire a attiré 27 641 investisseurs, permettant de mobiliser 149 milliards FCFA.",
+   "body": [
+    "Coris International Bank Côte d'Ivoire a bouclé avec succès son Offre Publique de Vente (OPV). À cette occasion, la banque a réussi à rassembler un montant total de 149 milliards de francs CFA.",
+    "Cette opération financière a rencontré un vif intérêt auprès du public, puisque ce sont précisément 27 641 investisseurs qui ont pris part à la souscription."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-15lsqwl",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-04T11:53:52.000Z",
+   "writtenAt": "2026-12-04T15:15:36.780Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMkZGdU5SZHJDSmN5a212QjFKX3ZBd1c5d3NyVHB2WXJ4WmJ1TTVSQ1FzM3BOM1RDNkxCQnZwN29rZThSVTlTaVFVejNhMk8yd2dfQTlBX0NQNnFLelI0QnFBR1ZDYmZ6VXZsUlU5b3FNbU9vQ2ZsSjR4OVpQckpvWk0waDdxZ2tqbEwxX1diMmd3NFZUMjI1VVhubDZHTzRuY3B3cmhUbFJYbkwtS1Z4OGJxTzh5MldobDNZVzhQbUlGRm8wT3Mza0VFSHU1R0NBQ1JycHVZeThsamlSZDNsMWs5WUZLbmc?oc=5",
     "title": "Coris International Bank Côte d’Ivoire : 149 milliards FCFA mobilisés auprès de 27 641 investisseurs lors de l’OPV"
    },
    "rewritten": true
@@ -3737,65 +3785,6 @@
     "name": "Bénin Web TV",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oSkZkTUo4dXE0SDNrSmNHcHJIVnNxZXRTSVJmLTFkS1ZrMUdVbGxlQ1ZBTzhmZnJrU1V1VHZuVlVvRXJhYmxjM2xKMlp4TU9NLVlFZFo3aGdBZmY2ZFk3dlFfd29pMnR2OHg4amRB?oc=5",
     "title": "BRVM : Coris Bank Bénin ouvre son capital pour 19,19 milliards FCFA"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65922",
-   "title": "Tullow Oil trouve un accord avec le Ghana pour solder un litige fiscal",
-   "summary": "Le géant pétrolier Tullow Oil a signé un accord avec le gouvernement ghanéen pour résoudre un différend fiscal de 387 millions de dollars.",
-   "body": [
-    "La firme pétrolière britannique Tullow Oil a officialisé un accord avec l'exécutif ghanéen pour clore un différend fiscal totalisant 387 millions de dollars, ce qui équivaut à environ 232 milliards FCFA. Révélée via un communiqué le 23 novembre, cette entente a immédiatement entraîné une réaction positive sur les places financières, faisant bondir l'action du groupe de près de 20% à la Bourse de Londres. Le litige regroupait deux dossiers distincts : l'un de 196,5 millions de dollars sur des indemnités d'assurance perçues entre 2016 et 2019, et l'autre de 190,5 millions de dollars portant sur la déductibilité fiscale d'intérêts d'emprunt.",
-    "Ce compromis survient après un arbitrage défavorable rendu en septembre dernier par la Chambre de commerce internationale, un revers qui avait entraîné une chute boursière de moitié de la valeur du titre. Les conditions du règlement prévoient un premier versement de 112 millions de dollars (environ 67,2 milliards FCFA), complété par le transfert à l'État de 91 millions de dollars de créances. Des paiements de 40 millions de dollars en 2027 et de 44,5 millions de dollars en 2028 sont également planifiés, avec une clause de report si le baril de pétrole descend sous les 90 dollars.",
-    "Pour la direction, cette résolution s'avère stratégique afin d'apaiser les inquiétudes des investisseurs et de faciliter le refinancement de la dette de l'entreprise. D'après les analyses du marché, cette clarification lève un obstacle majeur qui pesait sur la solidité financière du groupe et sur sa capacité à maintenir ses investissements dans les gisements du pays."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65922",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-24T17:22:00Z",
-   "writtenAt": "2026-11-24T17:30:30.084Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/ghana-tullow-oil-conclut-un-accord-avec-letat-pour-regler-un-litige-fiscal-de-387-millions-usd_65922",
-    "title": "Ghana : Tullow Oil conclut un accord avec l’État pour régler un litige fiscal de 387 millions USD"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65921",
-   "title": "La BRVM se stabilise après les remous, TotalEnergies brille en séance",
-   "summary": "Le marché financier régional termine la journée de mardi sur un repli modéré. Les transactions s'intensifient tandis que TotalEnergies tire son épingle du jeu.",
-   "body": [
-    "Ce mardi, la Bourse régionale des valeurs mobilières a conclu sa cotation dans un climat moins agité que la veille. L'indice BRVM-Composite a reculé de 0,94 % pour s'établir à 472,04 points, loin de la forte baisse de 3,32 % enregistrée au cours de la séance précédente. De leur côté, le BRVM-30 a fléchi de 0,97 % à 228,62 points et le BRVM-Prestige a cédé 0,75 % à 180,92 points. Au total, 42 titres ont été négociés, avec 27 valeurs en recul, 15 en progression et 6 inchangeés. Cette contraction générale de la valorisation a été particulièrement accentuée par Orange Côte d'Ivoire, dont la capitalisation boursière a fondu de 45,95 milliards FCFA.",
-    "Du côté des baisses, Erium CI a essuyé la plus forte correction de la journée en perdant 7,50 % à 1 480 FCFA. L'action a été suivie par Sicable Côte d'Ivoire en repli de 7,37 % à 2 515 FCFA et par Servair Abidjan CI qui a abandonné 7,33 % à 2 590 FCFA. En sens inverse, les acheteurs sont timidement revenus sur plusieurs dossiers par rapport au bilan très restreint de la veille. TotalEnergies Marketing Côte d'Ivoire s'est hissée en tête des hausses avec une progression de 6,42 % à 2 985 FCFA, suivie d'Africa Global Logistics CI à 2 695 FCFA (+5,69 %) et de SETAO CI à 2 300 FCFA (+5,50 %).",
-    "Les volumes d'échanges ont quant à eux affiché une hausse notable, atteignant 2,23 milliards FCFA contre 1,43 milliard FCFA la veille. Le titre Sonatel Sénégal a capté l'essentiel de l'attention des investisseurs avec 653,17 millions FCFA de transactions, représentant à lui seul 29,24 % du montant total échangé sur le marché."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65921",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-24T17:12:00Z",
-   "writtenAt": "2026-11-24T17:30:43.634Z",
-   "symbols": [
-    "ABJC",
-    "CABC",
-    "ORAC",
-    "SDSC",
-    "SIVC",
-    "SNTS",
-    "STAC",
-    "TTLC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-la-pression-retombe-dun-cran-totalenergies-marketing-ci-sillustre_65921",
-    "title": "BRVM : La pression retombe d’un cran, TotalEnergies Marketing CI s’illustre"
    },
    "rewritten": true
   }
