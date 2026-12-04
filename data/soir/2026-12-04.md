@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 4 décembre 2026
 
-> Script généré automatiquement le 2026-12-04 à 12:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (572 mots).
+> Script généré automatiquement le 2026-12-04 à 12:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (566 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 4 décembre 2026.
-Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
+Au programme ce soir : une BRVM en hausse.
 Erium CI signe la meilleure performance du jour.
 Et à la une : BRVM : L'élan haussier se confirme sous l'impulsion de Sonatel.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 488 points, en hausse de 0,4 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en hausse de 0,6 %.
-Sur l’ensemble de la séance, 23 actions ont progressé, 13 ont reculé et 12 sont restées stables.
-Côté activité, environ 563 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 2,0 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 0,3 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 488 points, en hausse de 0,6 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,4 %, et le BRVM Prestige en hausse de 0,6 %.
+Sur l’ensemble de la séance, 20 actions ont progressé, 14 ont reculé et 14 sont restées stables.
+Côté activité, environ 579 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,7 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 0,7 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Erium CI gagne 7,2 % à 1 490 francs CFA.
-Suivent Nestlé CI, en hausse de 7,1 %, et Vivo Energy CI, en hausse de 4,4 %.
-En bas du tableau, SAFCA CI cède 6,9 %, SETAO CI 4,4 % et Tractafric Motors CI 4,0 %.
-La valeur la plus échangée du jour est Sonatel, avec 33 327 titres, à 4 090 francs CFA, en hausse de 0,3 %.
+Suivent Nestlé CI, en hausse de 7,1 %, et BOA Burkina Faso, en hausse de 4,0 %.
+En bas du tableau, SAFCA CI cède 6,8 %, SETAO CI 4,4 % et Tractafric Motors CI 4,0 %.
+La valeur la plus échangée du jour est Sonatel, avec 33 660 titres, à 4 090 francs CFA, en hausse de 0,3 %.
 
 ## 2:00 · L’actualité du jour
 
