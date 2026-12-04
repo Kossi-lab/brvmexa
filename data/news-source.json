@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T04:00:24.351Z",
+ "updatedAt": "2026-12-04T04:15:26.073Z",
  "items": [
   {
    "id": "gn-pfcddy",
@@ -88,22 +88,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1bkqz72",
-   "title": "Saph Côte d'Ivoire (SPHC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVWZyMmlqQ1JyNjFwRnlINzU3WEp4VDh1Ykszano4RXU1TzJSa3RTaklKVWN1UTZDNllocVY4d05fcDNXdVN1M0pyWDE1RU9zS2xLSzN0UEtuZVE5RExzR1N5amN3QQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-03T14:10:14.000Z",
-   "symbols": [
-    "SPHC"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "sika-66118",
@@ -2775,34 +2759,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1645qsk",
-   "title": "La BRVM n'est pas PetronPay, et les arbres ne montent pas jusqu'au ciel",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3ZITU1GaUxYcmFjbVllMEloUHBBZG5GX3Jhb0Z0VnVNZmQ5RzlSdF9GQU1aclkzSmZwVnJXaG80Z2hFVHZSWGZ0VDNFQXRzUU9OWUlFTzdDYmhEdmJfRGJEcjBlbURzU1NLNVdqQnhGTWE4TE1KYmNEb2tqME1TZ01oWlVDZ25jdU1XU0RYQlJRWkMyNW05Yy1KU3M3NV90eUJkUmhiT2c0cllram44WkFMcVhwUQ?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T12:52:00.000Z",
-   "symbols": [],
-   "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "gn-1bai590",
-   "title": "Financement de l’Afrique : la BRVM appelle à mobiliser 4 000 milliards de dollars d’actifs africains",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWWZ1ZS1OWUxHVnNtZXFqWlVLcFQ1b04yNEVpV2llMThyUmxobm5ETkM4a0p5V3BWUjFBaGZmdVBxY1V5RFBhSkJUZDZlX2RlYkJDdE9DVUxvNV94MjBPbXJYNkRtaktYaTF5bncxckxMYi13TmhjZTd3T1dLelQ1M2p5N0tMRUpYX1lrRDNFOG1SblpKV28tZHBkOF93dWZ0clZ2LWxaTmZvczBLMlBJUHZ0OXR3b0ZGUnNOd3FMamNBblQxQ1EzREJoT0dFSzFSQy0yVXZR?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T12:36:13.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-2p1cl9",
    "title": "Premier Agri Green Bond de l’UEMOA : SWAMI AGRI franchit une étape historique à la BRVM",
    "summary": null,
@@ -2870,6 +2826,34 @@
    "publishedAt": "2026-11-20T09:35:00Z",
    "symbols": [],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1bai590",
+   "title": "Financement de l’Afrique : la BRVM appelle à mobiliser 4 000 milliards de dollars d’actifs africains",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWWZ1ZS1OWUxHVnNtZXFqWlVLcFQ1b04yNEVpV2llMThyUmxobm5ETkM4a0p5V3BWUjFBaGZmdVBxY1V5RFBhSkJUZDZlX2RlYkJDdE9DVUxvNV94MjBPbXJYNkRtaktYaTF5bncxckxMYi13TmhjZTd3T1dLelQ1M2p5N0tMRUpYX1lrRDNFOG1SblpKV28tZHBkOF93dWZ0clZ2LWxaTmZvczBLMlBJUHZ0OXR3b0ZGUnNOd3FMamNBblQxQ1EzREJoT0dFSzFSQy0yVXZR?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-20T08:00:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1645qsk",
+   "title": "La BRVM n'est pas PetronPay, et les arbres ne montent pas jusqu'au ciel",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3ZITU1GaUxYcmFjbVllMEloUHBBZG5GX3Jhb0Z0VnVNZmQ5RzlSdF9GQU1aclkzSmZwVnJXaG80Z2hFVHZSWGZ0VDNFQXRzUU9OWUlFTzdDYmhEdmJfRGJEcjBlbURzU1NLNVdqQnhGTWE4TE1KYmNEb2tqME1TZ01oWlVDZ25jdU1XU0RYQlJRWkMyNW05Yy1KU3M3NV90eUJkUmhiT2c0cllram44WkFMcVhwUQ?oc=5",
+   "image": null,
+   "source": "AGENCE ECOFIN",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-20T08:00:00.000Z",
+   "symbols": [],
+   "status": "skip",
    "tries": 1
   },
   {
@@ -4333,6 +4317,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-zm54qj",
+   "title": "Les actions du BRVM reculent alors que la vague de ventes de Sonatel et la faiblesse des résultats pèsent sur le marché",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYzZIcVRCeVdQdDZoSU56V1lWNXRHU29rclJJWlFhRl9FemY4UUhXRS1KU1dVeG11NFlpZFl0bEU3YmdWRjNIQ0NNenE0RXJHNktqR0pvT1FPMkZaOGdFYU9HRl9ieEl2OGktcV9MZkt6M2VwSHBWY2xUSTR3QTFJT0VWV1NDQ0M0SFlUOG9VU0NydDdrVzF0dG1MUGVmVXpxNS14Sko3VWR5OERlUTRMSUN4NmRITmE1NTFoeVNHaU9yb0VJb2V1QVZQMk9oRk9DTkg1MXktRV95U3l2cmk4Y1pCX1NnUFNRVFBNTGllczE?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-07T08:00:00.000Z",
+   "symbols": [
+    "SNTS"
+   ],
+   "status": "new",
+   "tries": 0
   }
  ]
 }
