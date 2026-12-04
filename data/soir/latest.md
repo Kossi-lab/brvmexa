@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 4 décembre 2026
 
-> Script généré automatiquement le 2026-12-04 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (552 mots).
+> Script généré automatiquement le 2026-12-04 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (551 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : BRVM : L'élan haussier se confirme sous l'impulsion de Sonatel.
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 490 points, en hausse de 0,9 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,8 %, et le BRVM Prestige en hausse de 0,9 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 489 points, en hausse de 0,8 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,7 %, et le BRVM Prestige en hausse de 0,8 %.
 Sur l’ensemble de la séance, 22 actions ont progressé, 11 ont reculé et 15 sont restées stables.
-Côté activité, environ 225 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,0 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 2,0 %.
+Côté activité, environ 286 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,0 %, tandis que les Industriels ferme la marche, en baisse de 0,8 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Nestlé CI gagne 6,3 % à 12 800 francs CFA.
-Suivent Coris Bank International, en hausse de 5,4 %, et Onatel Burkina Faso, en hausse de 5,0 %.
-En bas du tableau, SETAO CI cède 7,0 %, CFAO Motors CI 3,8 % et Sucrivoire CI 3,6 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 2 117 titres, à 37 000 francs CFA, stable.
+Dans le haut du tableau, Nestlé CI gagne 7,1 % à 12 900 francs CFA.
+Suivent Coris Bank International, en hausse de 5,0 %, et TotalEnergies Marketing CI, en hausse de 4,3 %.
+En bas du tableau, SETAO CI cède 5,4 %, Sucrivoire CI 3,6 % et Ecobank Transnational (ETI) 2,0 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 2 131 titres, à 37 000 francs CFA, stable.
 
 ## 2:00 · L’actualité du jour
 
