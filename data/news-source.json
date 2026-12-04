@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-04T16:45:31.555Z",
+ "updatedAt": "2026-12-04T17:00:52.969Z",
  "items": [
+  {
+   "id": "sika-66154",
+   "title": "NSIA Banque Côte d'Ivoire accompagne les PME dans la sécurisation de leurs opérations de commerce international",
+   "summary": "Dans un contexte où les entreprises ivoiriennes développent de plus en plus leurs activités à l'international, l...",
+   "url": "https://www.sikafinance.com/marches/nsia-banque-cote-d-ivoire-accompagne-les-pme-dans-la-securisation-de-leurs-operations-de-commerce-international_66154",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T16:37:00Z",
+   "symbols": [
+    "NSBC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66153",
    "title": "BRVM : 5ème séance consécutive dans le vert, ERIUM CI rebondit",
@@ -4320,20 +4336,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-13T10:01:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65694",
-   "title": "La Côte d’Ivoire inaugure Koné, un géant minier ouest africain qui vise dix tonnes d’or par an",
-   "summary": "Inaugurée le 12 novembre par le vice-Premier ministre Téné Birahima Ouattara, la mine de Koné a mobilisé plus de 580 mi...",
-   "url": "https://www.sikafinance.com/marches/la-cote-divoire-inaugure-kone-un-geant-minier-ouest-africain-qui-vise-dix-tonnes-dor-par-an_65694",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-13T09:55:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

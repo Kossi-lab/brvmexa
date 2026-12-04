@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T16:45:31.557Z",
+ "updatedAt": "2026-12-04T17:00:52.972Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66154",
+   "title": "NSIA Banque Côte d'Ivoire renforce son offre Trade Finance pour les PME ivoiriennes",
+   "summary": "Face à l'essor des échanges internationaux, NSIA Banque Côte d'Ivoire déploie des solutions de financement et de sécurisation adaptées aux besoins des PME locales.",
+   "body": [
+    "Pour accompagner la croissance des PME ivoiriennes à l'international, NSIA Banque Côte d'Ivoire propose désormais des outils de Trade Finance tels que le crédit documentaire et la remise documentaire. Ces dispositifs visent à sécuriser les transactions commerciales et à limiter les risques financiers liés aux importations et exportations.",
+    "La banque propose également un Programme Cautions Marchés permettant de financer jusqu'à 300 millions de FCFA par dossier pour couvrir les cautions de soumission, de bonne exécution et de retenue de garantie. Cette stratégie s'inscrit dans la volonté de l'établissement, désormais sous l'égide de NSIA Holding Financière, de soutenir activement le tissu économique national."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66154",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T16:37:00Z",
+   "writtenAt": "2026-12-04T17:00:52.966Z",
+   "symbols": [
+    "NSBC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/nsia-banque-cote-d-ivoire-accompagne-les-pme-dans-la-securisation-de-leurs-operations-de-commerce-international_66154",
+    "title": "NSIA Banque Côte d'Ivoire accompagne les PME dans la sécurisation de leurs opérations de commerce international"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66153",
@@ -3768,31 +3794,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/rising-african-content-de-lambition-du-contenu-local-aux-contrats-aux-financements-et-aux-resultats_65932",
     "title": "Rising African Content : De l’ambition du contenu local aux contrats, aux financements et aux résultats"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65931",
-   "title": "Nigeria : La Banque centrale maintient son taux directeur à 23 % malgré la baisse de l'inflation",
-   "summary": "La Banque centrale du Nigeria a choisi de conserver son taux directeur à 23 % lors de sa dernière réunion, préférant consolider la baisse de l'inflation observée ces cinq derniers mois.",
-   "body": [
-    "À l'issue de sa 308e réunion les 23 et 24 novembre 2026, le Comité de politique monétaire a opté pour la prudence en maintenant le taux directeur à 23 %. Cette décision vise à ancrer la tendance baissière de l'inflation, qui a atteint 14,06 % en octobre contre 14,63 % en septembre, profitant notamment d'une offre agricole plus abondante et d'une modération des prix alimentaires.",
-    "L'institution monétaire craint toutefois qu'un assouplissement trop rapide ne fragilise les acquis. Elle reste vigilante face aux risques inflationnistes liés aux tensions au Moyen-Orient, aux dépenses de fin d'année et aux échéances électorales. En parallèle, les réserves extérieures du pays s'élèvent à 54,02 milliards de dollars, assurant une couverture de 10,26 mois d'importations, tandis que l'indice PMI d'octobre confirme une dynamique économique positive à 53,2 points.",
-    "Outre le taux directeur, les autres outils monétaires restent inchangés, incluant les coefficients de réserves obligatoires fixés à 45 % pour les banques de dépôt. Le Comité, qui avait réduit ses taux de 350 points de base en septembre dernier, se réunira de nouveau les 22 et 23 février 2027 pour réévaluer la situation."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65931",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T09:15:00Z",
-   "writtenAt": "2026-11-25T09:31:55.117Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/nigeria-malgre-le-recul-de-linflation-la-banque-centrale-maintient-son-taux-directeur-a-23-_65931",
-    "title": "Nigeria : Malgré le recul de l’inflation, la Banque centrale maintient son taux directeur à 23 %"
    },
    "rewritten": true
   }
