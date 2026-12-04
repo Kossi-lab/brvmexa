@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T12:00:24.636Z",
+ "updatedAt": "2026-12-04T12:15:36.243Z",
  "items": [
   {
    "id": "sika-66138",
@@ -186,6 +186,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1bkqz72",
+   "title": "Saph Côte d'Ivoire (SPHC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVWZyMmlqQ1JyNjFwRnlINzU3WEp4VDh1Ykszano4RXU1TzJSa3RTaklKVWN1UTZDNllocVY4d05fcDNXdVN1M0pyWDE1RU9zS2xLSzN0UEtuZVE5RExzR1N5amN3QQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-03T14:10:14.000Z",
+   "symbols": [
+    "SPHC"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "sika-66118",
@@ -4312,20 +4328,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-12T15:10:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65681",
-   "title": "Afrique subsaharienne : Proparco mobilise 15 millions de dollars pour financer les entreprises en croissance",
-   "summary": "Le financement des entreprises africaines en phase de développement bénéficie d'un nouvel apport de capitaux. Pro...",
-   "url": "https://www.sikafinance.com/marches/afrique-subsaharienne-proparco-mobilise-15-millions-de-dollars-pour-financer-les-entreprises-en-croissance_65681",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-12T14:51:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
