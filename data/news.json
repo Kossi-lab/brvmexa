@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T14:00:28.124Z",
+ "updatedAt": "2026-12-04T14:15:57.774Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -211,6 +211,32 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/niger-la-fin-du-programme-du-fmi-ouvre-une-nouvelle-sequence-financiere_66131",
     "title": "Niger : La fin du programme du FMI ouvre une nouvelle séquence financière"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-1fn8wkf",
+   "title": "Actualité de la société Setao Côte d'Ivoire sur le marché boursier régional",
+   "summary": "La société Setao Côte d'Ivoire, cotée à la BRVM sous le mnémonique STAC, fait l'objet d'un suivi boursier en ce début de mois de décembre 2026.",
+   "body": [
+    "La valeur Setao Côte d'Ivoire, identifiée par le code STAC, est actuellement suivie par les analystes de la Bourse régionale des valeurs mobilières. Cette entreprise demeure une composante du marché financier de l'UEMOA.",
+    "Les investisseurs et observateurs du marché peuvent consulter les données relatives à ce titre pour suivre son évolution au sein de la cote officielle de la BRVM, conformément aux informations publiées ce 4 décembre 2026."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1fn8wkf",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-04T00:58:12.000Z",
+   "writtenAt": "2026-12-04T14:15:57.768Z",
+   "symbols": [
+    "STAC"
+   ],
+   "origin": {
+    "name": "Dabafinance",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
+    "title": "Setao Côte d'Ivoire (STAC) — BRVM"
    },
    "rewritten": true
   },
@@ -3770,32 +3796,6 @@
     "name": "Banouto.bj",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTFZIcjRUVWpmRGVZQmF0MjNqanozQmM5UTVDdXkyM0txQ19WZG00UFJ6bUdnQ1d5eDJhMDJtR0k4ZWtBUmZsUEFJSVlDSjQwdVpKd3VrNE1fb0lmRjdrUXV5bnFFcVJlSEx2VVdRdG1zeEZaOEFxODlPWG02UUdzOHJteFp2TmlxdDJqVTNYbldLLTZ3bkhSYWZfemsySzZ5UThzcUdlajc4dEpyRkdFTEo5c0NFNlVVN2NqWU5vaDJnT0FCSlNVSktVX0pnMEwtLXVYR3N2bFBJdjkxcDFYblBfRQ?oc=5",
     "title": "Coris Bank Bénin ouvre 20 % de son capital aux investisseurs, devenez actionnaire à partir de 4500 FCFA"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-qmzevy",
-   "title": "Coris Bank Bénin lance son introduction en bourse sur la BRVM",
-   "summary": "Coris Bank Bénin met en vente 20 % de son capital sur le marché financier régional au prix unitaire de 4 700 FCFA.",
-   "body": [
-    "La filiale béninoise du groupe bancaire Coris propose aux investisseurs de participer à son capital dans le cadre d'une opération sur le marché financier régional. Cette mise en vente porte sur 20 % de ses actions.",
-    "Pour cette opération financière enregistrée le 24 novembre 2026, le prix d'acquisition a été fixé à 4 700 FCFA par titre."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-qmzevy",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-24T16:57:11.000Z",
-   "writtenAt": "2026-11-24T18:00:32.438Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "BENIN WEB TV",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXBVNHhNY2tDdzRJUVhlSHVKMjFtcUp6NXZUSHdqbFkxQ0JiMFFVWWF6VFJWTDB6V2NBa3N5OVZDNTl6ZTdjWXhzT2lHTzB5ZkhqRm5rTXVjNm9XUkZIbG51NjlJT1BPZTRlRE9fUlVzbGFpcHBUQ1RGVmxzQ0cxMVJR?oc=5",
-    "title": "BRVM : Coris Bank Bénin met 20 % de son capital en vente à 4 700 FCFA l’action"
    },
    "rewritten": true
   }
