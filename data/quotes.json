@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-04T15:00:22.347Z",
+ "updatedAt": "2026-12-04T15:03:15.059Z",
  "sessionDate": "2026-12-04",
- "sessionTime": "14:45",
+ "sessionTime": "15:01",
  "source": "brvm.org",
  "items": [
   {
@@ -187,7 +187,7 @@
   {
    "symbol": "CBIBF",
    "name": "CORIS BANK INTERNATIONAL BURKINA FASO",
-   "volume": 340,
+   "volume": 341,
    "prevClose": 29900,
    "refPrice": 29905,
    "open": 29900,
@@ -667,7 +667,7 @@
   {
    "symbol": "TTLC",
    "name": "TOTALENERGIES MARKETING COTE D'IVOIRE",
-   "volume": 913,
+   "volume": 933,
    "prevClose": 2810,
    "refPrice": 2935,
    "open": 2935,
