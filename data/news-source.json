@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T14:30:26.717Z",
+ "updatedAt": "2026-12-04T14:45:20.079Z",
  "items": [
   {
    "id": "sika-66140",
@@ -15,6 +15,20 @@
     "CBIBF"
    ],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-15lsqwl",
+   "title": "Coris International Bank Côte d’Ivoire : 149 milliards FCFA mobilisés auprès de 27 641 investisseurs lors de l’OPV",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMkZGdU5SZHJDSmN5a212QjFKX3ZBd1c5d3NyVHB2WXJ4WmJ1TTVSQ1FzM3BOM1RDNkxCQnZwN29rZThSVTlTaVFVejNhMk8yd2dfQTlBX0NQNnFLelI0QnFBR1ZDYmZ6VXZsUlU5b3FNbU9vQ2ZsSjR4OVpQckpvWk0waDdxZ2tqbEwxX1diMmd3NFZUMjI1VVhubDZHTzRuY3B3cmhUbFJYbkwtS1Z4OGJxTzh5MldobDNZVzhQbUlGRm8wT3Mza0VFSHU1R0NBQ1JycHVZeThsamlSZDNsMWs5WUZLbmc?oc=5",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-04T11:53:52.000Z",
+   "symbols": [],
+   "status": "new",
    "tries": 1
   },
   {
@@ -4316,20 +4330,6 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-11-12T17:51:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65685",
-   "title": "Côte d’Ivoire : Vaalco obtient le feu vert de l'Etat pour la deuxième phase d’exploration du bloc CI-705",
-   "summary": "L'opérateur américain a obtenu l'accord du gouvernement ivoirien pour poursuivre l'exploration de ce permis offshore, d...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-vaalco-obtient-le-feu-vert-de-l-etat-pour-la-deuxieme-phase-dexploration-du-bloc-ci-705_65685",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-12T17:22:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
