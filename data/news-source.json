@@ -1,17 +1,19 @@
 {
- "updatedAt": "2026-12-04T13:15:21.813Z",
+ "updatedAt": "2026-12-04T13:30:24.278Z",
  "items": [
   {
    "id": "sika-66140",
-   "title": "Coris International Bank Côte d’Ivoire : 149 milliards FCFA mobilisés auprès de 27 641 investisseurs lors de l’OPV",
+   "title": "Coris Bank International Côte d’Ivoire : Une offre sursouscrite à 237,64% par 27 641 investisseurs lors de l’OPV",
    "summary": "Le marché financier régional tient l'une de ses opérations les plus remarquables de l'année. Pour 8,16 millions d'actio...",
-   "url": "https://www.sikafinance.com/marches/coris-international-bank-cote-divoire-149-milliards-fcfa-mobilises-aupres-de-27-641-investisseurs-lors-de-lopv_66140",
+   "url": "https://www.sikafinance.com/marches/coris-bank-international-cote-divoire-une-offre-sursouscrite-a-237-64-par-27-641-investisseurs-lors-de-lopv_66140",
    "image": null,
    "source": "Sika Finance",
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-04T12:53:00Z",
-   "symbols": [],
+   "symbols": [
+    "CBIBF"
+   ],
    "status": "done",
    "tries": 1
   },
