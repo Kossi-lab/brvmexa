@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T08:30:25.833Z",
+ "updatedAt": "2026-12-04T08:45:23.389Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66131",
+   "title": "Niger : Le FMI clôture son programme 2021-2026 et ouvre la voie à un nouveau cycle financier",
+   "summary": "Le FMI a validé le dernier examen du programme FEC avec le Niger, autorisant un décaissement de 33 millions de dollars tout en préparant un nouvel accord de 203 millions de dollars.",
+   "body": [
+    "Le Conseil d'administration du FMI a finalisé le dixième et ultime examen de l'accord de facilité de crédit élargie (FEC) conclu avec le Niger pour la période 2021-2026. Cette étape permet le déblocage immédiat d'environ 33 millions de dollars. Parallèlement, l'institution a examiné un projet de nouvel accord de 38 mois, doté d'environ 203 millions de dollars, destiné à accompagner les ambitions de développement du pays.",
+    "Le bilan du programme sortant est jugé solide, avec des objectifs atteints en matière d'assainissement budgétaire et de gestion des revenus pétroliers. Pour 2027, le FMI anticipe une croissance réelle de 6,7 %, portée par les secteurs extractifs et agricoles. Toutefois, la pérennité de cette dynamique dépendra de la rigueur dans la mobilisation des recettes intérieures, de la maîtrise de la trésorerie et de la gestion prudente de la dette publique, projetée à 49,1 % du PIB en 2027.",
+    "Malgré ces avancées, des défis structurels persistent, notamment dans la gouvernance, la lutte contre la corruption et le renforcement du secteur financier. Le FMI insiste sur la nécessité de poursuivre les réformes fiscales et de maintenir une discipline stricte pour éviter toute accumulation d'arriérés. La réussite du futur programme reposera sur la capacité des autorités à transformer ces engagements en résultats concrets pour renforcer la confiance des investisseurs."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66131",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T08:38:00Z",
+   "writtenAt": "2026-12-04T08:45:23.386Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/niger-la-fin-du-programme-du-fmi-ouvre-une-nouvelle-sequence-financiere_66131",
+    "title": "Niger : La fin du programme du FMI ouvre une nouvelle séquence financière"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66128",
@@ -3779,32 +3804,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-petro-ivoire-cree-une-nouvelle-filiale-dediee-a-la-maintenance-des-vehicules_65910",
     "title": "Côte d’Ivoire : Pétro Ivoire crée une nouvelle filiale dédiée à la maintenance des véhicules"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65907",
-   "title": "Orange Côte d'Ivoire mise sur les mini-grids pour désenclaver les zones rurales",
-   "summary": "Lors du SIREXE 2026, Orange Côte d'Ivoire a présenté sa stratégie utilisant les mini-réseaux solaires pour fournir simultanément électricité et connectivité aux zones isolées du pays.",
-   "body": [
-    "Le 20 novembre 2026, lors du Salon international des ressources extractives et énergétiques, Rolly Ehouman, directeur technique d'Orange Côte d'Ivoire, a exposé l'intérêt des systèmes décentralisés appelés mini-grids. Ces installations autonomes, combinant panneaux solaires et antennes télécoms, permettent de desservir les 4% de la population ivoirienne encore privés d'accès au réseau électrique national et à une connexion mobile stable.",
-    "Face aux coûts élevés de l'extension des réseaux classiques, Orange mise sur le paiement à l'usage via mobile money. Ce modèle permet aux ménages ruraux de régler leur consommation électrique selon leurs moyens, tout en offrant aux investisseurs une sécurité accrue grâce au verrouillage à distance des équipements en cas d'impayé. Cette synergie technologique vise à favoriser l'inclusion numérique et économique dans les localités les plus enclavées."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65907",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-24T10:25:00Z",
-   "writtenAt": "2026-11-24T10:45:31.190Z",
-   "symbols": [
-    "ORAC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/energie-et-telecoms-comment-orange-ci-utilise-les-mini-grids-pour-apporter-electricite-et-internet-aux-localites-enclavees_65907",
-    "title": "Énergie et télécoms : Comment Orange CI utilise les mini-grids pour apporter électricité et Internet aux localités enclavées"
    },
    "rewritten": true
   }

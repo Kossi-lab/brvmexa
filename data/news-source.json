@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-04T08:30:25.830Z",
+ "updatedAt": "2026-12-04T08:45:23.386Z",
  "items": [
+  {
+   "id": "sika-66131",
+   "title": "Niger : La fin du programme du FMI ouvre une nouvelle séquence financière",
+   "summary": "Le Conseil d'administration du Fonds Monétaire International (FMI) a achevé le dixième et dernier examen de l'accord de...",
+   "url": "https://www.sikafinance.com/marches/niger-la-fin-du-programme-du-fmi-ouvre-une-nouvelle-sequence-financiere_66131",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T08:38:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-pfcddy",
    "title": "Bridge Bank Group (BBGC) — BRVM",
@@ -4315,20 +4329,6 @@
    "symbols": [
     "SNTS"
    ],
-   "status": "new",
-   "tries": 0
-  },
-  {
-   "id": "gn-1kamwte",
-   "title": "La BRVM reporte à 2027 le lancement de son marché de produits dérivés",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFU0dDNPMG5vdlVhXzZfV2NqWGNtSWV0amVLdXA5RVh4MVlydGVWcFJjdk83LWdmaUtiQnQta1ZKenliamVpbnhYQ2NqYkVHTzd4YWQ5UHhYMGFGX1pCbW44cmxFS3gwOXktelZ3Tm92VWZ5cWdRbmI4bGFvNGhKTmdmXzIxQzc3OTlXM1BBZ2t1VmU4RFlPYlpGMXE2cjNqWF9TdFJmLS1vNmwyOV81SjVpNV9va1lqa1NQUXNEc2FQVUdmZFVfZQ?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-05T08:00:00.000Z",
-   "symbols": [],
    "status": "new",
    "tries": 0
   }
