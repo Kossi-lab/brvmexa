@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-04T16:30:32.310Z",
+ "updatedAt": "2026-12-04T16:45:31.555Z",
  "items": [
+  {
+   "id": "sika-66153",
+   "title": "BRVM : 5ème séance consécutive dans le vert, ERIUM CI rebondit",
+   "summary": "La BRVM achève cette dernière séance de la semaine sur une note bien orientée, confirmant la dynamique positive install...",
+   "url": "https://www.sikafinance.com/marches/brvm-5eme-seance-consecutive-dans-le-vert-erium-ci-rebondit_66153",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T16:26:00Z",
+   "symbols": [
+    "SIVC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66152",
    "title": "Young Leaders 2027 : La French-African Foundation à la recherche de 30 nouveaux talents",
@@ -4319,22 +4335,6 @@
    "premium": false,
    "publishedAt": "2026-11-13T09:55:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65693",
-   "title": "ORAGROUP affiche un bénéfice en hausse de 14 % à fin septembre 2026",
-   "summary": "Le redressement d'un groupe bancaire ne se mesure pas uniquement à sa capacité à améliorer ses revenus. Il se lit...",
-   "url": "https://www.sikafinance.com/marches/oragroup-affiche-un-benefice-en-hausse-de-14-a-fin-septembre-2026_65693",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-13T09:24:00Z",
-   "symbols": [
-    "ORGT"
-   ],
    "status": "done",
    "tries": 1
   }

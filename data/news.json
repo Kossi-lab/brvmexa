@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T16:30:32.313Z",
+ "updatedAt": "2026-12-04T16:45:31.557Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,38 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66153",
+   "title": "La BRVM signe un cinquième gain consécutif et ERIUM CI rebondit",
+   "summary": "La Bourse régionale clôture la semaine en hausse, portée par un marché acheteur et une progression générale de ses indices.",
+   "body": [
+    "Pour la cinquième séance d'affilée, le marché boursier régional termine dans le vert lors de cette dernière journée de la semaine. Les acheteurs dominent la cote avec 23 actions en hausse face à 16 replis, permettant aux trois principaux indicateurs de progresser ensemble : le BRVM-Composite monte de 0,60 % à 488,53 points, le BRVM-30 progresse de 0,49 % à 237,07 points et le BRVM-Prestige s'accroît de 0,70 % à 182,95 points.",
+    "Du côté des variations individuelles, ERIUM CI mène les hausses en s'adjugeant 7,19 % à 1 490 FCFA, suivie par Bank of Africa BF (+4,00 % à 7 800 FCFA) et Nestlé Côte d'Ivoire (+3,82 % à 12 500 FCFA). À l'inverse, Sicable CI enregistre la baisse la plus marquée de la journée avec un recul de 6,15 % à 2 520 FCFA, devançant NEI-CEDA CI (-5,88 %) et SETAO CI (-4,35 %).",
+    "La valeur totale des échanges s'établit à 1,14 milliard de FCFA. L'action Sonatel Sénégal a joué un rôle prépondérant en soutenant la capitalisation boursière à hauteur de 20 milliards de FCFA et en captant 353,31 millions de FCFA de transactions, soit près de 31 % du volume global de la séance."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66153",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T16:26:00Z",
+   "writtenAt": "2026-12-04T16:45:31.555Z",
+   "symbols": [
+    "CABC",
+    "NEIC",
+    "NTLC",
+    "SIVC",
+    "SNTS",
+    "STAC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-5eme-seance-consecutive-dans-le-vert-erium-ci-rebondit_66153",
+    "title": "BRVM : 5ème séance consécutive dans le vert, ERIUM CI rebondit"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66152",
@@ -3761,30 +3793,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/nigeria-malgre-le-recul-de-linflation-la-banque-centrale-maintient-son-taux-directeur-a-23-_65931",
     "title": "Nigeria : Malgré le recul de l’inflation, la Banque centrale maintient son taux directeur à 23 %"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65929",
-   "title": "La BAD finance une infrastructure de données régionale pour la CEDEAO en Sierra Leone",
-   "summary": "La Banque africaine de développement a accordé un don de 750 000 dollars pour soutenir la création d'une ambassade régionale des données en Sierra Leone, visant à renforcer la souveraineté numérique ouest-africaine.",
-   "body": [
-    "Le 24 novembre 2026, le Groupe de la Banque africaine de développement (BAD) a officialisé un don de 750 000 USD destiné à la Sierra Leone. Ce financement, issu du Fonds fiduciaire de coopération économique Corée-Afrique (KOAFEC), servira à réaliser les études techniques et préparatoires nécessaires à l'implantation de l'Initiative d'ambassade régionale des données de la CEDEAO. L'objectif est d'évaluer la capacité du pays à héberger et sécuriser les informations gouvernementales sensibles de la sous-région.",
-    "Ce projet, qui fait suite au Sommet de l'intégration et de l'investissement tenu à Lungi en novembre 2026, ambitionne de mutualiser les infrastructures numériques pour favoriser l'essor de l'intelligence artificielle tout en limitant la dépendance aux fournisseurs étrangers. Le cadre juridique prévu garantira la souveraineté des États membres sur leurs données et leur propriété intellectuelle. Des consultations techniques pilotées par la Commission de la CEDEAO débuteront dès la fin du mois de novembre 2026."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65929",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T08:47:00Z",
-   "writtenAt": "2026-11-25T09:00:25.971Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/souverainete-numerique-la-bad-debloque-750-000-usd-pour-doter-la-cedeao-dune-ambassade-regionale-des-donnees-en-sierra-leone_65929",
-    "title": "Souveraineté numérique : La BAD débloque 750 000 USD pour doter la CEDEAO d’une ambassade régionale des données en Sierra Leone"
    },
    "rewritten": true
   }
