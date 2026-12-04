@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 4 décembre 2026
 
-> Script généré automatiquement le 2026-12-04 à 13:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (563 mots).
+> Script généré automatiquement le 2026-12-04 à 13:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (546 mots).
 
 ## 0:00 · Générique
 
@@ -18,17 +18,17 @@ Et à la une : BRVM : L'élan haussier se confirme sous l'impulsion de Sonatel.
 
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 489 points, en hausse de 0,7 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,6 %, et le BRVM Prestige en hausse de 0,7 %.
-Sur l’ensemble de la séance, 20 actions ont progressé, 17 ont reculé et 11 sont restées stables.
-Côté activité, environ 835 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,7 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 0,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,6 %, et le BRVM Prestige en hausse de 0,4 %.
+Sur l’ensemble de la séance, 20 actions ont progressé, 15 ont reculé et 13 sont restées stables.
+Côté activité, environ 855 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,0 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Erium CI gagne 7,2 % à 1 490 francs CFA.
 Suivent Nestlé CI, en hausse de 6,3 %, et BOA Burkina Faso, en hausse de 4,3 %.
 En bas du tableau, SAFCA CI cède 6,8 %, Sicable CI 6,2 % et Onatel Burkina Faso 4,8 %.
-La valeur la plus échangée du jour est Société Ivoirienne de Banque, avec 25 280 titres, à 7 585 francs CFA, en hausse de 1,2 %.
+La valeur la plus échangée du jour est Société Ivoirienne de Banque, avec 25 570 titres, à 7 495 francs CFA, stable.
 
 ## 2:00 · L’actualité du jour
 
