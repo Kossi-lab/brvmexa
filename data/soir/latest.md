@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 4 décembre 2026
 
-> Script généré automatiquement le 2026-12-04 à 14:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (561 mots).
+> Script généré automatiquement le 2026-12-04 à 14:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (568 mots).
 
 ## 0:00 · Générique
 
@@ -10,16 +10,16 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 4 décembre 2026.
-Au programme ce soir : une BRVM en hausse.
+Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
 Erium CI signe la meilleure performance du jour.
 Et à la une : BRVM : L'élan haussier se confirme sous l'impulsion de Sonatel.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 489 points, en hausse de 0,8 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,7 %, et le BRVM Prestige en hausse de 0,6 %.
-Sur l’ensemble de la séance, 22 actions ont progressé, 15 ont reculé et 11 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 489 points, en hausse de 0,7 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,6 %, et le BRVM Prestige en hausse de 0,8 %.
+Sur l’ensemble de la séance, 23 actions ont progressé, 14 ont reculé et 11 sont restées stables.
 Côté activité, environ 1,1 milliards de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 1,2 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 0,3 %.
 
@@ -27,7 +27,7 @@ Du côté des secteurs, meilleur score pour la Consommation de base, en hausse d
 
 Dans le haut du tableau, Erium CI gagne 7,2 % à 1 490 francs CFA.
 Suivent Nestlé CI, en hausse de 7,1 %, et BOA Burkina Faso, en hausse de 4,0 %.
-En bas du tableau, Sicable CI cède 6,2 %, NEI-CEDA CI 5,9 % et Onatel Burkina Faso 4,8 %.
+En bas du tableau, Sicable CI cède 6,2 %, NEI-CEDA CI 5,9 % et SITAB CI 1,9 %.
 La valeur la plus échangée du jour est Sonatel, avec 82 765 titres, à 4 100 francs CFA, en hausse de 0,5 %.
 
 ## 2:00 · L’actualité du jour
