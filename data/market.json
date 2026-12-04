@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-04T14:15:22.809Z",
+ "updatedAt": "2026-12-04T14:18:29.347Z",
  "sessionDate": "2026-12-04",
- "sessionTime": "14:01",
+ "sessionTime": "14:15",
  "source": "brvm.org",
- "transactionsValue": 1080870900,
- "capitalisationActions": 19185491431680,
+ "transactionsValue": 1081636655,
+ "capitalisationActions": 19167431431680,
  "capitalisationBonds": 13392621414094,
- "advancing": 22,
- "declining": 15,
+ "advancing": 23,
+ "declining": 14,
  "unchanged": 11,
- "totalVolume": 1422563,
+ "totalVolume": 1422697,
  "gainers": [
   {
    "symbol": "SIVC",
@@ -33,18 +33,18 @@
    "volume": 1235
   },
   {
-   "symbol": "CBIBF",
-   "shortName": "Coris Bank International",
-   "close": 31000,
-   "change": 3.68,
-   "volume": 320
-  },
-  {
    "symbol": "BICC",
    "shortName": "BICI Côte d’Ivoire",
    "close": 30895,
    "change": 3.67,
    "volume": 42
+  },
+  {
+   "symbol": "SPHC",
+   "shortName": "SAPH CI",
+   "close": 7760,
+   "change": 3.47,
+   "volume": 280
   }
  ],
  "losers": [
@@ -63,13 +63,6 @@
    "volume": 360
   },
   {
-   "symbol": "ONTBF",
-   "shortName": "Onatel Burkina Faso",
-   "close": 2685,
-   "change": -4.79,
-   "volume": 973
-  },
-  {
    "symbol": "STBC",
    "shortName": "SITAB CI",
    "close": 20405,
@@ -82,6 +75,13 @@
    "close": 5500,
    "change": -1.79,
    "volume": 2366
+  },
+  {
+   "symbol": "ABJC",
+   "shortName": "Servair Abidjan",
+   "close": 2550,
+   "change": -1.54,
+   "volume": 1579
   }
  ],
  "mostActive": [
