@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-04T16:00:30.630Z",
+ "updatedAt": "2026-12-04T16:15:24.595Z",
  "items": [
+  {
+   "id": "sika-66151",
+   "title": "SIREXE 2026 : ‘’Nous ne faisons pas de prêts, mais nous investissons en equity’’, Franck DIAGOU, Directeur Général de NSIA Asset Management",
+   "summary": "Face aux besoins de financement de l'industrie extractive, les sociétés de gestion d'actifs peuvent jouer un rôle ...",
+   "url": "https://www.sikafinance.com/marches/sirexe-2026-nous-ne-faisons-pas-de-prets-mais-nous-investissons-en-equity-franck-diagou-directeur-general-de-nsia-asset-management_66151",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T16:02:00Z",
+   "symbols": [
+    "NSBC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66149",
    "title": "UMOA : Les établissements financiers ont 18 mois, dès janvier 2027, pour créer une fonction cybersécurité et nommer un RSSI",
@@ -4318,20 +4334,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-13T08:47:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-6rdbx8",
-   "title": "Sans les femmes à la Bourse Régionale des Valeurs Mobilières (BRVM), la Côte d’Ivoire s'appauvrit tous les ans",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY2c5czJoZ0dQVDV0TjFUd0ZoODZzZmRQQzJRelRyMkNfM1ItdXRxd1NxQkl6VEZaWXhrX1JUWlZFT09HbHFzTG54d2s0dGxJSXdpX0JwREFrMl9faVpKRUZFaGpWVWFFaXhxUHdkMktDVENUUzd4VlRQUi1DZlhPLUE4NVVwUWljUGFZeUJ4ZVBWRkhpRFlVRUp4Qnl4QUwwZXplN3I4SDBRd1BVLVhoRFA0bmh5RXQzVldmQ3J4UHVlQ0pxclpUaldhY2NmWXAyTDdQQWVwRWQ0djI0Tk03YkVB?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-13T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T16:00:30.632Z",
+ "updatedAt": "2026-12-04T16:15:24.597Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,33 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66151",
+   "title": "Financement minier : NSIA Asset Management mise sur l'equity et les marchés de capitaux",
+   "summary": "Lors du SIREXE 2026, Franck Olivier Diagou a détaillé comment les sociétés de gestion d'actifs peuvent diversifier les sources de financement du secteur extractif en Afrique de l'Ouest.",
+   "body": [
+    "À l'occasion du SIREXE 2026 à Abidjan, le directeur général de NSIA Asset Management, Franck Olivier Diagou, a souligné que le financement de l'industrie extractive ne doit pas reposer uniquement sur le crédit bancaire. Il préconise une approche complémentaire où les sociétés de gestion interviennent par la prise de participation au capital, renforçant ainsi les fonds propres des entreprises minières pour faciliter leur accès ultérieur aux prêts bancaires.",
+    "Parmi les solutions évoquées, la création d'un fonds dédié aux opérateurs miniers et à leurs sous-traitants est envisagée, sous réserve d'une adhésion suffisante des acteurs du secteur. Par ailleurs, M. Diagou suggère une gestion optimisée des liquidités minières via des fonds monétaires, obligataires ou actions, afin d'éviter les manques à gagner sur les capitaux temporairement inutilisés.",
+    "Enfin, le nantissement de parts de fonds communs de placement est présenté comme un levier stratégique. Cette méthode permettrait aux entreprises d'utiliser leurs placements comme garantie auprès d'établissements bancaires, comme NSIA Banque, pour obtenir des crédits sans liquider leurs actifs, illustrant ainsi la synergie possible entre les marchés financiers et le secteur bancaire."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66151",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-04T16:02:00Z",
+   "writtenAt": "2026-12-04T16:15:24.595Z",
+   "symbols": [
+    "NSBC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/sirexe-2026-nous-ne-faisons-pas-de-prets-mais-nous-investissons-en-equity-franck-diagou-directeur-general-de-nsia-asset-management_66151",
+    "title": "SIREXE 2026 : ‘’Nous ne faisons pas de prêts, mais nous investissons en equity’’, Franck DIAGOU, Directeur Général de NSIA Asset Management"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66149",
@@ -3758,31 +3785,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/sirexe-2026-electricite-ferdinand-tra-expose-les-solutions-avancees-de-cyberprotection-d-orange-cloud-cyber-solutions_65928",
     "title": "SIREXE 2026 / Électricité : Ferdinand Tra expose les solutions avancées de cyberprotection d'Orange Cloud & Cyber Solutions"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65927",
-   "title": "La BAD finance une ambassade régionale des données pour la CEDEAO en Sierra Leone",
-   "summary": "La Banque africaine de développement a accordé 750 000 USD à la Sierra Leone pour lancer le projet d'une ambassade régionale des données destinée à renforcer la souveraineté numérique ouest-africaine.",
-   "body": [
-    "Le 24 novembre 2026, la Banque africaine de développement a officialisé un don de 750 000 USD, financé par le Fonds fiduciaire de coopération économique Corée-Afrique (KOAFEC). Cette somme est destinée à financer les études de faisabilité et les travaux préparatoires nécessaires à l'installation d'une ambassade régionale des données de la CEDEAO en Sierra Leone.",
-    "Ce projet vise à créer une infrastructure sécurisée pour le stockage des informations gouvernementales critiques tout en garantissant la souveraineté juridique et la propriété intellectuelle des États membres. En mutualisant les ressources numériques, la région cherche à limiter la dépendance aux fournisseurs étrangers et à mieux se positionner pour exploiter les opportunités offertes par l'intelligence artificielle.",
-    "Suite au Sommet de l'intégration et de l'investissement tenu en novembre 2026 à Lungi, la Commission de la CEDEAO s'apprête à lancer des consultations techniques dès la fin du mois. Abdul Kamara, vice-président par intérim à la BAD, a souligné que cet investissement constitue une étape clé pour sécuriser les actifs numériques essentiels de l'Afrique de l'Ouest."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65927",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T08:04:00Z",
-   "writtenAt": "2026-11-25T08:30:28.423Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/souverainete-numerique-la-bad-debloque-750-000-usd-pour-doter-la-cedeao-dune-ambassade-regionale-des-donnees-en-sierra-leone_65927",
-    "title": "Souveraineté numérique : La BAD débloque 750 000 USD pour doter la CEDEAO d’une ambassade régionale des données en Sierra Leone"
    },
    "rewritten": true
   }
