@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T22:15:16.744Z",
+ "updatedAt": "2026-12-05T22:30:15.193Z",
  "items": [
   {
    "id": "gn-foxs5q",
@@ -370,22 +370,6 @@
    "tries": 0
   },
   {
-   "id": "gn-pfcddy",
-   "title": "Bridge Bank Group (BBGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-04T08:00:00.000Z",
-   "symbols": [
-    "BBGC"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-1fn8wkf",
    "title": "Setao Côte d'Ivoire (STAC) — BRVM",
    "summary": null,
@@ -397,6 +381,22 @@
    "publishedAt": "2026-12-04T00:58:12.000Z",
    "symbols": [
     "STAC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-pfcddy",
+   "title": "Bridge Bank Group (BBGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-03T19:30:34.000Z",
+   "symbols": [
+    "BBGC"
    ],
    "status": "done",
    "tries": 1
