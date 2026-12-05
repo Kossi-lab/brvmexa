@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T09:30:21.748Z",
+ "updatedAt": "2026-12-05T09:45:23.003Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1f8o19p",
+   "title": "BRVM : Sonatel affiche une dynamique positive face aux turbulences de Dangote Refinery",
+   "summary": "La séance boursière du 5 décembre 2026 est marquée par une performance notable de Sonatel à la BRVM, tandis que le titre Dangote Refinery traverse une phase d'instabilité.",
+   "body": [
+    "En ce vendredi 5 décembre 2026, l'activité sur les marchés financiers africains révèle des trajectoires divergentes. À la Bourse régionale des valeurs mobilières (BRVM), l'action Sonatel se distingue en prenant la tête d'un mouvement de reprise significatif.",
+    "Parallèlement, la séance est plus complexe pour Dangote Refinery. Le titre subit actuellement une pression vendeuse importante, illustrant la volatilité qui affecte la valeur sur les places financières concernées."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1f8o19p",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-05T09:30:09.000Z",
+   "writtenAt": "2026-12-05T09:45:23.000Z",
+   "symbols": [
+    "SNTS"
+   ],
+   "origin": {
+    "name": "Financial Afrik",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUEJ1LVMydXI2bzJGLUcxZGpIdEVWcnZpTk9VNUVMX0JQd2g2STNjLTB1TWFVU1VHYzF4cXdOcG55MGhtbjE4aThON1VpZHJzM2ZXdzZzcUJyYmdvNzVRajN3UVBfRHk0SW84V1I2bHp3UXlUeXJ1OXVlclplZ0VodlFHMVdYMzFfYWRnMjIzTWNjS3hERHZYUWVldGNGblhmclhnbG85VHFNZWhLLTFqY0M5UHprQWdNY1Faa2ZpQnlnTnpYZXNWNkQyMmI2VDFrZU1kRHJRZTIxNDczRXlzbVY5cDlCQQ?oc=5",
+    "title": "La quotidienne des marchés financiers africains : Sonatel sonne la révolte à la BRVM, Dangote Refinery chahutée"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1up5jd1",
@@ -3762,34 +3788,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/rdc-965-millions-usd-annonces-pour-dynamiser-le-secteur-minier_65940",
     "title": "RDC : 965 millions USD annoncés pour dynamiser le secteur minier"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65939",
-   "title": "Coris Bank International Bénin s'apprête à faire son entrée à la BRVM",
-   "summary": "Après le Burkina Faso et la Côte d’Ivoire, le Groupe Coris lance l'introduction en bourse de sa filiale béninoise avec une levée de fonds de 19,19 milliards FCFA.",
-   "body": [
-    "Le Groupe Coris poursuit son expansion boursière régionale en préparant l'arrivée de Coris Bank International Bénin sur le compartiment Prestige de la Bourse régionale des valeurs mobilières. Présentée le 24 novembre 2026, l'opération consiste en la cession de 20 % du capital par Coris Holding, portant sur 4,1 millions de titres existants. Le grand public pourra souscrire du 7 au 11 décembre 2026 au prix unitaire de 4 700 FCFA, tandis qu'une décote est accordée au personnel avec un tarif fixé à 3 760 FCFA. La première cotation des actions est planifiée au plus tard pour le 15 janvier 2027, sous la conduite de Coris Bourse.",
-    "À travers cette opération, la banque ambitionne de redistribuer 65 % de son résultat net entre 2026 et 2030, contre une moyenne de 35 % sur la période 2021-2025. Sur la base d'un bénéfice net prévisionnel de 9,884 milliards FCFA pour l'exercice 2026, le dividende net est estimé à 297,7 FCFA par action. Cette politique attractive s'appuie sur des résultats semestriels solides à fin juin 2026, marqués par un total bilan de 930 milliards FCFA et une forte progression du résultat net.",
-    "Dirigée par Jean-Jacques Golou, l'institution occupe le troisième rang du secteur bancaire béninois sur 14 établissements. Son plan stratégique 2026-2030 vise à accroître sa clientèle, à étendre son réseau d'agences et à intensifier son virage digital, tout en ciblant prioritairement le financement des PME et PMI face à la concurrence de rivaux tels que BOA Bénin."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65939",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T11:21:00Z",
-   "writtenAt": "2026-11-25T11:45:47.861Z",
-   "symbols": [
-    "BOAB",
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/apres-le-burkina-faso-et-la-cote-divoire-le-groupe-coris-introduit-sa-filiale-beninoise-a-la-brvm-a-4-700-fcfa-laction_65939",
-    "title": "Après le Burkina Faso et la Côte d’Ivoire, le Groupe Coris introduit sa filiale béninoise à la BRVM à 4 700 FCFA l’action"
    },
    "rewritten": true
   }

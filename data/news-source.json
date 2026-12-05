@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-05T09:30:21.745Z",
+ "updatedAt": "2026-12-05T09:45:23.001Z",
  "items": [
+  {
+   "id": "gn-1f8o19p",
+   "title": "La quotidienne des marchés financiers africains : Sonatel sonne la révolte à la BRVM, Dangote Refinery chahutée",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUEJ1LVMydXI2bzJGLUcxZGpIdEVWcnZpTk9VNUVMX0JQd2g2STNjLTB1TWFVU1VHYzF4cXdOcG55MGhtbjE4aThON1VpZHJzM2ZXdzZzcUJyYmdvNzVRajN3UVBfRHk0SW84V1I2bHp3UXlUeXJ1OXVlclplZ0VodlFHMVdYMzFfYWRnMjIzTWNjS3hERHZYUWVldGNGblhmclhnbG85VHFNZWhLLTFqY0M5UHprQWdNY1Faa2ZpQnlnTnpYZXNWNkQyMmI2VDFrZU1kRHJRZTIxNDczRXlzbVY5cDlCQQ?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-05T09:30:09.000Z",
+   "symbols": [
+    "SNTS"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1up5jd1",
    "title": "Le Sénégal lève 80 milliards de FCFA sur le marché de l’UMOA",
@@ -4322,20 +4338,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-13T13:40:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65706",
-   "title": "RDC : Le chinois Jiayou veut réhabiliter 366 km de rail et moderniser deux ports",
-   "summary": "Le groupe chinois Jiayou International Logistics envisage de réhabiliter et d'exploiter conjointement les 366 km de la ...",
-   "url": "https://www.sikafinance.com/marches/rdc-le-chinois-jiayou-veut-rehabiliter-366-km-de-rail-et-moderniser-deux-ports_65706",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-13T11:56:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
