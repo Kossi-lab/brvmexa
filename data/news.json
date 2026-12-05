@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T11:01:59.739Z",
+ "updatedAt": "2026-12-05T11:15:27.548Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-foxs5q",
+   "title": "La dynamique de la BRVM soutenue par Sonatel face au repli de la NGX",
+   "summary": "La séance boursière du 5 décembre 2026 est marquée par une performance contrastée, avec une BRVM portée par Sonatel tandis que la NGX subit l'influence de Dangote Refinery.",
+   "body": [
+    "En ce vendredi 5 décembre 2026, les indices boursiers régionaux affichent des trajectoires divergentes. Sur la BRVM, l'action Sonatel joue un rôle moteur, permettant de soutenir la tendance globale du marché ouest-africain.",
+    "À l'inverse, la place boursière nigériane (NGX) traverse une période de pression. Cette tendance baissière est principalement attribuée au poids de Dangote Refinery, dont les mouvements influencent significativement la performance de l'indice."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-foxs5q",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-05T11:05:23.000Z",
+   "writtenAt": "2026-12-05T11:15:27.545Z",
+   "symbols": [
+    "SNTS"
+   ],
+   "origin": {
+    "name": "Africtelegraph",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXhwZHNHZ3lvblpUTjhTeDhSbEpBTks0LVMtVHQ5U1VfWVB0RG05MmlsOTN3TXZ6a1luU0dRcHViWnBLcFltZTB2MTNZQ0QtSFhkM0lxeDg4eFY1ZGxucWtobU5pQ0FRc2ZwVEVIOXYzejhhLTRBcGd0Y2t2ek9KeG1fYzVjN0N2RV8xMmNHTjI?oc=5",
+    "title": "Sonatel porte la BRVM, Dangote Refinery pèse sur la NGX"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1f8o19p",
@@ -3764,30 +3790,6 @@
     "name": "Financial Afrik",
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUkhZVU1kbG43VlF1amRLRzRfR2V3Vm1xbjJ4ZkhQNjZCSENoWXJURjI4RFY0TTFhbnYxZUx5Sk41WDlOeFp6T0N0c1RpWEpTQndWTE1RbWF3MVhpZmZuWnNuT0tRVE1nY2lMS05kVlZJZ1lGWHRTMzdHZk1jNzU4TThUYlRBcVRHajlvWXJfb01sSF90WE5TSWlnX1N5cVZFUjNPYTVCc1NiVDRNaWptV2RHYUl3OHZqZzlOblI4ODVGTjRpT3B0QlNSQ25zT1hwdzJNdHJZTmw5MWlYWlN1c0xENzM?oc=5",
     "title": "UMOA : la Côte d’Ivoire lève 110 milliards de FCFA et conforte son statut de signature souveraine de référence"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65940",
-   "title": "RDC : un plan de 965 millions de dollars pour transformer le secteur minier",
-   "summary": "La République démocratique du Congo va mobiliser 965 millions de dollars, dont un appui de la Société financière internationale, pour stimuler son industrie minière et ses PME.",
-   "body": [
-    "La République démocratique du Congo s'apprête à injecter 965 millions de dollars, équivalant à environ 560,4 milliards de FCFA, afin de stimuler son industrie minière et les activités qui y sont rattachées. Cette initiative a été dévoilée à Kinshasa lors de la cérémonie inaugurale du Makutano Mining Forum.",
-    "Le montage financier se compose de 700 millions de dollars attribués à la filière minière et de 265 millions de dollars octroyés par la Société financière internationale (IFC) pour soutenir le secteur privé. Le président Félix Tshisekedi a souligné la volonté de privilégier la transformation locale et le renforcement des petites et moyennes entreprises pour diversifier l'économie."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65940",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T11:25:00Z",
-   "writtenAt": "2026-11-25T11:45:38.081Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/rdc-965-millions-usd-annonces-pour-dynamiser-le-secteur-minier_65940",
-    "title": "RDC : 965 millions USD annoncés pour dynamiser le secteur minier"
    },
    "rewritten": true
   }

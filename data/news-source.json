@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-05T11:01:59.736Z",
+ "updatedAt": "2026-12-05T11:15:27.545Z",
  "items": [
+  {
+   "id": "gn-foxs5q",
+   "title": "Sonatel porte la BRVM, Dangote Refinery pèse sur la NGX",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXhwZHNHZ3lvblpUTjhTeDhSbEpBTks0LVMtVHQ5U1VfWVB0RG05MmlsOTN3TXZ6a1luU0dRcHViWnBLcFltZTB2MTNZQ0QtSFhkM0lxeDg4eFY1ZGxucWtobU5pQ0FRc2ZwVEVIOXYzejhhLTRBcGd0Y2t2ek9KeG1fYzVjN0N2RV8xMmNHTjI?oc=5",
+   "image": null,
+   "source": "Africtelegraph",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-05T11:05:23.000Z",
+   "symbols": [
+    "SNTS"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1f8o19p",
    "title": "La quotidienne des marchés financiers africains : Sonatel sonne la révolte à la BRVM, Dangote Refinery chahutée",
@@ -4324,20 +4340,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-13T13:48:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-8kh3g8",
-   "title": "Idrissa Nassa prépare l’IPO de deux filiales de Coris sur la BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdE5VcUwwS2ZJdW95RnAydEZlNkxuLW55RjkyR3R5el81NGQ5N1ZjYnl5NlBKNFljZFJWWmNtdU50LUJGdmlFZGdUbW5lbzhILS1fYzBxNnpEYVpveWMxeC1ob0pZS09zbDBDR0FXWXYyUXFHeU9WUF9IaTJ5bFd2ZVBVSmlacnZwTGc1cXUwZWNhS1ZvYnN3N2J0R1ROTHFQQ0pLX0F6UGhndl9TcG9B?oc=5",
-   "image": null,
-   "source": "africabusinessplus.com",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-13T13:40:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
