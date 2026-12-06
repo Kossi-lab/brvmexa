@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T04:15:14.509Z",
+ "updatedAt": "2026-12-06T04:30:20.266Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -590,6 +590,32 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/niger-la-fin-du-programme-du-fmi-ouvre-une-nouvelle-sequence-financiere_66131",
     "title": "Niger : La fin du programme du FMI ouvre une nouvelle séquence financière"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-1apynbn",
+   "title": "Actualité de la société Air Liquide Côte d'Ivoire sur le marché financier",
+   "summary": "La société Air Liquide Côte d'Ivoire fait l'objet d'une mise à jour d'informations sur la Bourse régionale des valeurs mobilières en ce 4 décembre 2026.",
+   "body": [
+    "La place boursière régionale a publié ce 4 décembre 2026 des données concernant la valeur Air Liquide Côte d'Ivoire, cotée sous le mnémonique SIVC.",
+    "Ces informations viennent enrichir le suivi des activités de l'entreprise au sein du compartiment actions de la BRVM pour la séance du jour."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1apynbn",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-04T08:00:00.000Z",
+   "writtenAt": "2026-12-06T04:30:20.263Z",
+   "symbols": [
+    "SIVC"
+   ],
+   "origin": {
+    "name": "Dabafinance",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TU9WZUExelpvaEV5MlVDV0Y5blVQalVYRmVkWXFWUVVvS3RZUXctR1dObXR5di1GeFoyc2lTN0dmNTgzbEpYVGtWdVpod0FrS0Jfc0hCcmZGTmhYakpnNEZWM3Nrdw?oc=5",
+    "title": "Air Liquide Côte d'Ivoire (SIVC) — BRVM"
    },
    "rewritten": true
   },
@@ -3766,30 +3792,6 @@
     "name": "Financial Afrik",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQendTV2Y3Nks4UHJPVmNjcl9UN2VUOWRpRUJjeFlEa3JLb09rX25BSjdGRmo5Yzd1ZHJyc2VRaEkxczVGSGVfYzRlUWUwcVlIN0pjcUNBb1JabDROc2tHZXdJdnAzTWVnWWJNaVZ3UEFYb09rdWRqMUVLa2p1VlhYLTFwaFJwTlBRS0djV3NWRDRyTVdpY210RW1sV1pXMHlYRkJFMU1vODFPU0trTVdEaU5pUEtlR3JSbGVORjRsVW4yVjZCcjNwVlNvYllmOFlUQ2diVVcxQjhfQQ?oc=5",
     "title": "Tunisie : Hausse de 4,2% du revenu global des sociétés cotées à la Bourse de Tunis à fin septembre 2026"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1y6mh3h",
-   "title": "La Côte d’Ivoire mobilise 110 milliards FCFA sur le marché financier de l’UMOA",
-   "summary": "La Côte d’Ivoire a réussi une opération de levée de fonds de 110 milliards de FCFA, confirmant ainsi sa position de premier plan parmi les émetteurs souverains de la zone.",
-   "body": [
-    "Le 25 novembre 2026, l'État ivoirien a finalisé avec succès une émission de titres publics sur le marché financier de l'Union monétaire ouest-africaine (UMOA). Cette opération a permis de collecter un montant total de 110 milliards de FCFA.",
-    "Ce résultat souligne la solidité de la signature de la Côte d'Ivoire auprès des investisseurs de la sous-région. Par cette levée de fonds, le pays consolide son statut de référence en tant qu'émetteur souverain au sein de l'espace communautaire."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1y6mh3h",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-25T11:55:22.000Z",
-   "writtenAt": "2026-11-25T12:01:25.343Z",
-   "symbols": [],
-   "origin": {
-    "name": "Financial Afrik",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUkhZVU1kbG43VlF1amRLRzRfR2V3Vm1xbjJ4ZkhQNjZCSENoWXJURjI4RFY0TTFhbnYxZUx5Sk41WDlOeFp6T0N0c1RpWEpTQndWTE1RbWF3MVhpZmZuWnNuT0tRVE1nY2lMS05kVlZJZ1lGWHRTMzdHZk1jNzU4TThUYlRBcVRHajlvWXJfb01sSF90WE5TSWlnX1N5cVZFUjNPYTVCc1NiVDRNaWptV2RHYUl3OHZqZzlOblI4ODVGTjRpT3B0QlNSQ25zT1hwdzJNdHJZTmw5MWlYWlN1c0xENzM?oc=5",
-    "title": "UMOA : la Côte d’Ivoire lève 110 milliards de FCFA et conforte son statut de signature souveraine de référence"
    },
    "rewritten": true
   }

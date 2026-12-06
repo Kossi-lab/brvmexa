@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T04:15:14.506Z",
+ "updatedAt": "2026-12-06T04:30:20.263Z",
  "items": [
   {
    "id": "gn-foxs5q",
@@ -368,6 +368,22 @@
    ],
    "status": "new",
    "tries": 0
+  },
+  {
+   "id": "gn-1apynbn",
+   "title": "Air Liquide Côte d'Ivoire (SIVC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TU9WZUExelpvaEV5MlVDV0Y5blVQalVYRmVkWXFWUVVvS3RZUXctR1dObXR5di1GeFoyc2lTN0dmNTgzbEpYVGtWdVpod0FrS0Jfc0hCcmZGTmhYakpnNEZWM3Nrdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-04T08:00:00.000Z",
+   "symbols": [
+    "SIVC"
+   ],
+   "status": "done",
+   "tries": 1
   },
   {
    "id": "gn-pfcddy",
@@ -4326,20 +4342,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-13T14:14:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65709",
-   "title": "Ghana : Un programme de 10 milliards de dollars pour transformer l’économie à l’horizon 2030",
-   "summary": "Réduire sa dépendance aux importations, développer la transformation locale des matières premières et renforcer les cap...",
-   "url": "https://www.sikafinance.com/marches/ghana-un-programme-de-10-milliards-de-dollars-pour-transformer-leconomie-a-lhorizon-2030_65709",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-13T13:48:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
