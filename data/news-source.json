@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T07:30:25.523Z",
+ "updatedAt": "2026-12-06T07:45:15.521Z",
  "items": [
   {
    "id": "gn-foxs5q",
@@ -365,6 +365,22 @@
    "publishedAt": "2026-12-04T08:00:00.000Z",
    "symbols": [
     "SPHC"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-1apynbn",
+   "title": "Air Liquide Côte d'Ivoire (SIVC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TU9WZUExelpvaEV5MlVDV0Y5blVQalVYRmVkWXFWUVVvS3RZUXctR1dObXR5di1GeFoyc2lTN0dmNTgzbEpYVGtWdVpod0FrS0Jfc0hCcmZGTmhYakpnNEZWM3Nrdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-04T08:00:00.000Z",
+   "symbols": [
+    "SIVC"
    ],
    "status": "new",
    "tries": 0
@@ -4329,20 +4345,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-6rdbx8",
-   "title": "Sans les femmes à la Bourse Régionale des Valeurs Mobilières (BRVM), la Côte d’Ivoire s'appauvrit tous les ans",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY2c5czJoZ0dQVDV0TjFUd0ZoODZzZmRQQzJRelRyMkNfM1ItdXRxd1NxQkl6VEZaWXhrX1JUWlZFT09HbHFzTG54d2s0dGxJSXdpX0JwREFrMl9faVpKRUZFaGpWVWFFaXhxUHdkMktDVENUUzd4VlRQUi1DZlhPLUE4NVVwUWljUGFZeUJ4ZVBWRkhpRFlVRUp4Qnl4QUwwZXplN3I4SDBRd1BVLVhoRFA0bmh5RXQzVldmQ3J4UHVlQ0pxclpUaldhY2NmWXAyTDdQQWVwRWQ0djI0Tk03YkVB?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-13T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
