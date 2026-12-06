@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T13:30:16.667Z",
+ "updatedAt": "2026-12-06T13:45:19.254Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66163",
+   "title": "UEMOA : La plateforme PI-SPI traite plus de 13 milliards FCFA par jour",
+   "summary": "Un mois après le lancement de la plateforme d'interopérabilité PI-SPI, la BCEAO dresse un bilan positif marqué par une forte adoption et des volumes de transactions quotidiens significatifs.",
+   "body": [
+    "Depuis l'entrée en vigueur de l'Avis n°19 le 2 novembre 2026, la plateforme d'interopérabilité des systèmes de paiement instantané (PI-SPI) connaît une montée en puissance au sein de l'UEMOA. Au 2 décembre 2026, l'infrastructure fédère 175 acteurs financiers, incluant banques et établissements de microfinance, au service de 65 millions de citoyens. Le volume quotidien atteint environ 250 000 opérations, pour une valeur totale dépassant les 13 milliards FCFA.",
+    "La BCEAO souligne l'impact positif du seuil de gratuité fixé à 8 000 FCFA, qui représente près de 60 % du volume des transactions. Par ailleurs, l'intégration des administrations publiques se poursuit, avec le Trésor public du Burkina Faso rejoignant celui de la Côte d'Ivoire. Pour garantir la qualité de service, la Banque centrale a mis en place un dispositif de suivi des réclamations, alors que les plafonds de solde ont été portés à 4 millions FCFA pour les clients finaux."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66163",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-06T13:37:00Z",
+   "writtenAt": "2026-12-06T13:45:19.251Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/pi-spi-plus-de-13-milliards-fcfa-transferes-par-jour-selon-la-bceao_66163",
+    "title": "PI-SPI : Plus de 13 milliards FCFA transférés par jour selon la BCEAO"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-foxs5q",
@@ -3768,30 +3792,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/societe-generale-cote-divoire-lance-son-club-experience-client_65941",
     "title": "Société Générale Côte d’Ivoire lance son club expérience client"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1l30lgk",
-   "title": "Bourse de Tunis : une progression de 4,2% des revenus des sociétés cotées au troisième trimestre",
-   "summary": "Les entreprises cotées à la Bourse de Tunis affichent une dynamique positive avec une croissance de 4,2% de leur revenu global enregistrée à la fin du mois de septembre 2026.",
-   "body": [
-    "Le marché financier tunisien témoigne d'une tendance haussière concernant l'activité des sociétés qui y sont inscrites. Au terme des neuf premiers mois de l'année 2026, le chiffre d'affaires cumulé de ces entités a progressé de 4,2%.",
-    "Ces données, arrêtées au 30 septembre 2026, illustrent la performance financière globale des entreprises sur cette période. Cette évolution reflète la dynamique économique actuelle observée au sein des sociétés cotées sur la place boursière tunisienne."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1l30lgk",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-25T11:57:08.000Z",
-   "writtenAt": "2026-11-25T12:00:51.640Z",
-   "symbols": [],
-   "origin": {
-    "name": "Financial Afrik",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQendTV2Y3Nks4UHJPVmNjcl9UN2VUOWRpRUJjeFlEa3JLb09rX25BSjdGRmo5Yzd1ZHJyc2VRaEkxczVGSGVfYzRlUWUwcVlIN0pjcUNBb1JabDROc2tHZXdJdnAzTWVnWWJNaVZ3UEFYb09rdWRqMUVLa2p1VlhYLTFwaFJwTlBRS0djV3NWRDRyTVdpY210RW1sV1pXMHlYRkJFMU1vODFPU0trTVdEaU5pUEtlR3JSbGVORjRsVW4yVjZCcjNwVlNvYllmOFlUQ2diVVcxQjhfQQ?oc=5",
-    "title": "Tunisie : Hausse de 4,2% du revenu global des sociétés cotées à la Bourse de Tunis à fin septembre 2026"
    },
    "rewritten": true
   }

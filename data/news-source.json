@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-06T13:30:16.664Z",
+ "updatedAt": "2026-12-06T13:45:19.251Z",
  "items": [
+  {
+   "id": "sika-66163",
+   "title": "PI-SPI : Plus de 13 milliards FCFA transférés par jour selon la BCEAO",
+   "summary": "Un mois après l'entrée en vigueur de l'Avis n°19 du 2 novembre 2026, la PI-SPI, Plateforme d'interopérabilité des s...",
+   "url": "https://www.sikafinance.com/marches/pi-spi-plus-de-13-milliards-fcfa-transferes-par-jour-selon-la-bceao_66163",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-06T13:37:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-foxs5q",
    "title": "Sonatel porte la BRVM, Dangote Refinery pèse sur la NGX",
@@ -4329,20 +4343,6 @@
    "symbols": [
     "BNBC"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65710",
-   "title": "Sénégal : Le FMI conditionne l’approbation de son programme de 2,2 milliards USD à la finalisation du cadre budgétaire",
-   "summary": "Le Sénégal devra franchir plusieurs étapes décisives sur le plan budgétaire et financier avant de pouvoir bénéficier de...",
-   "url": "https://www.sikafinance.com/marches/senegal-le-fmi-conditionne-lapprobation-de-son-programme-de-2-2-milliards-usd-a-la-finalisation-du-cadre-budgetaire_65710",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-13T14:14:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
