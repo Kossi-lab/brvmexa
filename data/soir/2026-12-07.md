@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 7 décembre 2026
 
-> Script généré automatiquement le 2026-12-07 à 09:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (417 mots).
+> Script généré automatiquement le 2026-12-07 à 09:48 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,7 minutes (411 mots).
 
 ## 0:00 · Générique
 
@@ -29,8 +29,8 @@ La séance du 5 décembre 2026 révèle des dynamiques contrastées sur les marc
 À l'inverse, l'action Dangote Refinery fait face à des vents contraires. Le titre subit une pression vendeuse notable, témoignant d'une instabilité accrue sur les places financières où il est coté.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-Matières premières : le pétrole et le coton en hausse, le sucre en repli. Le pétrole et le coton ont marqué la semaine avec des progressions respectives de 1,7 % et 5,9 %, portés par des tensions géopolitiques et une forte demande à l'export.
-UEMOA : La plateforme PI-SPI traite plus de 13 milliards FCFA par jour. Un mois après le lancement de la plateforme d'interopérabilité PI-SPI, la BCEAO dresse un bilan positif marqué par une forte adoption et des volumes de transactions quotidiens significatifs.
+Le Sénégal détache la gestion foncière et cadastrale des services fiscaux. Le gouvernement sénégalais a créé la Direction générale des Domaines, du Cadastre et des Affaires foncières, retirant ces compétences à la DGID malgré les vives protestations syndicales.
+Le Bénin s'associe à l'Algérie pour construire une centrale électrique de 40 MW. Le Bénin a conclu un accord avec le groupe algérien Sonelgaz pour bâtir une centrale de 40 MW à Maria-Gléta d'ici la fin du mois de mars 2027.
 
 ## 3:15 · Le mot de la fin
 

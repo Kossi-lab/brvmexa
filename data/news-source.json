@@ -1,6 +1,34 @@
 {
- "updatedAt": "2026-12-07T09:30:21.795Z",
+ "updatedAt": "2026-12-07T09:48:05.731Z",
  "items": [
+  {
+   "id": "sika-66169",
+   "title": "Sénégal : Le foncier et le cadastre retirés à la Direction générale des impôts et domaines sur fond de contestations",
+   "summary": "Au Sénégal, le gouvernement a procédé à une réforme majeure de son administration. Le foncier et le cadastre sont désor...",
+   "url": "https://www.sikafinance.com/marches/senegal-le-foncier-et-le-cadastre-retires-a-la-direction-generale-des-impots-et-domaines-sur-fond-de-contestations_66169",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T09:30:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66168",
+   "title": "Électricité : Le Bénin confie à l’Algérie la construction d’une centrale de 40 MW",
+   "summary": "Le Bénin prévoit de renforcer ses capacités de production d'électricité avec la construction d'une centrale de 40 mégaw...",
+   "url": "https://www.sikafinance.com/marches/electricite-le-benin-confie-a-lalgerie-la-construction-dune-centrale-de-40-mw_66168",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T09:07:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66165",
    "title": "SIKA COMMODITIES WEEKLY 49 : Le pétrole rebondit sous tension à Ormuz, le coton accélère",
@@ -4310,36 +4338,6 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-11-13T17:05:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65714",
-   "title": "BRVM : Le marché marque un arrêt, Vivo Energy CI s'illustre à contre-courant",
-   "summary": "La BRVM termine la séance de ce vendredi dans le rouge, sous l'effet d'une pression vendeuse qui touche une large parti...",
-   "url": "https://www.sikafinance.com/marches/brvm-le-marche-marque-un-arret-vivo-energy-ci-s-illustre-a-contre-courant_65714",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-13T16:28:00Z",
-   "symbols": [
-    "SHEC"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65711",
-   "title": "Côte d’Ivoire : 1,16 million de passagers transportés par avion au 1er semestre 2026",
-   "summary": "À Abidjan, les avions se remplissent plus vite que les soutes. Au premier semestre 2026, l'aviation commerciale ...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-1-16-million-de-passagers-transportes-par-avion-au-1er-semestre-2026_65711",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-13T15:20:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T09:30:21.796Z",
+ "updatedAt": "2026-12-07T09:48:05.733Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,57 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66169",
+   "title": "Le Sénégal détache la gestion foncière et cadastrale des services fiscaux",
+   "summary": "Le gouvernement sénégalais a créé la Direction générale des Domaines, du Cadastre et des Affaires foncières, retirant ces compétences à la DGID malgré les vives protestations syndicales.",
+   "body": [
+    "L'administration sénégalaise enregistre une réorganisation majeure. Deux semaines après l'arbitrage du président de la République, le décret créant la Direction générale des Domaines, du Cadastre et des Affaires foncières (DGCAF) a été rendu public un samedi. Cette nouvelle structure récupère ainsi la gestion du foncier et du cadastre, jusqu'ici rattachée à la Direction générale des impôts et domaines.",
+    "Placée sous la tutelle du ministère de l'Économie, des Finances et du Plan, la DGCAF reprend l'administration du domaine de l'État, la conservation foncière ainsi que la mise en œuvre des expropriations pour cause d'utilité publique. L'organisme a aussi pour mission d'appuyer les collectivités territoriales, de sécuriser l'accès à la terre pour le secteur privé et d'assurer le recouvrement des loyers du domaine privé et des redevances du domaine public.",
+    "Cette réorganisation fait néanmoins face à une contestation sociale. Badara Guèye, secrétaire général du syndicat des agents des impôts, déplore l'absence de concertation préalable avec les employés et soutient que la fiscalité et le foncier demeurent indissociables. Estimant que cette séparation perturbe le fonctionnement d'une administration déjà très efficiente, le syndicat prévoit de mobiliser l'ensemble des moyens légaux pour manifester son opposition."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66169",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T09:30:00Z",
+   "writtenAt": "2026-12-07T09:47:43.467Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/senegal-le-foncier-et-le-cadastre-retires-a-la-direction-generale-des-impots-et-domaines-sur-fond-de-contestations_66169",
+    "title": "Sénégal : Le foncier et le cadastre retirés à la Direction générale des impôts et domaines sur fond de contestations"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66168",
+   "title": "Le Bénin s'associe à l'Algérie pour construire une centrale électrique de 40 MW",
+   "summary": "Le Bénin a conclu un accord avec le groupe algérien Sonelgaz pour bâtir une centrale de 40 MW à Maria-Gléta d'ici la fin du mois de mars 2027.",
+   "body": [
+    "Afin de répondre à une demande énergétique en hausse et de soutenir la croissance économique, le Bénin s'apprête à faire édifier une infrastructure de 40 mégawatts à Maria-Gléta, à proximité de Cotonou. Ce projet réunit la Société béninoise de production d'électricité (SBPE) et le groupe public algérien Sonelgaz International. Formalisé le 4 décembre 2026 par le ministre béninois de l'Énergie, Édouard Dahomé, et son confrère algérien Mourad Adjal, cet accord fixe la livraison du chantier avant le terme du mois de mars 2027.",
+    "Pour garantir le respect du calendrier, Alger a prévu de mobiliser des spécialistes et d'acheminer du matériel sur place. Lors d'une réunion tenue le 6 décembre, le ministre algérien a officialisé l'envoi imminent d'experts techniques afin de préparer la mise en place des équipements. Cette coopération vise également à contourner les difficultés d'approvisionnement en matériel de production électrique auxquelles le Bénin fait face.",
+    "L'entente conclue dépasse le cadre strictement énergétique. Elle prévoit la création sur le sol béninois d'une unité industrielle d'assemblage et de fabrication d'équipements électriques, en particulier des compteurs, permettant à terme d'approvisionner les marchés voisins. Un volet de formation est aussi prévu : des techniciens locaux seront envoyés dans les centres spécialisés de Sonelgaz pour acquérir le savoir-faire nécessaire à la maintenance des installations.",
+    "Cette initiative soutient les ambitions d'expansion de Sonelgaz en Afrique de l'Ouest. Le groupe d'État algérien a déjà concrétisé une installation de 40 MW à Gorou Banda, au Niger, inaugurée en juin 2026, et déploie un projet similaire à San-Pédro, dans le sud-ouest de la Côte d'Ivoire."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66168",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T09:07:00Z",
+   "writtenAt": "2026-12-07T09:48:05.730Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/electricite-le-benin-confie-a-lalgerie-la-construction-dune-centrale-de-40-mw_66168",
+    "title": "Électricité : Le Bénin confie à l’Algérie la construction d’une centrale de 40 MW"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66165",
@@ -3738,58 +3789,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/la-cote-divoire-simpose-comme-le-2e-investisseur-africain-en-france_65948",
     "title": "La Côte d’Ivoire s’impose comme le 2e investisseur africain en France"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65943",
-   "title": "Recomposition au conseil d’administration d'Ecobank après le départ de trois membres",
-   "summary": "Ecobank Transnational Incorporated enregistre le départ de trois membres de son conseil d'administration. Deux administrateurs arrivent au terme de leur mandat, tandis qu'une administratrice indépendante a démissionné.",
-   "body": [
-    "La maison mère du groupe bancaire panafricain, Ecobank Transnational Incorporated (ETI), a formalisé le 24 novembre 2026 depuis Lomé le retrait de trois membres de son conseil d'administration. David O'Sullivan, désigné par la Qatar National Bank (QNB), ainsi que Zanele Monnakgotla, représentant la société de gestion sud-africaine Public Investment Corporation (PIC), quittent la gouvernance suite à l'échéance normale de leurs mandats.",
-    "De son côté, Esther Chibesa, qui siégeait en tant qu'administratrice indépendante, a choisi de démissionner afin d'embrasser d'autres projets. L'ensemble des dirigeants et des équipes d'ETI ont salué l'implication de ces trois responsables durant leur passage, bien que l'institution n'ait pas encore précisé les conditions relatives à leur remplacement."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65943",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T12:53:00Z",
-   "writtenAt": "2026-11-25T13:02:38.441Z",
-   "symbols": [
-    "ETIT"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/afrique-trois-administrateurs-quittent-le-conseil-dadministration-du-groupe-bancaire-ecobank_65943",
-    "title": "Afrique : Trois administrateurs quittent le conseil d’administration du groupe bancaire Ecobank"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-b1jt4m",
-   "title": "Coris Bank Bénin lance son introduction en bourse sur la BRVM à 4 700 FCFA",
-   "summary": "Coris Bank Bénin met en vente 20 % de ses parts sur le marché financier régional, avec un prix unitaire fixé à 4 700 FCFA.",
-   "body": [
-    "La filiale béninoise du groupe bancaire Coris procède à l'ouverture de son capital au public. Cette opération financière porte sur la cession de 20 % de ses parts sociales sur le marché financier de l'Union monétaire ouest-africaine.",
-    "À l'occasion de cette cotation enregistrée le 25 novembre 2026, la valeur d'acquisition de chaque action a été arrêtée à 4 700 FCFA pour les investisseurs intéressés par cette nouvelle opportunité de placement."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-b1jt4m",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-25T12:31:34.000Z",
-   "writtenAt": "2026-11-25T12:45:48.595Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "beninwebtv.com",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUdEYkoxelFvTTJXS0MzWlNIaE9URW1CbFBnb2RCMWhQdHRvUFh6bjJTeE9TSlNZd2hBZi1SX2dpR19YNjBZMkNCeTZSRTNCcDNNX0pfSmpDeEhIS1BUbXJTb3RsbjBFbWNNRlhtRHBOa2FYdWo0RkQwQWRmVktzMElnYzh2RTltSjIyMjFfdEg0ZWl6?oc=5",
-    "title": "BRVM : Coris Bank Bénin ouvre 20 % de son capital, l’action à 4 700 FCFA"
    },
    "rewritten": true
   }
