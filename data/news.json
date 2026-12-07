@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T14:45:39.027Z",
+ "updatedAt": "2026-12-07T15:02:07.678Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66184",
+   "title": "La BAD et le Qatar s'allient pour financer des projets d'investissement en Afrique",
+   "summary": "La BAD et le Fonds du Qatar pour le développement ont signé un partenariat de cinq ans visant à créer un mécanisme d'investissement conjoint pour des secteurs clés africains.",
+   "body": [
+    "À Doha, le Groupe de la Banque africaine de développement et le Fonds du Qatar pour le développement ont paraphé une convention d'une durée de cinq ans. Paraphé par Fahad Hamad Al-Sulaiti pour le fonds qatari et Sidi Ould Tah pour l'institution africaine, cet accord jette les bases d'un dispositif de cofinancement. Le mécanisme s'appuiera sur des prêts à conditions préférentielles, des garanties et des financements mixtes.",
+    "Les ressources partagées viseront prioritairement l'énergie, l'agriculture, la santé et les infrastructures. L'accent sera mis sur la transformation agricole, les énergies renouvelables et la sécurité hydrique et alimentaire en Afrique subsaharienne. L'accord intègre également un volet d'assistance technique, le soutien à l'intégration régionale ainsi qu'un appui au secteur privé et aux petites et moyennes entreprises, notamment via la finance numérique.",
+    "Cette synergie s'inscrit dans le cadre de la Nouvelle architecture financière africaine pour meubler la recherche de capitaux et atténuer les risques pour les investisseurs. Le rapprochement soutiendra également l'initiative « Mission 300 », portée en partenariat avec la Banque mondiale pour raccorder 300 millions de personnes au réseau électrique sur le continent à l'horizon 2030.",
+    "Les deux partenaires doivent à présent poursuivre leurs échanges afin de fixer les règles pratiques de cette plateforme de financement et sélectionner les premiers projets qui composeront leur portefeuille commun."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66184",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T14:52:00Z",
+   "writtenAt": "2026-12-07T15:01:58.371Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/afrique-la-bad-et-le-qatar-preparent-un-mecanisme-de-cofinancement-pour-soutenir-les-investissements_66184",
+    "title": "Afrique : La BAD et le Qatar préparent un mécanisme de cofinancement pour soutenir les investissements"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66182",
@@ -3767,30 +3793,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-3md-industries-sallie-a-lapix-et-engage-pres-de-3-milliards-fcfa-dinvestissement-dans-la-zone-economique-de-diass_65963",
     "title": "Sénégal : 3MD INDUSTRIES s’allie à l’APIX et engage près de 3 milliards FCFA d’investissement dans la zone économique de Diass"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65964",
-   "title": "BRVM : Une progression limitée des bénéfices au premier semestre 2026",
-   "summary": "Les entreprises cotées à la Bourse régionale des valeurs mobilières ont enregistré une hausse modérée de leurs profits sur les six premiers mois de l'année 2026.",
-   "body": [
-    "Au terme du premier semestre 2026, les sociétés inscrites à la cote de la BRVM ont vu leurs résultats financiers progresser de 3 %. Cette performance témoigne d'une dynamique de croissance positive, bien que celle-ci demeure contenue sur la période.",
-    "Ces données, arrêtées à la fin du mois de juin 2026, illustrent la tendance actuelle des entreprises du marché financier régional. Malgré un contexte économique global, l'évolution des bénéfices reste ainsi relativement étroite pour l'ensemble des acteurs cotés."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65964",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-26T08:40:00Z",
-   "writtenAt": "2026-11-26T09:00:59.558Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-la-croissance-des-benefices-plafonne-a-3-au-premier-semestre-2026_65964",
-    "title": "BRVM : La croissance des bénéfices plafonne à 3 % au premier semestre 2026"
    },
    "rewritten": true
   }

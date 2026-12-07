@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 7 décembre 2026
 
-> Script généré automatiquement le 2026-12-07 à 14:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (543 mots).
+> Script généré automatiquement le 2026-12-07 à 15:02 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (550 mots).
 
 ## 0:00 · Générique
 
@@ -18,7 +18,7 @@ Et à la une : BRVM : Sonatel affiche sa résilience face aux turbulences de Dan
 
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en baisse de 0,6 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,7 %, et le BRVM Prestige en baisse de 0,6 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,7 %, et le BRVM Prestige en baisse de 0,5 %.
 Sur l’ensemble de la séance, 16 actions ont progressé, 25 ont reculé et 7 sont restées stables.
 Côté activité, environ 3,7 milliards de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 2,4 %, tandis que les Services publics ferme la marche, en baisse de 2,4 %.
@@ -28,7 +28,7 @@ Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en
 Dans le haut du tableau, Unilever CI gagne 7,5 % à 43 000 francs CFA.
 Suivent Oragroup Togo, en hausse de 7,5 %, et Filtisac CI, en hausse de 4,9 %.
 En bas du tableau, Bernabé CI cède 6,4 %, Africa Global Logistics CI 4,1 % et CIE Côte d’Ivoire 3,1 %.
-La valeur la plus échangée du jour est Sonatel, avec 73 042 titres, à 4 000 francs CFA, en baisse de 2,4 %.
+La valeur la plus échangée du jour est Sonatel, avec 73 053 titres, à 4 000 francs CFA, en baisse de 2,4 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ La séance du 5 décembre 2026 révèle des dynamiques contrastées sur les marc
 À l'inverse, l'action Dangote Refinery fait face à des vents contraires. Le titre subit une pression vendeuse notable, témoignant d'une instabilité accrue sur les places financières où il est coté.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+La BAD et le Qatar s'allient pour financer des projets d'investissement en Afrique. La BAD et le Fonds du Qatar pour le développement ont signé un partenariat de cinq ans visant à créer un mécanisme d'investissement conjoint pour des secteurs clés africains.
 NSIA Banque CI : décryptage des besoins de financement des écoles privées. Carine Niaye Domoraud détaille les leviers bancaires pour soutenir la croissance et les investissements des établissements d'enseignement privés en Côte d'Ivoire.
-Orange et le WIC s'allient pour financer les entrepreneures en Côte d'Ivoire. Un partenariat entre Orange et le WIC Côte d'Ivoire vise à mobiliser 250 millions de FCFA chaque année pour soutenir les cheffes d'entreprise.
 
 ## 3:15 · Le mot de la fin
 
