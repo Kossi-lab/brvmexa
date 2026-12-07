@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 7 décembre 2026
 
-> Script généré automatiquement le 2026-12-07 à 13:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (543 mots).
+> Script généré automatiquement le 2026-12-07 à 13:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (540 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 7 décembre 2026.
-Au programme ce soir : une BRVM en hausse.
+Au programme ce soir : une BRVM quasiment stable.
 Unilever CI signe la meilleure performance du jour.
 Et à la une : BRVM : Sonatel affiche sa résilience face aux turbulences de Dangote Refinery.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 491 points, en hausse de 0,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,5 %, et le BRVM Prestige en hausse de 0,2 %.
-Sur l’ensemble de la séance, 18 actions ont progressé, 22 ont reculé et 8 sont restées stables.
-Côté activité, environ 3,5 milliards de francs CFA ont été échangés aujourd’hui.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 488 points, en baisse de 0,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,3 %, et le BRVM Prestige en baisse de 0,5 %.
+Sur l’ensemble de la séance, 17 actions ont progressé, 22 ont reculé et 9 sont restées stables.
+Côté activité, environ 3,6 milliards de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 3,2 %, tandis que les Industriels ferme la marche, en baisse de 2,1 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Unilever CI gagne 7,5 % à 43 000 francs CFA.
-Suivent Solibra CI, en hausse de 7,1 %, et Filtisac CI, en hausse de 4,9 %.
-En bas du tableau, Onatel Burkina Faso cède 7,5 %, Bernabé CI 6,4 % et Africa Global Logistics CI 4,1 %.
-La valeur la plus échangée du jour est Sonatel, avec 58 079 titres, à 4 025 francs CFA, en baisse de 1,8 %.
+Suivent Solibra CI, en hausse de 6,7 %, et Filtisac CI, en hausse de 4,9 %.
+En bas du tableau, Onatel Burkina Faso cède 7,5 %, Bernabé CI 6,4 % et Sonatel 4,8 %.
+La valeur la plus échangée du jour est Sonatel, avec 68 214 titres, à 3 905 francs CFA, en baisse de 4,8 %.
 
 ## 2:00 · L’actualité du jour
 
