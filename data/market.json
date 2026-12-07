@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-07T13:45:15.264Z",
+ "updatedAt": "2026-12-07T13:48:26.021Z",
  "sessionDate": "2026-12-07",
- "sessionTime": "13:30",
+ "sessionTime": "13:45",
  "source": "brvm.org",
- "transactionsValue": 3567171146,
- "capitalisationActions": 19129772144030,
+ "transactionsValue": 3596887446,
+ "capitalisationActions": 19233540933550,
  "capitalisationBonds": 13381029674594,
  "advancing": 17,
  "declining": 22,
  "unchanged": 9,
- "totalVolume": 645595,
+ "totalVolume": 653424,
  "gainers": [
   {
    "symbol": "UNLC",
    "shortName": "Unilever CI",
    "close": 43000,
    "change": 7.5,
-   "volume": 3
+   "volume": 6
   },
   {
    "symbol": "SLBC",
@@ -30,7 +30,7 @@
    "shortName": "Filtisac CI",
    "close": 1500,
    "change": 4.9,
-   "volume": 1810
+   "volume": 1824
   },
   {
    "symbol": "CFAC",
@@ -63,48 +63,48 @@
    "volume": 351
   },
   {
-   "symbol": "SNTS",
-   "shortName": "Sonatel",
-   "close": 3905,
-   "change": -4.76,
-   "volume": 68214
-  },
-  {
-   "symbol": "SAFC",
-   "shortName": "SAFCA CI",
-   "close": 3400,
-   "change": -4.23,
-   "volume": 1678
-  },
-  {
    "symbol": "SDSC",
    "shortName": "Africa Global Logistics CI",
    "close": 2350,
    "change": -4.08,
-   "volume": 3551
+   "volume": 3731
+  },
+  {
+   "symbol": "ORGT",
+   "shortName": "Oragroup Togo",
+   "close": 2400,
+   "change": -3.23,
+   "volume": 572
+  },
+  {
+   "symbol": "SPHC",
+   "shortName": "SAPH CI",
+   "close": 7520,
+   "change": -3.22,
+   "volume": 799
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3905,
-   "change": -4.76,
-   "volume": 68214
+   "close": 4000,
+   "change": -2.44,
+   "volume": 68962
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
    "close": 37370,
    "change": 0,
-   "volume": 2909
+   "volume": 3014
   },
   {
    "symbol": "TTLS",
    "shortName": "TotalEnergies Marketing Sénégal",
    "close": 3550,
    "change": 0,
-   "volume": 27228
+   "volume": 28372
   },
   {
    "symbol": "STBC",
@@ -118,7 +118,7 @@
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 13700,
    "change": 0,
-   "volume": 3407
+   "volume": 3681
   }
  ]
 }
