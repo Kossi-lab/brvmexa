@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-07T11:15:15.473Z",
+ "updatedAt": "2026-12-07T11:18:24.036Z",
  "sessionDate": "2026-12-07",
- "sessionTime": "11:01",
+ "sessionTime": "11:15",
  "source": "brvm.org",
- "transactionsValue": 1562888222,
- "capitalisationActions": 19313713359525,
- "capitalisationBonds": 13390479414094,
- "advancing": 14,
- "declining": 20,
- "unchanged": 14,
- "totalVolume": 487704,
+ "transactionsValue": 1582526262,
+ "capitalisationActions": 19310804629755,
+ "capitalisationBonds": 13384529674594,
+ "advancing": 16,
+ "declining": 22,
+ "unchanged": 10,
+ "totalVolume": 492343,
  "gainers": [
   {
    "symbol": "UNLC",
@@ -19,18 +19,25 @@
    "volume": 2
   },
   {
+   "symbol": "SOGC",
+   "shortName": "SOGB CI",
+   "close": 7900,
+   "change": 7.48,
+   "volume": 593
+  },
+  {
    "symbol": "SLBC",
    "shortName": "Solibra CI",
    "close": 40400,
    "change": 7.45,
-   "volume": 419
+   "volume": 426
   },
   {
    "symbol": "ORAC",
    "shortName": "Orange Côte d’Ivoire",
    "close": 19995,
    "change": 3.33,
-   "volume": 549
+   "volume": 564
   },
   {
    "symbol": "PALC",
@@ -38,22 +45,15 @@
    "close": 7600,
    "change": 2.7,
    "volume": 75
-  },
-  {
-   "symbol": "STBC",
-   "shortName": "SITAB CI",
-   "close": 20950,
-   "change": 2.2,
-   "volume": 1946
   }
  ],
  "losers": [
   {
    "symbol": "BNBC",
    "shortName": "Bernabé CI",
-   "close": 1740,
-   "change": -7.45,
-   "volume": 181
+   "close": 1760,
+   "change": -6.38,
+   "volume": 184
   },
   {
    "symbol": "PRSC",
@@ -63,6 +63,13 @@
    "volume": 8
   },
   {
+   "symbol": "FTSC",
+   "shortName": "Filtisac CI",
+   "close": 1375,
+   "change": -3.85,
+   "volume": 1594
+  },
+  {
    "symbol": "BICC",
    "shortName": "BICI Côte d’Ivoire",
    "close": 29800,
@@ -70,55 +77,48 @@
    "volume": 33
   },
   {
-   "symbol": "SCRC",
-   "shortName": "Sucrivoire CI",
-   "close": 1350,
-   "change": -2.88,
-   "volume": 2762
-  },
-  {
-   "symbol": "LNBB",
-   "shortName": "Loterie Nationale du Bénin",
-   "close": 3700,
-   "change": -2.63,
-   "volume": 12
+   "symbol": "ORGT",
+   "shortName": "Oragroup Togo",
+   "close": 2400,
+   "change": -3.23,
+   "volume": 212
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 4100,
-   "change": 0,
-   "volume": 42928
+   "close": 4090,
+   "change": -0.24,
+   "volume": 44661
   },
   {
    "symbol": "TTLS",
    "shortName": "TotalEnergies Marketing Sénégal",
    "close": 3500,
    "change": -1.41,
-   "volume": 19247
+   "volume": 19395
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
    "close": 37350,
    "change": -0.05,
-   "volume": 1432
+   "volume": 1480
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 13700,
    "change": 0,
-   "volume": 3154
+   "volume": 3162
   },
   {
    "symbol": "STBC",
    "shortName": "SITAB CI",
    "close": 20950,
    "change": 2.2,
-   "volume": 1946
+   "volume": 1956
   }
  ]
 }
