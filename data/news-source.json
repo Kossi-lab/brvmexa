@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-07T13:00:34.443Z",
+ "updatedAt": "2026-12-07T13:15:26.412Z",
  "items": [
+  {
+   "id": "sika-66180",
+   "title": "Côte d’Ivoire : Orange et le WIC signent une convention pour mobiliser 250 millions FCFA par an en faveur des entrepreneures",
+   "summary": "Le groupe Orange et le Women's Investment Club (WIC) Côte d'Ivoire ont conclu, ce vendredi 4 décembre à Abidjan, ...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-orange-et-le-wic-signent-une-convention-pour-mobiliser-250-millions-fcfa-par-an-en-faveur-des-entrepreneures_66180",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T13:00:00Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 1
+  },
   {
    "id": "gn-10nfkv1",
    "title": "Marché financier régional : l’offre publique de vente de Coris Bank Côte d’Ivoire bouclée en 2 h 30, pour une demande de 149,1 milliards FCFA",
@@ -4333,20 +4347,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-101dty3",
-   "title": "La Société ivoirienne de raffinage envisage une introduction en Bourse",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeTNWNkdua3hRaDJQMjZWTUtVbUw3OWRMNF9fMWtOYnpYczYzN2ZvLVdZdGxaZUZ2ekFGLVViTkFzbDZuc080ckh0aldhVFlTSFlBX2xwT01XZmlwaEtRVXpseTVHVkJSMXNMcGNjTGxOQ1kxakNlTTV5QW4wS0tOTjl1SU15U3NSZmk1WVV2YkZzNmJ2a0pleHlWV3c4UQ?oc=5",
-   "image": null,
-   "source": "Forbes Afrique",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-14T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
