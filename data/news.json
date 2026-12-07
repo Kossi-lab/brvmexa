@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T19:00:29.240Z",
+ "updatedAt": "2026-12-07T19:34:40.958Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1flkopz",
+   "title": "Le potentiel des marchés boursiers africains au-delà du manque de visibilité",
+   "summary": "L'opacité apparente de certains marchés financiers en Afrique ne reflète pas nécessairement leur réelle capacité de croissance et leurs opportunités d'investissement.",
+   "body": [
+    "Le 7 décembre 2026, une analyse sur les places boursières africaines a souligné une distinction importante pour les investisseurs. Il est essentiel de ne pas assimiler le manque de visibilité actuel d'un marché à une carence de potentiel économique.",
+    "Cette perspective invite à regarder au-delà des difficultés d'accès à l'information pour évaluer la valeur intrinsèque des places financières sur le continent. La prudence est donc de mise pour distinguer la perception du marché de sa dynamique de développement réelle."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1flkopz",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-07T19:30:22.000Z",
+   "writtenAt": "2026-12-07T19:34:40.953Z",
+   "symbols": [],
+   "origin": {
+    "name": "Afrik",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONFh3OEJlU0s5THhmMkpndmpxT2YyWGo5d3J4SEhJbHAtUjFwVmdGSzlfelg0MzFjQThUdFRtWThDcUd0MUFFbXBad2gzZ0ZJbTNHNy04V0hQb1R1THE2Tk9HOG56N3JpWmxWWDZsSVFlV2xEa2tabTgzQUZGNkppOElyMEticmFXaDN3NUtBUzJOQXNpN1BVcmtKZmFYQkVlNGRaUUtaVldUMVBZUzlURG9LQnhGZDU1NGRmQ3kwcHhWQ2lYcXJCZXZPbnI?oc=5",
+    "title": "Bourses africaines : « Le manque de visibilité d'un marché ne doit pas être confondu avec une absence de potentiel »"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66192",
@@ -3776,30 +3800,6 @@
     "name": "Sika Finance",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTU5wc01ubGV5dFM4WFFfNkZUaEM1c0pGV2htXzFJWERQaWR2RHRPSkFRX0pwMV90allENnJ5R0pZV2lOc0tlLWlfY2l0akJKaF9SSURkaVlsNjVseHR2U3Etb0pBNkUtS0JlYlF2dlNBdEEycXJ2VXhVXzhCMEIzalJtSTlmUVREc01XRWoxcUZhQllwY29xOWV2UkR4MGtjb3kxbVc2MA?oc=5",
     "title": "BRVM : NSIA Banque CI à contre-courant d'un marché sous pression"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65975",
-   "title": "La raffinerie Dangote fera ses débuts à la Bourse de Lagos le 1er décembre 2026",
-   "summary": "La raffinerie Dangote s'apprête à faire son entrée sur le Nigerian Exchange après une introduction en Bourse marquée par une forte demande des investisseurs.",
-   "body": [
-    "La société Dangote Petroleum Refinery & Petrochemicals sera officiellement cotée sur le Nigerian Exchange (NGX) à partir du 1er décembre 2026. Cette décision, annoncée par le vice-président du groupe Devakumar Edwin, fait suite à une opération de souscription ayant suscité un vif intérêt. Près de 3,8 millions d'investisseurs ont formulé des demandes pour 11,15 milliards d'actions, alors que l'offre initiale portait sur 4,1 milliards de titres au prix unitaire de 525 nairas.",
-    "Face à cette demande massive, représentant environ 5 850 milliards de nairas, la société a obtenu l'aval de la Securities and Exchange Commission le 23 novembre pour augmenter le volume de titres proposés de 30 %. Malgré cette ouverture au public, Aliko Dangote conservera le contrôle de l'infrastructure avec environ 83,5 % des parts, tandis que la part de la compagnie pétrolière nationale NNPC devrait s'établir à 6,5 %. Cette opération vise à soutenir le développement de cette raffinerie, dont la capacité actuelle de 700 000 barils par jour devrait doubler d'ici 2029."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65975",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-26T12:30:00Z",
-   "writtenAt": "2026-11-26T13:00:24.934Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/nigeria-la-raffinerie-dangote-fera-son-entree-a-la-bourse-de-lagos-le-1er-decembre_65975",
-    "title": "Nigeria : La raffinerie Dangote fera son entrée à la Bourse de Lagos le 1er décembre"
    },
    "rewritten": true
   }
