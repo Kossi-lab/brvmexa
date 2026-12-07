@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T07:45:27.620Z",
+ "updatedAt": "2026-12-07T08:00:32.260Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66165",
+   "title": "Matières premières : le pétrole et le coton en hausse, le sucre en repli",
+   "summary": "Le pétrole et le coton ont marqué la semaine avec des progressions respectives de 1,7 % et 5,9 %, portés par des tensions géopolitiques et une forte demande à l'export.",
+   "body": [
+    "Le marché pétrolier a connu un rebond significatif, le Brent atteignant 91,63 dollars le baril. Cette hausse fait suite aux inquiétudes liées aux incidents survenus dans le détroit d'Ormuz, qui ont interrompu la tendance baissière observée en novembre. De son côté, le coton a progressé de 5,9 %, porté par une augmentation spectaculaire de 178 % des ventes à l'exportation américaines, bien que la vigueur du dollar ait freiné cette dynamique en fin de période.",
+    "À l'inverse, le sucre a poursuivi son recul, perdant 4,1 % sur la semaine, une tendance confirmée par les récentes statistiques de la FAO sur les prix alimentaires. Parallèlement, le cacao et le robusta ont clôturé dans une relative stabilité après avoir traversé des séances volatiles. Enfin, l'huile de palme et le caoutchouc ont enregistré des gains modérés dans un contexte de marché globalement contrasté."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66165",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T07:39:00Z",
+   "writtenAt": "2026-12-07T08:00:32.256Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/sika-commodities-weekly-49-le-petrole-rebondit-sous-tension-a-ormuz-le-coton-accelere_66165",
+    "title": "SIKA COMMODITIES WEEKLY 49 : Le pétrole rebondit sous tension à Ormuz, le coton accélère"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66163",
@@ -3766,32 +3790,6 @@
     "name": "beninwebtv.com",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUdEYkoxelFvTTJXS0MzWlNIaE9URW1CbFBnb2RCMWhQdHRvUFh6bjJTeE9TSlNZd2hBZi1SX2dpR19YNjBZMkNCeTZSRTNCcDNNX0pfSmpDeEhIS1BUbXJTb3RsbjBFbWNNRlhtRHBOa2FYdWo0RkQwQWRmVktzMElnYzh2RTltSjIyMjFfdEg0ZWl6?oc=5",
     "title": "BRVM : Coris Bank Bénin ouvre 20 % de son capital, l’action à 4 700 FCFA"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65941",
-   "title": "Société Générale Côte d'Ivoire inaugure son Club Expérience Client",
-   "summary": "La banque a officiellement lancé son Club Expérience Client le 20 novembre 2026, une initiative visant à co-construire ses services avec 200 clients volontaires.",
-   "body": [
-    "Le 20 novembre 2026, Société Générale Côte d'Ivoire a inauguré son Club Expérience Client lors d'un événement réunissant sa direction, ses collaborateurs et ses clients. Ce projet stratégique vise à placer les attentes de la clientèle au centre de la politique de la banque, en privilégiant l'écoute et la réactivité.",
-    "Le club se compose de 200 membres volontaires, incluant des particuliers, des professionnels, des PME et des grandes entreprises. Ces derniers seront impliqués dans des ateliers de co-construction et testeront les futures offres de l'établissement avant leur lancement officiel, renforçant ainsi la relation de confiance entre la banque et ses usagers."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65941",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T12:00:00Z",
-   "writtenAt": "2026-11-25T12:15:32.959Z",
-   "symbols": [
-    "SGBC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/societe-generale-cote-divoire-lance-son-club-experience-client_65941",
-    "title": "Société Générale Côte d’Ivoire lance son club expérience client"
    },
    "rewritten": true
   }

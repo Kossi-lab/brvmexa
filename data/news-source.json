@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-07T07:45:27.616Z",
+ "updatedAt": "2026-12-07T08:00:32.257Z",
  "items": [
+  {
+   "id": "sika-66165",
+   "title": "SIKA COMMODITIES WEEKLY 49 : Le pétrole rebondit sous tension à Ormuz, le coton accélère",
+   "summary": "Le pétrole et le coton ont dominé les marchés de matières premières cette semaine, avec des progressions respectives de...",
+   "url": "https://www.sikafinance.com/marches/sika-commodities-weekly-49-le-petrole-rebondit-sous-tension-a-ormuz-le-coton-accelere_66165",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T07:39:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66163",
    "title": "PI-SPI : Plus de 13 milliards FCFA transférés par jour selon la BCEAO",
@@ -4327,22 +4341,6 @@
    "premium": true,
    "publishedAt": "2026-11-13T15:20:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65712",
-   "title": "Paul KOUAO, Directeur de Bernabé Équipement en Côte d'Ivoire : ‘’Notre ambition, accompagner les projets, contribuer à développer des compétences’’",
-   "summary": "Paul KOUAO, Directeur de Bernabé Équipement en Côte d'Ivoire : Notre ambition est d'accompagner les g...",
-   "url": "https://www.sikafinance.com/marches/paul-kouao-directeur-de-bernabe-equipement-en-cote-d-ivoire-notre-ambition-accompagner-les-projets-contribuer-a-developper-des-competences_65712",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-13T15:13:00Z",
-   "symbols": [
-    "BNBC"
-   ],
    "status": "done",
    "tries": 1
   }

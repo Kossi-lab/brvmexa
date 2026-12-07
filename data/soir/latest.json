@@ -1,8 +1,8 @@
 {
  "v": 1,
  "date": "2026-12-04",
- "generatedAt": "2026-12-07T07:45:27.953Z",
- "words": 424,
+ "generatedAt": "2026-12-07T08:00:32.367Z",
+ "words": 469,
  "sections": [
   {
    "h": "Générique",
@@ -18,7 +18,7 @@
     "Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 4 décembre 2026.",
     "Au programme ce soir : une BRVM en hausse.",
     "Erium CI signe la meilleure performance du jour.",
-    "Et dans l’actualité : UEMOA : La plateforme PI-SPI traite plus de 13 milliards FCFA par jour."
+    "Et dans l’actualité : Matières premières : le pétrole et le coton en hausse, le sucre en repli."
    ]
   },
   {
@@ -48,6 +48,7 @@
    "t": "2:00",
    "lines": [
     "Dans l’actualité du jour :",
+    "Matières premières : le pétrole et le coton en hausse, le sucre en repli. Le pétrole et le coton ont marqué la semaine avec des progressions respectives de 1,7 % et 5,9 %, portés par des tensions géopolitiques et une forte demande à l'export.",
     "UEMOA : La plateforme PI-SPI traite plus de 13 milliards FCFA par jour. Un mois après le lancement de la plateforme d'interopérabilité PI-SPI, la BCEAO dresse un bilan positif marqué par une forte adoption et des volumes de transactions quotidiens significatifs."
    ]
   },

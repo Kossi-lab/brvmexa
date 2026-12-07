@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 4 décembre 2026
 
-> Script généré automatiquement le 2026-12-07 à 07:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (424 mots).
+> Script généré automatiquement le 2026-12-07 à 08:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (469 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 4 décembre 2026.
 Au programme ce soir : une BRVM en hausse.
 Erium CI signe la meilleure performance du jour.
-Et dans l’actualité : UEMOA : La plateforme PI-SPI traite plus de 13 milliards FCFA par jour.
+Et dans l’actualité : Matières premières : le pétrole et le coton en hausse, le sucre en repli.
 
 ## 0:30 · La séance
 
@@ -33,6 +33,7 @@ La valeur la plus échangée du jour est Sonatel, avec 86 244 titres, à 4 100 f
 ## 2:00 · L’actualité du jour
 
 Dans l’actualité du jour :
+Matières premières : le pétrole et le coton en hausse, le sucre en repli. Le pétrole et le coton ont marqué la semaine avec des progressions respectives de 1,7 % et 5,9 %, portés par des tensions géopolitiques et une forte demande à l'export.
 UEMOA : La plateforme PI-SPI traite plus de 13 milliards FCFA par jour. Un mois après le lancement de la plateforme d'interopérabilité PI-SPI, la BCEAO dresse un bilan positif marqué par une forte adoption et des volumes de transactions quotidiens significatifs.
 
 ## 3:15 · Le mot de la fin
