@@ -1,6 +1,36 @@
 {
- "updatedAt": "2026-12-07T11:15:21.867Z",
+ "updatedAt": "2026-12-07T11:30:42.437Z",
  "items": [
+  {
+   "id": "sika-66177",
+   "title": "NSIA Banque Côte d'Ivoire accompagne les entreprises dans la protection de leurs activités",
+   "summary": "Dans un environnement économique marqué par des risques opérationnels de plus en plus variés, la capacité des entrepris...",
+   "url": "https://www.sikafinance.com/marches/nsia-banque-cote-d-ivoire-accompagne-les-entreprises-dans-la-protection-de-leurs-activites_66177",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T11:16:00Z",
+   "symbols": [
+    "NSBC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66175",
+   "title": "Sécurité : Standard Chartered rétablit sa banque mobile en Afrique et en Asie après une suspension préventive",
+   "summary": "Standard Chartered a rétabli dimanche ses services de banque mobile dans la plupart des marchés touchés par une suspens...",
+   "url": "https://www.sikafinance.com/marches/securite-standard-chartered-retablit-sa-banque-mobile-en-afrique-et-en-asie-apres-une-suspension-preventive_66175",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T11:12:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66174",
    "title": "Fitch confirme la note ‘’BB’’ de la Côte d’Ivoire, avec une perspective stable",
@@ -11,6 +41,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-07T10:48:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66176",
+   "title": "Burkina Faso : Les recettes publiques dépassent les prévisions de près de 100 milliards FCFA",
+   "summary": "Le Burkina Faso enregistre des résultats supérieurs aux attentes en matière de mobilisation des ressources publiques. A...",
+   "url": "https://www.sikafinance.com/marches/burkina-faso-les-recettes-publiques-depassent-les-previsions-de-pres-de-100-milliards-fcfa_66176",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T10:45:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -483,6 +527,22 @@
    "publishedAt": "2026-12-04T08:00:00.000Z",
    "symbols": [
     "SPHC"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-1apynbn",
+   "title": "Air Liquide Côte d'Ivoire (SIVC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TU9WZUExelpvaEV5MlVDV0Y5blVQalVYRmVkWXFWUVVvS3RZUXctR1dObXR5di1GeFoyc2lTN0dmNTgzbEpYVGtWdVpod0FrS0Jfc0hCcmZGTmhYakpnNEZWM3Nrdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-04T08:00:00.000Z",
+   "symbols": [
+    "SIVC"
    ],
    "status": "new",
    "tries": 0
@@ -4286,62 +4346,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-16T07:45:31.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65734",
-   "title": "La BAD et la JICA signent un prêt de 583 millions USD pour financer les infrastructures, l’énergie et la sécurité alimentaire en Afrique",
-   "summary": "Le Groupe de la Banque africaine de développement (BAD) et l'Agence japonaise de coopération internationale (JIC...",
-   "url": "https://www.sikafinance.com/marches/la-bad-et-la-jica-signent-un-pret-de-583-millions-usd-pour-financer-les-infrastructures-lenergie-et-la-securite-alimentaire-en-afrique_65734",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-16T06:29:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65726",
-   "title": "RDC : Proxima Capital obtient son agrément et fait son entrée sur le marché de la microfinance",
-   "summary": "Proxima Capital RDC a obtenu de la Banque centrale du Congo (BCC) l'agrément l'autorisant à exercer en qualité d'instit...",
-   "url": "https://www.sikafinance.com/marches/rdc-proxima-capital-obtient-son-agrement-et-fait-son-entree-sur-le-marche-de-la-microfinance_65726",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-14T13:54:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65725",
-   "title": "Sénégal : Le plan de redressement accuse un manque à gagner de 162,3 milliards FCFA à fin septembre 2026",
-   "summary": "Le Plan de redressement économique et social (PRES) du Sénégal affiche un retard de mobilisation de 162,3 millia...",
-   "url": "https://www.sikafinance.com/marches/senegal-le-plan-de-redressement-accuse-un-manque-a-gagner-de-162-3-milliards-fcfa-a-fin-septembre-2026_65725",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-14T13:34:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65724",
-   "title": "RDC : Après la microfinance, les dirigeants de Proxima se lancent dans le capital-investissement",
-   "summary": "Trois jours après l'annonce de l'agrément de Proxima Capital RDC par la Banque centrale du Congo (BCC), Jean-Clément Di...",
-   "url": "https://www.sikafinance.com/marches/rdc-apres-la-microfinance-les-dirigeants-de-proxima-se-lancent-dans-le-capital-investissement_65724",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-14T13:24:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
