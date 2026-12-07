@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 7 décembre 2026
 
-> Script généré automatiquement le 2026-12-07 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,5 minutes (528 mots).
+> Script généré automatiquement le 2026-12-07 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (540 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 7 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
-TotalEnergies Marketing Sénégal signe la meilleure performance du jour.
+Au programme ce soir : une BRVM en hausse.
+SOGB CI signe la meilleure performance du jour.
 Et à la une : BRVM : Sonatel affiche sa résilience face aux turbulences de Dangote Refinery.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 489 points, en hausse de 0,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,1 %, et le BRVM Prestige en hausse de 0,1 %.
-Sur l’ensemble de la séance, 8 actions ont progressé, 6 ont reculé et 34 sont restées stables.
-Côté activité, environ 100 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,3 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 490 points, en hausse de 0,3 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en hausse de 0,4 %.
+Sur l’ensemble de la séance, 14 actions ont progressé, 13 ont reculé et 21 sont restées stables.
+Côté activité, environ 272 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 0,8 %, tandis que les Industriels ferme la marche, en baisse de 0,2 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, TotalEnergies Marketing Sénégal gagne 1,4 % à 3 600 francs CFA.
-Suivent BOA Burkina Faso, en hausse de 1,3 %, et BOA Sénégal, en hausse de 1,3 %.
-En bas du tableau, Oragroup Togo cède 1,2 %, BOA Mali 0,7 % et Sonatel 0,2 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 510 titres, à 37 360 francs CFA, en baisse de 0,03 %.
+Dans le haut du tableau, SOGB CI gagne 7,5 % à 7 900 francs CFA.
+Suivent Nestlé CI, en hausse de 4,0 %, et Coris Bank International, en hausse de 3,7 %.
+En bas du tableau, Bernabé CI cède 7,5 %, Solibra CI 4,3 % et BOA Niger 2,3 %.
+La valeur la plus échangée du jour est Sonatel, avec 23 548 titres, à 4 095 francs CFA, en baisse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 
