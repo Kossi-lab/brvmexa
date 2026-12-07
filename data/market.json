@@ -1,16 +1,124 @@
 {
- "updatedAt": "2026-12-07T09:45:14.399Z",
+ "updatedAt": "2026-12-07T09:51:20.266Z",
  "sessionDate": "2026-12-07",
- "sessionTime": "09:30",
+ "sessionTime": "09:45",
  "source": "brvm.org",
- "transactionsValue": 0,
- "capitalisationActions": 19157757864580,
+ "transactionsValue": 99863095,
+ "capitalisationActions": 19181896800240,
  "capitalisationBonds": 13390479414094,
- "advancing": 0,
- "declining": 0,
- "unchanged": 48,
- "totalVolume": 0,
- "gainers": [],
- "losers": [],
- "mostActive": []
+ "advancing": 8,
+ "declining": 6,
+ "unchanged": 34,
+ "totalVolume": 109390,
+ "gainers": [
+  {
+   "symbol": "TTLS",
+   "shortName": "TotalEnergies Marketing Sénégal",
+   "close": 3600,
+   "change": 1.41,
+   "volume": 2460
+  },
+  {
+   "symbol": "BOABF",
+   "shortName": "BOA Burkina Faso",
+   "close": 7900,
+   "change": 1.28,
+   "volume": 86
+  },
+  {
+   "symbol": "BOAS",
+   "shortName": "BOA Sénégal",
+   "close": 8000,
+   "change": 1.27,
+   "volume": 503
+  },
+  {
+   "symbol": "CIEC",
+   "shortName": "CIE Côte d’Ivoire",
+   "close": 4700,
+   "change": 1.08,
+   "volume": 368
+  },
+  {
+   "symbol": "ORAC",
+   "shortName": "Orange Côte d’Ivoire",
+   "close": 19500,
+   "change": 0.78,
+   "volume": 184
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "ORGT",
+   "shortName": "Oragroup Togo",
+   "close": 2450,
+   "change": -1.21,
+   "volume": 104
+  },
+  {
+   "symbol": "BOAM",
+   "shortName": "BOA Mali",
+   "close": 5500,
+   "change": -0.72,
+   "volume": 68
+  },
+  {
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 4090,
+   "change": -0.24,
+   "volume": 4393
+  },
+  {
+   "symbol": "SMBC",
+   "shortName": "SMB CI",
+   "close": 17495,
+   "change": -0.03,
+   "volume": 67
+  },
+  {
+   "symbol": "SGBC",
+   "shortName": "Société Générale CI",
+   "close": 37360,
+   "change": -0.03,
+   "volume": 510
+  }
+ ],
+ "mostActive": [
+  {
+   "symbol": "SGBC",
+   "shortName": "Société Générale CI",
+   "close": 37360,
+   "change": -0.03,
+   "volume": 510
+  },
+  {
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 4090,
+   "change": -0.24,
+   "volume": 4393
+  },
+  {
+   "symbol": "ECOC",
+   "shortName": "Ecobank Côte d’Ivoire",
+   "close": 13700,
+   "change": 0,
+   "volume": 1249
+  },
+  {
+   "symbol": "TTLS",
+   "shortName": "TotalEnergies Marketing Sénégal",
+   "close": 3600,
+   "change": 1.41,
+   "volume": 2460
+  },
+  {
+   "symbol": "ETIT",
+   "shortName": "Ecobank Transnational (ETI)",
+   "close": 50,
+   "change": 0,
+   "volume": 96170
+  }
+ ]
 }
