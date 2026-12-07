@@ -1,7 +1,7 @@
-# BRVMexa Soir — vendredi 4 décembre 2026
+# BRVMexa Soir — lundi 7 décembre 2026
 
-> Script généré automatiquement le 2026-12-07 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (469 mots).
+> Script généré automatiquement le 2026-12-07 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (417 mots).
 
 ## 0:00 · Générique
 
@@ -9,36 +9,32 @@
 
 ## 0:10 · Les titres
 
-Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 4 décembre 2026.
-Au programme ce soir : une BRVM en hausse.
-Erium CI signe la meilleure performance du jour.
-Et dans l’actualité : Matières premières : le pétrole et le coton en hausse, le sucre en repli.
+Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 7 décembre 2026.
+Au programme ce soir : une BRVM quasiment stable.
+Et à la une : BRVM : Sonatel affiche sa résilience face aux turbulences de Dangote Refinery.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 489 points, en hausse de 0,6 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,5 %, et le BRVM Prestige en hausse de 0,7 %.
-Sur l’ensemble de la séance, 23 actions ont progressé, 16 ont reculé et 9 sont restées stables.
-Côté activité, environ 1,2 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 1,5 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 0,4 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 489 points, stable.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
+Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Erium CI gagne 7,2 % à 1 490 francs CFA.
-Suivent BOA Burkina Faso, en hausse de 4,0 %, et Nestlé CI, en hausse de 3,8 %.
-En bas du tableau, Sicable CI cède 6,2 %, NEI-CEDA CI 5,9 % et SETAO CI 4,4 %.
-La valeur la plus échangée du jour est Sonatel, avec 86 244 titres, à 4 100 francs CFA, en hausse de 0,5 %.
-
 ## 2:00 · L’actualité du jour
 
-Dans l’actualité du jour :
+Notre sujet principal ce soir : BRVM : Sonatel affiche sa résilience face aux turbulences de Dangote Refinery.
+La séance du 5 décembre 2026 révèle des dynamiques contrastées sur les marchés financiers. Tandis que Sonatel soutient la tendance à la BRVM, Dangote Refinery traverse une phase de volatilité marquée.
+À l'inverse, l'action Dangote Refinery fait face à des vents contraires. Le titre subit une pression vendeuse notable, témoignant d'une instabilité accrue sur les places financières où il est coté.
+Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
+En bref :
 Matières premières : le pétrole et le coton en hausse, le sucre en repli. Le pétrole et le coton ont marqué la semaine avec des progressions respectives de 1,7 % et 5,9 %, portés par des tensions géopolitiques et une forte demande à l'export.
 UEMOA : La plateforme PI-SPI traite plus de 13 milliards FCFA par jour. Un mois après le lancement de la plateforme d'interopérabilité PI-SPI, la BCEAO dresse un bilan positif marqué par une forte adoption et des volumes de transactions quotidiens significatifs.
 
 ## 3:15 · Le mot de la fin
 
-Le mot du jour : « dividende ». C’est la part du bénéfice qu’une société verse à ses actionnaires, en général une fois par an. Elle n’est jamais garantie : elle dépend des résultats et de la décision de l’assemblée générale.
+Le mot du jour : « capitalisation boursière ». C’est la valeur d’une société en bourse : le cours de l’action multiplié par le nombre d’actions. Elle change chaque jour avec le cours.
 
 ## 3:35 · BRVMexa, partout avec vous
 
