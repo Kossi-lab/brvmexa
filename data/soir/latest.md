@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 7 décembre 2026
 
-> Script généré automatiquement le 2026-12-07 à 15:02 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (550 mots).
+> Script généré automatiquement le 2026-12-07 à 15:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (561 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La séance du 5 décembre 2026 révèle des dynamiques contrastées sur les marc
 À l'inverse, l'action Dangote Refinery fait face à des vents contraires. Le titre subit une pression vendeuse notable, témoignant d'une instabilité accrue sur les places financières où il est coté.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+UEMOA : les réserves de change s'envolent à 48 milliards de dollars. Portées par les exportations de matières premières, les réserves de change de la BCEAO ont bondi de 41 % en neuf mois pour atteindre 48 milliards de dollars à fin septembre 2026.
 La BAD et le Qatar s'allient pour financer des projets d'investissement en Afrique. La BAD et le Fonds du Qatar pour le développement ont signé un partenariat de cinq ans visant à créer un mécanisme d'investissement conjoint pour des secteurs clés africains.
-NSIA Banque CI : décryptage des besoins de financement des écoles privées. Carine Niaye Domoraud détaille les leviers bancaires pour soutenir la croissance et les investissements des établissements d'enseignement privés en Côte d'Ivoire.
 
 ## 3:15 · Le mot de la fin
 

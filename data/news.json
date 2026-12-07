@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T15:02:07.678Z",
+ "updatedAt": "2026-12-07T15:15:28.487Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66186",
+   "title": "UEMOA : les réserves de change s'envolent à 48 milliards de dollars",
+   "summary": "Portées par les exportations de matières premières, les réserves de change de la BCEAO ont bondi de 41 % en neuf mois pour atteindre 48 milliards de dollars à fin septembre 2026.",
+   "body": [
+    "Les avoirs extérieurs de l'UEMOA, gérés par la BCEAO, ont connu une progression notable entre décembre 2025 et septembre 2026. D'après une analyse de Fitch Ratings, ces réserves communes sont passées de 34 milliards à environ 48 milliards de dollars, affichant une hausse de l'ordre de 41 %. Cette dynamique fait suite à une année 2025 marquée par un doublement de ces mêmes avoirs.",
+    "Cette accumulation de devises s'explique principalement par la performance des exportations régionales de matières premières. La hausse des valeurs pour l'or, les produits pétroliers, le cacao, ainsi que le renchérissement des cours du gaz naturel et du pétrole brut, ont favorisé les entrées de devises, consolidant ainsi la position extérieure des huit États membres en dépit d'un léger fléchissement observé au troisième trimestre.",
+    "Exprimé en mois d'achats extérieurs, ce matelas financier permet de couvrir approximativement huit mois d'importations, surpassant largement le seuil de trois mois préconisé par le Fonds monétaire international pour les nations en développement. Bien que vulnérable aux fluctuations des cours mondiaux, ce niveau de réserve offre un important coussin de sécurité pour stabiliser la monnaie et faire face aux chocs extérieurs."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66186",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T15:20:00Z",
+   "writtenAt": "2026-12-07T15:15:28.484Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/bceao-les-reserves-de-change-atteignent-48-milliards-de-dollars-en-septembre-2026-en-hausse-de-41-en-neuf-mois_66186",
+    "title": "BCEAO : Les réserves de change atteignent 48 milliards de dollars en septembre 2026, en hausse de 41 % en neuf mois"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66184",
@@ -3769,30 +3794,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMkVtZkFxMjE3bl9Jd25ZcXYwRk9KMHdET0h0NW8zeWNncVIyNlVTTWlGQ0lUVWxlM1hNUmFwb3lpZEZPWDRuUXRFcDNtZ2VsX2ZPUkRTdkxzX0hDOUo4R1p1QkFQSDRlVHJMVWU1MUdGSnB3cU1LcHRrdnc5WGoybWZNZ01MeFA1MTdNb01kYTdVLURiaWJjc3htQjhpOUtm?oc=5",
     "title": "Coris Bank International Lance Deux IPO Sur La BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65963",
-   "title": "Sénégal : 3MD INDUSTRIES investit près de 3 milliards FCFA dans la zone de Diass",
-   "summary": "L'entreprise 3MD INDUSTRIES s'associe à l'APIX pour implanter une unité de production d'équipements électriques au sein de la Zone économique spéciale intégrée de Diass.",
-   "body": [
-    "La société 3MD INDUSTRIES, spécialisée dans le matériel électrique, a officialisé un partenariat avec l'Agence de promotion des investissements et des grands travaux (APIX). Ce projet, qui s'inscrit dans le développement de la Zone économique spéciale intégrée de Diass (ZESID), représente un investissement de 2,88 milliards de FCFA sur un terrain de 12 352 m². L'objectif est de fournir aux secteurs du BTP et de l'énergie des équipements fabriqués localement selon des normes internationales.",
-    "L'unité industrielle prévoit une production annuelle de 1 200 transformateurs, 750 postes de transformation et 10 500 poteaux en béton. Outre la création de 78 emplois permanents, l'initiative favorisera la formation locale grâce à l'accueil de stagiaires du Lycée Technique de Sandiara. Fondée en 2015 par Momar Diouf, 3MD INDUSTRIES renforce ainsi sa présence industrielle au Sénégal et en Afrique de l'Ouest au sein d'une zone stratégique située près de l'aéroport Blaise Diagne."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65963",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-26T08:52:00Z",
-   "writtenAt": "2026-11-26T09:00:51.213Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/senegal-3md-industries-sallie-a-lapix-et-engage-pres-de-3-milliards-fcfa-dinvestissement-dans-la-zone-economique-de-diass_65963",
-    "title": "Sénégal : 3MD INDUSTRIES s’allie à l’APIX et engage près de 3 milliards FCFA d’investissement dans la zone économique de Diass"
    },
    "rewritten": true
   }
