@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 7 décembre 2026
 
-> Script généré automatiquement le 2026-12-07 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (546 mots).
+> Script généré automatiquement le 2026-12-07 à 11:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (539 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : BRVM : Sonatel affiche sa résilience face aux turbulences de Dan
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 491 points, en hausse de 0,6 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,7 %, et le BRVM Prestige en hausse de 0,5 %.
-Sur l’ensemble de la séance, 10 actions ont progressé, 23 ont reculé et 15 sont restées stables.
-Côté activité, environ 418 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 1,4 %, tandis que l’Énergie ferme la marche, en baisse de 1,9 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 492 points, en hausse de 0,7 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,8 %, et le BRVM Prestige en hausse de 0,6 %.
+Sur l’ensemble de la séance, 12 actions ont progressé, 20 ont reculé et 16 sont restées stables.
+Côté activité, environ 1,5 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 3,5 %, tandis que l’Énergie ferme la marche, en baisse de 1,9 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Unilever CI gagne 7,5 % à 43 000 francs CFA.
-Suivent Coris Bank International, en hausse de 3,7 %, et Orange Côte d’Ivoire, en hausse de 3,3 %.
-En bas du tableau, Bernabé CI cède 7,5 %, Sucrivoire CI 6,1 % et Tractafric Motors CI 4,0 %.
-La valeur la plus échangée du jour est Sonatel, avec 39 298 titres, à 4 090 francs CFA, en baisse de 0,2 %.
+Suivent Solibra CI, en hausse de 6,9 %, et Orange Côte d’Ivoire, en hausse de 3,4 %.
+En bas du tableau, Bernabé CI cède 7,5 %, Tractafric Motors CI 4,0 % et BICI Côte d’Ivoire 3,5 %.
+La valeur la plus échangée du jour est Sonatel, avec 41 406 titres, à 4 100 francs CFA, stable.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ La séance du 5 décembre 2026 révèle des dynamiques contrastées sur les marc
 À l'inverse, l'action Dangote Refinery fait face à des vents contraires. Le titre subit une pression vendeuse notable, témoignant d'une instabilité accrue sur les places financières où il est coté.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Coris Bank Bénin clôture son offre publique de vente en un temps record. La filiale béninoise du groupe Coris a finalisé son opération de cession d'actions en seulement 77 minutes ce lundi 7 décembre 2026.
 Coris Bank Bénin lance son introduction en bourse sur la place financière régionale. Les investisseurs peuvent désormais souscrire à l'offre publique de vente (OPV) de Coris Bank Bénin sur le marché boursier de l'UEMOA.
-La BRVM renoue avec la croissance portée par la performance de Coris Bank BF. Après une période de repli, la Bourse régionale des valeurs mobilières affiche une dynamique positive, soutenue par le dynamisme du titre Coris Bank BF.
 
 ## 3:15 · Le mot de la fin
 

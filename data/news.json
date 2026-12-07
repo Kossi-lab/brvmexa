@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T10:45:26.704Z",
+ "updatedAt": "2026-12-07T11:00:27.794Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66172",
+   "title": "Coris Bank Bénin clôture son offre publique de vente en un temps record",
+   "summary": "La filiale béninoise du groupe Coris a finalisé son opération de cession d'actions en seulement 77 minutes ce lundi 7 décembre 2026.",
+   "body": [
+    "Ce lundi 7 décembre 2026, Coris Bank International Bénin a marqué les esprits sur le marché financier régional. L'offre publique de vente (OPV) lancée par l'établissement a été intégralement souscrite en 1 heure et 17 minutes, surpassant ainsi le précédent record de 2 heures et 30 minutes établi par Coris Bank International Côte d'Ivoire.",
+    "L'opération visait à mobiliser 19,19 milliards FCFA par la cession de 4,1 millions d'actions de la filiale béninoise. Le prix unitaire était fixé à 4 700 FCFA pour le public, tandis que les employés du groupe bénéficiaient d'un tarif préférentiel de 3 760 FCFA. Ce succès rapide confirme le vif intérêt des investisseurs de l'UEMOA pour les titres bancaires proposés par le groupe Coris."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66172",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T10:36:00Z",
+   "writtenAt": "2026-12-07T11:00:27.792Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/coris-bank-benin-pulverise-les-delais-de-souscription-son-opv-bouclee-en-seulement-77-minutes_66172",
+    "title": "Coris Bank Bénin pulvérise les délais de souscription, son OPV bouclée en seulement 77 minutes"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1xq4q4g",
@@ -3768,30 +3794,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/togo-le-fmi-envisage-un-accord-de-22-mois-au-titre-de-la-facilite-pour-la-resilience-et-la-durabilite_65954",
     "title": "Togo : Le FMI envisage un accord de 22 mois au titre de la facilité pour la résilience et la durabilité"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-qpoxv7",
-   "title": "La première cotation de Renaprov à la BVMAC est fixée au mois de décembre",
-   "summary": "Initialement repoussée, l'introduction de Renaprov sur le marché boursier de la BVMAC est désormais programmée pour le mois de décembre 2026.",
-   "body": [
-    "Les investisseurs de la Bourse des valeurs mobilières de l'Afrique centrale (BVMAC) s'apprêtent à assister à l'entrée en lice de Renaprov. Cette opération financière majeure avait fait l'objet d'un premier report par le passé, modifiant ainsi le calendrier initialement envisagé pour cette mise sur le marché.",
-    "Sauf nouveau changement de programme, la première cotation du titre est attendue au cours du mois de décembre 2026. Cette échéance marque une étape importante pour la société dans son parcours sur le marché financier régional."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-qpoxv7",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-25T14:39:00.000Z",
-   "writtenAt": "2026-11-25T14:45:26.626Z",
-   "symbols": [],
-   "origin": {
-    "name": "AGENCE ECOFIN",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcS1YLWpnc2F0NktHektsNGlENGl3QlhJZzVsS0o2UWZzVTJERlhPajdZWE92VFlzRTBkczM5cWRrd3lfN1ZWdW1keXBTczZHU2RuaWU1aVFpN0t0Qld4SGtzeFh2TEwyVGlpbHd0aU9ERFl3VHVwa0o1WDAwMkhNajk3ZlVXZ1I1cjE5T1R1V01yY08tUDFZcjV6Z1h0VnlvNFNHekVYeTFicEs3dUlNT1loOEVIUkVUOEp5X28zQW9ocjNOdnJWLTczZHF4b1dvQ0JfTw?oc=5",
-    "title": "Après un premier report, la première cotation de Renaprov à la BVMAC prévue en décembre"
    },
    "rewritten": true
   }
