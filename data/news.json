@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T14:30:29.848Z",
+ "updatedAt": "2026-12-07T14:45:39.027Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,33 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66182",
+   "title": "NSIA Banque CI : décryptage des besoins de financement des écoles privées",
+   "summary": "Carine Niaye Domoraud détaille les leviers bancaires pour soutenir la croissance et les investissements des établissements d'enseignement privés en Côte d'Ivoire.",
+   "body": [
+    "À l'approche de la rentrée, le secteur de l'éducation privée exprime des besoins accrus pour moderniser ses infrastructures, acquérir du matériel informatique ou développer le transport scolaire. Selon Carine Niaye Domoraud, Directrice des PME à NSIA Banque Côte d'Ivoire, ces structures laïques jouent un rôle économique de premier plan en plus de leur mission pédagogique.",
+    "Pour répondre à cette dynamique portée par l'urbanisation, l'établissement bancaire adopte une approche sectorielle adaptée aux cycles d'exploitation particuliers des écoles, marqués par la saisonnalité des encaissements. Les promoteurs sont ainsi invités à présenter des dossiers solides, appuyés par un business plan réaliste et une bonne maîtrise du recouvrement des frais de scolarité.",
+    "Au-delà de l'octroi de crédits, l'accompagnement de la banque s'articule autour du conseil et du renforcement des capacités. Cette stratégie se traduit notamment par des initiatives comme le Business Club PME, dont une session dédiée à l'éducation s'est tenue le 28 juillet au siège de l'APBEF-CI pour favoriser le partage d'expériences."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66182",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T14:10:00Z",
+   "writtenAt": "2026-12-07T14:45:39.022Z",
+   "symbols": [
+    "NSBC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/carine-niaye-domoraud-directrice-des-pme-de-nsia-banque-ci-comment-financer-durablement-le-developpement-des-etablissements-prives_66182",
+    "title": "Carine Niaye Domoraud, Directrice des PME de NSIA Banque CI : ‘’Comment financer durablement le développement des établissements privés’’"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66180",
@@ -3764,30 +3791,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-la-croissance-des-benefices-plafonne-a-3-au-premier-semestre-2026_65964",
     "title": "BRVM : La croissance des bénéfices plafonne à 3 % au premier semestre 2026"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-rc5rt",
-   "title": "Sénégal : Un regain d'intérêt marqué du secteur privé pour le marché financier régional",
-   "summary": "Le secteur privé sénégalais affiche une dynamique renouvelée sur le marché financier de la zone UEMOA en ce mois de novembre 2026.",
-   "body": [
-    "Le marché financier régional enregistre une évolution notable avec un retour en force des entreprises sénégalaises. Cette tendance, observée en novembre 2026, témoigne d'un regain d'appétit de la part du secteur privé local pour les instruments financiers proposés sur la place boursière.",
-    "Ce mouvement souligne une volonté accrue des acteurs économiques du Sénégal de s'impliquer davantage dans les mécanismes de financement offerts par la BRVM. Cette dynamique pourrait influencer les prochaines opérations sur le marché régional."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-rc5rt",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-26T08:16:04.000Z",
-   "writtenAt": "2026-11-26T18:15:33.063Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUHI0MHQwNGkyYlZkSWxsZ0tDT3VOUVgyWUxPYk9rT1R3MzRHS3M5V0laTGtNa1pEUFpvMVY2bnNRc1k0QWFFWG5zWEotUDM1UGJQeHpHa2JGeVBnR3JVM1dkVFBFU2lXWWt2RXVBbkw2NGhSajQ5R1JkUUNWUEZHNDZ6aGdrV3VUb1ZaVi12VE1MRDhsSUZjaUpyQ25nM1BpeG1mV3dqVGdLTm13emx1bnJUSU4tRHZTYUtGLQ?oc=5",
-    "title": "Sénégal : Le secteur privé retrouve de ‘’l’appétit’’ sur le marché financier régional"
    },
    "rewritten": true
   }

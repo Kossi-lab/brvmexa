@@ -1,6 +1,38 @@
 {
- "updatedAt": "2026-12-07T14:30:29.837Z",
+ "updatedAt": "2026-12-07T14:45:39.023Z",
  "items": [
+  {
+   "id": "gn-n64ccn",
+   "title": "Bénin : Coris Bank International clôture son OPV quelques heures après son ouverture",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVGZxejQxSFpuRFozaXBkbGNXUjFIOUZSQVF6NzZNNXVDdkJQWmRYRmJmT2E0NG10T3dvQTNFemhJRC00YU9uZjE2UEwxbTFsN0NESWQ3eGFpYXd0RXNBZUZOVGFDNWszRVhWclQzSjJDeVVFc3JETm51aXM3QlVLVTNUWktqejBNeV9xMmhNazFwektuTGk1QkNnQ2N4SkhtN2t6NWYtb1JuZTVlOS1VWGIxc2hERWQycTNLM2VKWUZkd3dQblFuMm4zc1ROZFl2aHFIajhtdS0tUQ?oc=5",
+   "image": null,
+   "source": "AGENCE ECOFIN",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-07T14:28:00.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "sika-66182",
+   "title": "Carine Niaye Domoraud, Directrice des PME de NSIA Banque CI : ‘’Comment financer durablement le développement des établissements privés’’",
+   "summary": "Carine Niaye Domoraud, Directrice des PME de NSIA Banque Côte d'Ivoire : Comment financer durablement le déve...",
+   "url": "https://www.sikafinance.com/marches/carine-niaye-domoraud-directrice-des-pme-de-nsia-banque-ci-comment-financer-durablement-le-developpement-des-etablissements-prives_66182",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T14:10:00Z",
+   "symbols": [
+    "NSBC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66180",
    "title": "Côte d’Ivoire : Orange et le WIC signent une convention pour mobiliser 250 millions FCFA par an en faveur des entrepreneures",
@@ -4319,34 +4351,6 @@
    ],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "sika-65738",
-   "title": "Sénégal : Ces sociétés qui ont absorbé les subventions de l’État à fin septembre 2026",
-   "summary": "Au Sénégal, malgré un contexte économique difficile, le gouvernement continue de subventionner les secteurs les plus st...",
-   "url": "https://www.sikafinance.com/marches/senegal-ces-societes-qui-ont-absorbe-les-subventions-de-letat-a-fin-septembre-2026_65738",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-16T08:54:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-101dty3",
-   "title": "La Société ivoirienne de raffinage envisage une introduction en Bourse",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeTNWNkdua3hRaDJQMjZWTUtVbUw3OWRMNF9fMWtOYnpYczYzN2ZvLVdZdGxaZUZ2ekFGLVViTkFzbDZuc080ckh0aldhVFlTSFlBX2xwT01XZmlwaEtRVXpseTVHVkJSMXNMcGNjTGxOQ1kxakNlTTV5QW4wS0tOTjl1SU15U3NSZmk1WVV2YkZzNmJ2a0pleHlWV3c4UQ?oc=5",
-   "image": null,
-   "source": "Forbes Afrique",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-14T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
