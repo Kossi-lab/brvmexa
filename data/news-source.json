@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-07T11:00:27.793Z",
+ "updatedAt": "2026-12-07T11:15:21.867Z",
  "items": [
+  {
+   "id": "sika-66174",
+   "title": "Fitch confirme la note ‘’BB’’ de la Côte d’Ivoire, avec une perspective stable",
+   "summary": "L'agence de notation prévoit une croissance de 6,2 % en 2026, bien supérieure à celle des pays classés au même niveau. ...",
+   "url": "https://www.sikafinance.com/marches/fitch-confirme-la-note-bb-de-la-cote-divoire-avec-une-perspective-stable_66174",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T10:48:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66172",
    "title": "Coris Bank Bénin pulvérise les délais de souscription, son OPV bouclée en seulement 77 minutes",
@@ -469,22 +483,6 @@
    "publishedAt": "2026-12-04T08:00:00.000Z",
    "symbols": [
     "SPHC"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
-   "id": "gn-1apynbn",
-   "title": "Air Liquide Côte d'Ivoire (SIVC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TU9WZUExelpvaEV5MlVDV0Y5blVQalVYRmVkWXFWUVVvS3RZUXctR1dObXR5di1GeFoyc2lTN0dmNTgzbEpYVGtWdVpod0FrS0Jfc0hCcmZGTmhYakpnNEZWM3Nrdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-04T08:00:00.000Z",
-   "symbols": [
-    "SIVC"
    ],
    "status": "new",
    "tries": 0

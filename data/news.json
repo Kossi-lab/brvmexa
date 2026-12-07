@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T11:00:27.794Z",
+ "updatedAt": "2026-12-07T11:15:21.869Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66174",
+   "title": "La Côte d'Ivoire maintient sa note souveraine BB avec une perspective stable",
+   "summary": "L'agence Fitch Ratings confirme la note BB de la Côte d'Ivoire, saluant une croissance économique robuste malgré des défis budgétaires liés au poids de la dette.",
+   "body": [
+    "Le 4 décembre 2026, Fitch Ratings a maintenu la note souveraine à long terme de la Côte d'Ivoire au niveau « BB », assortie d'une perspective stable. L'agence souligne la solidité de la croissance nationale, une inflation maîtrisée et une gestion budgétaire en progrès, tout en notant que certains indicateurs de gouvernance et le revenu par habitant demeurent inférieurs à ceux des pays de même catégorie.",
+    "L'économie ivoirienne devrait croître de 6,2 % en 2026, portée par l'or et le pétrole, bien que la production de cacao soit en repli en raison de conditions climatiques difficiles et de coûts d'intrants élevés. Si le déficit public s'établit à 3,6 % du PIB cette année, Fitch anticipe un retour sous le seuil de 3 % d'ici 2028, soutenu par une fiscalité renforcée sur le secteur aurifère.",
+    "Le niveau d'endettement public devrait légèrement reculer à 56,7 % du PIB fin 2026. Toutefois, l'agence pointe une vigilance nécessaire sur le service de la dette : les intérêts devraient absorber environ 15,8 % des recettes de l'État cette année, un taux supérieur à la médiane observée chez les pays comparables."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66174",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T10:48:00Z",
+   "writtenAt": "2026-12-07T11:15:21.867Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/fitch-confirme-la-note-bb-de-la-cote-divoire-avec-une-perspective-stable_66174",
+    "title": "Fitch confirme la note ‘’BB’’ de la Côte d’Ivoire, avec une perspective stable"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66172",
@@ -3769,31 +3794,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-les-vendeurs-reprennent-l-avantage-bank-of-africa-niger-resiste_65955",
     "title": "BRVM : Les vendeurs reprennent l'avantage, Bank of Africa Niger résiste"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65954",
-   "title": "Togo : le FMI étudie un accord de 22 mois pour soutenir la résilience et le climat",
-   "summary": "Le Togo et le FMI négocient un programme de 22 mois adossé à la Facilité pour la résilience et la durabilité, parallèlement au suivi du programme économique en cours.",
-   "body": [
-    "Une mission du Fonds monétaire international, menée par Manrique Saenz, s'est rendue à Lomé du 9 au 20 novembre 2026. L'objectif était de faire le point sur la situation économique togolaise et d'évaluer la mise en place d'un partenariat de 22 mois via la Facilité pour la résilience et la durabilité (FRD). Ce dispositif doit aider le pays à financer des réformes face aux défis climatiques et sanitaires.",
-    "Ces discussions interviennent en parallèle des travaux sur la cinquième revue du programme soutenu par la Facilité élargie de crédit (FEC). Les pourparlers portent sur l'amélioration de la collecte des recettes nationales, l'optimisation des dépenses de l'État et le renforcement des filets sociaux, tout en garantissant la viabilité de la dette publique et la stabilité macroéconomique.",
-    "Les réformes visent en outre à rendre le climat des affaires plus attractif pour appuyer l'expansion du secteur privé. La validation finale de la revue de la FEC et la concrétisation du mécanisme de la FRD feront l'objet de nouvelles négociations au cours des prochaines semaines."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65954",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T15:31:00Z",
-   "writtenAt": "2026-11-25T16:00:44.366Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/togo-le-fmi-envisage-un-accord-de-22-mois-au-titre-de-la-facilite-pour-la-resilience-et-la-durabilite_65954",
-    "title": "Togo : Le FMI envisage un accord de 22 mois au titre de la facilité pour la résilience et la durabilité"
    },
    "rewritten": true
   }
