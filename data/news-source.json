@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T15:30:50.915Z",
+ "updatedAt": "2026-12-07T15:45:19.942Z",
  "items": [
   {
    "id": "sika-66187",
@@ -664,6 +664,22 @@
    ],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1fn8wkf",
+   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-04T00:58:12.000Z",
+   "symbols": [
+    "STAC"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "sika-66128",
@@ -4332,20 +4348,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-16T10:43:56.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65745",
-   "title": "SIKA COMMODITIES WEEKLY 45 : Des marchés contrastés, entre repli du pétrole et rebond du caoutchouc",
-   "summary": "Après la forte correction de la semaine précédente, les matières premières prennent des directions plus contrastées. Le...",
-   "url": "https://www.sikafinance.com/marches/sika-commodities-weekly-45-des-marches-contrastes-entre-repli-du-petrole-et-rebond-du-caoutchouc_65745",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-16T10:13:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
