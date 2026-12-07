@@ -1,124 +1,16 @@
 {
- "updatedAt": "2026-12-07T09:00:18.737Z",
- "sessionDate": "2026-12-04",
- "sessionTime": "22:45",
+ "updatedAt": "2026-12-07T09:03:20.001Z",
+ "sessionDate": "2026-12-07",
+ "sessionTime": "09:01",
  "source": "brvm.org",
- "transactionsValue": 1153982065,
+ "transactionsValue": 0,
  "capitalisationActions": 19157757864580,
- "capitalisationBonds": 13392621414094,
- "advancing": 23,
- "declining": 16,
- "unchanged": 9,
- "totalVolume": 1544028,
- "gainers": [
-  {
-   "symbol": "SIVC",
-   "shortName": "Erium CI",
-   "close": 1490,
-   "change": 7.19,
-   "volume": 1751
-  },
-  {
-   "symbol": "BOABF",
-   "shortName": "BOA Burkina Faso",
-   "close": 7800,
-   "change": 4,
-   "volume": 1235
-  },
-  {
-   "symbol": "NTLC",
-   "shortName": "Nestlé CI",
-   "close": 12500,
-   "change": 3.82,
-   "volume": 244
-  },
-  {
-   "symbol": "BICC",
-   "shortName": "BICI Côte d’Ivoire",
-   "close": 30895,
-   "change": 3.67,
-   "volume": 42
-  },
-  {
-   "symbol": "SPHC",
-   "shortName": "SAPH CI",
-   "close": 7770,
-   "change": 3.6,
-   "volume": 320
-  }
- ],
- "losers": [
-  {
-   "symbol": "CABC",
-   "shortName": "Sicable CI",
-   "close": 2520,
-   "change": -6.15,
-   "volume": 1152
-  },
-  {
-   "symbol": "NEIC",
-   "shortName": "NEI-CEDA CI",
-   "close": 1600,
-   "change": -5.88,
-   "volume": 360
-  },
-  {
-   "symbol": "STAC",
-   "shortName": "SETAO CI",
-   "close": 2200,
-   "change": -4.35,
-   "volume": 244
-  },
-  {
-   "symbol": "ABJC",
-   "shortName": "Servair Abidjan",
-   "close": 2550,
-   "change": -1.54,
-   "volume": 1579
-  },
-  {
-   "symbol": "STBC",
-   "shortName": "SITAB CI",
-   "close": 20500,
-   "change": -1.44,
-   "volume": 487
-  }
- ],
- "mostActive": [
-  {
-   "symbol": "SNTS",
-   "shortName": "Sonatel",
-   "close": 4100,
-   "change": 0.49,
-   "volume": 86244
-  },
-  {
-   "symbol": "SIBC",
-   "shortName": "Société Ivoirienne de Banque",
-   "close": 7550,
-   "change": 0.73,
-   "volume": 25822
-  },
-  {
-   "symbol": "SGBC",
-   "shortName": "Société Générale CI",
-   "close": 37370,
-   "change": 1,
-   "volume": 4225
-  },
-  {
-   "symbol": "ETIT",
-   "shortName": "Ecobank Transnational (ETI)",
-   "close": 50,
-   "change": 0,
-   "volume": 1362251
-  },
-  {
-   "symbol": "ECOC",
-   "shortName": "Ecobank Côte d’Ivoire",
-   "close": 13700,
-   "change": 0,
-   "volume": 3708
-  }
- ]
+ "capitalisationBonds": 13390479414094,
+ "advancing": 0,
+ "declining": 0,
+ "unchanged": 48,
+ "totalVolume": 0,
+ "gainers": [],
+ "losers": [],
+ "mostActive": []
 }
