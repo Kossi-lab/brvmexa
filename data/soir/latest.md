@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 4 décembre 2026
 
-> Script généré automatiquement le 2026-12-04 à 23:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (549 mots).
+> Script généré automatiquement le 2026-12-07 à 00:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (424 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 4 décembre 2026.
 Au programme ce soir : une BRVM en hausse.
 Erium CI signe la meilleure performance du jour.
-Et à la une : BRVM : L'élan haussier se confirme sous l'impulsion de Sonatel.
+Et dans l’actualité : UEMOA : La plateforme PI-SPI traite plus de 13 milliards FCFA par jour.
 
 ## 0:30 · La séance
 
@@ -32,13 +32,8 @@ La valeur la plus échangée du jour est Sonatel, avec 86 244 titres, à 4 100 f
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : BRVM : L'élan haussier se confirme sous l'impulsion de Sonatel.
-La Bourse régionale poursuit sa dynamique positive ce jeudi 3 décembre. Portée par une large participation des investisseurs, la séance a été marquée par une progression significative des principaux indices.
-Cette tendance favorable s'est traduite par une progression marquée des indicateurs de référence. Le BRVM-Composite a ainsi gagné 1,08 % pour atteindre 485,62 points, tandis que le BRVM-30 a progressé de 1,34 % à 235,92 points.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
-Le Trésor public du Sénégal mobilise 80 milliards de FCFA sur le marché financier régional. Le Sénégal a réussi une opération de levée de fonds sur le marché des titres publics de l'UMOA, récoltant un montant total de 80 milliards de FCFA.
-La SA2IF sensibilise les médias burkinabè à la culture boursière. La Société Africaine d'Intermédiation Financière (SA2IF) au Burkina Faso engage les journalistes pour mieux faire connaître le fonctionnement du marché boursier auprès du grand public.
+Dans l’actualité du jour :
+UEMOA : La plateforme PI-SPI traite plus de 13 milliards FCFA par jour. Un mois après le lancement de la plateforme d'interopérabilité PI-SPI, la BCEAO dresse un bilan positif marqué par une forte adoption et des volumes de transactions quotidiens significatifs.
 
 ## 3:15 · Le mot de la fin
 
