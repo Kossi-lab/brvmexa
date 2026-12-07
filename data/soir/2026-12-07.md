@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 7 décembre 2026
 
-> Script généré automatiquement le 2026-12-07 à 09:48 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,7 minutes (411 mots).
+> Script généré automatiquement le 2026-12-07 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,5 minutes (528 mots).
 
 ## 0:00 · Générique
 
@@ -11,16 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 7 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
+TotalEnergies Marketing Sénégal signe la meilleure performance du jour.
 Et à la une : BRVM : Sonatel affiche sa résilience face aux turbulences de Dangote Refinery.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 489 points, stable.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
-Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 489 points, en hausse de 0,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,1 %, et le BRVM Prestige en hausse de 0,1 %.
+Sur l’ensemble de la séance, 8 actions ont progressé, 6 ont reculé et 34 sont restées stables.
+Côté activité, environ 100 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,3 %.
 
 ## 1:15 · Le palmarès
+
+Dans le haut du tableau, TotalEnergies Marketing Sénégal gagne 1,4 % à 3 600 francs CFA.
+Suivent BOA Burkina Faso, en hausse de 1,3 %, et BOA Sénégal, en hausse de 1,3 %.
+En bas du tableau, Oragroup Togo cède 1,2 %, BOA Mali 0,7 % et Sonatel 0,2 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 510 titres, à 37 360 francs CFA, en baisse de 0,03 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -29,8 +37,8 @@ La séance du 5 décembre 2026 révèle des dynamiques contrastées sur les marc
 À l'inverse, l'action Dangote Refinery fait face à des vents contraires. Le titre subit une pression vendeuse notable, témoignant d'une instabilité accrue sur les places financières où il est coté.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+La BRVM renoue avec la croissance portée par la performance de Coris Bank BF. Après une période de repli, la Bourse régionale des valeurs mobilières affiche une dynamique positive, soutenue par le dynamisme du titre Coris Bank BF.
 Le Sénégal détache la gestion foncière et cadastrale des services fiscaux. Le gouvernement sénégalais a créé la Direction générale des Domaines, du Cadastre et des Affaires foncières, retirant ces compétences à la DGID malgré les vives protestations syndicales.
-Le Bénin s'associe à l'Algérie pour construire une centrale électrique de 40 MW. Le Bénin a conclu un accord avec le groupe algérien Sonelgaz pour bâtir une centrale de 40 MW à Maria-Gléta d'ici la fin du mois de mars 2027.
 
 ## 3:15 · Le mot de la fin
 

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T09:48:05.733Z",
+ "updatedAt": "2026-12-07T10:00:26.410Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66171",
+   "title": "La BRVM renoue avec la croissance portée par la performance de Coris Bank BF",
+   "summary": "Après une période de repli, la Bourse régionale des valeurs mobilières affiche une dynamique positive, soutenue par le dynamisme du titre Coris Bank BF.",
+   "body": [
+    "Le marché financier régional connaît un changement de tendance marqué. Après avoir traversé plusieurs semaines de corrections baissières, les investisseurs reprennent la main, impulsant une dynamique haussière sur l'ensemble de la place boursière.",
+    "Au cœur de ce rebond, l'action Coris Bank BF se distingue particulièrement. La valeur s'impose comme le moteur principal de cette reprise, confirmant son rôle central dans l'activité actuelle du marché."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66171",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T09:37:00Z",
+   "writtenAt": "2026-12-07T10:00:26.407Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-le-marche-reprend-l-ascendant-coris-bank-bf-en-figure-de-proue_66171",
+    "title": "BRVM : Le marché reprend l'ascendant, Coris Bank BF en figure de proue"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66169",
@@ -3765,30 +3791,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/uemoa-la-boad-et-la-berd-envisagent-un-mecanisme-de-financement-reciproque-de-400-millions-deuros-pour-dynamiser-les-investissements_65950",
     "title": "UEMOA : La BOAD et la BERD envisagent un mécanisme de financement réciproque de 400 millions d’euros pour dynamiser les investissements"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65948",
-   "title": "La Côte d’Ivoire se hisse au deuxième rang des investisseurs africains en France",
-   "summary": "La Côte d'Ivoire renforce son influence économique internationale en devenant le deuxième plus grand investisseur africain sur le territoire français.",
-   "body": [
-    "Le dynamisme économique ivoirien franchit une nouvelle étape à l'international. Selon les données publiées ce 25 novembre 2026, le pays occupe désormais la deuxième place parmi les nations africaines ayant investi en France.",
-    "Cette performance illustre une évolution stratégique pour la Côte d'Ivoire, qui ne se contente plus d'attirer des capitaux étrangers, mais devient elle-même un acteur actif du paysage économique français."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65948",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T13:18:00Z",
-   "writtenAt": "2026-11-25T13:30:27.659Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/la-cote-divoire-simpose-comme-le-2e-investisseur-africain-en-france_65948",
-    "title": "La Côte d’Ivoire s’impose comme le 2e investisseur africain en France"
    },
    "rewritten": true
   }

@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-07T09:48:05.731Z",
+ "updatedAt": "2026-12-07T10:00:26.408Z",
  "items": [
+  {
+   "id": "sika-66171",
+   "title": "BRVM : Le marché reprend l'ascendant, Coris Bank BF en figure de proue",
+   "summary": "Après plusieurs semaines de correction, la BRVM opère un spectaculaire retournement de tendance. Les acheteurs reprenn...",
+   "url": "https://www.sikafinance.com/marches/brvm-le-marche-reprend-l-ascendant-coris-bank-bf-en-figure-de-proue_66171",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-07T09:37:00Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66169",
    "title": "Sénégal : Le foncier et le cadastre retirés à la Direction générale des impôts et domaines sur fond de contestations",
@@ -421,22 +437,6 @@
    "publishedAt": "2026-12-04T08:00:00.000Z",
    "symbols": [
     "SPHC"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
-   "id": "gn-1apynbn",
-   "title": "Air Liquide Côte d'Ivoire (SIVC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TU9WZUExelpvaEV5MlVDV0Y5blVQalVYRmVkWXFWUVVvS3RZUXctR1dObXR5di1GeFoyc2lTN0dmNTgzbEpYVGtWdVpod0FrS0Jfc0hCcmZGTmhYakpnNEZWM3Nrdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-04T08:00:00.000Z",
-   "symbols": [
-    "SIVC"
    ],
    "status": "new",
    "tries": 0
