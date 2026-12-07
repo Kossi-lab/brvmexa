@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-07T17:15:23.309Z",
+ "updatedAt": "2026-12-07T17:30:49.998Z",
  "items": [
+  {
+   "id": "sika-66191",
+   "title": "Le Nigeria mise sur des allègements fiscaux pour réduire le coût de la vie et taxe les géants du numérique",
+   "summary": "Le Nigeria engage un nouveau virage dans sa politique fiscale, avec un double objectif : soulager les ménages confronté...",
+   "url": "https://www.sikafinance.com/marches/le-nigeria-mise-sur-des-allegements-fiscaux-pour-reduire-le-cout-de-la-vie-et-taxe-les-geants-du-numerique_66191",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T17:03:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66190",
    "title": "Smartphones en Afrique : La chute des ventes s’accélère de 7% à 40%, le crédit prend le relais",
@@ -4336,20 +4350,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-16T14:28:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65753",
-   "title": "Cybersécurité : L’IA et le cloud en tête des priorités confiées aux fournisseurs de services managés",
-   "summary": "Faute d'experts en interne et face à la hausse rapide des attaques informatiques, les entreprises confient de plus en p...",
-   "url": "https://www.sikafinance.com/marches/cybersecurite-lia-et-le-cloud-en-tete-des-priorites-confiees-aux-fournisseurs-de-services-manages_65753",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-16T14:14:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

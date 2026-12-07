@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T17:15:23.317Z",
+ "updatedAt": "2026-12-07T17:30:50.001Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66191",
+   "title": "Le Nigeria adopte de nouvelles règles fiscales pour le pouvoir d'achat et le numérique",
+   "summary": "Le gouvernement nigérian introduit des allègements fiscaux pour les ménages et taxe les plateformes numériques étrangères à partir du 1er janvier.",
+   "body": [
+    "Sous l'impulsion du président Bola Tinubu et du ministre des Finances Taiwo Oyedele, le Nigeria s'apprête à appliquer de nouvelles réglementations fiscales dès le 1er janvier prochain. Signées fin novembre, ces mesures visent à soutenir le pouvoir d'achat tout en augmentant les recettes de l'État.",
+    "Le volet social et économique prévoit d'exonérer de TVA les denrées alimentaires, les médicaments, les fournitures scolaires, les engrais, les semences ainsi que divers services de transport et billets d'avion. Des incitations fiscales sont également prévues pour les transports aériens et maritimes commerciaux, ainsi que pour les véhicules propres et les équipements d'énergies renouvelables.",
+    "En parallèle, la réforme cible les géants du web étrangers. Les firmes technologiques réalisant un chiffre d'affaires d'au moins 100 millions de nairas (environ 73 438 dollars) auprès des utilisateurs locaux devront désormais s'enregistrer et payer leurs impôts au Nigeria, rétablissant ainsi l'équité avec les sociétés locales."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66191",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T17:03:00Z",
+   "writtenAt": "2026-12-07T17:30:49.997Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/le-nigeria-mise-sur-des-allegements-fiscaux-pour-reduire-le-cout-de-la-vie-et-taxe-les-geants-du-numerique_66191",
+    "title": "Le Nigeria mise sur des allègements fiscaux pour réduire le coût de la vie et taxe les géants du numérique"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66190",
@@ -3778,31 +3803,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/societe-generale-cote-divoire-sallie-a-la-berd-pour-mobiliser-250-millions-deuros-en-faveur-des-entreprises_65973",
     "title": "Société Générale Côte d’Ivoire s’allie à la BERD pour mobiliser 250 millions d’euros en faveur des entreprises"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65971",
-   "title": "Côte d'Ivoire : le gouvernement valide le partenariat pour dix centres de drones médicaux",
-   "summary": "Le Conseil des ministres a validé le contrat PPP avec ZIPLINE pour bâtir un réseau de dix centres de livraison médicale par drones.",
-   "body": [
-    "Lors de sa réunion du 25 novembre 2026, l'exécutif ivoirien a entériné par décret le contrat de partenariat public-privé passé avec ZIPLINE Côte d'Ivoire. Cette entente, formalisée en décembre 2025 pour une période de huit ans, concerne le financement, la construction et la gestion de dix plateformes de stockage et de distribution de produits sanguins et médicaux.",
-    "Le plan de déploiement s'articule en deux étapes. La première englobe le site pilote de Daloa — actif depuis 2023 — ainsi que trois nouvelles implantations à Biankouma, San Pedro et Kouto. La seconde étape verra l'édification de six autres centres répartis dans le District autonome d'Abidjan, l'Indénié-Djuablin, le Gbêkê, le Kabadougou, le Bélier et le Gontougo.",
-    "Ce dispositif logistique s'appuie sur un financement initial de 150 millions de dollars accordé par le département d'État américain, tandis que l'État ivoirien prendra le relais pour le fonctionnement. À terme, le projet ambitionne de ravitailler plus de 2 200 structures de santé et de couvrir les besoins de plus de 12 millions d'habitants, tout en favorisant l'émergence de compétences locales en logistique, ingénierie et gestion des données."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65971",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-26T10:41:00Z",
-   "writtenAt": "2026-11-26T11:00:35.820Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-le-gouvernement-approuve-le-contrat-de-deploiement-de-dix-centres-de-livraison-medicale-par-drones_65971",
-    "title": "Côte d’Ivoire : Le gouvernement approuve le contrat de déploiement de dix centres de livraison médicale par drones"
    },
    "rewritten": true
   }
