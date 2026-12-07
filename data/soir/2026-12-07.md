@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 7 décembre 2026
 
-> Script généré automatiquement le 2026-12-07 à 17:47 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (553 mots).
+> Script généré automatiquement le 2026-12-07 à 18:03 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (551 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La séance du 5 décembre 2026 révèle des dynamiques contrastées sur les marc
 À l'inverse, l'action Dangote Refinery fait face à des vents contraires. Le titre subit une pression vendeuse notable, témoignant d'une instabilité accrue sur les places financières où il est coté.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Réseaux sociaux : Meta et TikTok renforcent leur modération sous la pression réglementaire. Face aux exigences des États et aux risques financiers illicites, Meta et TikTok accentuent la suppression de comptes et de contenus en Afrique de l'Ouest et à l'international.
 Le Nigeria adopte de nouvelles règles fiscales pour le pouvoir d'achat et le numérique. Le gouvernement nigérian introduit des allègements fiscaux pour les ménages et taxe les plateformes numériques étrangères à partir du 1er janvier.
-Marché des smartphones en Afrique : recul prononcé des ventes et essor du crédit. Au troisième trimestre 2026, les livraisons de smartphones en Afrique ont chuté de 40 %, poussant les acteurs du secteur à miser sur le crédit et le paiement échelonné.
 
 ## 3:15 · Le mot de la fin
 

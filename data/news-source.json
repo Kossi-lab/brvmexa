@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T17:47:09.438Z",
+ "updatedAt": "2026-12-07T18:03:04.022Z",
  "items": [
   {
    "id": "sika-66192",
@@ -12,8 +12,8 @@
    "premium": false,
    "publishedAt": "2026-12-07T17:31:00Z",
    "symbols": [],
-   "status": "new",
-   "tries": 0
+   "status": "done",
+   "tries": 1
   },
   {
    "id": "sika-66191",

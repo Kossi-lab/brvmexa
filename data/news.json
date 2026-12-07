@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T17:47:09.440Z",
+ "updatedAt": "2026-12-07T18:03:04.024Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66192",
+   "title": "Réseaux sociaux : Meta et TikTok renforcent leur modération sous la pression réglementaire",
+   "summary": "Face aux exigences des États et aux risques financiers illicites, Meta et TikTok accentuent la suppression de comptes et de contenus en Afrique de l'Ouest et à l'international.",
+   "body": [
+    "Les géants du numérique intensifient leurs actions de modération. Début décembre 2026, TikTok a entrepris de supprimer les publications promouvant l'émigration clandestine. Dans la foulée, Meta a annoncé la fermeture de plus de 1,8 million de comptes gérés depuis la Côte d'Ivoire et le Nigeria, impliqués dans des réseaux de sextorsion financière. Ces opérations, menées notamment avec le FBI, visent à contrer des activités criminelles tout en évitant d'éventuelles sanctions étatiques.",
+    "En Afrique de l'Ouest, les autorités durcissent également leurs exigences. La police sénégalaise impose désormais le retrait immédiat des contenus jugés illicites, dans un contexte où TikTok a supprimé 551 812 vidéos dans le pays entre avril et juin 2026. De leur côté, la Côte d'Ivoire et le Nigeria privilégient l'entraide judiciaire internationale pour traquer les réseaux financiers illégaux qui exploitent les plateformes.",
+    "Cette évolution de la réglementation comporte des enjeux économiques majeurs pour l'écosystème numérique régional. Bien qu'un blocage des applications menacerait l'activité des commerçants et des startups locales, le renforcement de la conformité crée de nouvelles opportunités dans la cybersécurité et la modération. La répartition des coûts d'adaptation reste toutefois une interrogation centrale pour les acteurs du marché."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66192",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T17:31:00Z",
+   "writtenAt": "2026-12-07T18:03:04.021Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/sextorsion-migration-clandestine-protection-des-mineurs-meta-et-tiktok-a-lepreuve-de-la-regulation_66192",
+    "title": "Sextorsion, migration clandestine, protection des mineurs : Meta et TikTok à l’épreuve de la régulation"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66191",
@@ -3775,34 +3800,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/nigeria-la-raffinerie-dangote-fera-son-entree-a-la-bourse-de-lagos-le-1er-decembre_65975",
     "title": "Nigeria : La raffinerie Dangote fera son entrée à la Bourse de Lagos le 1er décembre"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65973",
-   "title": "Société Générale Côte d’Ivoire et la BERD unissent leurs forces pour un financement de 250 millions d'euros",
-   "summary": "Société Générale Côte d'Ivoire et la BERD s'associent à travers un accord de 250 millions d'euros afin d'accroître le soutien financier aux entreprises et aux PME locales.",
-   "body": [
-    "La filiale ivoirienne de Société Générale a scellé une alliance stratégique avec la Banque européenne pour la reconstruction et le développement, portant sur une enveloppe globale de 250 millions d'euros, soit environ 160 milliards de FCFA. Cet accord vise à élargir l'offre de crédit de l'établissement bancaire à destination des acteurs économiques locaux.",
-    "Le dispositif s'articule autour de trois volets, incluant deux mécanismes de garantie de 100 millions d'euros chacun et un volet dédié au commerce extérieur de 50 millions d'euros. Le premier mécanisme introduit en Afrique, baptisé « Garantie pour la croissance », allège les exigences en fonds propres de la banque pour débloquer jusqu'à 120 millions d'euros de nouveaux crédits, dont au moins 100 millions cibleront spécifiquement les petites et moyennes entreprises.",
-    "Le second instrument de partage des risques permet à la banque d'accorder des prêts plus importants et sur des durées plus longues pour des projets structurants. Enfin, la ligne de 50 millions d'euros du Programme de facilitation des échanges soutient les activités d'import-export des entreprises ivoiriennes grâce au réseau international de la BERD.",
-    "Cette collaboration illustre la montée en puissance de la BERD en Côte d'Ivoire, où ses investissements totaux s'élèvent désormais à près de 500 millions d'euros. Les dirigeants des deux institutions, Odile Renaud-Basso et Patrick Blas, ont salué cette initiative majeure pour dynamiser le secteur privé et stimuler la croissance économique nationale."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65973",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-26T11:51:00Z",
-   "writtenAt": "2026-11-26T12:16:54.767Z",
-   "symbols": [
-    "SGBC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/societe-generale-cote-divoire-sallie-a-la-berd-pour-mobiliser-250-millions-deuros-en-faveur-des-entreprises_65973",
-    "title": "Société Générale Côte d’Ivoire s’allie à la BERD pour mobiliser 250 millions d’euros en faveur des entreprises"
    },
    "rewritten": true
   }
