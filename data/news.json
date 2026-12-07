@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T15:15:28.487Z",
+ "updatedAt": "2026-12-07T15:30:50.917Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66187",
+   "title": "Le Ghana restreint ses exportations d'électricité vers ses voisins ouest-africains",
+   "summary": "Confronté à un manque de production et à une forte demande interne, Accra a sabré ses livraisons d'électricité à la Côte d'Ivoire, au Burkina Faso, au Bénin et au Togo.",
+   "body": [
+    "Face à un déficit d'approvisionnement anticipé de 331 MW aux heures de pointe, les autorités ghanéennes ont fortement diminué la quantité d'électricité acheminée vers les pays limitrophes. Les volumes prévus s'effondrent ainsi de 370 MW à seulement 40 MW, soit un recul global de près de 89 %. Richmond Rockson, représentant le ministère de l'Énergie et de la Transition verte, a précisé que la priorité revenait désormais à la satisfaction des besoins des consommateurs nationaux.",
+    "Dans le détail, les transferts vers la SONABEL au Burkina Faso (150 MW) et vers la CEB pour le Togo et le Bénin (130 MW) sont complètement arrêtés. La Côte d'Ivoire reste la seule nation maintenue dans le dispositif, bien que sa part chute de 56 %, passant de 90 MW à 40 MW. Ces contraintes mettent à mal les équilibres régionaux : en 2025, le Burkina Faso tirait environ 37 % de son courant du Ghana (1 183,5 GWh), tandis que les livraisons vers le marché ivoirien atteignaient 690,5 GWh pour un montant de 73,7 millions de dollars.",
+    "Ce coup de frein met en lumière la vulnérabilité du marché régional piloté par le WAPP au sein de la CEDEAO. Alors que les exportations ghanéennes devaient peser environ 9 % de la consommation de son réseau national sur l'année 2026, la maintenance des installations et la croissance des besoins locaux ont inversé la tendance. Pour pallier ces faiblesses structurelles, des projets privés émergent, à l'image de l'initiative portée par Aliko Dangote avec le conseil des entreprises de la CEDEAO pour financer la production et le transport d'énergie dans la zone."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66187",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T15:23:00Z",
+   "writtenAt": "2026-12-07T15:30:50.913Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/electricite-le-ghana-reduit-de-56-ses-livraisons-a-la-cote-divoire-et-suspend-ses-exportations-vers-3-pays-voisins_66187",
+    "title": "Électricité : Le Ghana réduit de 56% ses livraisons à la Côte d’Ivoire et suspend ses exportations vers 3 pays voisins"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66186",
@@ -3768,32 +3793,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-le-secteur-prive-retrouve-de-lappetit-sur-le-marche-financier-regional_65965",
     "title": "Sénégal : Le secteur privé retrouve de \" l’appétit \" sur le marché financier régional"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1dlcrta",
-   "title": "Coris Bank International initie deux nouvelles opérations d'appel public à l'épargne sur la BRVM",
-   "summary": "L'institution financière Coris Bank International vient d'annoncer le lancement officiel de deux introductions en bourse sur le marché financier régional.",
-   "body": [
-    "Ce mercredi 26 novembre 2026, Coris Bank International a marqué l'actualité de la Bourse régionale des valeurs mobilières (BRVM) en dévoilant le lancement de deux opérations d'appel public à l'épargne (IPO).",
-    "Ces initiatives s'inscrivent dans la stratégie de développement de l'institution sur le marché financier de l'Union économique et monétaire ouest-africaine."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1dlcrta",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-26T09:03:00.000Z",
-   "writtenAt": "2026-11-26T22:15:25.679Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Dabafinance",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMkVtZkFxMjE3bl9Jd25ZcXYwRk9KMHdET0h0NW8zeWNncVIyNlVTTWlGQ0lUVWxlM1hNUmFwb3lpZEZPWDRuUXRFcDNtZ2VsX2ZPUkRTdkxzX0hDOUo4R1p1QkFQSDRlVHJMVWU1MUdGSnB3cU1LcHRrdnc5WGoybWZNZ01MeFA1MTdNb01kYTdVLURiaWJjc3htQjhpOUtm?oc=5",
-    "title": "Coris Bank International Lance Deux IPO Sur La BRVM"
    },
    "rewritten": true
   }
