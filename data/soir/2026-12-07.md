@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 7 décembre 2026
 
-> Script généré automatiquement le 2026-12-07 à 12:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (556 mots).
+> Script généré automatiquement le 2026-12-07 à 13:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (551 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 7 décembre 2026.
-Au programme ce soir : une BRVM en hausse, avec nettement plus de baisses que de hausses.
+Au programme ce soir : une BRVM en hausse.
 Unilever CI signe la meilleure performance du jour.
 Et à la une : BRVM : Sonatel affiche sa résilience face aux turbulences de Dangote Refinery.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 490 points, en hausse de 0,4 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,4 %, et le BRVM Prestige en hausse de 0,6 %.
-Sur l’ensemble de la séance, 11 actions ont progressé, 25 ont reculé et 12 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 494 points, en hausse de 1,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,0 %, et le BRVM Prestige en hausse de 0,9 %.
+Sur l’ensemble de la séance, 15 actions ont progressé, 22 ont reculé et 11 sont restées stables.
 Côté activité, environ 1,8 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 1,7 %, tandis que les Services financiers ferme la marche, en baisse de 0,5 %.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 3,4 %, tandis que les Industriels ferme la marche, en baisse de 1,2 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Unilever CI gagne 7,5 % à 43 000 francs CFA.
-Suivent Tractafric Motors CI, en hausse de 3,8 %, et Orange Côte d’Ivoire, en hausse de 3,3 %.
-En bas du tableau, Bernabé CI cède 6,4 %, Sucrivoire CI 5,0 % et BOA Mali 4,3 %.
-La valeur la plus échangée du jour est Sonatel, avec 51 215 titres, à 4 100 francs CFA, stable.
+Suivent Solibra CI, en hausse de 7,1 %, et Tractafric Motors CI, en hausse de 3,8 %.
+En bas du tableau, Bernabé CI cède 6,4 %, Sucrivoire CI 5,0 % et BOA Mali 3,4 %.
+La valeur la plus échangée du jour est Sonatel, avec 51 866 titres, à 4 095 francs CFA, en baisse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 
