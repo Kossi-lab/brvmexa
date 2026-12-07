@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 7 décembre 2026
 
-> Script généré automatiquement le 2026-12-07 à 13:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (551 mots).
+> Script généré automatiquement le 2026-12-07 à 13:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (543 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : BRVM : Sonatel affiche sa résilience face aux turbulences de Dan
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 493 points, en hausse de 0,8 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,8 %, et le BRVM Prestige en hausse de 0,6 %.
-Sur l’ensemble de la séance, 16 actions ont progressé, 23 ont reculé et 9 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 491 points, en hausse de 0,5 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,5 %, et le BRVM Prestige en hausse de 0,2 %.
+Sur l’ensemble de la séance, 18 actions ont progressé, 22 ont reculé et 8 sont restées stables.
 Côté activité, environ 3,5 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 3,1 %, tandis que les Industriels ferme la marche, en baisse de 2,1 %.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 3,2 %, tandis que les Industriels ferme la marche, en baisse de 2,1 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Unilever CI gagne 7,5 % à 43 000 francs CFA.
 Suivent Solibra CI, en hausse de 7,1 %, et Filtisac CI, en hausse de 4,9 %.
-En bas du tableau, Onatel Burkina Faso cède 7,5 %, Bernabé CI 6,4 % et Sucrivoire CI 5,0 %.
-La valeur la plus échangée du jour est Sonatel, avec 54 253 titres, à 4 090 francs CFA, en baisse de 0,2 %.
+En bas du tableau, Onatel Burkina Faso cède 7,5 %, Bernabé CI 6,4 % et Africa Global Logistics CI 4,1 %.
+La valeur la plus échangée du jour est Sonatel, avec 58 079 titres, à 4 025 francs CFA, en baisse de 1,8 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ La séance du 5 décembre 2026 révèle des dynamiques contrastées sur les marc
 À l'inverse, l'action Dangote Refinery fait face à des vents contraires. Le titre subit une pression vendeuse notable, témoignant d'une instabilité accrue sur les places financières où il est coté.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Orange et le WIC s'allient pour financer les entrepreneures en Côte d'Ivoire. Un partenariat entre Orange et le WIC Côte d'Ivoire vise à mobiliser 250 millions de FCFA chaque année pour soutenir les cheffes d'entreprise.
 Succès record pour l'offre publique de vente de Coris Bank CI sur le marché. L'opération publique de vente de Coris Bank Côte d'Ivoire s'est clôturée en un temps record de deux heures et demie, totalisant 149,1 milliards de FCFA de souscriptions.
-NSIA Banque Côte d’Ivoire lance une campagne de protection pour les entreprises. NSIA Banque Côte d’Ivoire déploie l'initiative « Back to Secure 2026 » pour aider les entreprises à sécuriser leurs activités face aux risques opérationnels, avec des offres promotionnelles valables jusqu'au 4 janvier 2027.
 
 ## 3:15 · Le mot de la fin
 

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T13:15:26.412Z",
+ "updatedAt": "2026-12-07T13:30:32.108Z",
  "items": [
   {
    "id": "sika-66180",
@@ -12,8 +12,8 @@
    "premium": false,
    "publishedAt": "2026-12-07T13:00:00Z",
    "symbols": [],
-   "status": "new",
-   "tries": 1
+   "status": "done",
+   "tries": 2
   },
   {
    "id": "gn-10nfkv1",
@@ -576,6 +576,22 @@
    ],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1fn8wkf",
+   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-04T00:58:12.000Z",
+   "symbols": [
+    "STAC"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "sika-66128",
@@ -4330,20 +4346,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-16T08:54:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-knt0d5",
-   "title": "Bourse régionale des valeurs mobilières: les sociétés burkinabè se portent bien",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV1pFdFdYazY3TEI3YjBIT05RUl9MMHNVd0NTYzI5OUJrYXVuSDhCdzNrSkJQaG5MUXNrMXVPekdORzFuaDhTRlEzdWotaC1TVEdwa3Y3Y2owYVhWbzRudGQtRW5ZYk5XNHNCVXhoRVBIeC1obmx3Sl9xeDZqWll6aHJqSnk3TVhOTmlaMF9OTDRuUFY1b01uMGpyMXhHN1VEbTBoM1hWSXdsbTZESXlVNHJjVXZnT0JQd3BZcw?oc=5",
-   "image": null,
-   "source": "L'economiste du faso",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-16T07:45:31.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1

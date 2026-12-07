@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T13:15:26.416Z",
+ "updatedAt": "2026-12-07T13:30:32.110Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,33 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66180",
+   "title": "Orange et le WIC s'allient pour financer les entrepreneures en Côte d'Ivoire",
+   "summary": "Un partenariat entre Orange et le WIC Côte d'Ivoire vise à mobiliser 250 millions de FCFA chaque année pour soutenir les cheffes d'entreprise.",
+   "body": [
+    "Le groupe Orange et le Women's Investment Club (WIC) Côte d'Ivoire ont officialisé, le vendredi 4 décembre à Abidjan, un partenariat stratégique. Cette convention, qui implique Orange Côte d'Ivoire, Orange Money et Orange Bank Africa, prévoit de rassembler une enveloppe annuelle de 250 millions de FCFA afin de soutenir le développement des structures dirigées par des femmes.",
+    "Cette initiative a été dévoilée lors de la quatrième édition de la Journée de l'investissement au féminin. Les discussions ont notamment souligné les difficultés rencontrées par ces entreprises, dont 98 % évoluent dans l'informel malgré une forte représentation dans la création d'activités économiques du pays. Pour pallier le manque d'états financiers formels, les solutions numériques et l'historique des transactions mobiles sont présentés comme des leviers pour faciliter l'accès au crédit.",
+    "De son côté, le WIC Côte d'Ivoire continue de structurer son action à travers son réseau de membres et ses fonds d'investissement. L'événement a également permis de rappeler l'importance d'adapter les conditions de financement aux réalités des entrepreneures, tout en encourageant la formalisation et la diversification des sources de capitaux pour favoriser leur croissance."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66180",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T13:00:00Z",
+   "writtenAt": "2026-12-07T13:30:32.107Z",
+   "symbols": [
+    "ORAC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-orange-et-le-wic-signent-une-convention-pour-mobiliser-250-millions-fcfa-par-an-en-faveur-des-entrepreneures_66180",
+    "title": "Côte d’Ivoire : Orange et le WIC signent une convention pour mobiliser 250 millions FCFA par an en faveur des entrepreneures"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-10nfkv1",
@@ -3761,30 +3788,6 @@
     "name": "Sika Finance",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUHI0MHQwNGkyYlZkSWxsZ0tDT3VOUVgyWUxPYk9rT1R3MzRHS3M5V0laTGtNa1pEUFpvMVY2bnNRc1k0QWFFWG5zWEotUDM1UGJQeHpHa2JGeVBnR3JVM1dkVFBFU2lXWWt2RXVBbkw2NGhSajQ5R1JkUUNWUEZHNDZ6aGdrV3VUb1ZaVi12VE1MRDhsSUZjaUpyQ25nM1BpeG1mV3dqVGdLTm13emx1bnJUSU4tRHZTYUtGLQ?oc=5",
     "title": "Sénégal : Le secteur privé retrouve de ‘’l’appétit’’ sur le marché financier régional"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65978",
-   "title": "Le Dr Yacouba Diarra élu à la présidence de la Fédération des chambres des mines de la CEDEAO",
-   "summary": "Le Dr Yacouba Diarra prend la tête de l'EFEDCOM. Il ambitionne de renforcer l'attractivité du secteur minier ouest-africain tout en favorisant une création de valeur locale durable.",
-   "body": [
-    "Le 17 novembre 2026, lors de la septième assemblée générale tenue à Abidjan, le Dr Yacouba Diarra a été désigné président de la Fédération des chambres des mines de la CEDEAO (EFEDCOM). Succédant à Adama Soro, cet ingénieur des mines expérimenté, actuel président du Groupement professionnel des miniers de Côte d'Ivoire, prend les rênes d'une organisation clé dans un contexte de compétition mondiale accrue pour les ressources.",
-    "Le nouveau dirigeant souhaite instaurer un dialogue renforcé entre les opérateurs privés et les autorités publiques afin de garantir des cadres réglementaires stables et attractifs pour les investisseurs. Parallèlement, il place la création de valeur locale au cœur de sa stratégie, visant à transformer l'industrie extractive en un levier de développement économique, de formation et de prospérité partagée pour les populations de la région."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65978",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-26T08:01:00Z",
-   "writtenAt": "2026-11-26T13:45:25.849Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/l-ivoirien-yacouba-diarra-prend-la-tete-de-lorganisation-patronale-du-secteur-minier-ouest-africain_65978",
-    "title": "L'Ivoirien Yacouba Diarra prend la tête de l’organisation patronale du secteur minier ouest africain"
    },
    "rewritten": true
   }
