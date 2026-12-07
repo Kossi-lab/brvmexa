@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-07T14:15:14.844Z",
+ "updatedAt": "2026-12-07T14:21:26.556Z",
  "sessionDate": "2026-12-07",
- "sessionTime": "14:01",
+ "sessionTime": "14:15",
  "source": "brvm.org",
- "transactionsValue": 3623944696,
- "capitalisationActions": 19054844476810,
+ "transactionsValue": 3628331571,
+ "capitalisationActions": 19052332773830,
  "capitalisationBonds": 13381029674594,
- "advancing": 16,
+ "advancing": 17,
  "declining": 25,
- "unchanged": 7,
- "totalVolume": 662592,
+ "unchanged": 6,
+ "totalVolume": 663834,
  "gainers": [
   {
    "symbol": "UNLC",
@@ -17,6 +17,13 @@
    "close": 43000,
    "change": 7.5,
    "volume": 6
+  },
+  {
+   "symbol": "ORGT",
+   "shortName": "Oragroup Togo",
+   "close": 2650,
+   "change": 6.85,
+   "volume": 2968
   },
   {
    "symbol": "FTSC",
@@ -38,13 +45,6 @@
    "close": 3945,
    "change": 3.82,
    "volume": 226
-  },
-  {
-   "symbol": "ABJC",
-   "shortName": "Servair Abidjan",
-   "close": 2590,
-   "change": 1.57,
-   "volume": 304
   }
  ],
  "losers": [
