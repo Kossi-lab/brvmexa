@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 7 décembre 2026
 
-> Script généré automatiquement le 2026-12-07 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (536 mots).
+> Script généré automatiquement le 2026-12-07 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (546 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 7 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
-SOGB CI signe la meilleure performance du jour.
+Au programme ce soir : une BRVM en hausse, avec nettement plus de baisses que de hausses.
+Unilever CI signe la meilleure performance du jour.
 Et à la une : BRVM : Sonatel affiche sa résilience face aux turbulences de Dangote Refinery.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 489 points, en hausse de 0,2 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en hausse de 0,2 %.
-Sur l’ensemble de la séance, 11 actions ont progressé, 15 ont reculé et 22 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 491 points, en hausse de 0,6 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,7 %, et le BRVM Prestige en hausse de 0,5 %.
+Sur l’ensemble de la séance, 10 actions ont progressé, 23 ont reculé et 15 sont restées stables.
 Côté activité, environ 418 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,3 %, tandis que l’Énergie ferme la marche, en baisse de 0,4 %.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 1,4 %, tandis que l’Énergie ferme la marche, en baisse de 1,9 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, SOGB CI gagne 7,5 % à 7 900 francs CFA.
-Suivent Coris Bank International, en hausse de 3,7 %, et Palm CI, en hausse de 2,7 %.
-En bas du tableau, Bernabé CI cède 7,5 %, Solibra CI 4,3 % et Bridge Bank Group CI 2,4 %.
-La valeur la plus échangée du jour est Sonatel, avec 38 453 titres, à 4 100 francs CFA, stable.
+Dans le haut du tableau, Unilever CI gagne 7,5 % à 43 000 francs CFA.
+Suivent Coris Bank International, en hausse de 3,7 %, et Orange Côte d’Ivoire, en hausse de 3,3 %.
+En bas du tableau, Bernabé CI cède 7,5 %, Sucrivoire CI 6,1 % et Tractafric Motors CI 4,0 %.
+La valeur la plus échangée du jour est Sonatel, avec 39 298 titres, à 4 090 francs CFA, en baisse de 0,2 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ La séance du 5 décembre 2026 révèle des dynamiques contrastées sur les marc
 À l'inverse, l'action Dangote Refinery fait face à des vents contraires. Le titre subit une pression vendeuse notable, témoignant d'une instabilité accrue sur les places financières où il est coté.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Coris Bank Bénin lance son introduction en bourse sur la place financière régionale. Les investisseurs peuvent désormais souscrire à l'offre publique de vente (OPV) de Coris Bank Bénin sur le marché boursier de l'UEMOA.
 La BRVM renoue avec la croissance portée par la performance de Coris Bank BF. Après une période de repli, la Bourse régionale des valeurs mobilières affiche une dynamique positive, soutenue par le dynamisme du titre Coris Bank BF.
-Le Sénégal détache la gestion foncière et cadastrale des services fiscaux. Le gouvernement sénégalais a créé la Direction générale des Domaines, du Cadastre et des Affaires foncières, retirant ces compétences à la DGID malgré les vives protestations syndicales.
 
 ## 3:15 · Le mot de la fin
 
