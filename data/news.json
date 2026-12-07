@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T16:31:10.736Z",
+ "updatedAt": "2026-12-07T16:45:24.091Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66190",
+   "title": "Marché des smartphones en Afrique : recul prononcé des ventes et essor du crédit",
+   "summary": "Au troisième trimestre 2026, les livraisons de smartphones en Afrique ont chuté de 40 %, poussant les acteurs du secteur à miser sur le crédit et le paiement échelonné.",
+   "body": [
+    "Les livraisons de smartphones sur le continent africain ont connu une forte baisse de 40 % en glissement annuel au troisième trimestre 2026, totalisant 13,7 millions d'unités écoulées. Cette régression fait suite à un repli de 7 % observé au trimestre précédent. Des pays comme le Nigeria, l'Égypte et le Kenya enregistrent les contractions les plus marquées, tandis que l'Afrique du Sud affiche une résistance relative avec une baisse limitée à 20 %.",
+    "Cette situation découle principalement de la flambée du coût des composants, alimentée par la pénurie mondiale de puces de mémoire et la demande des centres de données dédiés à l'intelligence artificielle. Le prix moyen des appareils a ainsi atteint 222 dollars au cours du trimestre. En conséquence, les fabricants et les opérateurs réorientent leurs stratégies en s'associant à des structures de financement pour proposer des solutions d'achat échelonné et faciliter l'accès aux terminaux."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66190",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T16:32:00Z",
+   "writtenAt": "2026-12-07T16:45:24.089Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/smartphones-en-afrique-la-chute-des-ventes-saccelere-de-7-a-40-le-credit-prend-le-relais_66190",
+    "title": "Smartphones en Afrique : La chute des ventes s’accélère de 7% à 40%, le crédit prend le relais"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66189",
@@ -3779,30 +3803,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-le-gouvernement-approuve-le-contrat-de-deploiement-de-dix-centres-de-livraison-medicale-par-drones_65971",
     "title": "Côte d’Ivoire : Le gouvernement approuve le contrat de déploiement de dix centres de livraison médicale par drones"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65968",
-   "title": "Côte d'Ivoire : La transformation agricole booste la valeur des exportations",
-   "summary": "L'exportation de produits agricoles transformés en Côte d'Ivoire génère des revenus nettement supérieurs aux matières brutes, illustrant l'importance stratégique de la transformation locale.",
-   "body": [
-    "Les données récentes révèlent une dynamique économique favorable pour la Côte d'Ivoire : les produits agricoles ayant subi une première transformation représentent un cinquième du volume total exporté, tout en assurant un tiers de la valeur financière globale.",
-    "Cette performance souligne un écart de rentabilité significatif, puisque la tonne de produits transformés rapporte deux fois plus de devises que celle des matières premières brutes. Cette tendance met en exergue l'impact positif de la montée en gamme de la production nationale sur les revenus à l'exportation."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65968",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-26T10:21:00Z",
-   "writtenAt": "2026-11-26T10:30:25.505Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-a-la-tonne-les-produits-transformes-exportes-rapportent-deux-fois-plus-que-les-bruts_65968",
-    "title": "Côte d’Ivoire : A la tonne, les produits transformés exportés rapportent deux fois plus que les bruts"
    },
    "rewritten": true
   }

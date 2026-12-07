@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-07T16:31:10.733Z",
+ "updatedAt": "2026-12-07T16:45:24.089Z",
  "items": [
+  {
+   "id": "sika-66190",
+   "title": "Smartphones en Afrique : La chute des ventes s’accélère de 7% à 40%, le crédit prend le relais",
+   "summary": "La dégradation s'accélère : après un repli de 7% au deuxième trimestre, la baisse est désormais près de six fois plus m...",
+   "url": "https://www.sikafinance.com/marches/smartphones-en-afrique-la-chute-des-ventes-saccelere-de-7-a-40-le-credit-prend-le-relais_66190",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T16:32:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66189",
    "title": "Desert to Power : 205 millions USD mobilisés, mais le défi des 10 GW solaires reste entier",
@@ -4336,20 +4350,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-16T14:14:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65749",
-   "title": "UMOA : Près d’une banque sur 4 perd de l’argent, le revers caché du classement des plus rentables",
-   "summary": "Combien rapporte 100 FCFA investis dans une banque de l'UEMOA ? En moyenne, 15,2 FCFA de bénéfice en 2024. Mais ce...",
-   "url": "https://www.sikafinance.com/marches/umoa-pres-dune-banque-sur-4-perd-de-largent-le-revers-cache-du-classement-des-plus-rentables_65749",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-16T13:07:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
