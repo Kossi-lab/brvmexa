@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 7 décembre 2026
 
-> Script généré automatiquement le 2026-12-07 à 16:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (559 mots).
+> Script généré automatiquement le 2026-12-07 à 16:31 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (558 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La séance du 5 décembre 2026 révèle des dynamiques contrastées sur les marc
 À l'inverse, l'action Dangote Refinery fait face à des vents contraires. Le titre subit une pression vendeuse notable, témoignant d'une instabilité accrue sur les places financières où il est coté.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Solaire dans le Sahel : la BAD progresse sur les financements du programme Desert to Power. Malgré 205 millions de dollars mobilisés par la BAD via des fonds partenaires, le programme solaire sahélien fait face à des lenteurs de déploiement sur le terrain.
 Le Ghana restreint ses exportations d'électricité vers ses voisins ouest-africains. Confronté à un manque de production et à une forte demande interne, Accra a sabré ses livraisons d'électricité à la Côte d'Ivoire, au Burkina Faso, au Bénin et au Togo.
-UEMOA : les réserves de change s'envolent à 48 milliards de dollars. Portées par les exportations de matières premières, les réserves de change de la BCEAO ont bondi de 41 % en neuf mois pour atteindre 48 milliards de dollars à fin septembre 2026.
 
 ## 3:15 · Le mot de la fin
 

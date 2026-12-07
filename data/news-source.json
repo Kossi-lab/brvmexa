@@ -1,6 +1,36 @@
 {
- "updatedAt": "2026-12-07T16:15:21.855Z",
+ "updatedAt": "2026-12-07T16:31:10.733Z",
  "items": [
+  {
+   "id": "sika-66189",
+   "title": "Desert to Power : 205 millions USD mobilisés, mais le défi des 10 GW solaires reste entier",
+   "summary": "Dans le Sahel, le soleil ne manque pas. Les infrastructures, les financements et les capacités d'exécution, eux, demeur...",
+   "url": "https://www.sikafinance.com/marches/desert-to-power-205-millions-usd-mobilises-mais-le-defi-des-10-gw-solaires-reste-entier_66189",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T16:23:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66188",
+   "title": "BRVM : L'OPV de Coris Bank Bénin freine la dynamique de reprise du marché",
+   "summary": "La BRVM a retrouvé un rythme plus hésitant ce lundi 7 décembre, marquant une pause sur le chemin de la reprise après av...",
+   "url": "https://www.sikafinance.com/marches/brvm-l-opv-de-coris-bank-benin-freine-la-dynamique-de-reprise-du-marche_66188",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-07T16:14:00Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66187",
    "title": "Électricité : Le Ghana réduit de 56% ses livraisons à la Côte d’Ivoire et suspend ses exportations vers 3 pays voisins",
@@ -4320,34 +4350,6 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-11-16T13:07:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65750",
-   "title": "SIREXE 2026 : Ce que le Centre d’analyses et de recherche de PETROCI s’apprête à révéler au public",
-   "summary": "A l'occasion du SIREXE 2026, qui s'ouvre ce mercredi 18 novembre, le Centre d'analyses et de recherche de PETROCI ouvri...",
-   "url": "https://www.sikafinance.com/marches/sirexe-2026-ce-que-le-centre-danalyses-et-de-recherche-de-petroci-sapprete-a-reveler-au-public_65750",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-16T13:02:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1wvjby6",
-   "title": "Énergie SIR: la Société ivoirienne de raffinage envisage une introduction à la BRVM -",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbjRFVFBIdndkZ2loVmgwcnEyWTdaZ1QzU2JJRnJyNmJlcExFekNaaThpc2JSdjVuYzV2X0ozUnQyQmJxSXBlME9PME1na1lLTm9aSFZNbmZpbk94XzduZGFiX3poTkJ5SG41QUl6OGFCUVA0RWw4TGp0aXRfek14bW5Zb1NQMFNPdTlJTmdnRDJiMWg4Ul9hTVVfWnBPcDNwZkQ4Vm0yUHBYMkFFUE85ZUZNNTZCSkU4dUhDYWZtRXVmeDg0NXc?oc=5",
-   "image": null,
-   "source": "Connectionivoirienne",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-16T10:43:56.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
