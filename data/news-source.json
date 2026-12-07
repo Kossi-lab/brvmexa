@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T10:15:19.010Z",
+ "updatedAt": "2026-12-07T10:30:25.714Z",
  "items": [
   {
    "id": "sika-66171",
@@ -437,6 +437,22 @@
    "publishedAt": "2026-12-04T08:00:00.000Z",
    "symbols": [
     "SPHC"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-1apynbn",
+   "title": "Air Liquide Côte d'Ivoire (SIVC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TU9WZUExelpvaEV5MlVDV0Y5blVQalVYRmVkWXFWUVVvS3RZUXctR1dObXR5di1GeFoyc2lTN0dmNTgzbEpYVGtWdVpod0FrS0Jfc0hCcmZGTmhYakpnNEZWM3Nrdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-04T08:00:00.000Z",
+   "symbols": [
+    "SIVC"
    ],
    "status": "new",
    "tries": 0
@@ -4324,20 +4340,6 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-11-13T19:48:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65715",
-   "title": "Mali : 940 milliards FCFA versés à l’État par les sociétés minières en 2025, malgré une production d’or en recul à 42 tonnes",
-   "summary": "Le Mali entend faire de son sous-sol un levier de souveraineté économique plutôt qu'une simple source de recettes...",
-   "url": "https://www.sikafinance.com/marches/mali-940-milliards-fcfa-verses-a-letat-par-les-societes-minieres-en-2025-malgre-une-production-dor-en-recul-a-42-tonnes_65715",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-13T17:05:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
