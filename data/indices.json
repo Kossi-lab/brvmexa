@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-07T14:45:15.446Z",
+ "updatedAt": "2026-12-07T14:48:10.453Z",
  "sessionDate": "2026-12-07",
- "sessionTime": "14:30",
+ "sessionTime": "14:45",
  "source": "brvm.org",
  "items": [
   {
@@ -9,8 +9,8 @@
    "name": "BRVM 30",
    "group": "main",
    "prevClose": 237.07,
-   "close": 235.35,
-   "change": -0.73,
+   "close": 235.42,
+   "change": -0.7,
    "ytd": 1.97
   },
   {
@@ -18,8 +18,8 @@
    "name": "BRVM Composite",
    "group": "main",
    "prevClose": 488.53,
-   "close": 485.64,
-   "change": -0.59,
+   "close": 485.85,
+   "change": -0.55,
    "ytd": 1.7
   },
   {
@@ -27,8 +27,8 @@
    "name": "BRVM Prestige",
    "group": "main",
    "prevClose": 182.95,
-   "close": 181.89,
-   "change": -0.58,
+   "close": 181.98,
+   "change": -0.53,
    "ytd": 1.47
   },
   {
@@ -36,8 +36,8 @@
    "name": "BRVM Principal",
    "group": "main",
    "prevClose": 335.23,
-   "close": 333.9,
-   "change": -0.4,
+   "close": 334.08,
+   "change": -0.34,
    "ytd": 0.78
   },
   {
@@ -63,8 +63,8 @@
    "name": "BRVM Énergie",
    "group": "main",
    "prevClose": 158,
-   "close": 157.04,
-   "change": -0.61,
+   "close": 158.03,
+   "change": 0.02,
    "ytd": -0.11
   },
   {
@@ -81,8 +81,8 @@
    "name": "BRVM Services Financiers",
    "group": "main",
    "prevClose": 218.37,
-   "close": 216.84,
-   "change": -0.7,
+   "close": 216.96,
+   "change": -0.65,
    "ytd": 0.56
   },
   {
@@ -108,8 +108,8 @@
    "name": "BRVM Composite Total Return",
    "group": "total_return",
    "prevClose": 196.87,
-   "close": 195.71,
-   "change": -0.59,
+   "close": 195.79,
+   "change": -0.55,
    "ytd": 1.7
   }
  ]

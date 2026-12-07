@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-07T14:45:15.446Z",
+ "updatedAt": "2026-12-07T14:48:10.453Z",
  "sessionDate": "2026-12-07",
- "sessionTime": "14:30",
+ "sessionTime": "14:45",
  "source": "brvm.org",
- "transactionsValue": 3662964226,
- "capitalisationActions": 19044395193043,
- "capitalisationBonds": 13381029674594,
+ "transactionsValue": 3665650122,
+ "capitalisationActions": 19052505838283,
+ "capitalisationBonds": 13379072174594,
  "advancing": 16,
  "declining": 25,
  "unchanged": 7,
- "totalVolume": 731211,
+ "totalVolume": 731429,
  "gainers": [
   {
    "symbol": "UNLC",
@@ -90,7 +90,7 @@
    "shortName": "Sonatel",
    "close": 4000,
    "change": -2.44,
-   "volume": 73042
+   "volume": 73053
   },
   {
    "symbol": "SGBC",
