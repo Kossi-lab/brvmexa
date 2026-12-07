@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-07T10:45:18.057Z",
+ "updatedAt": "2026-12-07T10:51:23.865Z",
  "sessionDate": "2026-12-07",
- "sessionTime": "10:30",
+ "sessionTime": "10:45",
  "source": "brvm.org",
- "transactionsValue": 417874097,
- "capitalisationActions": 19268369952525,
- "capitalisationBonds": 13390479414094,
- "advancing": 10,
- "declining": 23,
- "unchanged": 15,
- "totalVolume": 458458,
+ "transactionsValue": 1522988682,
+ "capitalisationActions": 19299419293275,
+ "capitalisationBonds": 13383568087294,
+ "advancing": 12,
+ "declining": 20,
+ "unchanged": 16,
+ "totalVolume": 477410,
  "gainers": [
   {
    "symbol": "UNLC",
@@ -19,25 +19,25 @@
    "volume": 2
   },
   {
-   "symbol": "CBIBF",
-   "shortName": "Coris Bank International",
-   "close": 31000,
-   "change": 3.66,
-   "volume": 50
+   "symbol": "SLBC",
+   "shortName": "Solibra CI",
+   "close": 40200,
+   "change": 6.91,
+   "volume": 243
   },
   {
    "symbol": "ORAC",
    "shortName": "Orange Côte d’Ivoire",
-   "close": 19995,
-   "change": 3.33,
-   "volume": 534
+   "close": 20000,
+   "change": 3.36,
+   "volume": 537
   },
   {
    "symbol": "STBC",
    "shortName": "SITAB CI",
-   "close": 21000,
-   "change": 2.44,
-   "volume": 1356
+   "close": 20950,
+   "change": 2.2,
+   "volume": 1946
   },
   {
    "symbol": "BOAS",
@@ -54,13 +54,6 @@
    "close": 1740,
    "change": -7.45,
    "volume": 181
-  },
-  {
-   "symbol": "SCRC",
-   "shortName": "Sucrivoire CI",
-   "close": 1305,
-   "change": -6.12,
-   "volume": 2510
   },
   {
    "symbol": "PRSC",
@@ -82,43 +75,50 @@
    "close": 2800,
    "change": -3.45,
    "volume": 428
+  },
+  {
+   "symbol": "SCRC",
+   "shortName": "Sucrivoire CI",
+   "close": 1350,
+   "change": -2.88,
+   "volume": 2658
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 4090,
-   "change": -0.24,
-   "volume": 39298
+   "close": 4100,
+   "change": 0,
+   "volume": 41406
   },
   {
    "symbol": "TTLS",
    "shortName": "TotalEnergies Marketing Sénégal",
    "close": 3500,
    "change": -1.41,
-   "volume": 16458
+   "volume": 18062
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
    "close": 37370,
    "change": 0,
-   "volume": 1121
+   "volume": 1196
+  },
+  {
+   "symbol": "STBC",
+   "shortName": "SITAB CI",
+   "close": 20950,
+   "change": 2.2,
+   "volume": 1946
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 13700,
    "change": 0,
-   "volume": 2922
-  },
-  {
-   "symbol": "STBC",
-   "shortName": "SITAB CI",
-   "close": 21000,
-   "change": 2.44,
-   "volume": 1356
+   "volume": 2956
   }
  ]
 }
