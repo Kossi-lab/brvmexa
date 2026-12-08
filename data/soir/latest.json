@@ -1,8 +1,8 @@
 {
  "v": 1,
- "date": "2026-12-07",
- "generatedAt": "2026-12-08T09:00:39.258Z",
- "words": 451,
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T09:15:44.813Z",
+ "words": 426,
  "sections": [
   {
    "h": "Générique",
@@ -15,10 +15,9 @@
    "h": "Les titres",
    "t": "0:10",
    "lines": [
-    "Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 7 décembre 2026.",
-    "Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.",
-    "Unilever CI signe la meilleure performance du jour.",
-    "Et dans l’actualité : Sonatel entame une prise de participation dans l'opérateur Comium Gambia."
+    "Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 8 décembre 2026.",
+    "Au programme ce soir : une BRVM quasiment stable.",
+    "Et à la une : BRVM : Un rebond spectaculaire porté par la dynamique de Coris Bank BF."
    ]
   },
   {
@@ -26,37 +25,34 @@
    "t": "0:30",
    "lines": [
     "Commençons par le marché.",
-    "L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en baisse de 0,6 %.",
-    "Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,7 %, et le BRVM Prestige en baisse de 0,5 %.",
-    "Sur l’ensemble de la séance, 16 actions ont progressé, 25 ont reculé et 7 sont restées stables.",
-    "Côté activité, environ 3,7 milliards de francs CFA ont été échangés aujourd’hui.",
-    "Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 2,4 %, tandis que les Services publics ferme la marche, en baisse de 2,4 %."
+    "L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, stable.",
+    "Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.",
+    "Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables."
    ]
   },
   {
    "h": "Le palmarès",
    "t": "1:15",
-   "lines": [
-    "Dans le haut du tableau, Unilever CI gagne 7,5 % à 43 000 francs CFA.",
-    "Suivent Oragroup Togo, en hausse de 7,5 %, et Filtisac CI, en hausse de 4,9 %.",
-    "En bas du tableau, Bernabé CI cède 6,4 %, Africa Global Logistics CI 4,1 % et CIE Côte d’Ivoire 3,1 %.",
-    "La valeur la plus échangée du jour est Sonatel, avec 73 053 titres, à 4 000 francs CFA, en baisse de 2,4 %."
-   ]
+   "lines": []
   },
   {
    "h": "L’actualité du jour",
    "t": "2:00",
    "lines": [
-    "Dans l’actualité du jour :",
-    "Sonatel entame une prise de participation dans l'opérateur Comium Gambia. Le Groupe Sonatel a acquis 35 % du capital de Comium Gambia, avec l'objectif de devenir l'actionnaire unique de l'opérateur gambien sous réserve d'autorisations réglementaires.",
-    "Le potentiel des marchés boursiers africains au-delà du manque de visibilité. L'opacité apparente de certains marchés financiers en Afrique ne reflète pas nécessairement leur réelle capacité de croissance et leurs opportunités d'investissement."
+    "Notre sujet principal ce soir : BRVM : Un rebond spectaculaire porté par la dynamique de Coris Bank BF.",
+    "La Bourse régionale des valeurs mobilières renoue avec une tendance haussière marquée après plusieurs semaines de repli. Ce redressement est soutenu par une série de cinq séances de hausse consécutives et la solidité de titres phares comme Coris Bank BF.",
+    "Cette dynamique haussière se reflète dans les indicateurs globaux. L'indice BRVM-Composite, qui mesure la performance d'ensemble du marché, a enregistré un rebond de 7,76 %, terminant la période à 488,53 points.",
+    "Retrouvez l’article complet dans la rubrique À la une de BRVMexa.",
+    "En bref :",
+    "Sonatel amorce son entrée sur le marché gambien avec l'acquisition de 35 % de Comium. Le groupe Sonatel a officialisé le 7 décembre 2026 l'acquisition de 35 % du capital de Comium Gambia.",
+    "Nigeria : Une infrastructure de confiance numérique prévue pour janvier 2027. La Commission nationale de gestion de l'identité du Nigeria déploiera en janvier 2027 une infrastructure à clés publiques pour sécuriser les transactions et l'identité numérique des citoyens."
    ]
   },
   {
    "h": "Le mot de la fin",
    "t": "3:15",
    "lines": [
-    "Le mot du jour : « capitalisation boursière ». C’est la valeur d’une société en bourse : le cours de l’action multiplié par le nombre d’actions. Elle change chaque jour avec le cours."
+    "Le mot du jour : « PER ». Le PER compare le prix d’une action au bénéfice qu’elle rapporte. Un PER de 10 signifie que l’on paie l’action dix fois le bénéfice annuel par action. Il se compare surtout entre sociétés d’un même secteur."
    ]
   },
   {

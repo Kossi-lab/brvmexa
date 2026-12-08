@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T09:00:35.728Z",
+ "updatedAt": "2026-12-08T09:15:44.325Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,80 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66203",
+   "title": "Sonatel amorce son entrée sur le marché gambien avec l'acquisition de 35 % de Comium",
+   "summary": "Le groupe Sonatel a officialisé le 7 décembre 2026 l'acquisition de 35 % du capital de Comium Gambia. L'opérateur télécoms ambitionne de prendre le contrôle total de la société gambienne à terme.",
+   "body": [
+    "Cette opération marque une étape clé dans la stratégie d'expansion régionale de Sonatel, déjà présent dans cinq pays d'Afrique de l'Ouest avec une base de 40,3 millions de clients. L'accord, qui nécessite encore le feu vert des autorités gambiennes, prévoit une collaboration avec Monty Mobile, gestionnaire de Comium depuis 2021, pour moderniser les infrastructures locales, notamment via le déploiement de la 4G+, de la fibre optique et la préparation aux technologies 5G.",
+    "Au-delà des investissements techniques, Sonatel compte renforcer la connectivité internationale de la Gambie en s'appuyant sur ses capacités sous-marines et son réseau régional Djoliba. Le projet inclut également un volet social avec l'ouverture d'un Orange Digital Center à Banjul, visant à former 5 000 jeunes Gambiens par an aux métiers du numérique, tout en favorisant le recours aux fournisseurs locaux pour stimuler l'économie nationale."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66203",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T09:12:00Z",
+   "writtenAt": "2026-12-08T09:15:26.603Z",
+   "symbols": [
+    "SNTS"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/telecoms-sonatel-acquiert-35-de-comium-gambia-et-vise-le-controle-total-de-l-operateur_66203",
+    "title": "Télécoms : Sonatel acquiert 35 % de Comium Gambia et vise le contrôle total de l'opérateur"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66202",
+   "title": "Nigeria : Une infrastructure de confiance numérique prévue pour janvier 2027",
+   "summary": "La Commission nationale de gestion de l'identité du Nigeria déploiera en janvier 2027 une infrastructure à clés publiques pour sécuriser les transactions et l'identité numérique des citoyens.",
+   "body": [
+    "La directrice générale de la Commission nationale de gestion de l'identité (NIMC), Abisoye Coker-Odusote, a officialisé le lancement d'une infrastructure à clés publiques (PKI) pour janvier 2027. Ce dispositif, conçu pour durer 20 ans, vise à renforcer la fiabilité des échanges électroniques et à protéger les données personnelles via l'application NINAuth.",
+    "Le système repose sur des clés cryptographiques garantissant l'authenticité des transactions financières et des interactions administratives. Ce projet s'appuie sur l'obtention de trois certifications internationales (ISO 27 001, ISO 22 301 et ISO 27 701), validées après des audits réalisés entre avril et octobre. Face à la montée des cybermenaces, cette architecture ambitionne de sécuriser l'identité numérique de plus de 100 millions de Nigérians."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66202",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T09:06:00Z",
+   "writtenAt": "2026-12-08T09:15:35.800Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/nigeria-une-infrastructure-de-confiance-numerique-operationnelle-des-janvier-2027-pour-securiser-les-echanges-electroniques_66202",
+    "title": "Nigeria : Une infrastructure de confiance numérique opérationnelle dès janvier 2027 pour sécuriser les échanges électroniques"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66201",
+   "title": "La Banque islamique de développement lance ses bourses académiques pour 2027-2028",
+   "summary": "La BID ouvre les inscriptions pour ses programmes de bourses destinés aux étudiants et chercheurs de ses pays membres et des communautés musulmanes, avec une date limite fixée au 8 janvier 2027.",
+   "body": [
+    "La Banque islamique de développement (BID) a officiellement ouvert les candidatures pour son cycle de bourses 2027-2028. Ce dispositif, qui couvre des cursus allant du premier cycle universitaire jusqu'aux travaux postdoctoraux, vise à stimuler le développement des compétences et la recherche scientifique au sein des pays membres et des communautés musulmanes dans les pays non-membres.",
+    "L'offre se décline en quatre programmes distincts, incluant des bourses de master, de doctorat et de premier cycle, adaptés aux profils et aux besoins spécifiques des régions concernées. Les postulants ont jusqu'au 8 janvier 2027 pour soumettre leur dossier via la plateforme numérique dédiée, après avoir vérifié les critères d'éligibilité propres à chaque cursus."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66201",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T09:03:00Z",
+   "writtenAt": "2026-12-08T09:15:44.322Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/bourses-detudes-la-banque-islamique-de-developpement-ouvre-les-candidatures-pour-lannee-academique-2027-2028_66201",
+    "title": "Bourses d’études : La Banque islamique de développement ouvre les candidatures pour l’année académique 2027-2028"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66199",
@@ -3719,87 +3793,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/les-7-pays-africains-ou-les-grandes-entreprises-soutiennent-le-plus-les-startups-technologiques_65983",
     "title": "Les 7 pays africains où les grandes entreprises soutiennent le plus les startups technologiques"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65982",
-   "title": "La BRVM enregistre une quatrième baisse d'affilée ce jeudi 26 novembre",
-   "summary": "La Bourse régionale subit une nouvelle contraction généralisée, marquée par le recul de ses indices principaux malgré la résistance de quelques titres.",
-   "body": [
-    "Ce jeudi 26 novembre, la Bourse régionale a prolongé sa série négative pour la quatrième séance consécutive. La tendance est restée dominée par les vendeurs, touchant l'ensemble de la cote où 29 actions ont fini dans le rouge, contre seulement 9 progressions parmi les 48 valeurs suivies. Le BRVM-Composite a ainsi chuté de 2,41 % pour s'établir à 453,57 points. Le BRVM-30 et le BRVM-Prestige ont suivi la même trajectoire, essuyant des pertes respectives de 2,52 % et de 2,77 %.",
-    "Plusieurs poids lourds de la cote ont lourdement pesé sur la tendance. Le titre Orange Côte d'Ivoire a fléchi de 7,05 % à 17 195 FCFA, provoquant à lui seul une érosion de 196,6 milliards FCFA de sa capitalisation. Dans le même temps, Unilever CI a accusé la baisse maximale de la séance avec un repli de 7,50 % à 38 850 FCFA, talonné par Solibra CI qui a perdu 6,87 % à 34 005 FCFA.",
-    "À l'inverse, NSIA Banque CI a réussi à tirer son épingle du jeu en affichant la plus forte hausse de la journée, s'appréciant de 7,50 % à 16 125 FCFA. Elle a été accompagnée par Bank of Africa Mali et Sucrivoire CI, qui ont progressé respectivement de 5,64 % et de 4,49 %. Du côté des transactions, le volume global a atteint 2,05 milliards FCFA, dominé par Société Générale Côte d'Ivoire qui a capté 649,98 millions FCFA, soit près de 32 % du total des échanges."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65982",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-26T16:16:00Z",
-   "writtenAt": "2026-11-26T16:30:27.702Z",
-   "symbols": [
-    "BOAM",
-    "NSBC",
-    "ORAC",
-    "SCRC",
-    "SGBC",
-    "SLBC",
-    "UNLC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-nsia-banque-ci-a-contre-courant-d-un-marche-sous-pression_65982",
-    "title": "BRVM : NSIA Banque CI à contre-courant d'un marché sous pression"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65981",
-   "title": "Côte d'Ivoire : la dématérialisation fiscale atteint 79 % des recettes en 2025",
-   "summary": "La plateforme e-impôts s'est imposée comme le canal privilégié de collecte fiscale en Côte d'Ivoire, traitant une large majorité des recettes nationales au cours de l'année 2025.",
-   "body": [
-    "L'administration fiscale ivoirienne a franchi une étape significative dans sa transition numérique en 2025. Sur cette période, 79 % des recettes fiscales totales ont été encaissées via le portail électronique e-impôts.",
-    "Au total, 85 404 contribuables ont eu recours à cet outil digital pour s'acquitter de leurs obligations. Ces transactions ont représenté un volume financier de 2 843,6 milliards de francs CFA collectés par voie dématérialisée."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65981",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-26T15:59:00Z",
-   "writtenAt": "2026-11-26T16:15:35.423Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-79-des-recettes-fiscales-collectees-par-voie-electronique-en-2025_65981",
-    "title": "Côte d’Ivoire : 79% des recettes fiscales collectées par voie électronique en 2025"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65980",
-   "title": "Côte d'Ivoire : dix nouveaux permis de recherche minière octroyés par le gouvernement",
-   "summary": "Le gouvernement ivoirien a validé l'octroi de dix permis de recherche minière, valables quatre ans, pour diversifier l'exploitation des ressources nationales.",
-   "body": [
-    "Lors du Conseil des ministres du 25 novembre, dix décrets ont été adoptés pour autoriser l'exploration minière dans plusieurs localités. Ces permis, d'une durée de quatre ans, concernent l'or, le lithium, le coltan, le cuivre, le manganèse, le fer et le chrome, sous réserve du respect des normes environnementales et techniques.",
-    "L'or demeure la ressource prioritaire avec huit permis dédiés, dont ceux attribués à Magic Mineral Structure, Tietto Minerals Côte d'Ivoire, Flower Holding, Shark Mining CDI, Tougo Resources et Boxworx Metals. Parallèlement, Argil Mining Co Ltd, Switch Metals CI et Simba Exploration diversifient leurs recherches vers des minerais stratégiques comme le lithium et le coltan."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65980",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-26T15:28:00Z",
-   "writtenAt": "2026-11-26T15:45:25.570Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-dix-nouveaux-permis-de-recherche-miniere-attribues-a-des-entreprises_65980",
-    "title": "Côte d’Ivoire : Dix nouveaux permis de recherche minière attribués à des entreprises"
    },
    "rewritten": true
   }

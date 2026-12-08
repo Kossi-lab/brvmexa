@@ -1,19 +1,47 @@
 {
- "updatedAt": "2026-12-08T09:00:35.726Z",
+ "updatedAt": "2026-12-08T09:15:44.323Z",
  "items": [
   {
-   "id": "sika-66199",
+   "id": "sika-66203",
    "title": "Télécoms : Sonatel acquiert 35 % de Comium Gambia et vise le contrôle total de l'opérateur",
    "summary": "Le Groupe Sonatel a pris une participation de 35 % dans le capital de Comium Gambia Ltd., opérateur de télécommunicatio...",
-   "url": "https://www.sikafinance.com/marches/telecoms-sonatel-acquiert-35-de-comium-gambia-et-vise-le-controle-total-de-l-operateur_66199",
+   "url": "https://www.sikafinance.com/marches/telecoms-sonatel-acquiert-35-de-comium-gambia-et-vise-le-controle-total-de-l-operateur_66203",
    "image": null,
    "source": "Sika Finance",
    "category": "Marchés",
    "premium": false,
-   "publishedAt": "2026-12-08T08:27:00Z",
+   "publishedAt": "2026-12-08T09:12:00Z",
    "symbols": [
     "SNTS"
    ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66202",
+   "title": "Nigeria : Une infrastructure de confiance numérique opérationnelle dès janvier 2027 pour sécuriser les échanges électroniques",
+   "summary": "La Commission nationale de gestion de l'identité du Nigeria (NIMC) a annoncé, le lundi 7 décembre à Abuja, par la voix ...",
+   "url": "https://www.sikafinance.com/marches/nigeria-une-infrastructure-de-confiance-numerique-operationnelle-des-janvier-2027-pour-securiser-les-echanges-electroniques_66202",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T09:06:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66201",
+   "title": "Bourses d’études : La Banque islamique de développement ouvre les candidatures pour l’année académique 2027-2028",
+   "summary": "La Banque islamique de développement (BID) a lancé son appel à candidatures pour ses programmes de bourses d'études au ...",
+   "url": "https://www.sikafinance.com/marches/bourses-detudes-la-banque-islamique-de-developpement-ouvre-les-candidatures-pour-lannee-academique-2027-2028_66201",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T09:03:00Z",
+   "symbols": [],
    "status": "done",
    "tries": 1
   },
@@ -4320,36 +4348,6 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-11-16T16:20:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65761",
-   "title": "BRVM : SETAO CI prend de la hauteur malgré le recul généralisé",
-   "summary": "La BRVM entame la semaine sur une note négative, avec un repli généralisé de ses principaux indices. Le BRVM-Composite ...",
-   "url": "https://www.sikafinance.com/marches/brvm-setao-ci-prend-de-la-hauteur-malgre-le-recul-generalise_65761",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-16T16:18:00Z",
-   "symbols": [
-    "STAC"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65760",
-   "title": "Ghana : TikTok et ICC inaugurent des laboratoires de commerce numérique pour propulser les microentreprises vers de nouveaux marchés",
-   "summary": "Le géant technologique TikTok et la Chambre de commerce internationale (ICC) ont inauguré des laboratoires de commerce ...",
-   "url": "https://www.sikafinance.com/marches/ghana-tiktok-et-icc-inaugurent-des-laboratoires-de-commerce-numerique-pour-propulser-les-microentreprises-vers-de-nouveaux-marches_65760",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-16T15:52:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
