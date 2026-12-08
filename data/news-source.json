@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-08T08:45:22.279Z",
+ "updatedAt": "2026-12-08T09:00:35.726Z",
  "items": [
+  {
+   "id": "sika-66199",
+   "title": "Télécoms : Sonatel acquiert 35 % de Comium Gambia et vise le contrôle total de l'opérateur",
+   "summary": "Le Groupe Sonatel a pris une participation de 35 % dans le capital de Comium Gambia Ltd., opérateur de télécommunicatio...",
+   "url": "https://www.sikafinance.com/marches/telecoms-sonatel-acquiert-35-de-comium-gambia-et-vise-le-controle-total-de-l-operateur_66199",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T08:27:00Z",
+   "symbols": [
+    "SNTS"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-pkphr",
    "title": "Forum africain des investisseurs souverains Archives",
@@ -4334,20 +4350,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-16T15:52:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65757",
-   "title": "Schneider Electric présente l'intelligence énergétique au SIREXE 2026",
-   "summary": "Schneider Electric présentera des solutions pour renforcer la fiabilité et l'efficacité des infrastructures énergétique...",
-   "url": "https://www.sikafinance.com/marches/schneider-electric-presente-l-intelligence-energetique-au-sirexe-2026_65757",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-16T14:52:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

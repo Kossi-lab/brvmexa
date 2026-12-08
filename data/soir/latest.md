@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 7 décembre 2026
 
-> Script généré automatiquement le 2026-12-08 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (548 mots).
+> Script généré automatiquement le 2026-12-08 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (451 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 7 décembre 2026.
 Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
 Unilever CI signe la meilleure performance du jour.
-Et à la une : BRVM : Sonatel affiche sa résilience face aux turbulences de Dangote Refinery.
+Et dans l’actualité : Sonatel entame une prise de participation dans l'opérateur Comium Gambia.
 
 ## 0:30 · La séance
 
@@ -32,13 +32,9 @@ La valeur la plus échangée du jour est Sonatel, avec 73 053 titres, à 4 000 f
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : BRVM : Sonatel affiche sa résilience face aux turbulences de Dangote Refinery.
-La séance du 5 décembre 2026 révèle des dynamiques contrastées sur les marchés financiers. Tandis que Sonatel soutient la tendance à la BRVM, Dangote Refinery traverse une phase de volatilité marquée.
-À l'inverse, l'action Dangote Refinery fait face à des vents contraires. Le titre subit une pression vendeuse notable, témoignant d'une instabilité accrue sur les places financières où il est coté.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
+Sonatel entame une prise de participation dans l'opérateur Comium Gambia. Le Groupe Sonatel a acquis 35 % du capital de Comium Gambia, avec l'objectif de devenir l'actionnaire unique de l'opérateur gambien sous réserve d'autorisations réglementaires.
 Le potentiel des marchés boursiers africains au-delà du manque de visibilité. L'opacité apparente de certains marchés financiers en Afrique ne reflète pas nécessairement leur réelle capacité de croissance et leurs opportunités d'investissement.
-Réseaux sociaux : Meta et TikTok renforcent leur modération sous la pression réglementaire. Face aux exigences des États et aux risques financiers illicites, Meta et TikTok accentuent la suppression de comptes et de contenus en Afrique de l'Ouest et à l'international.
 
 ## 3:15 · Le mot de la fin
 

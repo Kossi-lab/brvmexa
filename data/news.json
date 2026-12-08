@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T08:45:22.288Z",
+ "updatedAt": "2026-12-08T09:00:35.728Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66199",
+   "title": "Sonatel entame une prise de participation dans l'opérateur Comium Gambia",
+   "summary": "Le Groupe Sonatel a acquis 35 % du capital de Comium Gambia, avec l'objectif de devenir l'actionnaire unique de l'opérateur gambien sous réserve d'autorisations réglementaires.",
+   "body": [
+    "Annoncée le 7 décembre 2026, cette opération marque une étape clé dans la stratégie d'expansion régionale de Sonatel. Déjà présent dans cinq pays avec plus de 40,3 millions de clients, le groupe souhaite renforcer sa présence en Gambie en s'appuyant sur l'expertise de Monty Mobile, qui assure la gestion technique de Comium depuis 2021.",
+    "Le projet prévoit une modernisation accrue des infrastructures, incluant le déploiement de la 4G, de la 5G et de la fibre optique, ainsi qu'un accès aux capacités internationales de câbles sous-marins du groupe. Parallèlement, Sonatel compte implanter un Orange Digital Center à Banjul pour former 5 000 jeunes Gambiens par an aux métiers du numérique, consolidant ainsi son engagement social et économique dans la sous-région."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66199",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T08:27:00Z",
+   "writtenAt": "2026-12-08T09:00:35.725Z",
+   "symbols": [
+    "SNTS"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/telecoms-sonatel-acquiert-35-de-comium-gambia-et-vise-le-controle-total-de-l-operateur_66199",
+    "title": "Télécoms : Sonatel acquiert 35 % de Comium Gambia et vise le contrôle total de l'opérateur"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1flkopz",
@@ -3774,32 +3800,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-dix-nouveaux-permis-de-recherche-miniere-attribues-a-des-entreprises_65980",
     "title": "Côte d’Ivoire : Dix nouveaux permis de recherche minière attribués à des entreprises"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-w99dds",
-   "title": "Performance boursière : NSIA Banque CI résiste à la tendance baissière de la BRVM",
-   "summary": "Alors que le marché financier régional affiche une dynamique globalement négative, le titre NSIA Banque CI parvient à se distinguer par une évolution contraire.",
-   "body": [
-    "Dans un contexte marqué par une pression vendeuse sur la Bourse régionale des valeurs mobilières ce 26 novembre 2026, l'action NSIA Banque CI réussit à maintenir une trajectoire divergente.",
-    "Cette résistance du titre bancaire intervient au moment où l'indice boursier subit des tensions baissières, soulignant une dynamique particulière pour cette valeur au sein de la cote."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-w99dds",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-26T15:16:29.000Z",
-   "writtenAt": "2026-12-03T06:45:23.705Z",
-   "symbols": [
-    "NSBC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTU5wc01ubGV5dFM4WFFfNkZUaEM1c0pGV2htXzFJWERQaWR2RHRPSkFRX0pwMV90allENnJ5R0pZV2lOc0tlLWlfY2l0akJKaF9SSURkaVlsNjVseHR2U3Etb0pBNkUtS0JlYlF2dlNBdEEycXJ2VXhVXzhCMEIzalJtSTlmUVREc01XRWoxcUZhQllwY29xOWV2UkR4MGtjb3kxbVc2MA?oc=5",
-    "title": "BRVM : NSIA Banque CI à contre-courant d'un marché sous pression"
    },
    "rewritten": true
   }
