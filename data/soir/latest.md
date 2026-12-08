@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 8 décembre 2026
 
-> Script généré automatiquement le 2026-12-08 à 12:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (568 mots).
+> Script généré automatiquement le 2026-12-08 à 12:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (569 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : BRVM : Un rebond spectaculaire porté par la dynamique de Coris B
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 489 points, en hausse de 0,7 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,8 %, et le BRVM Prestige en hausse de 0,1 %.
-Sur l’ensemble de la séance, 19 actions ont progressé, 17 ont reculé et 12 sont restées stables.
-Côté activité, environ 553 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,4 %, tandis que l’Énergie ferme la marche, en baisse de 3,2 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 488 points, en hausse de 0,4 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,5 %, et le BRVM Prestige en hausse de 0,08 %.
+Sur l’ensemble de la séance, 18 actions ont progressé, 19 ont reculé et 11 sont restées stables.
+Côté activité, environ 606 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,4 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,7 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Solibra CI gagne 7,5 % à 39 250 francs CFA.
+Dans le haut du tableau, Solibra CI gagne 7,1 % à 39 100 francs CFA.
 Suivent Bernabé CI, en hausse de 6,8 %, et Oragroup Togo, en hausse de 5,1 %.
-En bas du tableau, TotalEnergies Marketing CI cède 7,4 %, SETAO CI 6,3 % et Africa Global Logistics CI 4,0 %.
-La valeur la plus échangée du jour est Sonatel, avec 35 188 titres, à 4 000 francs CFA, stable.
+En bas du tableau, TotalEnergies Marketing CI cède 7,4 %, BIIC Bénin 7,2 % et CFAO Motors CI 7,2 %.
+La valeur la plus échangée du jour est Sonatel, avec 39 896 titres, à 4 000 francs CFA, stable.
 
 ## 2:00 · L’actualité du jour
 
