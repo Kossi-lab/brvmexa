@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T00:30:34.576Z",
+ "updatedAt": "2026-12-08T00:45:24.165Z",
  "items": [
   {
    "id": "gn-1flkopz",
@@ -176,22 +176,6 @@
    "tries": 2
   },
   {
-   "id": "gn-10nfkv1",
-   "title": "Marché financier régional : l’offre publique de vente de Coris Bank Côte d’Ivoire bouclée en 2 h 30, pour une demande de 149,1 milliards FCFA",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUGtxcW43RHdlaVpySVdYVlRValNkUU9QU3gxZnl4VEVUN25LOVlfRVZiS0ljS1E1aXducC1QSHU2cTBmUXptQTEzVVZCRkgxUUwzRFZaRi1HMmdaZHVkT2ZZWV9UeGlxODJfamxPaDExUkFqczBfUWExVmRRSmpRRTd4dTg3Q2xLQmxNUEtkOFBzNDZKVHhZNEQ1SzAtSXkwc2tOUnVPdmhoaXpfWjVTTVdxZnNYN3YySzVzUXdBOVNjWE92OTgwejFrbHg3T1NBNUo1TC1WMjktSFBJMnRqOWtnRXloeTlhS3EwLXFvTXBjd08xdllPZF80VFpvTjNVN3JvOA?oc=5",
-   "image": null,
-   "source": "Pressecotedivoire",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-07T12:36:46.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "sika-66177",
    "title": "NSIA Banque Côte d'Ivoire accompagne les entreprises dans la protection de leurs activités",
    "summary": "Dans un environnement économique marqué par des risques opérationnels de plus en plus variés, la capacité des entrepris...",
@@ -336,6 +320,22 @@
    "premium": false,
    "publishedAt": "2026-12-07T07:39:00Z",
    "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-10nfkv1",
+   "title": "Marché financier régional : l’offre publique de vente de Coris Bank Côte d’Ivoire bouclée en 2 h 30, pour une demande de 149,1 milliards FCFA",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUGtxcW43RHdlaVpySVdYVlRValNkUU9QU3gxZnl4VEVUN25LOVlfRVZiS0ljS1E1aXducC1QSHU2cTBmUXptQTEzVVZCRkgxUUwzRFZaRi1HMmdaZHVkT2ZZWV9UeGlxODJfamxPaDExUkFqczBfUWExVmRRSmpRRTd4dTg3Q2xLQmxNUEtkOFBzNDZKVHhZNEQ1SzAtSXkwc2tOUnVPdmhoaXpfWjVTTVdxZnNYN3YySzVzUXdBOVNjWE92OTgwejFrbHg3T1NBNUo1TC1WMjktSFBJMnRqOWtnRXloeTlhS3EwLXFvTXBjd08xdllPZF80VFpvTjNVN3JvOA?oc=5",
+   "image": null,
+   "source": "Pressecotedivoire",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-07T00:37:20.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
    "status": "done",
    "tries": 1
   },
