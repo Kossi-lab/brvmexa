@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-08T11:45:15.585Z",
+ "updatedAt": "2026-12-08T11:48:06.133Z",
  "sessionDate": "2026-12-08",
- "sessionTime": "11:30",
+ "sessionTime": "11:45",
  "source": "brvm.org",
- "transactionsValue": 410621469,
- "capitalisationActions": 19098972143450,
+ "transactionsValue": 444285410,
+ "capitalisationActions": 19097319653428,
  "capitalisationBonds": 13377429674594,
- "advancing": 17,
- "declining": 20,
- "unchanged": 11,
- "totalVolume": 167386,
+ "advancing": 19,
+ "declining": 17,
+ "unchanged": 12,
+ "totalVolume": 383599,
  "gainers": [
   {
    "symbol": "BNBC",
@@ -35,16 +35,16 @@
   {
    "symbol": "CIEC",
    "shortName": "CIE Côte d’Ivoire",
-   "close": 4650,
-   "change": 3.22,
-   "volume": 1396
+   "close": 4645,
+   "change": 3.11,
+   "volume": 1498
   },
   {
    "symbol": "BOAM",
    "shortName": "BOA Mali",
-   "close": 5545,
-   "change": 2.88,
-   "volume": 3195
+   "close": 5550,
+   "change": 2.97,
+   "volume": 3260
   }
  ],
  "losers": [
@@ -54,13 +54,6 @@
    "close": 2000,
    "change": -6.98,
    "volume": 163
-  },
-  {
-   "symbol": "PALC",
-   "shortName": "Palm CI",
-   "close": 7100,
-   "change": -5.33,
-   "volume": 1164
   },
   {
    "symbol": "SDSC",
@@ -74,7 +67,14 @@
    "shortName": "Nestlé CI",
    "close": 12000,
    "change": -4,
-   "volume": 476
+   "volume": 708
+  },
+  {
+   "symbol": "STBC",
+   "shortName": "SITAB CI",
+   "close": 20015,
+   "change": -3.77,
+   "volume": 208
   },
   {
    "symbol": "LNBB",
@@ -88,37 +88,37 @@
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 4000,
-   "change": 0,
-   "volume": 23970
+   "close": 3995,
+   "change": -0.12,
+   "volume": 25201
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
    "close": 37370,
    "change": 0.8,
-   "volume": 1736
+   "volume": 1868
   },
   {
    "symbol": "TTLS",
    "shortName": "TotalEnergies Marketing Sénégal",
    "close": 3500,
    "change": -1.41,
-   "volume": 8958
+   "volume": 9040
   },
   {
    "symbol": "CBIBF",
    "shortName": "Coris Bank International",
-   "close": 30000,
-   "change": 0,
-   "volume": 769
+   "close": 30400,
+   "change": 1.33,
+   "volume": 884
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
    "close": 7500,
    "change": 0,
-   "volume": 3062
+   "volume": 3160
   }
  ]
 }
