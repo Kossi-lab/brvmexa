@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-08T16:00:32.495Z",
+ "updatedAt": "2026-12-08T16:15:37.299Z",
  "items": [
+  {
+   "id": "sika-66222",
+   "title": "Côte d’Ivoire : Ces entreprises à capitaux locaux qui ont généré le plus de richesse en 2025",
+   "summary": "Le produit intérieur brut (PIB) fait la une des rapports et les institutions financières internationales en ont fait le...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-ces-entreprises-a-capitaux-locaux-qui-ont-genere-le-plus-de-richesse-en-2025_66222",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-08T16:03:00Z",
+   "symbols": [],
+   "status": "skip",
+   "tries": 1
+  },
   {
    "id": "sika-66219",
    "title": "Afrique : L’AFC investit 306 millions USD dans les réseaux électriques pour accélérer l’électrification",
@@ -4338,20 +4352,6 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-11-17T12:30:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65781",
-   "title": "COP31 : La Banque mondiale veut mobiliser 17,6 milliards USD pour des investissements climatiques créateurs d’emplois",
-   "summary": "Le groupe de la Banque mondiale entend faire de la lutte contre le changement climatique un moteur de croissance économ...",
-   "url": "https://www.sikafinance.com/marches/cop31-la-banque-mondiale-veut-mobiliser-17-6-milliards-usd-pour-des-investissements-climatiques-createurs-demplois_65781",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-17T11:42:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
