@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T11:00:26.891Z",
+ "updatedAt": "2026-12-08T11:15:31.832Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-xcecbr",
+   "title": "Le marché financier de Nairobi inaugure un nouvel ETF dédié au secteur bancaire",
+   "summary": "La place boursière de Nairobi lance un fonds indiciel coté (ETF) ciblant les valeurs bancaires, marquant une étape significative pour le développement des marchés financiers africains.",
+   "body": [
+    "Le 8 décembre 2026, la bourse de Nairobi a franchi une étape importante avec l'introduction d'un ETF bancaire. Ce nouvel instrument financier représente un test majeur pour l'attractivité et la maturité des produits boursiers sur le continent africain.",
+    "En se concentrant sur le secteur bancaire, ce fonds offre aux investisseurs une exposition diversifiée à travers un seul véhicule coté. Cette initiative est scrutée de près par les observateurs du marché, qui y voient une expérimentation grandeur nature pour l'avenir des ETF dans la région."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-xcecbr",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-08T11:07:17.000Z",
+   "writtenAt": "2026-12-08T11:15:23.933Z",
+   "symbols": [],
+   "origin": {
+    "name": "Africtelegraph",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMlJsODJaSGFTOGhUV2xnX3FfazluRHpYY2ptNDdpQnBWNVV6dURJSHJBUFV3NS15a1hqbFc5QUEyR0hMUnNUa3AyRGVHSEk0MHhiSGZVRjVXMkp5Vmk5Yl9vSUJTSTA5Ry1sM3lhT3B2US1yZlhKam1XSDJuZUoxakFwdWZIbFVQWWtXVHgzcFA2WEFqa2RjeW1yQkxhUQ?oc=5",
+    "title": "Nairobi lance un ETF bancaire, test grandeur nature pour l’Afrique"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66210",
@@ -3769,30 +3793,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVWZyMmlqQ1JyNjFwRnlINzU3WEp4VDh1Ykszano4RXU1TzJSa3RTaklKVWN1UTZDNllocVY4d05fcDNXdVN1M0pyWDE1RU9zS2xLSzN0UEtuZVE5RExzR1N5amN3QQ?oc=5",
     "title": "Saph Côte d'Ivoire (SPHC) — BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1x5tkjz",
-   "title": "BRVM : une baisse prolongée entraîne une perte de 4,9 milliards de dollars",
-   "summary": "Le marché boursier régional a enregistré une série de dix séances consécutives de repli, provoquant une érosion significative de sa capitalisation boursière totale.",
-   "body": [
-    "La Bourse régionale des valeurs mobilières (BRVM) traverse une période difficile. Sur les dix dernières séances de cotation, le marché a subi une tendance baissière continue qui pèse lourdement sur sa valorisation globale.",
-    "Cette séquence négative observée jusqu'au 27 novembre 2026 s'est traduite par une perte de 4,9 milliards de dollars de capitalisation boursière. Ce recul témoigne d'un climat actuel marqué par une pression vendeuse persistante sur le marché régional."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1x5tkjz",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-27T07:48:00.000Z",
-   "writtenAt": "2026-11-27T08:00:26.848Z",
-   "symbols": [],
-   "origin": {
-    "name": "AGENCE ECOFIN",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdHF0dGlZUkt3bVhmSWl1YlBNNHlZUm9IUWxaRnhOV3Fock5IRFEtMVl3NkMtX2xKY3hOcVFPSk5MUjhHVUZiZDZMbVc5dDRLZmJ6VWtQdHFOT25tQzdxRjBSdVF5YmFGUW5FaW9VenVoS3pVdjFFcnlhV1oza3NYTldOVzdIaE01bnpLSTZSX1EySnBnNFF0S21XOFBYQVBvM3hWeXNvb3FQZ0Y0dG1tSUFZSWp4dzAxaFJoRjZuLXVtS01McHdN?oc=5",
-    "title": "BRVM : 4,9 milliards $ de capitalisation perdus en dix séances de baisse"
    },
    "rewritten": true
   }

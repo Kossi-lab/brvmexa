@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-08T11:00:26.889Z",
+ "updatedAt": "2026-12-08T11:15:31.830Z",
  "items": [
+  {
+   "id": "gn-xcecbr",
+   "title": "Nairobi lance un ETF bancaire, test grandeur nature pour l’Afrique",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMlJsODJaSGFTOGhUV2xnX3FfazluRHpYY2ptNDdpQnBWNVV6dURJSHJBUFV3NS15a1hqbFc5QUEyR0hMUnNUa3AyRGVHSEk0MHhiSGZVRjVXMkp5Vmk5Yl9vSUJTSTA5Ry1sM3lhT3B2US1yZlhKam1XSDJuZUoxakFwdWZIbFVQWWtXVHgzcFA2WEFqa2RjeW1yQkxhUQ?oc=5",
+   "image": null,
+   "source": "Africtelegraph",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-08T11:07:17.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66210",
    "title": "Nigéria : La BAD entend structurer la filière tomate et soutenir 30 000 producteurs",
@@ -439,6 +453,22 @@
    "publishedAt": "2026-12-07T07:39:00Z",
    "symbols": [],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1ltcelr",
+   "title": "L'introduction en bourse de Coris Bank Bénin s'est clôturée en moins de deux heures, établissant un nouveau record à la BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORzdlTUZrWmtHUWdBQ0lSaTY3YWFKVzNqTDBqaGZjQW1rX0xhMGVuMTU1UG9SQ1RNTE4xT0FzSHY5SkFKdEpVWVFFeVY4NzdLMy1RclNZSnlaaUVsS0MzemVZdzJKVG1XcFhrTGVsLS1ZcXMyQTVtTGV2SEdFdkRRbmRmWm95UDZPckh1VmxnMzFyTlhUYXlzZURjNmNYQU9NSGY2cmVIMmExb3ZFaGs3RGl5TU1femdEZmNkc0NWLUg0QVgycDdMN05OTmxuU1lGa2kzOEkzOHpjN3hxWjRYV0xDVU9Cak1HbXJhWkJB?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-07T02:16:00.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "new",
    "tries": 1
   },
   {
@@ -4322,34 +4352,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-17T09:47:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-43jmjm",
-   "title": "BRVM : Le groupe Coris prépare l’introduction en bourse de ses filiales de Côte d’Ivoire et du Bénin",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNzhmU1NWRUVlWTcxV2xmWENRSWt3b2tsc1lhM1dGNWJpaDUtcGp6MFMzbHdfbXN5RUNnSHQ0RW9MZHFjTld1Z01hRklGcDZ4cXliaUZfUEtKcENOcWlnYkR6STdGakxKRTFWWW1pMkNreWVnaWJjdFdNUG8wakhjbTd5OElIRmx0NmdTcUZjNU5vc1V1MnhCc213YUp3WUk2b2pNdFlPZnRmZUlmbW5ob21BMXZlcWloeGhIQUllcEJKTFNDSE5VaTcycmxwTU5FWUVfZg?oc=5",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-17T08:00:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1hmmpn6",
-   "title": "Casablanca capte 65 % des IPO africaines en 2025, un signal fort",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdXlUZ2VNOVM1OUxpbGFyanhUX3ZBT0hqNUlmYVgyV1Z1ZVhFWWdxSmlkU2R2VTB0SFJsZVQzbURaRWtOTTVhQVlBcUhKLXdVMkRNTVFMdjVYZ3FobWtsQ195RU5MTXh6TEFuTDR5U1NCemh3QXNCLU5vekw3RDRDcWF3b0xISkVNd0RlZWMwS2dlVV8yWUxibzdn?oc=5",
-   "image": null,
-   "source": "Africtelegraph",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-17T05:18:54.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
