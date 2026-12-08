@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-08T14:30:40.654Z",
+ "updatedAt": "2026-12-08T14:45:29.854Z",
  "items": [
+  {
+   "id": "sika-66219",
+   "title": "Afrique : L’AFC investit 306 millions USD dans les réseaux électriques pour accélérer l’électrification",
+   "summary": "L'AFC, Africa Finance Corporation, passe à l'offensive sur le segment des infrastructures électriques africaines. L'ins...",
+   "url": "https://www.sikafinance.com/marches/afrique-lafc-investit-306-millions-usd-dans-les-reseaux-electriques-pour-accelerer-lelectrification_66219",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T14:35:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66218",
    "title": "Cybersécurité bancaire dans l’UMOA : Quelle autorité pour le RSSI, quelle protection pour le client ?",
@@ -4338,20 +4352,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-17T11:42:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65780",
-   "title": "IA : Google sélectionne 10 startups africaines innovantes pour accélérer leur déploiement commercial",
-   "summary": "Google a retenu 10 jeunes entreprises africaines pour la première promotion de son laboratoire appliqué, le Google Afri...",
-   "url": "https://www.sikafinance.com/marches/ia-google-selectionne-10-startups-africaines-innovantes-pour-accelerer-leur-deploiement-commercial_65780",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-17T10:49:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
