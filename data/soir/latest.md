@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 8 décembre 2026
 
-> Script généré automatiquement le 2026-12-08 à 12:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (570 mots).
+> Script généré automatiquement le 2026-12-08 à 12:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (566 mots).
 
 ## 0:00 · Générique
 
@@ -11,24 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 8 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
-Bernabé CI signe la meilleure performance du jour.
+Solibra CI signe la meilleure performance du jour.
 Et à la une : BRVM : Un rebond spectaculaire porté par la dynamique de Coris Bank BF.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,2 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en baisse de 0,1 %.
-Sur l’ensemble de la séance, 19 actions ont progressé, 17 ont reculé et 12 sont restées stables.
-Côté activité, environ 444 millions de francs CFA ont été échangés aujourd’hui.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,3 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,4 %, et le BRVM Prestige en baisse de 0,1 %.
+Sur l’ensemble de la séance, 17 actions ont progressé, 18 ont reculé et 13 sont restées stables.
+Côté activité, environ 528 millions de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,3 %, tandis que les Industriels ferme la marche, en baisse de 3,0 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Bernabé CI gagne 6,8 % à 1 880 francs CFA.
-Suivent Oragroup Togo, en hausse de 5,1 %, et Unilever CI, en hausse de 4,6 %.
-En bas du tableau, SETAO CI cède 7,0 %, Africa Global Logistics CI 4,3 % et Nestlé CI 4,0 %.
-La valeur la plus échangée du jour est Sonatel, avec 25 201 titres, à 3 995 francs CFA, en baisse de 0,1 %.
+Dans le haut du tableau, Solibra CI gagne 7,5 % à 39 250 francs CFA.
+Suivent Bernabé CI, en hausse de 6,8 %, et Oragroup Togo, en hausse de 5,1 %.
+En bas du tableau, SETAO CI cède 6,3 %, Africa Global Logistics CI 4,3 % et Nestlé CI 4,0 %.
+La valeur la plus échangée du jour est Sonatel, avec 34 626 titres, à 4 000 francs CFA, stable.
 
 ## 2:00 · L’actualité du jour
 
