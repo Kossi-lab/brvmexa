@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 8 décembre 2026
 
-> Script généré automatiquement le 2026-12-08 à 14:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (570 mots).
+> Script généré automatiquement le 2026-12-08 à 14:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (571 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 8 décembre 2026.
-Au programme ce soir : une BRVM en hausse.
-Solibra CI signe la meilleure performance du jour.
+Au programme ce soir : une BRVM quasiment stable.
+Bernabé CI signe la meilleure performance du jour.
 Et à la une : BRVM : Un rebond spectaculaire porté par la dynamique de Coris Bank BF.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 489 points, en hausse de 0,7 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,9 %, et le BRVM Prestige en hausse de 0,4 %.
-Sur l’ensemble de la séance, 20 actions ont progressé, 18 ont reculé et 10 sont restées stables.
-Côté activité, environ 737 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,5 %, tandis que l’Énergie ferme la marche, en baisse de 0,4 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,6 %, et le BRVM Prestige en baisse de 0,1 %.
+Sur l’ensemble de la séance, 19 actions ont progressé, 19 ont reculé et 10 sont restées stables.
+Côté activité, environ 771 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Industriels, en hausse de 3,1 %, tandis que l’Énergie ferme la marche, en baisse de 0,3 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Solibra CI gagne 7,1 % à 39 100 francs CFA.
-Suivent Bernabé CI, en hausse de 6,8 %, et Unilever CI, en hausse de 4,6 %.
-En bas du tableau, Nestlé CI cède 4,0 %, Tractafric Motors CI 3,7 % et Erium CI 3,3 %.
-La valeur la plus échangée du jour est Sonatel, avec 46 843 titres, à 3 990 francs CFA, en baisse de 0,3 %.
+Dans le haut du tableau, Bernabé CI gagne 6,8 % à 1 880 francs CFA.
+Suivent Africa Global Logistics CI, en hausse de 6,2 %, et SOGB CI, en hausse de 5,0 %.
+En bas du tableau, SAFCA CI cède 7,1 %, BICI Côte d’Ivoire 5,0 % et Nestlé CI 4,0 %.
+La valeur la plus échangée du jour est Sonatel, avec 47 812 titres, à 3 995 francs CFA, en baisse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 
