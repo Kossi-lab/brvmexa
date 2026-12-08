@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T14:15:20.131Z",
+ "updatedAt": "2026-12-08T14:30:40.657Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66218",
+   "title": "Cybersécurité bancaire : La Commission de l'UMOA fixe de nouvelles exigences aux établissements",
+   "summary": "La Commission Bancaire de l'UMOA a adopté une circulaire imposant une gouvernance renforcée de la cybersécurité dans les banques dès le 1ᵉʳ janvier 2027, après de récentes attaques dans la région.",
+   "body": [
+    "Faisant suite à des attaques informatiques ayant touché le secteur financier ghanéen le 29 novembre 2026, l'organe de tutelle bancaire de l'UMOA a réagi en adoptant, deux jours plus tard, de nouvelles règles de gouvernance. Entrant en application le 1ᵉʳ janvier 2027, cette circulaire vise à mieux protéger les institutions financières de l'Union, alors même que le FMI signalait en 2024 que près d'un incident cyber sur cinq dans le monde visait ce secteur particulièrement vulnérable.",
+    "Le texte réglementaire revoit la position hiérarchique du responsable de la sécurité des systèmes d'information (RSSI). Rattaché directement à la direction générale et rendant compte au conseil d'administration, le RSSI siège désormais au sein de l'organe exécutif. Cette fonction doit obligatoirement s'exercer en toute indépendance vis-à-vis de la direction informatique, avec des moyens humains et un budget dédiés.",
+    "Les établissements bancaires disposeront d'un délai de six mois pour transmettre leur évaluation et leur plan d'action, puis de dix-huit mois au total pour se conformer aux exigences. Par ailleurs, la réglementation impose d'informer la Commission Bancaire et la BCEAO dans les dix heures suivant la détection d'un incident majeur. Les manquements généraux des banques ordinaires aux règles de contrôle s'exposent à des sanctions financières s'échelonnant entre 150 et 450 millions de francs CFA."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66218",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T14:13:00Z",
+   "writtenAt": "2026-12-08T14:30:40.653Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cybersecurite-bancaire-dans-lumoa-quelle-autorite-pour-le-rssi-quelle-protection-pour-le-client-_66218",
+    "title": "Cybersécurité bancaire dans l’UMOA : Quelle autorité pour le RSSI, quelle protection pour le client ?"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66212",
@@ -3765,32 +3790,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-inauguration-de-la-3e-mine-industrielle-dor-du-pays-dotee-dun-investissement-de-270-milliards-fcfa_65989",
     "title": "Sénégal : Inauguration de la 3e mine industrielle d’or du pays, dotée d’un investissement de 270 milliards FCFA"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-c25ulg",
-   "title": "Actualité de la valeur NSIA Banque Côte d'Ivoire sur le marché boursier régional",
-   "summary": "La rédaction de BRVMexa fait le point sur la situation boursière de l'établissement financier NSIA Banque Côte d'Ivoire en ce jeudi 27 novembre 2026.",
-   "body": [
-    "Ce jeudi 27 novembre 2026, l'attention des investisseurs se porte sur le titre NSIA Banque Côte d'Ivoire (NSBC) coté à la Bourse régionale des valeurs mobilières.",
-    "Les acteurs du marché peuvent suivre l'évolution de cette valeur bancaire au sein du compartiment actions de la place financière ouest-africaine."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-c25ulg",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "writtenAt": "2026-11-30T01:30:33.453Z",
-   "symbols": [
-    "NSBC"
-   ],
-   "origin": {
-    "name": "Dabafinance",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWnZodnlzMzFOTjBpZDZnTGMwcTlQcndqaF9mbWlNN053QkRMRUlZMGtHUFVaM3Q2RGNQc3RjNzBXdk5VR2Y5OFgta0lidndUdGw5X3hMNUJKaXh1ejhtNkZkUXM1QQ?oc=5",
-    "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM"
    },
    "rewritten": true
   }

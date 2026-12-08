@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-08T14:15:20.129Z",
+ "updatedAt": "2026-12-08T14:30:40.654Z",
  "items": [
+  {
+   "id": "sika-66218",
+   "title": "Cybersécurité bancaire dans l’UMOA : Quelle autorité pour le RSSI, quelle protection pour le client ?",
+   "summary": "Le 29 novembre 2026, la Banque du Ghana confirmait que des cyberattaques avaient visé plusieurs secteurs de son économi...",
+   "url": "https://www.sikafinance.com/marches/cybersecurite-bancaire-dans-lumoa-quelle-autorite-pour-le-rssi-quelle-protection-pour-le-client-_66218",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T14:13:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66212",
    "title": "Burkina : L’orpaillage génère 1 877 milliards FCFA et près de 372 000 emplois en 2025",
@@ -4338,20 +4352,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-17T10:49:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65779",
-   "title": "Gabon : Trois factures impayées du stade Omar-Bongo à l’origine d’une condamnation de 10,6 milliards FCFA",
-   "summary": "Trois factures datant de 2016 et 2017 continuent de poursuivre les finances publiques gabonaises jusque dans les banque...",
-   "url": "https://www.sikafinance.com/marches/gabon-trois-factures-impayees-du-stade-omar-bongo-a-lorigine-dune-condamnation-de-10-6-milliards-fcfa_65779",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-17T10:22:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

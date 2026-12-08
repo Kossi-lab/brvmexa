@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 8 décembre 2026
 
-> Script généré automatiquement le 2026-12-08 à 14:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (571 mots).
+> Script généré automatiquement le 2026-12-08 à 14:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (576 mots).
 
 ## 0:00 · Générique
 
@@ -19,7 +19,7 @@ Et à la une : BRVM : Un rebond spectaculaire porté par la dynamique de Coris B
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,2 %.
 Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,6 %, et le BRVM Prestige en baisse de 0,1 %.
-Sur l’ensemble de la séance, 19 actions ont progressé, 19 ont reculé et 10 sont restées stables.
+Sur l’ensemble de la séance, 19 actions ont progressé, 18 ont reculé et 11 sont restées stables.
 Côté activité, environ 771 millions de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour les Industriels, en hausse de 3,1 %, tandis que l’Énergie ferme la marche, en baisse de 0,3 %.
 
@@ -37,8 +37,8 @@ La Bourse régionale des valeurs mobilières renoue avec une tendance haussière
 Cette dynamique haussière se reflète dans les indicateurs globaux. L'indice BRVM-Composite, qui mesure la performance d'ensemble du marché, a enregistré un rebond de 7,76 %, terminant la période à 488,53 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Cybersécurité bancaire : La Commission de l'UMOA fixe de nouvelles exigences aux établissements. La Commission Bancaire de l'UMOA a adopté une circulaire imposant une gouvernance renforcée de la cybersécurité dans les banques dès le 1ᵉʳ janvier 2027, après de récentes attaques dans la région.
 Burkina Faso : l'orpaillage artisanal pèse 1 877 milliards FCFA en 2025. L'exploitation artisanale de l'or au Burkina Faso a généré 1 877 milliards FCFA en 2025 et emploie près de 372 000 personnes, selon une étude officielle visant à mieux structurer ce secteur clé.
-Le marché financier de Nairobi inaugure un nouvel ETF dédié au secteur bancaire. La place boursière de Nairobi lance un fonds indiciel coté (ETF) ciblant les valeurs bancaires, marquant une étape significative pour le développement des marchés financiers africains.
 
 ## 3:15 · Le mot de la fin
 
