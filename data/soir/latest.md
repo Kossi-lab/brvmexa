@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 8 décembre 2026
 
-> Script généré automatiquement le 2026-12-08 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (563 mots).
+> Script généré automatiquement le 2026-12-08 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (557 mots).
 
 ## 0:00 · Générique
 
@@ -11,24 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 8 décembre 2026.
 Au programme ce soir : une BRVM en hausse.
-Oragroup Togo signe la meilleure performance du jour.
+Unilever CI signe la meilleure performance du jour.
 Et à la une : BRVM : Un rebond spectaculaire porté par la dynamique de Coris Bank BF.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 488 points, en hausse de 0,4 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,5 %, et le BRVM Prestige en baisse de 0,08 %.
-Sur l’ensemble de la séance, 15 actions ont progressé, 11 ont reculé et 22 sont restées stables.
-Côté activité, environ 199 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,3 %, tandis que l’Énergie ferme la marche, en baisse de 0,5 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,3 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en hausse de 0,08 %.
+Sur l’ensemble de la séance, 17 actions ont progressé, 14 ont reculé et 17 sont restées stables.
+Côté activité, environ 236 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,2 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Oragroup Togo gagne 7,3 % à 2 860 francs CFA.
-Suivent CIE Côte d’Ivoire, en hausse de 3,1 %, et Coris Bank International, en hausse de 3,0 %.
-En bas du tableau, Loterie Nationale du Bénin cède 3,7 %, Sucrivoire CI 3,3 % et TotalEnergies Marketing Sénégal 1,4 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 1 224 titres, à 37 000 francs CFA, en baisse de 0,2 %.
+Dans le haut du tableau, Unilever CI gagne 4,7 % à 45 000 francs CFA.
+Suivent BOA Mali, en hausse de 3,9 %, et TotalEnergies Marketing CI, en hausse de 3,5 %.
+En bas du tableau, Loterie Nationale du Bénin cède 3,7 %, NEI-CEDA CI 2,5 % et BOA Burkina Faso 1,9 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 1 474 titres, à 37 370 francs CFA, en hausse de 0,8 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ La Bourse régionale des valeurs mobilières renoue avec une tendance haussière
 Cette dynamique haussière se reflète dans les indicateurs globaux. L'indice BRVM-Composite, qui mesure la performance d'ensemble du marché, a enregistré un rebond de 7,76 %, terminant la période à 488,53 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+La raffinerie Dangote exporte plus de 410 000 barils de carburant par jour en novembre. La raffinerie Dangote renforce sa présence sur le marché africain avec un volume d'exportation quotidien dépassant les 410 000 barils de carburant au cours du mois de novembre 2026.
 Sonatel amorce son entrée sur le marché gambien avec l'acquisition de 35 % de Comium. Le groupe Sonatel a officialisé le 7 décembre 2026 l'acquisition de 35 % du capital de Comium Gambia.
-Nigeria : Une infrastructure de confiance numérique prévue pour janvier 2027. La Commission nationale de gestion de l'identité du Nigeria déploiera en janvier 2027 une infrastructure à clés publiques pour sécuriser les transactions et l'identité numérique des citoyens.
 
 ## 3:15 · Le mot de la fin
 

@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-08T10:30:22.859Z",
+ "updatedAt": "2026-12-08T10:45:25.401Z",
  "items": [
+  {
+   "id": "sika-66208",
+   "title": "Dangote accélère sa conquête du marché africain avec plus de 410 000 barils/jour de carburant exportés en novembre",
+   "summary": "L'Afrique de l'Ouest tient peut-être avec la raffinerie de Dangote un instrument majeur de recomposition de son marché ...",
+   "url": "https://www.sikafinance.com/marches/dangote-accelere-sa-conquete-du-marche-africain-avec-plus-de-410-000-barilsjour-de-carburant-exportes-en-novembre_66208",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-08T10:31:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66204",
    "title": "BOA Mali consolide ses performances avec un bénéfice en hausse de 27 % à fin septembre 2026",
@@ -4337,20 +4351,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-101dty3",
-   "title": "La Société ivoirienne de raffinage envisage une introduction en Bourse",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeTNWNkdua3hRaDJQMjZWTUtVbUw3OWRMNF9fMWtOYnpYczYzN2ZvLVdZdGxaZUZ2ekFGLVViTkFzbDZuc080ckh0aldhVFlTSFlBX2xwT01XZmlwaEtRVXpseTVHVkJSMXNMcGNjTGxOQ1kxakNlTTV5QW4wS0tOTjl1SU15U3NSZmk1WVV2YkZzNmJ2a0pleHlWV3c4UQ?oc=5",
-   "image": null,
-   "source": "Forbes Afrique",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-14T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }

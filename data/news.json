@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T10:30:22.862Z",
+ "updatedAt": "2026-12-08T10:45:25.404Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66208",
+   "title": "La raffinerie Dangote exporte plus de 410 000 barils de carburant par jour en novembre",
+   "summary": "La raffinerie Dangote renforce sa présence sur le marché africain avec un volume d'exportation quotidien dépassant les 410 000 barils de carburant au cours du mois de novembre 2026.",
+   "body": [
+    "Le complexe pétrolier Dangote a franchi une étape significative dans sa stratégie d'expansion continentale. Durant le mois de novembre 2026, l'infrastructure a atteint un rythme d'exportation supérieur à 410 000 barils de carburant par jour.",
+    "Cette montée en puissance positionne l'unité de production comme un acteur central dans la dynamique énergétique régionale. Ces volumes témoignent de la capacité de l'installation à influencer la structure de l'approvisionnement en produits pétroliers en Afrique de l'Ouest."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66208",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T10:31:00Z",
+   "writtenAt": "2026-12-08T10:45:25.401Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/dangote-accelere-sa-conquete-du-marche-africain-avec-plus-de-410-000-barilsjour-de-carburant-exportes-en-novembre_66208",
+    "title": "Dangote accélère sa conquête du marché africain avec plus de 410 000 barils/jour de carburant exportés en novembre"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66203",
@@ -3769,30 +3793,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-ces-10-plus-grandes-entreprises-ayant-depasse-pour-la-1ere-fois-les-100-milliards-fcfa-de-chiffre-daffaires-en-2025_65984",
     "title": "Côte d’Ivoire : Ces 10 plus grandes entreprises ayant dépassé pour la 1ère fois les 100 milliards FCFA de chiffre d’affaires en 2025"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65983",
-   "title": "Sept pays africains en tête du soutien aux startups technologiques par les grandes entreprises",
-   "summary": "Un récent rapport identifie sept nations africaines où les grandes sociétés s'impliquent activement dans le développement de l'écosystème des startups technologiques.",
-   "body": [
-    "L'Afrique du Sud, la Tunisie, l'Égypte, le Maroc, le Kenya, le Nigeria et Madagascar se distinguent comme les sept économies du continent où les grandes entreprises apportent le soutien le plus significatif aux jeunes pousses du secteur technologique.",
-    "Cette dynamique souligne l'engagement croissant des acteurs économiques majeurs dans l'accompagnement de l'innovation numérique à travers ces différents marchés africains."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65983",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-26T16:38:00Z",
-   "writtenAt": "2026-11-26T16:45:26.514Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/les-7-pays-africains-ou-les-grandes-entreprises-soutiennent-le-plus-les-startups-technologiques_65983",
-    "title": "Les 7 pays africains où les grandes entreprises soutiennent le plus les startups technologiques"
    },
    "rewritten": true
   }
