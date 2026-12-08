@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 8 décembre 2026
 
-> Script généré automatiquement le 2026-12-08 à 12:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (566 mots).
+> Script généré automatiquement le 2026-12-08 à 12:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (568 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 8 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
+Au programme ce soir : une BRVM en hausse.
 Solibra CI signe la meilleure performance du jour.
 Et à la une : BRVM : Un rebond spectaculaire porté par la dynamique de Coris Bank BF.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,3 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,4 %, et le BRVM Prestige en baisse de 0,1 %.
-Sur l’ensemble de la séance, 17 actions ont progressé, 18 ont reculé et 13 sont restées stables.
-Côté activité, environ 528 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,3 %, tandis que les Industriels ferme la marche, en baisse de 3,0 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 489 points, en hausse de 0,7 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,8 %, et le BRVM Prestige en hausse de 0,1 %.
+Sur l’ensemble de la séance, 19 actions ont progressé, 17 ont reculé et 12 sont restées stables.
+Côté activité, environ 553 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,4 %, tandis que l’Énergie ferme la marche, en baisse de 3,2 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Solibra CI gagne 7,5 % à 39 250 francs CFA.
 Suivent Bernabé CI, en hausse de 6,8 %, et Oragroup Togo, en hausse de 5,1 %.
-En bas du tableau, SETAO CI cède 6,3 %, Africa Global Logistics CI 4,3 % et Nestlé CI 4,0 %.
-La valeur la plus échangée du jour est Sonatel, avec 34 626 titres, à 4 000 francs CFA, stable.
+En bas du tableau, TotalEnergies Marketing CI cède 7,4 %, SETAO CI 6,3 % et Africa Global Logistics CI 4,0 %.
+La valeur la plus échangée du jour est Sonatel, avec 35 188 titres, à 4 000 francs CFA, stable.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ La Bourse régionale des valeurs mobilières renoue avec une tendance haussière
 Cette dynamique haussière se reflète dans les indicateurs globaux. L'indice BRVM-Composite, qui mesure la performance d'ensemble du marché, a enregistré un rebond de 7,76 %, terminant la période à 488,53 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Burkina Faso : l'orpaillage artisanal pèse 1 877 milliards FCFA en 2025. L'exploitation artisanale de l'or au Burkina Faso a généré 1 877 milliards FCFA en 2025 et emploie près de 372 000 personnes, selon une étude officielle visant à mieux structurer ce secteur clé.
 Le marché financier de Nairobi inaugure un nouvel ETF dédié au secteur bancaire. La place boursière de Nairobi lance un fonds indiciel coté (ETF) ciblant les valeurs bancaires, marquant une étape significative pour le développement des marchés financiers africains.
-Nigéria : La BAD lance le projet HORTISUN pour structurer la filière tomate. La Banque africaine de développement déploie 990 000 dollars pour soutenir 30 000 producteurs de tomates dans l'État de Kaduna, visant à réduire les pertes post-récolte et renforcer l'agro-industrie nigériane.
 
 ## 3:15 · Le mot de la fin
 

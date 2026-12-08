@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T12:15:34.898Z",
+ "updatedAt": "2026-12-08T12:30:41.902Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66212",
+   "title": "Burkina Faso : l'orpaillage artisanal pèse 1 877 milliards FCFA en 2025",
+   "summary": "L'exploitation artisanale de l'or au Burkina Faso a généré 1 877 milliards FCFA en 2025 et emploie près de 372 000 personnes, selon une étude officielle visant à mieux structurer ce secteur clé.",
+   "body": [
+    "L'Institut national de la statistique et de la démographie (INSD) a dévoilé les résultats de l'étude EPAO-2026, révélant que l'orpaillage a produit 32,5 tonnes de métal précieux en 2025. Cette activité représente désormais 38,7 % de la production aurifère nationale, avec une valeur ajoutée estimée à 1 316,1 milliards FCFA. Entre 2022 et 2025, le volume extrait a progressé de 42,5 %, tandis que les revenus générés ont bondi de 111,5 %.",
+    "Le secteur soutient un vaste écosystème composé de 79 235 unités économiques, totalisant 371 920 emplois directs et indirects. La production demeure toutefois concentrée, les régions du Djôrô, de la Yaadga et des Koulsé assurant 61 % des volumes nationaux. Face à la prédominance de l'informel — seuls sept sites sur 569 étaient autorisés en 2025 — le gouvernement burkinabè intensifie ses efforts pour encadrer la filière, améliorer la fiabilité des statistiques et mieux contrôler les circuits de commercialisation."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66212",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T12:16:00Z",
+   "writtenAt": "2026-12-08T12:30:41.899Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/burkina-lorpaillage-genere-1-877-milliards-fcfa-et-pres-de-372-000-emplois-en-2025_66212",
+    "title": "Burkina : L’orpaillage génère 1 877 milliards FCFA et près de 372 000 emplois en 2025"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-xcecbr",
@@ -3767,32 +3791,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWnZodnlzMzFOTjBpZDZnTGMwcTlQcndqaF9mbWlNN053QkRMRUlZMGtHUFVaM3Q2RGNQc3RjNzBXdk5VR2Y5OFgta0lidndUdGw5X3hMNUJKaXh1ejhtNkZkUXM1QQ?oc=5",
     "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-pfcddy",
-   "title": "Bridge Bank Group : point sur l'actualité de l'émetteur à la BRVM",
-   "summary": "La rédaction de BRVMexa fait le point sur les informations concernant Bridge Bank Group (BBGC) coté sur le marché financier régional ce 27 novembre 2026.",
-   "body": [
-    "La valeur Bridge Bank Group (BBGC) fait l'objet d'un suivi particulier sur la Bourse régionale des valeurs mobilières en ce jeudi 27 novembre 2026.",
-    "Les investisseurs et observateurs du marché peuvent retrouver l'ensemble des données relatives à cet établissement bancaire directement via les outils de cotation de la place boursière ouest-africaine."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-pfcddy",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "writtenAt": "2026-11-30T10:45:25.355Z",
-   "symbols": [
-    "BBGC"
-   ],
-   "origin": {
-    "name": "Dabafinance",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
-    "title": "Bridge Bank Group (BBGC) — BRVM"
    },
    "rewritten": true
   }
