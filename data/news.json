@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T11:30:43.122Z",
+ "updatedAt": "2026-12-08T11:45:23.944Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -753,6 +753,32 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/sika-commodities-weekly-49-le-petrole-rebondit-sous-tension-a-ormuz-le-coton-accelere_66165",
     "title": "SIKA COMMODITIES WEEKLY 49 : Le pétrole rebondit sous tension à Ormuz, le coton accélère"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-1ltcelr",
+   "title": "Coris Bank Bénin signe une introduction en bourse historique à la BRVM",
+   "summary": "L'opération d'introduction en bourse de Coris Bank Bénin a été bouclée en moins de deux heures, marquant un record de rapidité sur le marché financier régional.",
+   "body": [
+    "La séance de cotation de Coris Bank Bénin a connu un succès fulgurant ce 7 décembre 2026. Les titres de l'établissement bancaire ont été intégralement souscrits en un temps record de moins de deux heures.",
+    "Cette performance inédite à la Bourse régionale des valeurs mobilières (BRVM) témoigne d'un vif intérêt des investisseurs pour cette opération, établissant ainsi une nouvelle référence en matière de rapidité pour les introductions sur le marché."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1ltcelr",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-07T02:16:00.000Z",
+   "writtenAt": "2026-12-08T11:45:23.942Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "origin": {
+    "name": "Dabafinance",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORzdlTUZrWmtHUWdBQ0lSaTY3YWFKVzNqTDBqaGZjQW1rX0xhMGVuMTU1UG9SQ1RNTE4xT0FzSHY5SkFKdEpVWVFFeVY4NzdLMy1RclNZSnlaaUVsS0MzemVZdzJKVG1XcFhrTGVsLS1ZcXMyQTVtTGV2SEdFdkRRbmRmWm95UDZPckh1VmxnMzFyTlhUYXlzZURjNmNYQU9NSGY2cmVIMmExb3ZFaGs3RGl5TU1femdEZmNkc0NWLUg0QVgycDdMN05OTmxuU1lGa2kzOEkzOHpjN3hxWjRYV0xDVU9Cak1HbXJhWkJB?oc=5",
+    "title": "L'introduction en bourse de Coris Bank Bénin s'est clôturée en moins de deux heures, établissant un nouveau record à la BRVM"
    },
    "rewritten": true
   },
@@ -3767,32 +3793,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
     "title": "Bridge Bank Group (BBGC) — BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1bkqz72",
-   "title": "Actualité de la valeur Saph Côte d'Ivoire sur le marché boursier",
-   "summary": "La Société Africaine de Plantations d'Hévéas (SAPH) fait l'objet d'une mise à jour d'information ce 27 novembre 2026 sur la Bourse Régionale des Valeurs Mobilières.",
-   "body": [
-    "La place boursière régionale a publié ce jeudi 27 novembre 2026 une note concernant la société Saph Côte d'Ivoire, cotée sous le mnémonique SPHC.",
-    "Cette communication s'inscrit dans le cadre du suivi régulier des titres enregistrés à la cote de la BRVM, permettant aux investisseurs de prendre connaissance des dernières données relatives à cette entreprise spécialisée dans la filière hévéicole."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1bkqz72",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "writtenAt": "2026-12-02T19:45:26.444Z",
-   "symbols": [
-    "SPHC"
-   ],
-   "origin": {
-    "name": "Dabafinance",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVWZyMmlqQ1JyNjFwRnlINzU3WEp4VDh1Ykszano4RXU1TzJSa3RTaklKVWN1UTZDNllocVY4d05fcDNXdVN1M0pyWDE1RU9zS2xLSzN0UEtuZVE5RExzR1N5amN3QQ?oc=5",
-    "title": "Saph Côte d'Ivoire (SPHC) — BRVM"
    },
    "rewritten": true
   }
