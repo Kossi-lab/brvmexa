@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T17:45:31.391Z",
+ "updatedAt": "2026-12-08T18:01:04.450Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66231",
+   "title": "Google dévoile Nano Banana 3 pour transformer la création visuelle par IA",
+   "summary": "Google lance Nano Banana 3, un modèle d'IA centré sur la précision des retouches d'images et l'intégration professionnelle.",
+   "body": [
+    "La maison mère Alphabet a présenté ce 8 décembre Nano Banana 3, la nouvelle itération de son outil de génération et de modification visuelle par intelligence artificielle. Cette version se distingue par sa capacité à affirmer un contrôle précis sur les images, permettant aux utilisateurs d'apporter des corrections ciblées sans avoir à régénérer l'ensemble du visuel à partir de zéro.",
+    "Pour séduire un public professionnel et élargir ses usages, l'outil intègre des templates prêts à l'emploi et des possibilités de personnalisation aux couleurs des entreprises, tout en conservant sa tarification initiale. De plus, Google a prévu d'imbriquer cette solution au sein de logiciels de conception reconnus tels qu'Adobe, Figma, Unreal Engine et Comfy.",
+    "Cette annonce s'inscrit dans la continuité des efforts de la firme dans l'intelligence artificielle générative, qui comprend également l'outil vidéo Veo et succède à l'arrêt d'Imagen. Portée par le succès des versions précédentes de Nano Banana, à l'origine de plus de 50 milliards de créations, cette mise à jour vise à renforcer la position du groupe sur un marché très concurrentiel."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66231",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T17:45:00Z",
+   "writtenAt": "2026-12-08T18:01:04.447Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/google-muscle-son-ia-generative-avec-nano-banana-3-son-nouveau-modele-de-creation-dimages_66231",
+    "title": "Google muscle son IA générative avec Nano Banana 3, son nouveau modèle de création d’images"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66230",
@@ -3785,30 +3810,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-suisse-chine-pays-bas-comment-evolue-la-carte-des-principaux-partenaires-commerciaux_66008",
     "title": "Côte d’Ivoire : Suisse, Chine, Pays-Bas… Comment évolue la carte des principaux partenaires commerciaux"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66007",
-   "title": "Côte d'Ivoire : les exportations d'anacarde dépassent les 1 000 milliards FCFA en 2025",
-   "summary": "Le secteur ivoirien de l'anacarde a franchi un cap historique en 2025, porté par une transformation locale accrue qui propulse le pays au rang de leader mondial du secteur.",
-   "body": [
-    "Lors de la cinquième édition du SIETTA à Abidjan, le ministre de l'Agriculture, Bruno Nabagné Koné, a annoncé que les revenus à l'exportation de la filière ont excédé 1 000 milliards FCFA en 2025. Cette dynamique repose sur une industrialisation rapide : la part de la récolte traitée sur le sol ivoirien est passée de 2 % en 2011 à 43 % en 2025, soit près de 700 000 tonnes. Ces efforts placent désormais la Côte d'Ivoire comme le troisième transformateur mondial et le second exportateur d'amandes de cajou.",
-    "L'essor industriel du secteur a permis la création de 20 000 emplois directs, majoritairement occupés par des femmes. Pour l'avenir, le gouvernement mise sur une valorisation intégrale de l'anacardier, incluant les coques et les pommes de cajou. Quatre axes stratégiques ont été définis pour soutenir cette croissance, allant de la sécurisation des approvisionnements à l'amélioration de l'accès au financement pour les PME et coopératives, avec des prévisions de transformation atteignant 760 000 tonnes pour 2026."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66007",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-27T17:11:00Z",
-   "writtenAt": "2026-11-27T17:30:25.427Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-les-recettes-dexportation-de-lanacarde-franchissent-le-cap-des-1-000-milliards-fcfa-en-2025_66007",
-    "title": "Côte d’Ivoire : Les recettes d’exportation de l’anacarde franchissent le cap des 1 000 milliards FCFA en 2025"
    },
    "rewritten": true
   }
