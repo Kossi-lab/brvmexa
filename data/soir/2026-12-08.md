@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 8 décembre 2026
 
-> Script généré automatiquement le 2026-12-08 à 21:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (560 mots).
+> Script généré automatiquement le 2026-12-08 à 21:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (565 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La Bourse régionale des valeurs mobilières renoue avec une tendance haussière
 Cette dynamique haussière se reflète dans les indicateurs globaux. L'indice BRVM-Composite, qui mesure la performance d'ensemble du marché, a enregistré un rebond de 7,76 %, terminant la période à 488,53 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Congo : 617 milliards FCFA de dettes à rembourser au dernier trimestre 2026. Le Congo doit régler 617,1 milliards FCFA de dettes entre octobre et décembre 2026, un montant concentré majoritairement sur les échéances intérieures.
 Le secteur technologique africain enregistre 281 millions USD de levées en novembre 2026. Le mois de novembre 2026 marque un rebond significatif pour les startups africaines du numérique, avec 281 millions USD récoltés, soit une progression de 53% par rapport au mois précédent.
-Google dévoile Nano Banana 3 pour transformer la création visuelle par IA. Google lance Nano Banana 3, un modèle d'IA centré sur la précision des retouches d'images et l'intégration professionnelle.
 
 ## 3:15 · Le mot de la fin
 

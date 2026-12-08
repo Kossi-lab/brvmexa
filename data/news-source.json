@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-08T21:15:22.904Z",
+ "updatedAt": "2026-12-08T21:30:34.211Z",
  "items": [
+  {
+   "id": "sika-66234",
+   "title": "Le Congo fait face à un remboursement de 617 milliards FCFA pour boucler son programme annuel de service de la dette*",
+   "summary": "Entre octobre et décembre 2026, l'État congolais doit assurer le paiement de 617,1 milliards FCFA au titre du se...",
+   "url": "https://www.sikafinance.com/marches/le-congo-fait-face-a-un-remboursement-de-617-milliards-fcfa-pour-boucler-son-programme-annuel-de-service-de-la-dette_66234",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T21:12:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66232",
    "title": "Tech : Les startups africaines ont levé 281 millions USD en novembre 2026",
@@ -4338,20 +4352,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-18T00:05:55.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-s2rxx3",
-   "title": "La quotidienne des marchés financiers africains : à la BRVM, la pression vendeuse l’emporte",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS2lKSVVfcnAyVGNhY3M4NVVIU0k1OXY2bTR0YUxHQUdLTmlQRUpHMTRacHNrZHhGZktfcmtOOTFiNmxST09fX0E0SjZBaVJ6b2dSd1dfQ0l6ck9kZFp3M1NDTm9Ed2MxYUNiVTQyT3VLcVlMQzk1Ml9JeEVmLUtRNUdsc3FwVnAwcklSZGVHMDNHQnRZS0tWV19JU3VWemdTTENWQ1BsU2EtV25ESWFLMnloSkF1MkR4VDhCdktGQzNLRllieDNKRGNn?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-17T23:22:20.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T21:15:22.906Z",
+ "updatedAt": "2026-12-08T21:30:34.213Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66234",
+   "title": "Congo : 617 milliards FCFA de dettes à rembourser au dernier trimestre 2026",
+   "summary": "Le Congo doit régler 617,1 milliards FCFA de dettes entre octobre et décembre 2026, un montant concentré majoritairement sur les échéances intérieures.",
+   "body": [
+    "Selon les données de la Caisse congolaise d'amortissement (CCA) publiées le 2 décembre 2026, l'État congolais fait face à des échéances de 617,1 milliards FCFA pour clore l'exercice. Ce montant se répartit entre 505,3 milliards FCFA de dette intérieure et 111,8 milliards FCFA de créances extérieures. Le calendrier prévoit des décaissements de 237 milliards en octobre, 91 milliards en novembre et 289,1 milliards en décembre, dont 502 milliards dédiés au remboursement du capital.",
+    "Ce volume de paiements représente environ un quart de l'objectif annuel initial de 2 703 milliards FCFA. Toutefois, avec 1 975,8 milliards FCFA réglés sur les neuf premiers mois de l'année, le taux d'exécution s'établit à 94,7 %, laissant un écart de 110,1 milliards FCFA par rapport aux prévisions initiales. Par ailleurs, l'encours de la dette publique a atteint 9 646,9 milliards FCFA à fin septembre 2026, marqué par une légère hausse mensuelle de 0,3 % influencée par les fluctuations des taux de change."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66234",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T21:12:00Z",
+   "writtenAt": "2026-12-08T21:30:34.210Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/le-congo-fait-face-a-un-remboursement-de-617-milliards-fcfa-pour-boucler-son-programme-annuel-de-service-de-la-dette_66234",
+    "title": "Le Congo fait face à un remboursement de 617 milliards FCFA pour boucler son programme annuel de service de la dette*"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66232",
@@ -3786,30 +3810,6 @@
     "name": "Pressafrik",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSi1LOERHajlJT0p4VHgwUG5FekpOMDRwekpNSWdibTR1T0JZd3NoRUMwWGFUbE90bmZ2RGNQWTR5Y0p0cXdwYk54b1R3OHlZRGY2eHhZakxxZ1dVTnhSVGJSSmdUWFR3UWZTOHkxVGJqQXdRODMySThnU1U1ZW4xandiUDZOVkdkTjM4cjduUTJQQS1jQ1UyVTJEU21hazR0Tnk0c2FOTzZfZzFEaVVtWEhWQVN6MjFzbEdzRFdVZ2xQV3Rmbnc?oc=5",
     "title": "​BRVM : plus de 2 milliards de FCFA échangés le jeudi malgré le repli des indices"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66010",
-   "title": "Intelligence artificielle : les défis structurels et financiers selon Moody's",
-   "summary": "Une note de Moody's souligne que les contraintes matérielles et énergétiques freinent le développement de l'IA, avec des répercussions directes sur les coûts et les investissements en Afrique.",
-   "body": [
-    "Dans une analyse publiée le 23 novembre 2026, Moody's Ratings indique que des obstacles physiques et financiers ralentissent la progression de l'intelligence artificielle. La forte demande en composants, tels que les puces et mémoires, renforce les fournisseurs spécialisés mais accroît les coûts pour les autres secteurs. En Afrique, cette dynamique se traduit par une hausse des prix des terminaux : au troisième trimestre 2026, le prix moyen des smartphones a atteint un niveau record de 222 dollars, tandis que les livraisons ont chuté de 40 % sur un an, selon des données d'Omdia.",
-    "Le déploiement des datacenters se heurte également à des difficultés d'accès à l'énergie, exacerbées en Afrique par la fragilité des réseaux électriques. Parallèlement, les investisseurs deviennent plus sélectifs face à l'explosion des dépenses d'investissement dans le secteur, qui devraient dépasser 1 100 milliards de dollars en 2027 pour les principaux acteurs du cloud. Cette prudence financière, couplée à une hausse des taux obligataires mondiaux soulignée par la Banque centrale d'Afrique du Sud, pourrait alourdir le coût de la dette des États africains et fragiliser le financement des infrastructures numériques locales."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66010",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-27T18:16:00Z",
-   "writtenAt": "2026-11-27T18:30:27.453Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/ia-alertes-de-moodys-sur-les-prix-lelectricite-et-les-equipements-quel-echo-en-afrique-_66010",
-    "title": "IA : Alertes de Moody’s sur les prix, l’électricité et les équipements, quel écho en Afrique ?"
    },
    "rewritten": true
   }
