@@ -1,6 +1,6 @@
 # BRVMexa Soir — mardi 8 décembre 2026
 
-> Script généré automatiquement le 2026-12-08 à 14:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-08 à 15:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (563 mots).
 
 ## 0:00 · Générique
@@ -11,24 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 8 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
-Bernabé CI signe la meilleure performance du jour.
+SOGB CI signe la meilleure performance du jour.
 Et à la une : BRVM : Un rebond spectaculaire porté par la dynamique de Coris Bank BF.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,2 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,6 %, et le BRVM Prestige en baisse de 0,1 %.
-Sur l’ensemble de la séance, 19 actions ont progressé, 18 ont reculé et 11 sont restées stables.
-Côté activité, environ 771 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Industriels, en hausse de 3,1 %, tandis que l’Énergie ferme la marche, en baisse de 0,3 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 0,07 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,4 %, et le BRVM Prestige en baisse de 0,1 %.
+Sur l’ensemble de la séance, 19 actions ont progressé, 19 ont reculé et 10 sont restées stables.
+Côté activité, environ 809 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Industriels, en hausse de 2,9 %, tandis que l’Énergie ferme la marche, en baisse de 0,3 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Bernabé CI gagne 6,8 % à 1 880 francs CFA.
-Suivent Africa Global Logistics CI, en hausse de 6,2 %, et SOGB CI, en hausse de 5,0 %.
-En bas du tableau, SAFCA CI cède 7,1 %, BICI Côte d’Ivoire 5,0 % et Nestlé CI 4,0 %.
-La valeur la plus échangée du jour est Sonatel, avec 47 812 titres, à 3 995 francs CFA, en baisse de 0,1 %.
+Dans le haut du tableau, SOGB CI gagne 6,1 % à 7 800 francs CFA.
+Suivent Africa Global Logistics CI, en hausse de 6,0 %, et Bernabé CI, en hausse de 5,7 %.
+En bas du tableau, SAFCA CI cède 7,1 %, BIIC Bénin 5,7 % et BICI Côte d’Ivoire 5,0 %.
+La valeur la plus échangée du jour est Sonatel, avec 50 835 titres, à 3 995 francs CFA, en baisse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 
