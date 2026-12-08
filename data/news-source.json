@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-08T09:15:44.323Z",
+ "updatedAt": "2026-12-08T09:30:23.421Z",
  "items": [
+  {
+   "id": "sika-66204",
+   "title": "BOA Mali consolide ses performances avec un bénéfice en hausse de 27 % à fin septembre 2026",
+   "summary": "Dans un environnement économique toujours exigeant, BOA Mali poursuit sa progression et confirme la bonne orientation d...",
+   "url": "https://www.sikafinance.com/marches/boa-mali-consolide-ses-performances-avec-un-benefice-en-hausse-de-27-a-fin-septembre-2026_66204",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-08T09:18:00Z",
+   "symbols": [
+    "BOAM"
+   ],
+   "status": "new",
+   "tries": 1
+  },
   {
    "id": "sika-66203",
    "title": "Télécoms : Sonatel acquiert 35 % de Comium Gambia et vise le contrôle total de l'opérateur",
@@ -4334,20 +4350,6 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-11-16T17:19:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65762",
-   "title": "Côte d’Ivoire : Le riz et le poisson ont coûté près de 1 260 milliards FCFA d’importation en 2025",
-   "summary": "Les importations ivoiriennes de riz et de poissons congelés ont atteint 1,917 milliard d'euros en 2025, soit environ 1 ...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-le-riz-et-le-poisson-ont-coute-pres-de-1-260-milliards-fcfa-dimportation-en-2025_65762",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-16T16:20:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
