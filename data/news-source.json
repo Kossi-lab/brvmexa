@@ -1,6 +1,34 @@
 {
- "updatedAt": "2026-12-08T17:15:39.277Z",
+ "updatedAt": "2026-12-08T17:31:01.504Z",
  "items": [
+  {
+   "id": "gn-1ob71gy",
+   "title": "Casablanca : WATEC prépare son entrée en Bourse avec une levée équivalente à 77,3 millions de dollars",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQnE5MFBselZUWHZEdUl2WEVPeVV3Y2VMbklTM3hXcmVRYWdGdFNMR0VCZ2VOWmk4N2Q3T191dUNZRm5VMFl6N2g2UERoYjBpTDQ1T2NMSlc2anVyb3YwUWRkYU9MRy1sNnd2SmZoUkhUVzFmUjhHYk5pa3E3YURodlpvLTBMa0RIOGdtaGJtSFIwQ0h0WVkxQWQ0bWR4Q1JqcDktLXVtQ21rd08tNTM5REtLRFdlY1FtUW84T3dwMzJnX2dlTEhOU1h2YllTT3Q5NnRxMU1LN2s?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-08T17:12:28.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66229",
+   "title": "La BOAD organise un programme de formation au leadership féminin en partenariat avec HEC Paris",
+   "summary": "La Banque ouest-africaine de développement (BOAD) mise sur le renforcement du leadership féminin pour accompagner sa tr...",
+   "url": "https://www.sikafinance.com/marches/la-boad-organise-un-programme-de-formation-au-leadership-feminin-en-partenariat-avec-hec-paris_66229",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T17:10:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66228",
    "title": "Coton : La Côte d’Ivoire pourrait évincer le Burkina Faso et retrouver le 3è rang africain en 2026-2027",
@@ -31,9 +59,9 @@
   },
   {
    "id": "sika-66226",
-   "title": "BRVM : Solibra soutient à un marché en quête d'élan",
+   "title": "BRVM : Solibra soutient un marché en quête d'élan",
    "summary": "Une séance sans véritable élan s'est dessinée à la BRVM ce mardi, les indices phares parvenant à se maintenir dans le v...",
-   "url": "https://www.sikafinance.com/marches/brvm-solibra-soutient-a-un-marche-en-quete-d-elan_66226",
+   "url": "https://www.sikafinance.com/marches/brvm-solibra-soutient-un-marche-en-quete-d-elan_66226",
    "image": null,
    "source": "Sika Finance",
    "category": "Marchés",
@@ -4324,34 +4352,6 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-11-17T17:11:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1g0dx72",
-   "title": "BRVM : Un marché peint en rouge",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZVUpCSkNWRzQya0t4Z0FiSDYtUVpNLUp3ZlR4UTJhcTBFREc3d0lQSlEyczNXbkp6XzFYMG5DU3pIdGZOSl9PekhCMDhya3dfZHlFWmh0dzhoYzY3bTBlckcxeElNMjRCUDU2R2t6RmY3aWtjSm5HOUh2NA?oc=5",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-17T15:49:44.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65790",
-   "title": "Nigeria : Dangote investit 2,2 milliards USD dans les routes pour sécuriser la logistique de son empire industriel",
-   "summary": "Aliko Dangote ne se contente plus de construire des usines, de raffiner du pétrole ou de produire du ciment. Le milliar...",
-   "url": "https://www.sikafinance.com/marches/nigeria-dangote-investit-2-2-milliards-usd-dans-les-routes-pour-securiser-la-logistique-de-son-empire-industriel_65790",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-17T15:08:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
