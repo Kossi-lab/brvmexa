@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-08T15:00:22.788Z",
+ "updatedAt": "2026-12-08T15:06:25.689Z",
  "sessionDate": "2026-12-08",
- "sessionTime": "14:45",
+ "sessionTime": "15:01",
  "source": "brvm.org",
- "transactionsValue": 808954672,
+ "transactionsValue": 808959672,
  "capitalisationActions": 19066711854130,
  "capitalisationBonds": 13375413262701,
  "advancing": 19,
  "declining": 19,
  "unchanged": 10,
- "totalVolume": 664998,
+ "totalVolume": 665098,
  "gainers": [
   {
    "symbol": "SOGC",
