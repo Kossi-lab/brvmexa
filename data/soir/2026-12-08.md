@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 8 décembre 2026
 
-> Script généré automatiquement le 2026-12-08 à 13:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (575 mots).
+> Script généré automatiquement le 2026-12-08 à 13:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (571 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : BRVM : Un rebond spectaculaire porté par la dynamique de Coris B
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 488 points, en hausse de 0,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,6 %, et le BRVM Prestige en hausse de 0,09 %.
-Sur l’ensemble de la séance, 18 actions ont progressé, 21 ont reculé et 9 sont restées stables.
-Côté activité, environ 673 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,9 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,5 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 489 points, en hausse de 0,6 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,8 %, et le BRVM Prestige en hausse de 0,1 %.
+Sur l’ensemble de la séance, 19 actions ont progressé, 18 ont reculé et 11 sont restées stables.
+Côté activité, environ 713 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 2,1 %, tandis que l’Énergie ferme la marche, en baisse de 0,7 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Solibra CI gagne 7,1 % à 39 100 francs CFA.
 Suivent Bernabé CI, en hausse de 6,8 %, et Unilever CI, en hausse de 4,6 %.
-En bas du tableau, CFAO Motors CI cède 6,8 %, TotalEnergies Marketing CI 6,5 % et Africa Global Logistics CI 4,0 %.
-La valeur la plus échangée du jour est Sonatel, avec 42 303 titres, à 3 995 francs CFA, en baisse de 0,1 %.
+En bas du tableau, Nestlé CI cède 4,0 %, Tractafric Motors CI 3,7 % et Erium CI 3,3 %.
+La valeur la plus échangée du jour est Sonatel, avec 43 662 titres, à 3 990 francs CFA, en baisse de 0,3 %.
 
 ## 2:00 · L’actualité du jour
 
