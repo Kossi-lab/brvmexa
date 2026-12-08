@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-08T13:30:18.879Z",
+ "updatedAt": "2026-12-08T13:33:08.462Z",
  "sessionDate": "2026-12-08",
- "sessionTime": "13:15",
+ "sessionTime": "13:30",
  "source": "brvm.org",
- "transactionsValue": 673265019,
- "capitalisationActions": 19141661006208,
+ "transactionsValue": 712949337,
+ "capitalisationActions": 19171839379263,
  "capitalisationBonds": 13377429674594,
- "advancing": 18,
- "declining": 21,
- "unchanged": 9,
- "totalVolume": 609728,
+ "advancing": 19,
+ "declining": 18,
+ "unchanged": 11,
+ "totalVolume": 631005,
  "gainers": [
   {
    "symbol": "SLBC",
@@ -42,62 +42,69 @@
   {
    "symbol": "CIEC",
    "shortName": "CIE Côte d’Ivoire",
-   "close": 4685,
-   "change": 4,
-   "volume": 2529
+   "close": 4650,
+   "change": 3.22,
+   "volume": 2544
   }
  ],
  "losers": [
   {
-   "symbol": "CFAC",
-   "shortName": "CFAO Motors CI",
-   "close": 1165,
-   "change": -6.8,
-   "volume": 1418
-  },
-  {
-   "symbol": "TTLC",
-   "shortName": "TotalEnergies Marketing CI",
-   "close": 2665,
-   "change": -6.49,
-   "volume": 5331
-  },
-  {
-   "symbol": "SDSC",
-   "shortName": "Africa Global Logistics CI",
-   "close": 2255,
-   "change": -4.04,
-   "volume": 1385
-  },
-  {
    "symbol": "NTLC",
    "shortName": "Nestlé CI",
-   "close": 12000,
-   "change": -4,
-   "volume": 708
+   "close": 12005,
+   "change": -3.96,
+   "volume": 711
   },
   {
-   "symbol": "LNBB",
-   "shortName": "Loterie Nationale du Bénin",
-   "close": 3655,
-   "change": -3.69,
-   "volume": 214
+   "symbol": "PRSC",
+   "shortName": "Tractafric Motors CI",
+   "close": 3800,
+   "change": -3.68,
+   "volume": 14
+  },
+  {
+   "symbol": "SIVC",
+   "shortName": "Erium CI",
+   "close": 1450,
+   "change": -3.33,
+   "volume": 2829
+  },
+  {
+   "symbol": "TTLS",
+   "shortName": "TotalEnergies Marketing Sénégal",
+   "close": 3450,
+   "change": -2.82,
+   "volume": 11340
+  },
+  {
+   "symbol": "SMBC",
+   "shortName": "SMB CI",
+   "close": 17500,
+   "change": -2.78,
+   "volume": 142
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3995,
-   "change": -0.12,
-   "volume": 42303
+   "close": 3990,
+   "change": -0.25,
+   "volume": 43662
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 37370,
-   "change": 0.8,
-   "volume": 2140
+   "close": 37075,
+   "change": 0,
+   "volume": 2274
+  },
+  {
+   "symbol": "BBGC",
+   "shortName": "Bridge Bank Group CI",
+   "close": 8200,
+   "change": -1.09,
+   "volume": 5147
   },
   {
    "symbol": "SIBC",
@@ -107,18 +114,11 @@
    "volume": 5468
   },
   {
-   "symbol": "BBGC",
-   "shortName": "Bridge Bank Group CI",
-   "close": 8290,
-   "change": 0,
-   "volume": 4739
-  },
-  {
    "symbol": "TTLS",
    "shortName": "TotalEnergies Marketing Sénégal",
    "close": 3450,
    "change": -2.82,
-   "volume": 11286
+   "volume": 11340
   }
  ]
 }
