@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-08T14:15:15.879Z",
+ "updatedAt": "2026-12-08T14:18:11.089Z",
  "sessionDate": "2026-12-08",
  "sessionTime": "14:01",
  "source": "brvm.org",
- "transactionsValue": 770785462,
- "capitalisationActions": 19093098804025,
+ "transactionsValue": 770838562,
+ "capitalisationActions": 19098589303150,
  "capitalisationBonds": 13375413262701,
  "advancing": 19,
- "declining": 19,
- "unchanged": 10,
- "totalVolume": 652221,
+ "declining": 18,
+ "unchanged": 11,
+ "totalVolume": 652223,
  "gainers": [
   {
    "symbol": "BNBC",

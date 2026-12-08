@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T14:15:15.879Z",
+ "updatedAt": "2026-12-08T14:18:11.089Z",
  "sessionDate": "2026-12-08",
  "sessionTime": "14:01",
  "source": "brvm.org",
@@ -18,7 +18,7 @@
    "name": "BRVM Composite",
    "group": "main",
    "prevClose": 485.85,
-   "close": 487.01,
+   "close": 487.02,
    "change": 0.24,
    "ytd": 1.7
   },
@@ -36,7 +36,7 @@
    "name": "BRVM Principal",
    "group": "main",
    "prevClose": 334.08,
-   "close": 336.44,
+   "close": 336.46,
    "change": 0.71,
    "ytd": 0.78
   },
@@ -54,8 +54,8 @@
    "name": "BRVM Consommation Discrétionnaire",
    "group": "main",
    "prevClose": 162.2,
-   "close": 164.1,
-   "change": 1.17,
+   "close": 164.21,
+   "change": 1.24,
    "ytd": -0.87
   },
   {
