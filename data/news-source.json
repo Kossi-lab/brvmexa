@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-08T18:01:04.447Z",
+ "updatedAt": "2026-12-08T18:15:26.587Z",
  "items": [
+  {
+   "id": "sika-66232",
+   "title": "Tech : Les startups africaines ont levé 281 millions USD en novembre 2026",
+   "summary": "En novembre 2026, 46 startups africaines du numérique ont récolté 281 millions USD. C'est beaucoup mieux qu'en octobre,...",
+   "url": "https://www.sikafinance.com/marches/tech-les-startups-africaines-ont-leve-281-millions-usd-en-novembre-2026_66232",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T17:57:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66231",
    "title": "Google muscle son IA générative avec Nano Banana 3, son nouveau modèle de création d’images",
@@ -4338,20 +4352,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-17T21:05:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65797",
-   "title": "Dangote, CIMAF, LafargeHolcim, Dossongui.. : Qui domine le marché du ciment en Côte d’Ivoire ?",
-   "summary": "Le marché ivoirien du ciment connaît une recomposition progressive avec la montée en puissance de nouveaux acteur...",
-   "url": "https://www.sikafinance.com/marches/dangote-cimaf-lafargeholcim-dossongui-qui-domine-le-marche-du-ciment-en-cote-divoire-_65797",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-17T19:36:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

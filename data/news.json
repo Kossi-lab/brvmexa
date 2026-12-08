@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T18:01:04.450Z",
+ "updatedAt": "2026-12-08T18:15:26.590Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66232",
+   "title": "Le secteur technologique africain enregistre 281 millions USD de levées en novembre 2026",
+   "summary": "Le mois de novembre 2026 marque un rebond significatif pour les startups africaines du numérique, avec 281 millions USD récoltés, soit une progression de 53% par rapport au mois précédent.",
+   "body": [
+    "Cette performance dépasse de 18% la moyenne mensuelle observée sur les douze derniers mois. Au total, 46 transactions ont été finalisées, portées par une forte activité des « Big Four » qui ont concentré 91% des financements. L'Afrique du Sud mène le bal avec 118 millions USD, suivie par le Nigeria avec 95 millions USD, tandis que le Maroc se distingue avec 12 millions USD pour l'entreprise Journify.",
+    "La structure des financements se divise presque équitablement entre la dette, qui totalise 139 millions USD, et les capitaux propres, à hauteur de 134 millions USD. La fintech domine largement le paysage avec 71% des fonds captés. Malgré ce dynamisme récent, le bilan annuel depuis janvier affiche 2,6 milliards USD levés, soit un recul de 7% par rapport à 2025, dans un contexte de baisse du nombre d'entreprises financées et d'investisseurs actifs."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66232",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T17:57:00Z",
+   "writtenAt": "2026-12-08T18:15:26.587Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/tech-les-startups-africaines-ont-leve-281-millions-usd-en-novembre-2026_66232",
+    "title": "Tech : Les startups africaines ont levé 281 millions USD en novembre 2026"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66231",
@@ -3786,30 +3810,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/coura-sene-wave-mobile-money-nos-clients-ont-economise-1-milliard-de-dollars-en-frais-de-transaction_66009",
     "title": "Coura Sène (Wave mobile money) : ‘’Nos clients ont économisé 1 milliard de dollars en frais de transaction’’"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66008",
-   "title": "Évolution des principaux partenaires commerciaux de la Côte d'Ivoire sur cinq ans",
-   "summary": "La structure des échanges extérieurs ivoiriens enregistre une transformation significative, marquée par l'émergence de nouveaux acteurs dominants sur le marché international.",
-   "body": [
-    "Le paysage des relations commerciales de la Côte d'Ivoire a connu des changements profonds au cours des cinq dernières années. Cette période a été marquée par une redistribution des rôles entre les nations partenaires, redessinant ainsi la carte des flux d'exportation et d'importation du pays.",
-    "Parmi les évolutions les plus marquantes, la Suisse a consolidé sa position pour devenir un acteur central dans les échanges ivoiriens. Cette dynamique s'inscrit dans une recomposition globale impliquant également la Chine et les Pays-Bas, confirmant la diversification des débouchés économiques du pays."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66008",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-27T17:52:00Z",
-   "writtenAt": "2026-11-27T18:00:35.019Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-suisse-chine-pays-bas-comment-evolue-la-carte-des-principaux-partenaires-commerciaux_66008",
-    "title": "Côte d’Ivoire : Suisse, Chine, Pays-Bas… Comment évolue la carte des principaux partenaires commerciaux"
    },
    "rewritten": true
   }
