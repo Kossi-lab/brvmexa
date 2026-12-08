@@ -1,50 +1,50 @@
 {
- "updatedAt": "2026-12-08T10:30:16.031Z",
+ "updatedAt": "2026-12-08T10:33:04.634Z",
  "sessionDate": "2026-12-08",
- "sessionTime": "10:15",
+ "sessionTime": "10:30",
  "source": "brvm.org",
- "transactionsValue": 199425980,
- "capitalisationActions": 19131350999840,
+ "transactionsValue": 235585129,
+ "capitalisationActions": 19116888222170,
  "capitalisationBonds": 13377429674594,
- "advancing": 15,
- "declining": 11,
- "unchanged": 22,
- "totalVolume": 66644,
+ "advancing": 17,
+ "declining": 14,
+ "unchanged": 17,
+ "totalVolume": 86069,
  "gainers": [
   {
-   "symbol": "ORGT",
-   "shortName": "Oragroup Togo",
-   "close": 2860,
-   "change": 7.32,
-   "volume": 3205
-  },
-  {
-   "symbol": "CIEC",
-   "shortName": "CIE Côte d’Ivoire",
-   "close": 4645,
-   "change": 3.11,
-   "volume": 438
-  },
-  {
-   "symbol": "CBIBF",
-   "shortName": "Coris Bank International",
-   "close": 30890,
-   "change": 2.97,
-   "volume": 12
-  },
-  {
-   "symbol": "CFAC",
-   "shortName": "CFAO Motors CI",
-   "close": 1280,
-   "change": 2.4,
-   "volume": 45
+   "symbol": "UNLC",
+   "shortName": "Unilever CI",
+   "close": 45000,
+   "change": 4.65,
+   "volume": 9
   },
   {
    "symbol": "BOAM",
    "shortName": "BOA Mali",
-   "close": 5500,
-   "change": 2.04,
-   "volume": 1924
+   "close": 5600,
+   "change": 3.9,
+   "volume": 2864
+  },
+  {
+   "symbol": "TTLC",
+   "shortName": "TotalEnergies Marketing CI",
+   "close": 2950,
+   "change": 3.51,
+   "volume": 85
+  },
+  {
+   "symbol": "CIEC",
+   "shortName": "CIE Côte d’Ivoire",
+   "close": 4640,
+   "change": 3,
+   "volume": 445
+  },
+  {
+   "symbol": "CFAC",
+   "shortName": "CFAO Motors CI",
+   "close": 1285,
+   "change": 2.8,
+   "volume": 73
   }
  ],
  "losers": [
@@ -53,72 +53,72 @@
    "shortName": "Loterie Nationale du Bénin",
    "close": 3655,
    "change": -3.69,
-   "volume": 213
+   "volume": 214
   },
   {
-   "symbol": "SCRC",
-   "shortName": "Sucrivoire CI",
-   "close": 1305,
-   "change": -3.33,
-   "volume": 1353
+   "symbol": "NEIC",
+   "shortName": "NEI-CEDA CI",
+   "close": 1560,
+   "change": -2.5,
+   "volume": 492
+  },
+  {
+   "symbol": "BOABF",
+   "shortName": "BOA Burkina Faso",
+   "close": 7555,
+   "change": -1.88,
+   "volume": 336
   },
   {
    "symbol": "TTLS",
    "shortName": "TotalEnergies Marketing Sénégal",
    "close": 3500,
    "change": -1.41,
-   "volume": 6042
+   "volume": 8601
   },
   {
    "symbol": "SMBC",
    "shortName": "SMB CI",
    "close": 17800,
    "change": -1.11,
-   "volume": 5
-  },
-  {
-   "symbol": "BBGC",
-   "shortName": "Bridge Bank Group CI",
-   "close": 8200,
-   "change": -1.09,
-   "volume": 981
+   "volume": 36
   }
  ],
  "mostActive": [
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 37000,
-   "change": -0.2,
-   "volume": 1224
+   "close": 37370,
+   "change": 0.8,
+   "volume": 1474
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
    "close": 4000,
    "change": 0,
-   "volume": 9792
+   "volume": 10951
   },
   {
    "symbol": "TTLS",
    "shortName": "TotalEnergies Marketing Sénégal",
    "close": 3500,
    "change": -1.41,
-   "volume": 6042
+   "volume": 8601
   },
   {
    "symbol": "BOAM",
    "shortName": "BOA Mali",
-   "close": 5500,
-   "change": 2.04,
-   "volume": 1924
+   "close": 5600,
+   "change": 3.9,
+   "volume": 2864
   },
   {
    "symbol": "ORAC",
    "shortName": "Orange Côte d’Ivoire",
    "close": 19600,
    "change": 0,
-   "volume": 471
+   "volume": 481
   }
  ]
 }
