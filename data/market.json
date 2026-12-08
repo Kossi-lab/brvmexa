@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-08T12:15:22.315Z",
+ "updatedAt": "2026-12-08T12:18:07.731Z",
  "sessionDate": "2026-12-08",
- "sessionTime": "12:01",
+ "sessionTime": "12:15",
  "source": "brvm.org",
- "transactionsValue": 528154036,
- "capitalisationActions": 19107818190696,
+ "transactionsValue": 552696203,
+ "capitalisationActions": 19187181527468,
  "capitalisationBonds": 13377429674594,
- "advancing": 17,
- "declining": 18,
- "unchanged": 13,
- "totalVolume": 460962,
+ "advancing": 19,
+ "declining": 17,
+ "unchanged": 12,
+ "totalVolume": 493617,
  "gainers": [
   {
    "symbol": "SLBC",
@@ -23,7 +23,7 @@
    "shortName": "Bernabé CI",
    "close": 1880,
    "change": 6.82,
-   "volume": 89
+   "volume": 92
   },
   {
    "symbol": "ORGT",
@@ -42,12 +42,19 @@
   {
    "symbol": "CIEC",
    "shortName": "CIE Côte d’Ivoire",
-   "close": 4645,
-   "change": 3.11,
-   "volume": 1504
+   "close": 4650,
+   "change": 3.22,
+   "volume": 1800
   }
  ],
  "losers": [
+  {
+   "symbol": "TTLC",
+   "shortName": "TotalEnergies Marketing CI",
+   "close": 2640,
+   "change": -7.37,
+   "volume": 5186
+  },
   {
    "symbol": "STAC",
    "shortName": "SETAO CI",
@@ -58,9 +65,9 @@
   {
    "symbol": "SDSC",
    "shortName": "Africa Global Logistics CI",
-   "close": 2250,
-   "change": -4.26,
-   "volume": 1350
+   "close": 2255,
+   "change": -4.04,
+   "volume": 1351
   },
   {
    "symbol": "NTLC",
@@ -75,13 +82,6 @@
    "close": 3655,
    "change": -3.69,
    "volume": 214
-  },
-  {
-   "symbol": "PRSC",
-   "shortName": "Tractafric Motors CI",
-   "close": 3800,
-   "change": -3.68,
-   "volume": 14
   }
  ],
  "mostActive": [
@@ -90,35 +90,35 @@
    "shortName": "Sonatel",
    "close": 4000,
    "change": 0,
-   "volume": 34626
+   "volume": 35188
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 37365,
-   "change": 0.78,
-   "volume": 1872
+   "close": 37370,
+   "change": 0.8,
+   "volume": 1873
   },
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
-   "close": 8285,
-   "change": -0.06,
-   "volume": 4370
+   "close": 8290,
+   "change": 0,
+   "volume": 4381
   },
   {
    "symbol": "TTLS",
    "shortName": "TotalEnergies Marketing Sénégal",
    "close": 3500,
    "change": -1.41,
-   "volume": 9274
+   "volume": 9324
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
-   "close": 7500,
-   "change": 0,
-   "volume": 4254
+   "close": 7510,
+   "change": 0.13,
+   "volume": 4260
   }
  ]
 }
