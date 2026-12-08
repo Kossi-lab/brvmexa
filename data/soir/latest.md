@@ -1,6 +1,6 @@
 # BRVMexa Soir — mardi 8 décembre 2026
 
-> Script généré automatiquement le 2026-12-08 à 13:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-08 à 13:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (569 mots).
 
 ## 0:00 · Générique
@@ -17,18 +17,18 @@ Et à la une : BRVM : Un rebond spectaculaire porté par la dynamique de Coris B
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 488 points, en hausse de 0,4 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 488 points, en hausse de 0,5 %.
 Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,6 %, et le BRVM Prestige en hausse de 0,2 %.
-Sur l’ensemble de la séance, 19 actions ont progressé, 19 ont reculé et 10 sont restées stables.
-Côté activité, environ 619 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 3,0 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,7 %.
+Sur l’ensemble de la séance, 19 actions ont progressé, 18 ont reculé et 11 sont restées stables.
+Côté activité, environ 655 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,8 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,7 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Solibra CI gagne 7,1 % à 39 100 francs CFA.
 Suivent Bernabé CI, en hausse de 6,8 %, et Oragroup Togo, en hausse de 5,1 %.
-En bas du tableau, TotalEnergies Marketing CI cède 7,4 %, BIIC Bénin 7,2 % et CFAO Motors CI 7,2 %.
-La valeur la plus échangée du jour est Sonatel, avec 40 935 titres, à 4 000 francs CFA, stable.
+En bas du tableau, TotalEnergies Marketing CI cède 7,4 %, CFAO Motors CI 7,2 % et BIIC Bénin 6,5 %.
+La valeur la plus échangée du jour est Sonatel, avec 41 891 titres, à 4 000 francs CFA, stable.
 
 ## 2:00 · L’actualité du jour
 
