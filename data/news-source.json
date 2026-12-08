@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T10:15:24.012Z",
+ "updatedAt": "2026-12-08T10:30:22.859Z",
  "items": [
   {
    "id": "sika-66204",
@@ -74,22 +74,6 @@
    "symbols": [],
    "status": "skip",
    "tries": 1
-  },
-  {
-   "id": "gn-1apynbn",
-   "title": "Air Liquide Côte d'Ivoire (SIVC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TU9WZUExelpvaEV5MlVDV0Y5blVQalVYRmVkWXFWUVVvS3RZUXctR1dObXR5di1GeFoyc2lTN0dmNTgzbEpYVGtWdVpod0FrS0Jfc0hCcmZGTmhYakpnNEZWM3Nrdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T06:12:06.000Z",
-   "symbols": [
-    "SIVC"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "gn-1flkopz",
@@ -4353,6 +4337,20 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-101dty3",
+   "title": "La Société ivoirienne de raffinage envisage une introduction en Bourse",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeTNWNkdua3hRaDJQMjZWTUtVbUw3OWRMNF9fMWtOYnpYczYzN2ZvLVdZdGxaZUZ2ekFGLVViTkFzbDZuc080ckh0aldhVFlTSFlBX2xwT01XZmlwaEtRVXpseTVHVkJSMXNMcGNjTGxOQ1kxakNlTTV5QW4wS0tOTjl1SU15U3NSZmk1WVV2YkZzNmJ2a0pleHlWV3c4UQ?oc=5",
+   "image": null,
+   "source": "Forbes Afrique",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-14T08:00:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   }
  ]
 }

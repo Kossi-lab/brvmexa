@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 8 décembre 2026
 
-> Script généré automatiquement le 2026-12-08 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (562 mots).
+> Script généré automatiquement le 2026-12-08 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (563 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 8 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
+Au programme ce soir : une BRVM en hausse.
 Oragroup Togo signe la meilleure performance du jour.
 Et à la une : BRVM : Un rebond spectaculaire porté par la dynamique de Coris Bank BF.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,3 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en baisse de 0,08 %.
-Sur l’ensemble de la séance, 13 actions ont progressé, 11 ont reculé et 24 sont restées stables.
-Côté activité, environ 165 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,3 %, tandis que les Industriels ferme la marche, en baisse de 1,3 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 488 points, en hausse de 0,4 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,5 %, et le BRVM Prestige en baisse de 0,08 %.
+Sur l’ensemble de la séance, 15 actions ont progressé, 11 ont reculé et 22 sont restées stables.
+Côté activité, environ 199 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,3 %, tandis que l’Énergie ferme la marche, en baisse de 0,5 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Oragroup Togo gagne 7,3 % à 2 860 francs CFA.
-Suivent CIE Côte d’Ivoire, en hausse de 3,1 %, et BOA Mali, en hausse de 2,6 %.
-En bas du tableau, Loterie Nationale du Bénin cède 3,7 %, Africa Global Logistics CI 2,3 % et Sucrivoire CI 1,9 %.
-La valeur la plus échangée du jour est Sonatel, avec 8 321 titres, à 3 995 francs CFA, en baisse de 0,1 %.
+Suivent CIE Côte d’Ivoire, en hausse de 3,1 %, et Coris Bank International, en hausse de 3,0 %.
+En bas du tableau, Loterie Nationale du Bénin cède 3,7 %, Sucrivoire CI 3,3 % et TotalEnergies Marketing Sénégal 1,4 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 1 224 titres, à 37 000 francs CFA, en baisse de 0,2 %.
 
 ## 2:00 · L’actualité du jour
 
