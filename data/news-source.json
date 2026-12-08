@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T04:45:20.347Z",
+ "updatedAt": "2026-12-08T05:00:36.676Z",
  "items": [
   {
    "id": "gn-1flkopz",
@@ -1192,17 +1192,17 @@
    "tries": 1
   },
   {
-   "id": "sika-66072",
+   "id": "gn-32k3mk",
    "title": "Novembre rouge à la BRVM : Les 5 chiffres qui expliquent une correction d’une ampleur inédite",
-   "summary": "Novembre aura profondément marqué le parcours de la BRVM. Après quelques tentatives de reprise en début de mois, la pla...",
-   "url": "https://www.sikafinance.com/marches/novembre-rouge-a-la-brvm-les-5-chiffres-qui-expliquent-une-correction-dune-ampleur-inedite_66072",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVGd1ZnltNUJETHFDcUlraGdrRlY1LWRaVVpUTjY0WmtZdEs3SVJRZFNQTnV0RlZVbEhOa09WQjR3eVRxUE5wTlFMY0E4NlBmUEVMazQ1V3NWcWZZaWNUUi1SYzA3UmxaOWtLbDN1X3lMZDRuV1RSMGFDbXYwWmdPenc2Q1VOUUN2UzZhM1E3Y3pfMTdJVTdGamlrRzNuaVdFOW9BMVkzanhaV2hoNmJ0RmdUV3dKRWRFeU1MajJ5QU9IVERyWHRlVDVXNHI?oc=5",
    "image": null,
    "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-12-02T07:35:00Z",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-02T08:11:26.000Z",
    "symbols": [],
-   "status": "done",
+   "status": "skip",
    "tries": 1
   },
   {
