@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-08T16:45:20.865Z",
+ "updatedAt": "2026-12-08T17:01:45.031Z",
  "items": [
+  {
+   "id": "gn-1imgxj",
+   "title": "UEMOA : la BRVM lance une académie de formation",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlJYLVlWWHVZS2s1bm5lRTFGLXNKb3Vfbmhiem14blY5RGEwODhkZE1hS1R5b255aEo2OVZnOXFPY08tVUtwc0JwVl90c09sWEh1YVlVNTlHei1SZWJxMWEwa0x5UHNUSUx0QTJjdUhNZ25rR09hbDV5bW9qWldrbHRkOTFHTzJPM0E?oc=5",
+   "image": null,
+   "source": "APAnews - Agence de Presse Africaine",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-08T16:54:45.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66226",
+   "title": "BRVM : Solibra soutient à un marché en quête d'élan",
+   "summary": "Une séance sans véritable élan s'est dessinée à la BRVM ce mardi, les indices phares parvenant à se maintenir dans le v...",
+   "url": "https://www.sikafinance.com/marches/brvm-solibra-soutient-a-un-marche-en-quete-d-elan_66226",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T16:39:00Z",
+   "symbols": [
+    "SLBC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66227",
+   "title": "Côte d’Ivoire : Éducation, santé, transports… les grandes priorités du budget 2027",
+   "summary": "La Côte d'Ivoire prévoit de consacrer 18 466,1 milliards FCFA au financement de ses dépenses publiques en 2027, s...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-education-sante-transports-les-grandes-priorites-du-budget-2027_66227",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T16:28:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66222",
    "title": "Côte d’Ivoire : Ces entreprises à capitaux locaux qui ont généré le plus de richesse en 2025",
@@ -4312,48 +4356,6 @@
    "publishedAt": "2026-11-17T13:36:52.000Z",
    "symbols": [],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "sika-65786",
-   "title": "Nigeria : L’inflation recule à 14 % en octobre, malgré les pressions alimentaires",
-   "summary": "L'inflation poursuit son ralentissement au Nigeria, où la hausse annuelle des prix à la consommation est ressort...",
-   "url": "https://www.sikafinance.com/marches/nigeria-linflation-recule-a-14-en-octobre-malgre-les-pressions-alimentaires_65786",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-17T13:23:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1bceobr",
-   "title": "BRVM : Edoh Kossi Amenounve récompensé pour son leadership dans les services financiers en Afrique",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZk5FTFVQcV8yTjhJR1RsdFUyWXFPdnluLXYtdTQ2Z2JWcjNEdjRmeC1BMWlac25CWjdFZnZHRnZ4LWk0TFcxY2dMNUQ0Tk1BcU9RaTRXQ29QanJmRkU4SnpXUlkxUUQyMzM5ckVnMEpiOFJaSmFtbnRBVm1vcVlJOXM3bEVvLS0zWUJXM3NSNG8xZVlUa01sdWxlaHJ1aGJYWS1kbVNjZmVXUE5HYlBScnNTeUJRaUdZUmdGemhDNGk?oc=5",
-   "image": null,
-   "source": "LACTUACHO.COM",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-17T13:17:16.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65782",
-   "title": "Avec un niveau d’exportations de 9 400 milliards FCFA à fin juin, la Côte d’Ivoire vend désormais deux fois plus qu’elle n’achète",
-   "summary": "Sur la balance commerciale ivoirienne, un plateau pèse désormais deux fois plus lourd que l'autre. Au premier semestre ...",
-   "url": "https://www.sikafinance.com/marches/avec-un-niveau-dexportations-de-9-400-milliards-fcfa-a-fin-juin-la-cote-divoire-vend-desormais-deux-fois-plus-quelle-nachete_65782",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-17T12:30:00Z",
-   "symbols": [],
-   "status": "done",
    "tries": 1
   }
  ]

@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 8 décembre 2026
 
-> Script généré automatiquement le 2026-12-08 à 16:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (563 mots).
+> Script généré automatiquement le 2026-12-08 à 17:01 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (559 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La Bourse régionale des valeurs mobilières renoue avec une tendance haussière
 Cette dynamique haussière se reflète dans les indicateurs globaux. L'indice BRVM-Composite, qui mesure la performance d'ensemble du marché, a enregistré un rebond de 7,76 %, terminant la période à 488,53 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-L'AFC injecte 306 millions USD pour moderniser les réseaux électriques. L'Africa Finance Corporation investit 306 millions de dollars pour prendre le contrôle de Gridworks et accélérer le développement des infrastructures électriques africaines.
-Cybersécurité bancaire : La Commission de l'UMOA fixe de nouvelles exigences aux établissements. La Commission Bancaire de l'UMOA a adopté une circulaire imposant une gouvernance renforcée de la cybersécurité dans les banques dès le 1ᵉʳ janvier 2027, après de récentes attaques dans la région.
+La Bourse régionale des valeurs mobilières inaugure sa nouvelle académie. La BRVM se dote d'une structure dédiée à l'apprentissage pour renforcer les compétences sur le marché financier régional.
+Côte d'Ivoire : Un budget 2027 tourné vers l'éducation, la santé et les infrastructures. Le gouvernement ivoirien a dévoilé un projet de budget 2027 de 18 466,1 milliards FCFA, marquant une hausse de 6,4 % axée sur le développement humain et les investissements publics.
 
 ## 3:15 · Le mot de la fin
 
