@@ -1,6 +1,23 @@
 {
- "updatedAt": "2026-12-08T15:30:29.371Z",
+ "updatedAt": "2026-12-08T15:45:20.987Z",
  "items": [
+  {
+   "id": "pin-app-google-play",
+   "title": "📌 C'est officiel : BRVMexa est disponible sur Google Play",
+   "summary": "Gratuite, en français et sans publicité : cours de la BRVM, alertes, dividendes, simulateur et leçons de David. Le même compte que sur le site. Bientôt disponible sur l'App Store. Touchez pour en savoir plus.",
+   "url": "https://www.brvmexa.com/actualites/a/brvmexa-google-play/",
+   "image": "https://www.brvmexa.com/assets/img/og/pin-google-play.webp",
+   "source": "⭐ BRVMexa · Épinglé",
+   "category": "Application",
+   "premium": false,
+   "publishedAt": "2026-12-08T15:45:00Z",
+   "symbols": [
+    "GRATUIT",
+    "ANDROID",
+    "GOOGLE PLAY"
+   ],
+   "pinned": true
+  },
   {
    "id": "pin-lemag-n2",
    "title": "📌 LE MAG BRVMexa N°2 - Novembre est disponible : téléchargez-le gratuitement",
