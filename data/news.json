@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T10:45:25.404Z",
+ "updatedAt": "2026-12-08T11:00:26.891Z",
  "items": [
   {
    "id": "pin-lemag-n2",
@@ -17,6 +17,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66210",
+   "title": "Nigéria : La BAD lance le projet HORTISUN pour structurer la filière tomate",
+   "summary": "La Banque africaine de développement déploie 990 000 dollars pour soutenir 30 000 producteurs de tomates dans l'État de Kaduna, visant à réduire les pertes post-récolte et renforcer l'agro-industrie nigériane.",
+   "body": [
+    "Le projet HORTISUN, doté d'une enveloppe de 575 millions FCFA (990 000 dollars), a été officiellement lancé le 7 décembre. Financée par le Fonds d'assistance au secteur privé africain et pilotée par l'organisation WEWE, cette initiative cible l'État de Kaduna. Elle ambitionne d'accompagner 30 000 producteurs et entreprises agroalimentaires en améliorant les circuits de commercialisation, les capacités de stockage et l'accès aux technologies agricoles durables.",
+    "Cette intervention répond à un déficit structurel marqué : avec une production annuelle de 1,8 million de tonnes pour une demande de 3,1 millions, le Nigéria subit des pertes après récolte atteignant 50 %. En renforçant les maillons de la chaîne de valeur, le programme cherche à limiter la dépendance aux importations de pâte de tomates, tout en favorisant l'insertion économique des jeunes et des femmes au sein de ce bassin agricole stratégique."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66210",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T10:45:00Z",
+   "writtenAt": "2026-12-08T11:00:26.888Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/nigeria-la-bad-entend-structurer-la-filiere-tomate-et-soutenir-30-000-producteurs_66210",
+    "title": "Nigéria : La BAD entend structurer la filière tomate et soutenir 30 000 producteurs"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66208",
@@ -3769,30 +3793,6 @@
     "name": "AGENCE ECOFIN",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdHF0dGlZUkt3bVhmSWl1YlBNNHlZUm9IUWxaRnhOV3Fock5IRFEtMVl3NkMtX2xKY3hOcVFPSk5MUjhHVUZiZDZMbVc5dDRLZmJ6VWtQdHFOT25tQzdxRjBSdVF5YmFGUW5FaW9VenVoS3pVdjFFcnlhV1oza3NYTldOVzdIaE01bnpLSTZSX1EySnBnNFF0S21XOFBYQVBvM3hWeXNvb3FQZ0Y0dG1tSUFZSWp4dzAxaFJoRjZuLXVtS01McHdN?oc=5",
     "title": "BRVM : 4,9 milliards $ de capitalisation perdus en dix séances de baisse"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-65984",
-   "title": "Côte d'Ivoire : dix entreprises franchissent le cap des 100 milliards FCFA de revenus en 2025",
-   "summary": "Dix sociétés ivoiriennes ont atteint un palier historique en 2025 en dépassant pour la première fois la barre des 100 milliards FCFA de chiffre d'affaires.",
-   "body": [
-    "L'année 2025 marque un tournant pour le tissu économique ivoirien. Un groupe de dix entreprises a réussi l'exploit de dépasser, pour la toute première fois, le seuil symbolique des 100 milliards FCFA de chiffre d'affaires.",
-    "Cette performance concerne des acteurs issus de secteurs variés, allant de l'agro-industrie et de la distribution aux infrastructures, en passant par le segment dynamique des jeux en ligne."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-65984",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-26T18:00:00Z",
-   "writtenAt": "2026-11-26T18:15:24.950Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-ces-10-plus-grandes-entreprises-ayant-depasse-pour-la-1ere-fois-les-100-milliards-fcfa-de-chiffre-daffaires-en-2025_65984",
-    "title": "Côte d’Ivoire : Ces 10 plus grandes entreprises ayant dépassé pour la 1ère fois les 100 milliards FCFA de chiffre d’affaires en 2025"
    },
    "rewritten": true
   }

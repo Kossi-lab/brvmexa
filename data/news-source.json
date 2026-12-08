@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-08T10:45:25.401Z",
+ "updatedAt": "2026-12-08T11:00:26.889Z",
  "items": [
+  {
+   "id": "sika-66210",
+   "title": "Nigéria : La BAD entend structurer la filière tomate et soutenir 30 000 producteurs",
+   "summary": "La Banque africaine de développement (BAD) renforce son engagement en faveur de la transformation agricole au Nigéria. ...",
+   "url": "https://www.sikafinance.com/marches/nigeria-la-bad-entend-structurer-la-filiere-tomate-et-soutenir-30-000-producteurs_66210",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T10:45:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66208",
    "title": "Dangote accélère sa conquête du marché africain avec plus de 410 000 barils/jour de carburant exportés en novembre",
@@ -88,6 +102,22 @@
    "symbols": [],
    "status": "skip",
    "tries": 1
+  },
+  {
+   "id": "gn-1apynbn",
+   "title": "Air Liquide Côte d'Ivoire (SIVC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TU9WZUExelpvaEV5MlVDV0Y5blVQalVYRmVkWXFWUVVvS3RZUXctR1dObXR5di1GeFoyc2lTN0dmNTgzbEpYVGtWdVpod0FrS0Jfc0hCcmZGTmhYakpnNEZWM3Nrdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-08T06:12:06.000Z",
+   "symbols": [
+    "SIVC"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-1flkopz",
@@ -4320,34 +4350,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-17T05:18:54.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-19eepi",
-   "title": "Le directeur général de la BRVM, Edoh Kossi Aménounvé, distingué aux Global Banking & Markets Awards Africa 2026",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLWhIYTJ0dkNiLXFwYmw4S0pMZ1FQa2p0VWF4UHY3UGMzT2ZWS3RTajJJV1RjRDU4VEFxNWhMSWRVOTJqcW1Eazk0UHNscGVqVHFCQzgwd2h0UHVBcUg4OWZjRUVfYno2b1RRb0tqcC1HWVlGNTJXUU00N0lzVWZrNllEQWxEejZERnBLalZySE13QVVpWkdlLVhiOVJWQ09tZnZ1OFlFdUtENmZKOENyUXFZek1KeUxPM19EVUdPVWQ3LUY3QmRSem1lQW1PYWk0c1g1QVlWcF9tUHBJcWg5d1BQbVVrQQ?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-16T18:13:32.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65763",
-   "title": "Marchés émergents : 1 000 milliards USD en jeu pour financer la prochaine génération de croissance",
-   "summary": "Le prochain grand gisement de rendement financier pourrait se trouver là où les capitaux internationaux restent ...",
-   "url": "https://www.sikafinance.com/marches/marches-emergents-1-000-milliards-usd-en-jeu-pour-financer-la-prochaine-generation-de-croissance_65763",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-16T17:19:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
