@@ -258,7 +258,7 @@
     '</div>' +
     '<p class="mb-apps-t"><b>Le site et l’application sont liés.</b> Connectez-vous une seule fois avec le même compte : vos alertes, votre Premium, vos tracés et Le Mag vous suivent de l’ordinateur au téléphone.</p>' +
     '<div class="mb-stores">' +
-      '<span class="store is-soon" aria-disabled="true">' + PLAY + '<span><small>Bientôt sur</small><strong>Google Play</strong></span></span>' +
+      '<a class="store" href="https://play.google.com/store/apps/details?id=com.brvmexa.app" target="_blank" rel="noopener" aria-label="Télécharger BRVMexa sur Google Play">' + PLAY + '<span><small>Disponible sur</small><strong>Google Play</strong></span></a>' +
       '<span class="store is-soon" aria-disabled="true">' + APPLE + '<span><small>Bientôt dans</small><strong>l’App Store</strong></span></span>' +
     '</div></div>';
 

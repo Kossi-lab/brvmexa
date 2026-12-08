@@ -106,7 +106,7 @@
 
     // Application
     { c: 'app', q: 'Où télécharger l’application ?', k: 'telecharger application app android iphone google play app store',
-      a: 'L’application BRVMexa arrive sur <b>Google Play</b> et l’<b>App Store</b>. Toutes les informations sont sur la page Application.',
+      a: 'L’application BRVMexa est <b>disponible sur Google Play</b> : <a href="https://play.google.com/store/apps/details?id=com.brvmexa.app" target="_blank" rel="noopener">télécharger BRVMexa</a>. Elle sera bientôt disponible sur l’<b>App Store</b>. Toutes les informations sont sur la page Application.',
       go: ['/application/', '#telecharger', 'Ici, pour télécharger l’application.'] },
     { c: 'app', q: 'C’est quoi le simulateur de bourse ?', k: 'simulateur virtuel entrainer sans risque portefeuille 10 millions',
       a: 'Dans l’application, vous recevez <b>10 millions FCFA virtuels</b> pour acheter et vendre des actions de la BRVM aux vrais cours, <b>sans risquer un franc</b>.',
