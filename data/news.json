@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T17:31:01.507Z",
+ "updatedAt": "2026-12-08T17:45:31.391Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66230",
+   "title": "Ghana : un investissement de 500 millions USD pour moderniser le réseau électrique d'ici 2030",
+   "summary": "Le gouvernement ghanéen débloque 290 milliards FCFA pour optimiser son réseau électrique entre 2027 et 2030, visant à réduire les pertes d'énergie et à fiabiliser l'approvisionnement des ménages et des entreprises.",
+   "body": [
+    "Le ministre des Finances, Cassiel Ato Forson, a annoncé le 8 décembre à Accra un plan d'investissement de 500 millions de dollars, soit 290 milliards FCFA, dédié à la modernisation du réseau de transport et de distribution d'électricité. Intégré au programme « Nouvelle Économie », ce projet quadriennal ambitionne de limiter les déperditions d'énergie lors de l'acheminement et de renforcer la disponibilité de l'électricité pour les acteurs économiques.",
+    "Cette initiative s'inscrit dans une stratégie globale incluant la construction d'une centrale à gaz de 1 450 MW, dont 600 MW devraient être opérationnels en 2028, ainsi que le déploiement de deux millions de compteurs prépayés d'ici fin 2027. Ces mesures visent à pallier les faiblesses structurelles d'un secteur qui a accusé un déficit financier de 1,4 milliard de dollars en 2025, avec un taux de recouvrement des factures limité à 86 %."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66230",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T17:33:00Z",
+   "writtenAt": "2026-12-08T17:45:31.387Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/ghana-500-millions-usd-prevus-pour-moderniser-le-reseau-electrique-entre-2027-et-2030_66230",
+    "title": "Ghana : 500 millions USD prévus pour moderniser le réseau électrique entre 2027 et 2030"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1ob71gy",
@@ -3785,37 +3809,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-les-recettes-dexportation-de-lanacarde-franchissent-le-cap-des-1-000-milliards-fcfa-en-2025_66007",
     "title": "Côte d’Ivoire : Les recettes d’exportation de l’anacarde franchissent le cap des 1 000 milliards FCFA en 2025"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66006",
-   "title": "BRVM : Les valeurs financières soutiennent le marché dans une séance d'hésitation",
-   "summary": "La Bourse régionale affiche une tendance contrastée ce 27 novembre, marquée par le repli des grandes capitalisations compensé par la bonne tenue des titres bancaires.",
-   "body": [
-    "Le marché financier régional a connu une séance mitigée ce jeudi. Si l'indice BRVM-Composite a reculé de 0,05 % pour atteindre 453,34 points et le BRVM-Prestige a fléchi de 0,81 %, l'indice BRVM-30 a réussi à progresser de 0,06 % à 219,46 points. Avec 21 valeurs en hausse contre 20 en baisse, l'activité boursière reflète une certaine indécision des investisseurs, pour un volume total de transactions s'élevant à 1,26 milliard FCFA.",
-    "La séance a été marquée par le repli de Sonatel Sénégal, dont la capitalisation boursière a diminué de 115 milliards FCFA, pesant sur la tendance générale. Parmi les baisses les plus significatives, SIB a chuté de 7,36 %, suivie par Servair Abidjan CI (-7,34 %) et TotalEnergies Marketing Sénégal (-5,29 %). À l'inverse, le secteur financier a tiré son épingle du jeu : Bank of Africa Burkina Faso a bondi de 7,50 %, SAFCA a progressé de 7,41 % et Bank of Africa Niger a gagné 5,27 %."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66006",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-27T16:54:00Z",
-   "writtenAt": "2026-11-27T17:00:31.802Z",
-   "symbols": [
-    "ABJC",
-    "BOABF",
-    "BOAN",
-    "SAFC",
-    "SNTS",
-    "TTLS"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-boa-burkina-faso-et-safca-donnent-du-relief-a-une-seance-en-demi-teinte_66006",
-    "title": "BRVM : BOA Burkina Faso et SAFCA donnent du relief à une séance en demi-teinte"
    },
    "rewritten": true
   }

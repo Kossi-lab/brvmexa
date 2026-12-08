@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 8 décembre 2026
 
-> Script généré automatiquement le 2026-12-08 à 17:31 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (559 mots).
+> Script généré automatiquement le 2026-12-08 à 17:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (566 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La Bourse régionale des valeurs mobilières renoue avec une tendance haussière
 Cette dynamique haussière se reflète dans les indicateurs globaux. L'indice BRVM-Composite, qui mesure la performance d'ensemble du marché, a enregistré un rebond de 7,76 %, terminant la période à 488,53 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Ghana : un investissement de 500 millions USD pour moderniser le réseau électrique d'ici 2030. Le gouvernement ghanéen débloque 290 milliards FCFA pour optimiser son réseau électrique entre 2027 et 2030, visant à réduire les pertes d'énergie et à fiabiliser l'approvisionnement des ménages et des entreprises.
 WATEC se prépare à une introduction en Bourse majeure à Casablanca. WATEC prépare son entrée sur le marché boursier marocain avec un projet de levée de fonds s'élevant à 77,3 millions de dollars.
-La BOAD et HEC Paris diplôment 22 femmes cadres dans le cadre du programme YENNENGA. Vingt-deux collaboratrices de la BOAD ont validé un parcours de leadership certifiant conçu avec HEC Paris pour favoriser leur accession aux postes de décision.
 
 ## 3:15 · Le mot de la fin
 

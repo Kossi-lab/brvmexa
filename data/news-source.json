@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-08T17:31:01.504Z",
+ "updatedAt": "2026-12-08T17:45:31.388Z",
  "items": [
+  {
+   "id": "sika-66230",
+   "title": "Ghana : 500 millions USD prévus pour moderniser le réseau électrique entre 2027 et 2030",
+   "summary": "Le Ghana prévoit de consacrer 500 millions de dollars, soit 290 milliards FCFA, à la modernisation de son réseau électr...",
+   "url": "https://www.sikafinance.com/marches/ghana-500-millions-usd-prevus-pour-moderniser-le-reseau-electrique-entre-2027-et-2030_66230",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T17:33:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1ob71gy",
    "title": "Casablanca : WATEC prépare son entrée en Bourse avec une levée équivalente à 77,3 millions de dollars",
@@ -10,7 +24,7 @@
    "source": "Financial Afrik",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-08T17:12:28.000Z",
+   "publishedAt": "2026-12-08T17:16:34.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4338,20 +4352,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-17T18:32:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65795",
-   "title": "Afrique : La BAD rehausse à 4,6% la prévision de croissance en 2026, mais 3 défis conditionnent la prospérité",
-   "summary": "Le continent avait pourtant tout pour caler. Une guerre au Moyen-Orient qui renchérit le baril, une planète qui carbure...",
-   "url": "https://www.sikafinance.com/marches/afrique-la-bad-rehausse-a-4-6-la-prevision-de-croissance-en-2026-mais-3-defis-conditionnent-la-prosperite_65795",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-17T17:11:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
