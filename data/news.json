@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T18:45:29.888Z",
+ "updatedAt": "2026-12-08T19:00:29.819Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -260,6 +260,30 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-education-sante-transports-les-grandes-priorites-du-budget-2027_66227",
     "title": "Côte d’Ivoire : Éducation, santé, transports… les grandes priorités du budget 2027"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-5vzarj",
+   "title": "Lancement officiel de la Brvm Academy pour renforcer l'éducation financière dans l'Uemoa",
+   "summary": "La Bourse régionale des valeurs mobilières a inauguré sa nouvelle plateforme éducative, la Brvm Academy, afin de promouvoir la culture boursière au sein de l'espace Uemoa.",
+   "body": [
+    "Le 8 décembre 2026, la Bourse régionale des valeurs mobilières (BRVM) a officialisé le déploiement de la Brvm Academy. Cette initiative vise à améliorer la compréhension des mécanismes financiers auprès du public de la zone Uemoa.",
+    "Ce programme pédagogique a pour ambition de démocratiser l'accès aux connaissances liées aux marchés financiers. Il s'inscrit dans une volonté de structurer et d'accompagner le développement de la culture boursière dans l'ensemble des pays membres de l'Union."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-5vzarj",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-08T15:17:00.000Z",
+   "writtenAt": "2026-12-08T19:00:29.816Z",
+   "symbols": [],
+   "origin": {
+    "name": "FratMat",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbGUwY0IzT0FFMmxRdXdsWU5NT3NMVEI0ZzlmYUNETHNjWnJxT3A1eHduS1o5VXo5VXgxQl94UEZHZlItQ1RuR3dLaWpNckZXemp1eVlnclFHa0t3dlEyb3puSXdIdC1hSTdjWU1xTlJNY2tDcTRpNjIzUlpiLXU4RzZoODRiWTFYb19NVXpCX0dvVEEzeWo3aDkxYzNoTG0xTnJJbGF6eDY0U295b1RoNXhYbTJLb1dvUTdiZjRwNXFFekZ1QTk3MGl4ckZPTFBxdmc?oc=5",
+    "title": "Maîtrise de la culture boursière dans l’espace Uemoa : Brvm Academy officiellement lancée"
    },
    "rewritten": true
   },
@@ -3786,30 +3810,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/ia-alertes-de-moodys-sur-les-prix-lelectricite-et-les-equipements-quel-echo-en-afrique-_66010",
     "title": "IA : Alertes de Moody’s sur les prix, l’électricité et les équipements, quel écho en Afrique ?"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66009",
-   "title": "Wave Mobile Money : un milliard de dollars d'économies pour ses utilisateurs",
-   "summary": "Lors de l'événement The Fintech Event à Abidjan, Wave a mis en avant l'impact socio-économique de son modèle tarifaire, permettant d'importantes économies pour ses clients à travers le continent.",
-   "body": [
-    "À l'occasion de The Fintech Event qui s'est tenu le 23 novembre 2026 à Abidjan, Coura Sène, directrice régionale de Wave Mobile Money, a souligné que la politique de tarification à 1% de l'entreprise a permis à ses utilisateurs d'économiser un milliard de dollars en frais de transaction. Cette stratégie vise à favoriser l'inclusion financière en rendant les services numériques plus abordables pour les ménages et les petits entrepreneurs.",
-    "La fintech, qui compte désormais 25 millions d'utilisateurs actifs mensuels dans 12 pays, s'appuie sur un vaste réseau de 50 000 agents et collabore avec plus de 3 millions de commerçants. Forte de cette croissance, l'entreprise insiste sur l'importance d'une collaboration étroite avec les régulateurs financiers et mise sur l'innovation tarifaire pour réduire la dépendance à l'argent liquide au sein de la zone UEMOA, où le taux d'inclusion financière a atteint près de 76% en 2026."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66009",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-27T17:57:00Z",
-   "writtenAt": "2026-11-27T18:07:36.319Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/coura-sene-wave-mobile-money-nos-clients-ont-economise-1-milliard-de-dollars-en-frais-de-transaction_66009",
-    "title": "Coura Sène (Wave mobile money) : ‘’Nos clients ont économisé 1 milliard de dollars en frais de transaction’’"
    },
    "rewritten": true
   }

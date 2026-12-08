@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T18:45:29.880Z",
+ "updatedAt": "2026-12-08T19:00:29.817Z",
  "items": [
   {
    "id": "sika-66232",
@@ -141,6 +141,20 @@
    "publishedAt": "2026-12-08T16:03:00Z",
    "symbols": [],
    "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "gn-5vzarj",
+   "title": "Maîtrise de la culture boursière dans l’espace Uemoa : Brvm Academy officiellement lancée",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbGUwY0IzT0FFMmxRdXdsWU5NT3NMVEI0ZzlmYUNETHNjWnJxT3A1eHduS1o5VXo5VXgxQl94UEZHZlItQ1RuR3dLaWpNckZXemp1eVlnclFHa0t3dlEyb3puSXdIdC1hSTdjWU1xTlJNY2tDcTRpNjIzUlpiLXU4RzZoODRiWTFYb19NVXpCX0dvVEEzeWo3aDkxYzNoTG0xTnJJbGF6eDY0U295b1RoNXhYbTJLb1dvUTdiZjRwNXFFekZ1QTk3MGl4ckZPTFBxdmc?oc=5",
+   "image": null,
+   "source": "FratMat",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-08T15:17:00.000Z",
+   "symbols": [],
+   "status": "done",
    "tries": 1
   },
   {
@@ -4338,20 +4352,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-17T23:22:20.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-3oyq41",
-   "title": "​BRVM : léger repli des principaux indices au démarrage de la semaine, malgré plus de 2,48 milliards FCFA échangés",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSmhaOWwtUXlFTHUzTTRaeVN0TlVzUGFmcFE2am52YjRTUHBieUpZQ18weWNYLXJsT1FkTmRMTVlhVmFGNGdNNkk0eFJWOXBGRVJPb0Q4TFlfdWpLQUFvM3RhNjE1RGNXTnB3d3FqTWFScGxidzRuTnRqZ183UXkyVXBBTkJpVzR3XzBvV3VnLWdfZG1vNTVITG1LRmpBUG9sWFBfSTV3eWh1bW05U3RCLW9RRXVmT0lmdzlmTEZkZ1ZpbU85RU1ITWdwRVZQVFlvTHcxSUd1R1BmRVA2VklYc3E3YktaX1BHcW1kTWllVQ?oc=5",
-   "image": null,
-   "source": "Pressafrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-17T21:05:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
