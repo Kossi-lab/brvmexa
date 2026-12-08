@@ -1,16 +1,23 @@
 {
- "updatedAt": "2026-12-08T10:45:14.057Z",
+ "updatedAt": "2026-12-08T10:48:04.007Z",
  "sessionDate": "2026-12-08",
- "sessionTime": "10:30",
+ "sessionTime": "10:45",
  "source": "brvm.org",
- "transactionsValue": 235585129,
- "capitalisationActions": 19116888222170,
+ "transactionsValue": 283971104,
+ "capitalisationActions": 19121715927650,
  "capitalisationBonds": 13377429674594,
- "advancing": 17,
- "declining": 14,
- "unchanged": 17,
- "totalVolume": 86069,
+ "advancing": 19,
+ "declining": 11,
+ "unchanged": 18,
+ "totalVolume": 108211,
  "gainers": [
+  {
+   "symbol": "ORGT",
+   "shortName": "Oragroup Togo",
+   "close": 2820,
+   "change": 5.82,
+   "volume": 3264
+  },
   {
    "symbol": "UNLC",
    "shortName": "Unilever CI",
@@ -21,30 +28,23 @@
   {
    "symbol": "BOAM",
    "shortName": "BOA Mali",
-   "close": 5600,
-   "change": 3.9,
-   "volume": 2864
-  },
-  {
-   "symbol": "TTLC",
-   "shortName": "TotalEnergies Marketing CI",
-   "close": 2950,
-   "change": 3.51,
-   "volume": 85
-  },
-  {
-   "symbol": "CIEC",
-   "shortName": "CIE Côte d’Ivoire",
-   "close": 4640,
-   "change": 3,
-   "volume": 445
+   "close": 5550,
+   "change": 2.97,
+   "volume": 2959
   },
   {
    "symbol": "CFAC",
    "shortName": "CFAO Motors CI",
    "close": 1285,
    "change": 2.8,
-   "volume": 73
+   "volume": 98
+  },
+  {
+   "symbol": "FTSC",
+   "shortName": "Filtisac CI",
+   "close": 1540,
+   "change": 2.67,
+   "volume": 970
   }
  ],
  "losers": [
@@ -63,25 +63,25 @@
    "volume": 492
   },
   {
-   "symbol": "BOABF",
-   "shortName": "BOA Burkina Faso",
-   "close": 7555,
-   "change": -1.88,
-   "volume": 336
-  },
-  {
-   "symbol": "TTLS",
-   "shortName": "TotalEnergies Marketing Sénégal",
-   "close": 3500,
-   "change": -1.41,
-   "volume": 8601
-  },
-  {
    "symbol": "SMBC",
    "shortName": "SMB CI",
-   "close": 17800,
-   "change": -1.11,
-   "volume": 36
+   "close": 17700,
+   "change": -1.67,
+   "volume": 40
+  },
+  {
+   "symbol": "BBGC",
+   "shortName": "Bridge Bank Group CI",
+   "close": 8200,
+   "change": -1.09,
+   "volume": 1195
+  },
+  {
+   "symbol": "SPHC",
+   "shortName": "SAPH CI",
+   "close": 7600,
+   "change": -0.65,
+   "volume": 130
   }
  ],
  "mostActive": [
@@ -90,35 +90,35 @@
    "shortName": "Société Générale CI",
    "close": 37370,
    "change": 0.8,
-   "volume": 1474
+   "volume": 1603
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 4000,
-   "change": 0,
-   "volume": 10951
+   "close": 3995,
+   "change": -0.12,
+   "volume": 14442
   },
   {
    "symbol": "TTLS",
    "shortName": "TotalEnergies Marketing Sénégal",
-   "close": 3500,
-   "change": -1.41,
-   "volume": 8601
+   "close": 3550,
+   "change": 0,
+   "volume": 8615
   },
   {
    "symbol": "BOAM",
    "shortName": "BOA Mali",
-   "close": 5600,
-   "change": 3.9,
-   "volume": 2864
+   "close": 5550,
+   "change": 2.97,
+   "volume": 2959
   },
   {
-   "symbol": "ORAC",
-   "shortName": "Orange Côte d’Ivoire",
-   "close": 19600,
-   "change": 0,
-   "volume": 481
+   "symbol": "CBIBF",
+   "shortName": "Coris Bank International",
+   "close": 29955,
+   "change": -0.15,
+   "volume": 496
   }
  ]
 }
