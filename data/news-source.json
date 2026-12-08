@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-08T17:01:45.031Z",
+ "updatedAt": "2026-12-08T17:15:39.277Z",
  "items": [
+  {
+   "id": "sika-66228",
+   "title": "Coton : La Côte d’Ivoire pourrait évincer le Burkina Faso et retrouver le 3è rang africain en 2026-2027",
+   "summary": "Le PR-PICA prévoit une récolte de 393 017 tonnes de coton-graine en Côte d'Ivoire, contre 368 916 tonnes au Burki...",
+   "url": "https://www.sikafinance.com/marches/coton-la-cote-divoire-pourrait-evincer-le-burkina-faso-et-retrouver-le-3e-rang-africain-en-2026-2027_66228",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-08T16:59:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1imgxj",
    "title": "UEMOA : la BRVM lance une académie de formation",
@@ -88,6 +102,20 @@
    "tries": 1
   },
   {
+   "id": "gn-ut5vww",
+   "title": "Quotidien SidwayaMarché boursier : la SA2IF et la BRVM outillent des journalistes pour mieux informer",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS1BmMEo0dXJlVmNUUEhqblFreFc5SnNhMmlfdnZUUERYbWRmVEp3bGQ0SXdBMzNzcEtORHdIMG5KR2V6OW9qYlFNWHRyM2FnSklsZUFpbm1WTWhWUDFQMjQtbHoyNGdsWmZmUWVVTm9ZbkZJUW5zQWd2S05FcUFSX0RIcnpPaTlhaW1rTThac0VBakJfTW5PX25VYXBHVFZCYzlVOFRaUzk2ZFJNaW5VODl6akJYZnBoMVo0?oc=5",
+   "image": null,
+   "source": "Sidwaya",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-08T13:12:51.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "sika-66212",
    "title": "Burkina : L’orpaillage génère 1 877 milliards FCFA et près de 372 000 emplois en 2025",
    "summary": "L'exploitation artisanale de l'or s'affirme comme un poids lourd de l'économie burkinabè. En 2025, le sous-secteur a pr...",
@@ -110,7 +138,7 @@
    "source": "Africtelegraph",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-08T11:07:17.000Z",
+   "publishedAt": "2026-12-08T11:08:35.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4326,36 +4354,6 @@
    "publishedAt": "2026-11-17T15:08:00Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65788",
-   "title": "Côte d’Ivoire : NSIA Asset Management encourage les particuliers à investir progressivement pour se constituer un patrimoine",
-   "summary": "L'accès à l'investissement ne passe pas nécessairement par la mobilisation d'importantes sommes d'argent. Les particuli...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-nsia-asset-management-encourage-les-particuliers-a-investir-progressivement-pour-se-constituer-un-patrimoine_65788",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-17T14:22:00Z",
-   "symbols": [
-    "NSBC"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-svlav6",
-   "title": "Côte d’Ivoire-AIP/Le DG de la BRVM distingué pour sa contribution aux services financiers en Afrique",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeU1ZVURFa3lFLVpGdDVwUWNWUUxNN2FvblJuMXVSYjVVTWIzVWlOZXFGaXR4SXJHemNwR21VenBleERLMHp6bllvSG1QVF9uUlJ1OHpuNXJvc2h6aXpYeEZNd01ITXZaWktreGZLczBwSjhrejh0cU9BMWpxOU1zOE5tTERpc3Y5OTJRTm1LYjZYdl83RE52b1BtcUUyenY3akdMekRURWJkSFJwUDhTNEFhY1NFTkt3OXRZ?oc=5",
-   "image": null,
-   "source": "AIP - Agence Ivoirienne de Presse",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-17T13:36:52.000Z",
-   "symbols": [],
-   "status": "skip",
    "tries": 1
   }
  ]
