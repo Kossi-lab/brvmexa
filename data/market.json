@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-09T14:15:18.422Z",
+ "updatedAt": "2026-12-09T14:18:26.089Z",
  "sessionDate": "2026-12-09",
- "sessionTime": "14:01",
+ "sessionTime": "14:15",
  "source": "brvm.org",
- "transactionsValue": 3750132071,
- "capitalisationActions": 19098118996760,
+ "transactionsValue": 3750531071,
+ "capitalisationActions": 19099654996760,
  "capitalisationBonds": 13381547402187,
  "advancing": 19,
- "declining": 15,
- "unchanged": 14,
- "totalVolume": 735289,
+ "declining": 14,
+ "unchanged": 15,
+ "totalVolume": 735394,
  "gainers": [
   {
    "symbol": "NTLC",
@@ -56,13 +56,6 @@
    "volume": 2127
   },
   {
-   "symbol": "PRSC",
-   "shortName": "Tractafric Motors CI",
-   "close": 3650,
-   "change": -3.95,
-   "volume": 82
-  },
-  {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
    "close": 7750,
@@ -82,6 +75,13 @@
    "close": 20100,
    "change": -3.18,
    "volume": 1940
+  },
+  {
+   "symbol": "SHEC",
+   "shortName": "Vivo Energy CI",
+   "close": 1980,
+   "change": -2.22,
+   "volume": 1617
   }
  ],
  "mostActive": [

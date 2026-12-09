@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-09T14:15:18.422Z",
+ "updatedAt": "2026-12-09T14:18:26.089Z",
  "sessionDate": "2026-12-09",
- "sessionTime": "14:01",
+ "sessionTime": "14:15",
  "source": "brvm.org",
  "items": [
   {
@@ -397,13 +397,13 @@
   {
    "symbol": "PRSC",
    "name": "TRACTAFRIC MOTORS COTE D'IVOIRE",
-   "volume": 82,
+   "volume": 187,
    "prevClose": 3800,
-   "refPrice": 3650,
+   "refPrice": 3800,
    "open": 3800,
-   "close": 3650,
-   "change": -3.95,
-   "changeAbs": -150,
+   "close": 3800,
+   "change": 0,
+   "changeAbs": 0,
    "shortName": "Tractafric Motors CI",
    "sector": "Consommation discrétionnaire",
    "country": "CI",
