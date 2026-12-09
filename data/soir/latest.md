@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 9 décembre 2026
 
-> Script généré automatiquement le 2026-12-09 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (585 mots).
+> Script généré automatiquement le 2026-12-09 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (578 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 9 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de hausses que de baisses.
-BICI Côte d’Ivoire signe la meilleure performance du jour.
+Au programme ce soir : une BRVM en repli, avec nettement plus de hausses que de baisses.
+SAFCA CI signe la meilleure performance du jour.
 Et à la une : BRVM : Solibra porte le marché dans une séance sous le signe de la prudence.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,2 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,08 %, et le BRVM Prestige en hausse de 0,04 %.
-Sur l’ensemble de la séance, 13 actions ont progressé, 4 ont reculé et 31 sont restées stables.
-Côté activité, environ 2,0 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,9 %, tandis que les Industriels ferme la marche, en baisse de 0,8 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 484 points, en baisse de 0,4 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,6 %, et le BRVM Prestige en baisse de 0,7 %.
+Sur l’ensemble de la séance, 17 actions ont progressé, 10 ont reculé et 21 sont restées stables.
+Côté activité, environ 2,1 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,8 %, tandis que l’Énergie ferme la marche, en baisse de 3,9 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, BICI Côte d’Ivoire gagne 4,5 % à 29 785 francs CFA.
-Suivent CIE Côte d’Ivoire, en hausse de 3,5 %, et BIIC Bénin, en hausse de 3,2 %.
-En bas du tableau, Ecobank Transnational (ETI) cède 2,0 %, Africa Global Logistics CI 1,6 % et SOGB CI 0,06 %.
-La valeur la plus échangée du jour est BOA Sénégal, avec 117 358 titres, à 7 990 francs CFA, en hausse de 1,0 %.
+Dans le haut du tableau, SAFCA CI gagne 6,3 % à 3 400 francs CFA.
+Suivent BICI Côte d’Ivoire, en hausse de 4,5 %, et Sicable CI, en hausse de 4,2 %.
+En bas du tableau, Vivo Energy CI cède 7,4 %, TotalEnergies Marketing CI 6,6 % et Orange Côte d’Ivoire 3,1 %.
+La valeur la plus échangée du jour est BOA Sénégal, avec 117 734 titres, à 7 910 francs CFA, stable.
 
 ## 2:00 · L’actualité du jour
 
