@@ -1,6 +1,6 @@
 # BRVMexa Soir — mercredi 9 décembre 2026
 
-> Script généré automatiquement le 2026-12-09 à 14:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-09 à 14:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (563 mots).
 
 ## 0:00 · Générique
@@ -17,11 +17,11 @@ Et à la une : BRVM : Solibra porte le marché dans une séance sous le signe de
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,2 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige en hausse de 0,7 %.
-Sur l’ensemble de la séance, 19 actions ont progressé, 14 ont reculé et 15 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,06 %, et le BRVM Prestige en hausse de 0,6 %.
+Sur l’ensemble de la séance, 17 actions ont progressé, 13 ont reculé et 18 sont restées stables.
 Côté activité, environ 3,8 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,1 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 3,7 %.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,6 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 3,7 %.
 
 ## 1:15 · Le palmarès
 
