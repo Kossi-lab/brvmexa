@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 9 décembre 2026
 
-> Script généré automatiquement le 2026-12-09 à 12:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (558 mots).
+> Script généré automatiquement le 2026-12-09 à 12:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (556 mots).
 
 ## 0:00 · Générique
 
@@ -11,24 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 9 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
-SAFCA CI signe la meilleure performance du jour.
+Nestlé CI signe la meilleure performance du jour.
 Et à la une : BRVM : Solibra porte le marché dans une séance sous le signe de la prudence.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,02 %, et le BRVM Prestige en hausse de 0,2 %.
-Sur l’ensemble de la séance, 20 actions ont progressé, 16 ont reculé et 12 sont restées stables.
-Côté activité, environ 2,3 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 0,6 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,06 %, et le BRVM Prestige en hausse de 0,4 %.
+Sur l’ensemble de la séance, 19 actions ont progressé, 16 ont reculé et 13 sont restées stables.
+Côté activité, environ 2,4 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 0,6 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,3 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, SAFCA CI gagne 5,8 % à 3 385 francs CFA.
-Suivent BICI Côte d’Ivoire, en hausse de 4,5 %, et Sicable CI, en hausse de 4,2 %.
-En bas du tableau, CFAO Motors CI cède 7,0 %, Tractafric Motors CI 4,0 % et Loterie Nationale du Bénin 2,0 %.
-La valeur la plus échangée du jour est BOA Sénégal, avec 118 520 titres, à 7 910 francs CFA, stable.
+Dans le haut du tableau, Nestlé CI gagne 6,6 % à 12 795 francs CFA.
+Suivent SAFCA CI, en hausse de 5,8 %, et BICI Côte d’Ivoire, en hausse de 4,5 %.
+En bas du tableau, CFAO Motors CI cède 7,0 %, Tractafric Motors CI 4,0 % et SITAB CI 3,2 %.
+La valeur la plus échangée du jour est BOA Sénégal, avec 118 571 titres, à 7 910 francs CFA, stable.
 
 ## 2:00 · L’actualité du jour
 
