@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-09T13:15:14.163Z",
+ "updatedAt": "2026-12-09T13:21:24.718Z",
  "sessionDate": "2026-12-09",
- "sessionTime": "13:01",
+ "sessionTime": "13:15",
  "source": "brvm.org",
- "transactionsValue": 2559385415,
- "capitalisationActions": 19093777249220,
+ "transactionsValue": 2582477641,
+ "capitalisationActions": 18996965796020,
  "capitalisationBonds": 13381547402187,
  "advancing": 17,
  "declining": 17,
  "unchanged": 14,
- "totalVolume": 654793,
+ "totalVolume": 662082,
  "gainers": [
   {
    "symbol": "NTLC",
@@ -30,7 +30,7 @@
    "shortName": "Erium CI",
    "close": 1520,
    "change": 4.83,
-   "volume": 2856
+   "volume": 2924
   },
   {
    "symbol": "CABC",
@@ -40,11 +40,11 @@
    "volume": 765
   },
   {
-   "symbol": "BICB",
-   "shortName": "BIIC Bénin",
-   "close": 7400,
-   "change": 3.21,
-   "volume": 1240
+   "symbol": "BOABF",
+   "shortName": "BOA Burkina Faso",
+   "close": 7890,
+   "change": 3.82,
+   "volume": 2651
   }
  ],
  "losers": [
@@ -53,14 +53,7 @@
    "shortName": "CFAO Motors CI",
    "close": 1195,
    "change": -7,
-   "volume": 1561
-  },
-  {
-   "symbol": "SHEC",
-   "shortName": "Vivo Energy CI",
-   "close": 1895,
-   "change": -6.42,
-   "volume": 1374
+   "volume": 1973
   },
   {
    "symbol": "PRSC",
@@ -74,14 +67,21 @@
    "shortName": "SITAB CI",
    "close": 20105,
    "change": -3.16,
-   "volume": 1408
+   "volume": 1829
   },
   {
    "symbol": "BOAB",
    "shortName": "BOA Bénin",
    "close": 8285,
    "change": -2.47,
-   "volume": 1705
+   "volume": 1755
+  },
+  {
+   "symbol": "SHEC",
+   "shortName": "Vivo Energy CI",
+   "close": 1980,
+   "change": -2.22,
+   "volume": 1455
   }
  ],
  "mostActive": [
@@ -90,21 +90,21 @@
    "shortName": "BOA Sénégal",
    "close": 8000,
    "change": 1.14,
-   "volume": 121812
+   "volume": 121852
   },
   {
    "symbol": "TTLS",
    "shortName": "TotalEnergies Marketing Sénégal",
-   "close": 3495,
-   "change": -0.14,
-   "volume": 256799
+   "close": 3500,
+   "change": 0,
+   "volume": 256800
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3995,
-   "change": 0,
-   "volume": 28941
+   "close": 3955,
+   "change": -1,
+   "volume": 29551
   },
   {
    "symbol": "ECOC",
@@ -118,7 +118,7 @@
    "shortName": "Société Ivoirienne de Banque",
    "close": 7500,
    "change": 0,
-   "volume": 8237
+   "volume": 8762
   }
  ]
 }
