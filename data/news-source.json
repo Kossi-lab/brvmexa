@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-09T16:30:26.118Z",
+ "updatedAt": "2026-12-09T16:45:23.265Z",
  "items": [
+  {
+   "id": "sika-66255",
+   "title": "BRVM : Orange CI dope un marché sans véritable direction",
+   "summary": "La BRVM peine à trouver un véritable rythme de progression. Au terme de la séance de ce jeudi, les principaux indices o...",
+   "url": "https://www.sikafinance.com/marches/brvm-orange-ci-dope-un-marche-sans-veritable-direction_66255",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-09T16:32:00Z",
+   "symbols": [
+    "ORAC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66253",
    "title": "Bénin : La BOAD annonce une contribution de 105 milliards FCFA au financement du programme de valorisation de l’eau",
@@ -4336,20 +4352,6 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-11-19T12:47:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65834",
-   "title": "SIREXE 2026 : La Côte d’Ivoire appelle à mutualiser les infrastructures énergétiques à l’échelle africaine",
-   "summary": "Face aux tensions qui fragilisent les approvisionnements en pétrole et en gaz, le vice-Premier ministre ivoirien, Téné ...",
-   "url": "https://www.sikafinance.com/marches/sirexe-2026-la-cote-divoire-appelle-a-mutualiser-les-infrastructures-energetiques-a-lechelle-africaine_65834",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T12:20:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

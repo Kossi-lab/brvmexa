@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T16:30:26.121Z",
+ "updatedAt": "2026-12-09T16:45:23.267Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,38 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66255",
+   "title": "BRVM : Une séance indécise portée par la performance d'Orange Côte d'Ivoire",
+   "summary": "La Bourse régionale des valeurs mobilières a clôturé la séance de ce jeudi dans une dynamique contrastée, marquée par une légère progression des indices principaux.",
+   "body": [
+    "Les indicateurs de la BRVM ont affiché des résultats disparates ce jeudi. Le BRVM-Composite a gagné 0,01 % à 486,28 points et le BRVM-Prestige a progressé de 0,64 % pour atteindre 182,88 points, tandis que le BRVM-30 a fléchi de 0,07 % à 236,26 points. Sur les 30 titres ayant varié, 17 ont clôturé dans le vert, 13 ont subi des pertes et 18 sont demeurés inchangés.",
+    "Orange Côte d'Ivoire a été un moteur essentiel de la séance en apportant 60,26 milliards FCFA à la capitalisation boursière totale. Parmi les meilleures performances, Nestlé CI a progressé de 5,79 % à 12 700 FCFA, suivie par Sicable CI (+4,17 %) et BOA Burkina Faso (+3,82 %). À l'inverse, CFAO Motors CI a enregistré le recul le plus marqué avec une baisse de 7 % à 1 195 FCFA.",
+    "Le volume total des échanges s'est élevé à 3,77 milliards FCFA. Coris Bank International BF a concentré l'activité des investisseurs avec 1,08 milliard FCFA de transactions, représentant près de 28,69 % du montant global. Ce titre a également terminé en baisse de 3,33 % à 29 000 FCFA, illustrant la concentration des opérations sur certaines valeurs phares du marché."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66255",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-09T16:32:00Z",
+   "writtenAt": "2026-12-09T16:45:23.265Z",
+   "symbols": [
+    "BOABF",
+    "CABC",
+    "CBIBF",
+    "CFAC",
+    "NTLC",
+    "ORAC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-orange-ci-dope-un-marche-sans-veritable-direction_66255",
+    "title": "BRVM : Orange CI dope un marché sans véritable direction"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66253",
@@ -3777,30 +3809,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/niger-niamey-menace-de-reprendre-des-gisements-petroliers-a-ses-partenaires-chinois_66037",
     "title": "Niger : Niamey menace de reprendre des gisements pétroliers à ses partenaires chinois"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66036",
-   "title": "Dangote Petroleum Refinery réalise la plus grande introduction en Bourse d'Afrique",
-   "summary": "La raffinerie d'Aliko Dangote a levé 2,04 milliards de dollars lors d'une introduction en Bourse historique, visant à doubler sa capacité de production pétrolière.",
-   "body": [
-    "Dangote Petroleum Refinery and Petrochemicals FZE a marqué l'histoire financière africaine en mobilisant 2 798 milliards de nairas, soit environ 2,04 milliards de dollars, auprès de 3,7 millions d'investisseurs. Face à une forte demande, l'entreprise a activé une option de surallocation de 30 %. Le début des cotations à la Bourse du Nigeria est fixé au 1er décembre, avec une capitalisation boursière estimée à 48 milliards de dollars, positionnant le groupe comme la première capitalisation du continent.",
-    "Cette levée de fonds servira à financer l'expansion du complexe de Lekki, avec pour objectif de porter la capacité de traitement de 700 000 à 1,4 million de barils par jour d'ici trois ans. Aliko Dangote, qui conserve 83,6 % du capital, renforce ainsi son influence dans le secteur énergétique. Cette montée en puissance industrielle est stratégique pour le Nigeria, visant à accroître la sécurité énergétique nationale et à accroître les exportations de produits raffinés."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66036",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-30T15:40:00Z",
-   "writtenAt": "2026-11-30T16:00:49.095Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/nigeria-dangote-leve-2-milliards-usd-en-bourse-pour-financer-le-doublement-de-sa-raffinerie_66036",
-    "title": "Nigeria : Dangote lève 2 milliards USD en Bourse pour financer le doublement de sa raffinerie"
    },
    "rewritten": true
   }
