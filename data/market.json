@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-09T13:30:17.243Z",
+ "updatedAt": "2026-12-09T13:33:25.490Z",
  "sessionDate": "2026-12-09",
  "sessionTime": "13:15",
  "source": "brvm.org",
  "transactionsValue": 2582477641,
- "capitalisationActions": 18996965796020,
+ "capitalisationActions": 19123322831320,
  "capitalisationBonds": 13381547402187,
- "advancing": 17,
- "declining": 17,
+ "advancing": 20,
+ "declining": 14,
  "unchanged": 14,
- "totalVolume": 662082,
+ "totalVolume": 682052,
  "gainers": [
   {
    "symbol": "NTLC",
@@ -44,7 +44,7 @@
    "shortName": "BOA Burkina Faso",
    "close": 7890,
    "change": 3.82,
-   "volume": 2651
+   "volume": 2656
   }
  ],
  "losers": [
@@ -53,28 +53,28 @@
    "shortName": "CFAO Motors CI",
    "close": 1195,
    "change": -7,
-   "volume": 1973
+   "volume": 1985
   },
   {
    "symbol": "PRSC",
    "shortName": "Tractafric Motors CI",
    "close": 3650,
    "change": -3.95,
-   "volume": 52
+   "volume": 76
+  },
+  {
+   "symbol": "BBGC",
+   "shortName": "Bridge Bank Group CI",
+   "close": 7750,
+   "change": -3.73,
+   "volume": 7529
   },
   {
    "symbol": "STBC",
    "shortName": "SITAB CI",
    "close": 20105,
    "change": -3.16,
-   "volume": 1829
-  },
-  {
-   "symbol": "BOAB",
-   "shortName": "BOA Bénin",
-   "close": 8285,
-   "change": -2.47,
-   "volume": 1755
+   "volume": 1834
   },
   {
    "symbol": "SHEC",
@@ -97,14 +97,14 @@
    "shortName": "TotalEnergies Marketing Sénégal",
    "close": 3500,
    "change": 0,
-   "volume": 256800
+   "volume": 256840
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3955,
-   "change": -1,
-   "volume": 29551
+   "close": 4000,
+   "change": 0.13,
+   "volume": 34573
   },
   {
    "symbol": "ECOC",
@@ -116,9 +116,9 @@
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
-   "close": 7500,
-   "change": 0,
-   "volume": 8762
+   "close": 7550,
+   "change": 0.67,
+   "volume": 8772
   }
  ]
 }
