@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-09T09:30:40.370Z",
+ "updatedAt": "2026-12-09T09:45:29.253Z",
  "items": [
+  {
+   "id": "gn-ba8qx7",
+   "title": "La Bourse, comment ça marche ?",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRFVBVVFtODQ4SWNRX1Fvd1JLREk1UUtibzNuUG9GZ0RUMkx1YmNwaXJhZmkyRWRIRl8zMXc3MkRyMUJlTXNJZktSWEdSMVFFRU45LW1OeVdhT0hSb0dYblEweV96TWlrVTFLc1VlR3Jta29rYzZZeklJemtYZjB5LWo2OUg0Qlg2bGJKemxiVUZQWDJyNGc?oc=5",
+   "image": null,
+   "source": "République Togolaise",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T09:36:06.000Z",
+   "symbols": [],
+   "status": "skip",
+   "tries": 1
+  },
   {
    "id": "gn-nzh7yi",
    "title": "Marché financier ouest-africain : la BRVM crée six parcours spécialisés pour les professionnels",
@@ -4334,20 +4348,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-18T16:44:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65816",
-   "title": "Gazoduc transsaharien : Le Niger accélère les préparatifs pour capter les retombées économiques du projet",
-   "summary": "Le Niger veut accélérer la concrétisation du Gazoduc transsaharien (TSGP) et se positionner comme un acteur incontourna...",
-   "url": "https://www.sikafinance.com/marches/gazoduc-transsaharien-le-niger-accelere-les-preparatifs-pour-capter-les-retombees-economiques-du-projet_65816",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-18T15:12:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
