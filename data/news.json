@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T22:45:21.940Z",
+ "updatedAt": "2026-12-09T23:00:30.986Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-dmtuff",
+   "title": "La BRVM inaugure BRVM Academy pour renforcer l'éducation financière dans l'UEMOA",
+   "summary": "La Bourse régionale des valeurs mobilières déploie une nouvelle plateforme numérique axée sur la formation aux marchés financiers et aux métiers de la finance.",
+   "body": [
+    "Dans le cadre de ses initiatives pour le développement du marché financier régional, la BRVM a officiellement lancé, ce 9 décembre 2026, son portail baptisé BRVM Academy. Cet outil pédagogique vise à améliorer les connaissances des investisseurs et du grand public sur le fonctionnement des marchés de capitaux.",
+    "En plus de la vulgarisation financière, cette plateforme propose des ressources spécialisées dédiées aux métiers du secteur. Ce lancement marque une étape supplémentaire dans la stratégie de la Bourse pour accompagner les acteurs de l'UEMOA dans leur montée en compétence technique."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-dmtuff",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T20:03:00.000Z",
+   "writtenAt": "2026-12-09T23:00:30.982Z",
+   "symbols": [],
+   "origin": {
+    "name": "leFaso.net - L'actualité au Burkina Faso",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSbk9iVG1RcTZhOGdUaU9aM3NsNVAyMENNY1lOOGdpZzYxM3ptZmxpTzVMaDJmbnFGb0FvcVdxd21QMUhNTEN2WXJDdXVoRnIyWkEw?oc=5",
+    "title": "UEMOA : La Bourse régionale lance BRVM Academy, une plateforme dédiée à l’éducation financière et aux métiers des marchés de capitaux"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-15368yr",
@@ -3777,32 +3801,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-l-opv-de-coris-ci-ravive-les-couleurs-du-marche_66038",
     "title": "BRVM: L'OPV de Coris CI ravive les couleurs du marché"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1fe8oh1",
-   "title": "Performance boursière remarquable pour Coris Bank Côte d’Ivoire à la BRVM",
-   "summary": "L'action Coris Bank Côte d’Ivoire enregistre une progression significative sur le marché financier régional ce 30 novembre 2026.",
-   "body": [
-    "La séance de cotation de ce lundi 30 novembre 2026 a été marquée par une dynamique haussière notable pour le titre Coris Bank Côte d’Ivoire au sein de la Bourse régionale des valeurs mobilières.",
-    "Cette évolution positive de la valeur de l'établissement bancaire intervient dans un contexte de mouvements marqués sur les places boursières de l'Union économique et monétaire ouest-africaine."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1fe8oh1",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-30T16:24:33.000Z",
-   "writtenAt": "2026-11-30T16:30:30.575Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Financial Afrik",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbDR3ZktMeDZQcENTREd5OHlwQzJSZllOVzZNbFNkaFZsMnFtSXFpWWFjMHA0T0Qwd0c2UTF4Ukx1VWdlbTdEczN5NFJMOFRmRGM0bkhXYzdfb01GbmplVnV3eTdTTnRIUm92ajBBenF6ZmtrdWdyVDlWQy0ybDlaV1hORXFtcnJYTjBWTERKdUNPdFVPb1N1Q3ZidG5DMXA1bWxrVmtXM0pHR3BsMVNYMmhaRFhldkFC?oc=5",
-    "title": "Coup de Trafalgar à la BRVM : Coris Bank Côte d’Ivoire franchit le mur du son"
    },
    "rewritten": true
   }

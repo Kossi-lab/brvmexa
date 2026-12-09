@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T22:45:21.938Z",
+ "updatedAt": "2026-12-09T23:00:30.983Z",
  "items": [
   {
    "id": "gn-1s7r45p",
@@ -13,6 +13,20 @@
    "publishedAt": "2026-12-09T21:03:06.000Z",
    "symbols": [],
    "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "gn-dmtuff",
+   "title": "UEMOA : La Bourse régionale lance BRVM Academy, une plateforme dédiée à l’éducation financière et aux métiers des marchés de capitaux",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSbk9iVG1RcTZhOGdUaU9aM3NsNVAyMENNY1lOOGdpZzYxM3ptZmxpTzVMaDJmbnFGb0FvcVdxd21QMUhNTEN2WXJDdXVoRnIyWkEw?oc=5",
+   "image": null,
+   "source": "leFaso.net - L'actualité au Burkina Faso",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T20:03:00.000Z",
+   "symbols": [],
+   "status": "done",
    "tries": 1
   },
   {
@@ -4336,20 +4350,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-19T16:28:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-13y7fcp",
-   "title": "BRVM : Les 500 points cèdent face à un marché hésitant",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNHlVbzlOOWRkMFlZRjExWDR5Ri0zUlhISnRkYzRmQy04VEdGbjlIX2NMel9MYTdKdnJsUVRHR2dfbm1TZkdOcWs5WWlGanFZOGczZFYyMTNrZmFNcFpKcWUzT0lOR1dFWGdZSU5Qb0RpbEQ0QlZVYmlGQ01SelQxUHViekNzOWpBYU5QUG9KUTNldmZMMnhGMHhB?oc=5",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-19T15:49:56.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
