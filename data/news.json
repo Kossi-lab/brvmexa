@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T21:00:40.857Z",
+ "updatedAt": "2026-12-09T21:15:46.566Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-15368yr",
+   "title": "BRVM Academy : un nouveau levier pour l'éducation financière dans l'espace UEMOA",
+   "summary": "La BRVM lance son initiative « BRVM Academy » afin de renforcer les compétences des étudiants et des épargnants sur le fonctionnement du marché financier régional.",
+   "body": [
+    "Le 9 décembre 2026, la Bourse régionale des valeurs mobilières a dévoilé les contours de son projet baptisé « BRVM Academy ». Cette structure vise à accompagner les acteurs de l'espace UEMOA dans la compréhension des mécanismes boursiers.",
+    "Ce programme s'adresse prioritairement aux étudiants ainsi qu'aux investisseurs particuliers. L'objectif est de leur offrir les outils nécessaires pour mieux appréhender les opportunités et les rouages du marché financier au sein de la zone."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-15368yr",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T19:56:17.000Z",
+   "writtenAt": "2026-12-09T21:15:46.563Z",
+   "symbols": [],
+   "origin": {
+    "name": "La Nouvelle Tribune",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlpjaTAtYVdFVEp5a1otS2Z1TVFaLXAwei1KbjNxNXB1TDNUT0pwSjZlNlF2c05BRkkzLTdmSE9weGVyTEFuUFNqWXMtU1FPRVhVWVdLQWU2amktcDlxR0ZwY3ZBNjZXSkJCZmlkOWdjMVFEeEJLcXlYdm8yWEFqR0pQUHVSOEloRVJ6dmhCeERadWx4a3d3WWh1ZEtERmRiX0VhMGFhcTEwS2NQQVg4U1QtaUFSRmM?oc=5",
+    "title": "UEMOA : ce que la BRVM Academy va changer pour les épargnants et les étudiants"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66258",
@@ -3779,32 +3803,6 @@
     "name": "EcoMatin",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSjdvVVp0Q3NrNHpUQlRsVlJJakY5YnRzWGRsVWxpdG9IclYtelkyX1JCQnNTLUlNczI3U2xnQlpZWFFRc2xrNWMxUEQyNVNHeTB0YktTUjB0akNGM0R2RW00akgyMzZRYXJwQW80OWRlcHZxUnU5dUNtY3FXNU81TFpBdXFkUWxtcktwVFlTVjBnMk93X3pIRXdJUQ?oc=5",
     "title": "BRVM : Coris Holding boucle en 2 h 30 la vente de 20 % de sa banque ivoirienne"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-77vec1",
-   "title": "Coris Bank International Côte d'Ivoire lève 62,7 milliards FCFA à la BRVM",
-   "summary": "Coris Bank International Côte d'Ivoire a réussi une Offre publique de vente d'un montant de 62,7 milliards de FCFA en un temps record de deux heures et demie.",
-   "body": [
-    "La filiale ivoirienne du groupe bancaire Coris Bank International a achevé avec succès son Offre publique de vente (OPV) sur le marché financier régional. L'opération, portant sur un montant total de 62,7 milliards de FCFA, s'est soldée par un succès fulgurant.",
-    "En effet, la totalité des titres mis en marché a trouvé preneur en seulement deux heures et trente minutes, illustrant l'attrait marqué des investisseurs pour cette valeur cotée à la Bourse régionale des valeurs mobilières."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-77vec1",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-30T15:55:35.000Z",
-   "writtenAt": "2026-11-30T16:15:24.275Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Burkina24.com",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQblpZWXBkdUZtTFNnTC1GTE4wQlJGNVUtaXV5X1ZOT0FNTHF1UnRvRm9lal9HRXdOa29SSk1TNGJsRnRTUUlvd1ZZMEczUjA0RUF4SU14YkJyYjBTLU9WdzFJRTZvT3VVZ0F6dm85TXpOX1diVVlaR1lMdlpPVzVmWVdldk1fTXlvLXhxS1lfRUF3UFhPWThXX2ZtRWlmZ09nUDJKV3A3RlpBeS02bFRCZ295Mmwwbm9scmwtaHhRa3A?oc=5",
-    "title": "BRVM : Coris Bank International Côte d’Ivoire boucle une OPV de 62,7 milliards FCFA en 2 h 30"
    },
    "rewritten": true
   }

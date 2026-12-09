@@ -1,6 +1,34 @@
 {
- "updatedAt": "2026-12-09T21:00:40.854Z",
+ "updatedAt": "2026-12-09T21:15:46.564Z",
  "items": [
+  {
+   "id": "gn-1s7r45p",
+   "title": "La Quotidienne des marchés financiers africains |",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUDYzbjVaS0tYQ1NkZXl3TE5Dc1I0dmhjQmFQVGRiN0l1OVZFcUNrVTlYbWtGWm1wRUJCU2RsR1NETG9KcFZBb1VnaldFQ3hkT283T1JtVmdLbVRlQTdHV0NxV3h6OUVMSERaT3QtcnZucnpaZUdLSHJ2VkpkLVRiVkViUHI1d2x2Z09qZ0JDSlpaVW5VSUVn?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T21:01:34.000Z",
+   "symbols": [],
+   "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "gn-15368yr",
+   "title": "UEMOA : ce que la BRVM Academy va changer pour les épargnants et les étudiants",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlpjaTAtYVdFVEp5a1otS2Z1TVFaLXAwei1KbjNxNXB1TDNUT0pwSjZlNlF2c05BRkkzLTdmSE9weGVyTEFuUFNqWXMtU1FPRVhVWVdLQWU2amktcDlxR0ZwY3ZBNjZXSkJCZmlkOWdjMVFEeEJLcXlYdm8yWEFqR0pQUHVSOEloRVJ6dmhCeERadWx4a3d3WWh1ZEtERmRiX0VhMGFhcTEwS2NQQVg4U1QtaUFSRmM?oc=5",
+   "image": null,
+   "source": "La Nouvelle Tribune",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T19:56:17.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-wlw5cj",
    "title": "Coris Bank International (CBIBF) — BRVM",
@@ -4322,34 +4350,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-19T15:47:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65842",
-   "title": "Côte d’Ivoire : La BAD finance à hauteur de 12 milliards FCFA une usine de ciment à faible empreinte carbone",
-   "summary": "La Côte d'Ivoire entend renforcer sa production locale de ciment tout en réduisant son recours au clinker importé...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-la-bad-finance-a-hauteur-de-12-milliards-fcfa-une-usine-de-ciment-a-faible-empreinte-carbone_65842",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T15:04:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65840",
-   "title": "Afrique : La BAD mobilise ses financements pour renforcer la protection contre les catastrophes climatiques",
-   "summary": "Plus de 42 millions de personnes en Afrique bénéficient déjà d'une meilleure protection contre les phénomènes météorolo...",
-   "url": "https://www.sikafinance.com/marches/afrique-la-bad-mobilise-ses-financements-pour-renforcer-la-protection-contre-les-catastrophes-climatiques_65840",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T14:27:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
