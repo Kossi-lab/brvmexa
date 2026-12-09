@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-09T11:30:31.423Z",
+ "updatedAt": "2026-12-09T11:46:52.841Z",
  "items": [
+  {
+   "id": "sika-66245",
+   "title": "Raffinage : Après le Nigeria et le Kenya, Dangote projette sa 3e grande raffinerie africaine en Égypte",
+   "summary": "Le groupe nigérian Dangote Industries accélère ses ambitions dans l'industrie pétrolière africaine. Après le Nigeria et...",
+   "url": "https://www.sikafinance.com/marches/raffinage-apres-le-nigeria-et-le-kenya-dangote-projette-sa-3e-grande-raffinerie-africaine-en-egypte_66245",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-09T11:22:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66241",
    "title": "Technologie et IA : La BAD courtise les experts sud-coréens à Séoul pour renforcer ses capacités numériques",
@@ -4041,20 +4055,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1645qsk",
-   "title": "La BRVM n'est pas PetronPay, et les arbres ne montent pas jusqu'au ciel",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3ZITU1GaUxYcmFjbVllMEloUHBBZG5GX3Jhb0Z0VnVNZmQ5RzlSdF9GQU1aclkzSmZwVnJXaG80Z2hFVHZSWGZ0VDNFQXRzUU9OWUlFTzdDYmhEdmJfRGJEcjBlbURzU1NLNVdqQnhGTWE4TE1KYmNEb2tqME1TZ01oWlVDZ25jdU1XU0RYQlJRWkMyNW05Yy1KU3M3NV90eUJkUmhiT2c0cllram44WkFMcVhwUQ?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T08:00:00.000Z",
-   "symbols": [],
-   "status": "skip",
-   "tries": 1
-  },
-  {
    "id": "gn-1bai590",
    "title": "Financement de l’Afrique : la BRVM appelle à mobiliser 4 000 milliards de dollars d’actifs africains",
    "summary": null,
@@ -4066,6 +4066,20 @@
    "publishedAt": "2026-11-20T08:00:00.000Z",
    "symbols": [],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1645qsk",
+   "title": "La BRVM n'est pas PetronPay, et les arbres ne montent pas jusqu'au ciel",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3ZITU1GaUxYcmFjbVllMEloUHBBZG5GX3Jhb0Z0VnVNZmQ5RzlSdF9GQU1aclkzSmZwVnJXaG80Z2hFVHZSWGZ0VDNFQXRzUU9OWUlFTzdDYmhEdmJfRGJEcjBlbURzU1NLNVdqQnhGTWE4TE1KYmNEb2tqME1TZ01oWlVDZ25jdU1XU0RYQlJRWkMyNW05Yy1KU3M3NV90eUJkUmhiT2c0cllram44WkFMcVhwUQ?oc=5",
+   "image": null,
+   "source": "AGENCE ECOFIN",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-20T08:00:00.000Z",
+   "symbols": [],
+   "status": "skip",
    "tries": 1
   },
   {
@@ -4334,20 +4348,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-19T09:47:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65825",
-   "title": "RDC : L’américain Wave décroche une licence pour proposer des services de monnaie électronique",
-   "summary": "Onze ans après la dernière autorisation accordée dans cette catégorie, le marché congolais de la monnaie électro...",
-   "url": "https://www.sikafinance.com/marches/rdc-lamericain-wave-decroche-une-licence-pour-proposer-des-services-de-monnaie-electronique_65825",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T09:22:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

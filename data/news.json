@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T11:30:31.433Z",
+ "updatedAt": "2026-12-09T11:46:52.844Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66245",
+   "title": "Dangote envisage la construction d'une troisième grande raffinerie en Égypte",
+   "summary": "Le groupe nigérian Dangote Industries poursuit son expansion dans le secteur pétrolier africain avec un nouveau projet en Égypte.",
+   "body": [
+    "Après s'être implanté au Nigeria et au Kenya, le conglomérat nigérian Dangote Industries nourrit le projet d'implanter une troisième unité de raffinage d'envergure sur le continent, cette fois-ci en Égypte.",
+    "Cette nouvelle initiative témoigne de la volonté du groupe de renforcer son empreinte dans l'industrie pétrolière africaine à travers le développement d'infrastructures de grande capacité."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66245",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-09T11:22:00Z",
+   "writtenAt": "2026-12-09T11:46:52.838Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/raffinage-apres-le-nigeria-et-le-kenya-dangote-projette-sa-3e-grande-raffinerie-africaine-en-egypte_66245",
+    "title": "Raffinage : Après le Nigeria et le Kenya, Dangote projette sa 3e grande raffinerie africaine en Égypte"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66241",
@@ -3781,30 +3805,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-diomaye-faye-necarte-pas-un-decret-de-mise-en-vigueur-de-la-loi-de-finances-2027_66026",
     "title": "Sénégal : Diomaye Faye n’écarte pas un décret de mise en vigueur de la loi de finances 2027"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66025",
-   "title": "Ghana : La Banque centrale limite les transactions suite à des cyberattaques",
-   "summary": "Face à des cyberattaques perturbant les services bancaires numériques, la Banque du Ghana a instauré des plafonds de transaction temporaires pour sécuriser le système financier.",
-   "body": [
-    "Depuis le 27 novembre 2026, le secteur financier ghanéen fait face à des pannes majeures affectant les applications mobiles, les services de paiement en ligne et les virements interbancaires. La Banque du Ghana a confirmé que ces dysfonctionnements résultent de cyberattaques visant plusieurs pans de l'économie nationale, tout en assurant que les dépôts des clients restent sécurisés.",
-    "Pour stabiliser le système, le régulateur a réduit les plafonds journaliers des comptes bancaires et de mobile money. Les établissements financiers, tels que GCB Bank ou Stanbic Bank, prolongent leurs horaires d'ouverture pour permettre aux usagers d'effectuer des opérations en agence. La Banque centrale collabore avec l'Autorité de cybersécurité pour rétablir les services et appelle la population à une vigilance accrue contre les tentatives d'hameçonnage."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66025",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-30T10:13:00Z",
-   "writtenAt": "2026-11-30T10:30:38.224Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/ghana-la-banque-centrale-restreint-les-transactions-apres-des-cyberattaques-visant-plusieurs-secteurs-de-leconomie_66025",
-    "title": "Ghana : La Banque centrale restreint les transactions après des cyberattaques visant plusieurs secteurs de l’économie"
    },
    "rewritten": true
   }
