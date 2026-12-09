@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T09:45:29.253Z",
+ "updatedAt": "2026-12-09T10:02:00.040Z",
  "items": [
   {
    "id": "gn-ba8qx7",
@@ -13,6 +13,20 @@
    "publishedAt": "2026-12-09T09:36:06.000Z",
    "symbols": [],
    "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "sika-66238",
+   "title": "Bénin : Le budget de l’État 2027 arrêté à 4 757 milliards FCFA, en hausse de 15 %",
+   "summary": "Le Bénin disposera d'un budget de 4 757 milliards FCFA en 2027, contre 4 148,4 milliards FCFA dans la loi de finances r...",
+   "url": "https://www.sikafinance.com/marches/benin-le-budget-de-letat-2027-arrete-a-4-757-milliards-fcfa-en-hausse-de-15-_66238",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-09T09:26:00Z",
+   "symbols": [],
+   "status": "done",
    "tries": 1
   },
   {
@@ -4334,20 +4348,6 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-11-18T16:55:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65818",
-   "title": "BRVM : Quelques éclaircies dans un marché toujours sous pression",
-   "summary": "Après la séance historique de mardi, marquée par l'absence totale de valeurs en hausse, la BRVM a retrouvé quelques cou...",
-   "url": "https://www.sikafinance.com/marches/brvm-quelques-eclaircies-dans-un-marche-toujours-sous-pression_65818",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-18T16:44:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

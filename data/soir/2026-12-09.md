@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 9 décembre 2026
 
-> Script généré automatiquement le 2026-12-09 à 09:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (426 mots).
+> Script généré automatiquement le 2026-12-09 à 10:02 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (439 mots).
 
 ## 0:00 · Générique
 
@@ -29,8 +29,8 @@ La Bourse régionale a clôturé en légère progression ce mardi, portée par l
 Le climat général est resté marqué par une grande prudence. La balance des variations illustre parfaitement cette hésitation : sur 38 mouvements de cours, 19 titres ont terminé en hausse et 19 en repli, tandis que 10 autres valeurs sont restées inchangées.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Bénin : un budget 2027 de 4 757 milliards FCFA axé sur les priorités sociales. L'Assemblée nationale du Bénin a voté la loi de finances 2027, fixant le budget de l'État à 4 757 milliards FCFA, soit une hausse de près de 15 % par rapport à 2026.
 La BRVM lance six nouveaux programmes de formation pour les acteurs du marché financier. La Bourse régionale des valeurs mobilières enrichit son offre de compétences en introduisant six parcours de spécialisation destinés aux professionnels du secteur.
-La BRVM lance une campagne de formation boursière destinée aux investisseurs particuliers. La Bourse régionale des valeurs mobilières propose un nouveau programme éducatif pour accompagner les particuliers de l'UEMOA dans leur apprentissage des mécanismes boursiers.
 
 ## 3:15 · Le mot de la fin
 

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T09:45:29.256Z",
+ "updatedAt": "2026-12-09T10:02:00.043Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66238",
+   "title": "Bénin : un budget 2027 de 4 757 milliards FCFA axé sur les priorités sociales",
+   "summary": "L'Assemblée nationale du Bénin a voté la loi de finances 2027, fixant le budget de l'État à 4 757 milliards FCFA, soit une hausse de près de 15 % par rapport à 2026.",
+   "body": [
+    "L'institution parlementaire béninoise a validé, le mardi 8 décembre 2026, le projet de budget de l'État pour l'exercice 2027. Établi à 4 757 milliards FCFA, il affiche une augmentation de 14,7 %, équivalant à 608,7 milliards FCFA de moyens supplémentaires comparativement aux 4 148,4 milliards FCFA de la loi de finances rectificative de 2026. Cette progression s'appuie sur une meilleure mobilisation des recettes intérieures, sans qu'il soit prévu de recourir préférentiellement à de nouveaux prélèvements fiscaux.",
+    "Le volet social s'amplifie nettement dans cette programmation et absorbe 45 % du budget général, soit 1 597,5 milliards FCFA. Cette enveloppe progresse de 24 % en un an et a été multipliée par quatre depuis 2018. Les secteurs de l'éducation et de la formation professionnelle concentrent une part importante de ces crédits, avec des mesures phares telles que la gratuité de la scolarité pour les filles dans l'enseignement secondaire public, l'extension des cantines scolaires à 1,9 million d'élèves, ainsi qu'une revalorisation des bourses universitaires pouvant atteindre 49 %.",
+    "Au-delà du système éducatif, les pouvoirs publics dédient des ressources substantielles à l'insertion professionnelle, à l'économie rurale et à l'inclusion. Un montant de 37,4 milliards FCFA est alloué aux dispositifs d'emploi pour intégrer les jeunes via des programmes spécifiques, tandis que 17,2 milliards FCFA soutiennent le financement et l'assurance agricole face aux risques climatiques. Le budget intègre également des dispositions ciblées pour les personnes en situation de handicap, notamment l'attribution systématique de bourses universitaires et la fourniture d'aides techniques à la mobilité."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66238",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-09T09:26:00Z",
+   "writtenAt": "2026-12-09T10:02:00.038Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/benin-le-budget-de-letat-2027-arrete-a-4-757-milliards-fcfa-en-hausse-de-15-_66238",
+    "title": "Bénin : Le budget de l’État 2027 arrêté à 4 757 milliards FCFA, en hausse de 15 %"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-nzh7yi",
@@ -3780,30 +3805,6 @@
     "name": "L'economiste du faso",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRFpwTXdVYjBvbjRVaDNvYVJvY2E5bVp6OHY2SU9nOGwtV2tlbW9taENVMWhRS014WkthcVE3N3c5b0VWekw1TDU0SlJ5NEwzVTZuOFcybjh0ZFlULVVtdHhHWHpEUGNyR2pmSXZtM3I2dzJzUklzY09hRlpUai1IcjJrUTR5NW1naVRhT3pzM1ZMQjA5WGZEbV9zLU4zeWpjN1lzVjlRLVZuakk?oc=5",
     "title": "Marché financier régional; les Etats mobilisent plus, et moins cher"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66021",
-   "title": "Classement des dix principaux pays producteurs d'or en Afrique",
-   "summary": "Le continent africain consolide sa place de leader sur le marché mondial de l'or, porté par une production dynamique répartie entre plusieurs nations clés.",
-   "body": [
-    "L'industrie aurifère africaine continue de gagner en influence à l'échelle internationale. Ce secteur, autrefois concentré entre les mains de quelques acteurs historiques, voit désormais sa production se diversifier à travers le continent.",
-    "Le paysage minier actuel est marqué par dix pays qui se distinguent comme les plus grands producteurs d'or en Afrique. Cette dynamique souligne le rôle prépondérant des ressources minières dans l'économie régionale."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66021",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-30T09:33:00Z",
-   "writtenAt": "2026-11-30T09:45:23.894Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/afrique-quels-sont-les-10-premiers-pays-producteurs-dor-sur-le-continent-_66021",
-    "title": "Afrique : Quels sont les 10 premiers pays producteurs d’or sur le continent ?"
    },
    "rewritten": true
   }
