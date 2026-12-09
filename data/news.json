@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T10:45:23.330Z",
+ "updatedAt": "2026-12-09T11:00:29.405Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66241",
+   "title": "La BAD renforce sa transformation numérique en recrutant des experts en Corée du Sud",
+   "summary": "En novembre 2026, la Banque africaine de développement a mené une mission de recrutement à Séoul pour attirer des talents technologiques et accélérer sa transition numérique.",
+   "body": [
+    "Une délégation de la Banque africaine de développement (BAD), menée par le vice-président Jacques Edjangue, s'est rendue à Séoul en novembre 2026. L'objectif était de renforcer les capacités numériques de l'institution en attirant des experts sud-coréens, reconnus pour leur maîtrise des technologies de pointe et de l'intelligence artificielle.",
+    "Lors du 18e Salon international de l'emploi des institutions financières internationales, la BAD a présenté ses programmes de recrutement et de stages. Parallèlement, des discussions ont été engagées avec des universités locales pour concevoir des formations hybrides, tandis que des projets pilotes sont à l'étude avec des organismes comme la NIPA pour intégrer l'IA dans la gestion des ressources humaines."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66241",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-09T10:39:00Z",
+   "writtenAt": "2026-12-09T11:00:29.402Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/technologie-et-ia-la-bad-courtise-les-experts-sud-coreens-a-seoul-pour-renforcer-ses-capacites-numeriques_66241",
+    "title": "Technologie et IA : La BAD courtise les experts sud-coréens à Séoul pour renforcer ses capacités numériques"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66240",
@@ -3781,30 +3805,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/ghana-la-banque-centrale-restreint-les-transactions-apres-des-cyberattaques-visant-plusieurs-secteurs-de-leconomie_66025",
     "title": "Ghana : La Banque centrale restreint les transactions après des cyberattaques visant plusieurs secteurs de l’économie"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66029",
-   "title": "CIPRES : Vers une harmonisation des normes comptables des organismes de prévoyance sociale",
-   "summary": "Les organismes de prévoyance sociale de 14 pays membres de la CIPRES devront adopter de nouveaux référentiels comptables et prudentiels d'ici début 2029 pour renforcer la gestion des retraites.",
-   "body": [
-    "À l'issue d'un séminaire technique tenu à Abidjan du 23 au 27 novembre 2026, 119 cadres issus de 21 organismes de prévoyance sociale ont été formés aux nouvelles normes comptables. Ce référentiel révisé, qui inclut des indicateurs de gestion inédits et des modèles d'états financiers harmonisés, vise à améliorer la transparence et la supervision des institutions au sein des 14 États membres de la CIPRES.",
-    "Ces nouvelles règles prudentielles ont pour objectif de garantir la solvabilité et la pérennité des régimes de retraite par répartition et par capitalisation. Le ministre ivoirien de l'Emploi et de la Protection sociale, Adama Kamara, a exhorté les directions des organismes à prioriser cette transition opérationnelle, soulignant l'importance de moderniser les systèmes d'information pour sécuriser les engagements envers les assurés sociaux d'ici l'échéance de 2029."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66029",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-30T09:50:00Z",
-   "writtenAt": "2026-11-30T11:15:21.138Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-de-nouvelles-normes-comptables-pour-renforcer-la-gestion-des-retraites-dans-14-pays_66029",
-    "title": "Côte d’Ivoire : De nouvelles normes comptables pour renforcer la gestion des retraites dans 14 pays"
    },
    "rewritten": true
   }
