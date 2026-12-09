@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T01:15:30.875Z",
+ "updatedAt": "2026-12-09T01:30:25.439Z",
  "items": [
   {
    "id": "gn-pfcddy",
@@ -27,6 +27,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-08T21:12:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-msnqb7",
+   "title": "Côte d’Ivoire-AIP/ Le véritable défi est désormais de faire entrer les Africains dans la Bourse (DG de la BRVM)",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSjIyTTAtUVM5X1lmTnNHU0ZLTFZzQVJ6OUpCN1puSU9fdVZrM0ZnYkdYejZkQjk2cWdTdUY5UUN0RmdFdUxSWktONk1Gbm15Mk04bFUxLW5WYkpEMzhVNm9QaFI4T2lvMzNMRnlEbjc5Z25BSjQtcjFzZElQRnRqUlFncDNCenRraTM0ZDdJTjFqRUx5dUIwQnkwTmxIMThFVzM2QmhZbURzS2g3VG0wVjhLSGR4N2I1enJ1Q0UzZ1o2WGo0b0E?oc=5",
+   "image": null,
+   "source": "AIP - Agence Ivoirienne de Presse",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-08T20:51:55.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4337,22 +4351,6 @@
    "premium": false,
    "publishedAt": "2026-11-18T09:46:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65800",
-   "title": "Vivo Energy CI : Un résultat net an hausse de 15% à fin septembre 2026",
-   "summary": "Vivo Energy Côte d'Ivoire distribue les carburants, les lubrifiants et le butane sous la marque Shell, avec des p...",
-   "url": "https://www.sikafinance.com/marches/vivo-energy-ci-un-resultat-net-an-hausse-de-15-a-fin-septembre-2026_65800",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-18T09:30:00Z",
-   "symbols": [
-    "SHEC"
-   ],
    "status": "done",
    "tries": 1
   }

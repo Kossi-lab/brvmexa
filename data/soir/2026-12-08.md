@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 8 décembre 2026
 
-> Script généré automatiquement le 2026-12-09 à 01:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (565 mots).
+> Script généré automatiquement le 2026-12-09 à 01:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (563 mots).
 
 ## 0:00 · Générique
 
@@ -38,7 +38,7 @@ Cette dynamique haussière se reflète dans les indicateurs globaux. L'indice BR
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
 Congo : 617 milliards FCFA de dettes à rembourser au dernier trimestre 2026. Le Congo doit régler 617,1 milliards FCFA de dettes entre octobre et décembre 2026, un montant concentré majoritairement sur les échéances intérieures.
-Le secteur technologique africain enregistre 281 millions USD de levées en novembre 2026. Le mois de novembre 2026 marque un rebond significatif pour les startups africaines du numérique, avec 281 millions USD récoltés, soit une progression de 53% par rapport au mois précédent.
+Le défi de l'inclusion des investisseurs africains au cœur de la stratégie de la BRVM. Le Directeur général de la BRVM souligne que l'enjeu majeur pour l'institution est de favoriser l'accès et la participation des populations africaines au marché boursier régional.
 
 ## 3:15 · Le mot de la fin
 
