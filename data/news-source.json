@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-09T14:00:30.506Z",
+ "updatedAt": "2026-12-09T14:15:52.260Z",
  "items": [
+  {
+   "id": "sika-66247",
+   "title": "Olam cède ses 32,41% dans ARISE P&L pour un montant pouvant atteindre 185 millions USD",
+   "summary": "Le groupe singapourien Olam poursuit sa stratégie de cession et de monétisation de ses actifs. Il a accepté une offre f...",
+   "url": "https://www.sikafinance.com/marches/olam-cede-ses-32-41-dans-arise-pl-pour-un-montant-pouvant-atteindre-185-millions-usd_66247",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-09T14:07:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66246",
    "title": "Easy Leasing : NSIA Banque Côte d’Ivoire et Rimco Motors prolongent leur campagne promotionnelle de fin d'année",
@@ -111,6 +125,20 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-09T09:15:40.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-ozv1wb",
+   "title": "Afrique de l'Ouest: La Bourse régionale des valeurs mobilières lance BRVM Academy",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zRGdJanJ5S3A0Q19qNEZOd1VQaFJ0VGNtY2RRZmlxQldEN3EzT1ozUkdQQk5kdWg0TWVQOFZhSkFpOW0wVENPbk1iQW1MUFZ2RE5lYjFYMHNHZEpfNUhr?oc=5",
+   "image": null,
+   "source": "allAfrica.fr",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T08:07:10.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4322,34 +4350,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-19T11:57:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65830",
-   "title": "Le Kenya prêt à accorder des exonérations fiscales au projet de raffinerie de 16 milliards USD de Dangote",
-   "summary": "Le Kenya est prêt à consentir un effort fiscal pour s'offrir une place dans la future géographie énergétique africaine....",
-   "url": "https://www.sikafinance.com/marches/le-kenya-pret-a-accorder-des-exonerations-fiscales-au-projet-de-raffinerie-de-16-milliards-usd-de-dangote_65830",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T10:30:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65828",
-   "title": "SIREXE 2026 : ''Des infrastructures stratégiques sont indispensables à l’exploitation optimale et durable de nos ressources''",
-   "summary": "Ouverte le 18 novembre à Abidjan, la deuxième édition du Salon international des ressources extractives et de l'énergie...",
-   "url": "https://www.sikafinance.com/marches/sirexe-2026--des-infrastructures-strategiques-sont-indispensables-a-lexploitation-optimale-et-durable-de-nos-ressources-_65828",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T10:19:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

@@ -1,6 +1,6 @@
 # BRVMexa Soir — mercredi 9 décembre 2026
 
-> Script généré automatiquement le 2026-12-09 à 14:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-09 à 14:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (563 mots).
 
 ## 0:00 · Générique
@@ -18,15 +18,15 @@ Et à la une : BRVM : Solibra porte le marché dans une séance sous le signe de
 
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,2 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,1 %, et le BRVM Prestige en hausse de 0,8 %.
-Sur l’ensemble de la séance, 19 actions ont progressé, 14 ont reculé et 15 sont restées stables.
-Côté activité, environ 3,7 milliards de francs CFA ont été échangés aujourd’hui.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige en hausse de 0,7 %.
+Sur l’ensemble de la séance, 19 actions ont progressé, 15 ont reculé et 14 sont restées stables.
+Côté activité, environ 3,8 milliards de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,1 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,0 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Nestlé CI gagne 5,8 % à 12 700 francs CFA.
-Suivent SAFCA CI, en hausse de 5,5 %, et Erium CI, en hausse de 4,8 %.
+Suivent SAFCA CI, en hausse de 5,5 %, et Sicable CI, en hausse de 4,2 %.
 En bas du tableau, CFAO Motors CI cède 7,0 %, Tractafric Motors CI 4,0 % et Bridge Bank Group CI 3,7 %.
 La valeur la plus échangée du jour est Coris Bank International, avec 37 332 titres, à 29 000 francs CFA, en baisse de 3,3 %.
 
