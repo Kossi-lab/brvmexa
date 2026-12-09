@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 9 décembre 2026
 
-> Script généré automatiquement le 2026-12-09 à 13:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (561 mots).
+> Script généré automatiquement le 2026-12-09 à 14:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (563 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : BRVM : Solibra porte le marché dans une séance sous le signe de
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 488 points, en hausse de 0,3 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en hausse de 0,8 %.
-Sur l’ensemble de la séance, 20 actions ont progressé, 14 ont reculé et 14 sont restées stables.
-Côté activité, environ 2,6 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,9 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,0 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,1 %, et le BRVM Prestige en hausse de 0,8 %.
+Sur l’ensemble de la séance, 19 actions ont progressé, 14 ont reculé et 15 sont restées stables.
+Côté activité, environ 3,7 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,1 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,0 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Nestlé CI gagne 6,5 % à 12 790 francs CFA.
-Suivent SAFCA CI, en hausse de 5,8 %, et Erium CI, en hausse de 4,8 %.
+Dans le haut du tableau, Nestlé CI gagne 5,8 % à 12 700 francs CFA.
+Suivent SAFCA CI, en hausse de 5,5 %, et Erium CI, en hausse de 4,8 %.
 En bas du tableau, CFAO Motors CI cède 7,0 %, Tractafric Motors CI 4,0 % et Bridge Bank Group CI 3,7 %.
-La valeur la plus échangée du jour est BOA Sénégal, avec 121 852 titres, à 8 000 francs CFA, en hausse de 1,1 %.
+La valeur la plus échangée du jour est Coris Bank International, avec 37 332 titres, à 29 000 francs CFA, en baisse de 3,3 %.
 
 ## 2:00 · L’actualité du jour
 
