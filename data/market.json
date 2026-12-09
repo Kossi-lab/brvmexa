@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-09T14:30:17.838Z",
+ "updatedAt": "2026-12-09T14:33:27.980Z",
  "sessionDate": "2026-12-09",
- "sessionTime": "14:15",
+ "sessionTime": "14:30",
  "source": "brvm.org",
- "transactionsValue": 3750531071,
- "capitalisationActions": 19099654996760,
+ "transactionsValue": 3796575086,
+ "capitalisationActions": 19087477689600,
  "capitalisationBonds": 13381547402187,
- "advancing": 19,
- "declining": 14,
- "unchanged": 15,
- "totalVolume": 735394,
+ "advancing": 17,
+ "declining": 13,
+ "unchanged": 18,
+ "totalVolume": 752070,
  "gainers": [
   {
    "symbol": "NTLC",
    "shortName": "Nestlé CI",
    "close": 12700,
    "change": 5.79,
-   "volume": 261
+   "volume": 266
   },
   {
    "symbol": "SAFC",
@@ -44,7 +44,7 @@
    "shortName": "BOA Mali",
    "close": 5695,
    "change": 3.55,
-   "volume": 3636
+   "volume": 3638
   }
  ],
  "losers": [
@@ -53,14 +53,14 @@
    "shortName": "CFAO Motors CI",
    "close": 1195,
    "change": -7,
-   "volume": 2127
+   "volume": 2157
   },
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
    "close": 7750,
    "change": -3.73,
-   "volume": 10164
+   "volume": 11427
   },
   {
    "symbol": "CBIBF",
@@ -72,16 +72,16 @@
   {
    "symbol": "STBC",
    "shortName": "SITAB CI",
-   "close": 20100,
-   "change": -3.18,
-   "volume": 1940
+   "close": 20105,
+   "change": -3.16,
+   "volume": 2021
   },
   {
    "symbol": "SHEC",
    "shortName": "Vivo Energy CI",
    "close": 1980,
    "change": -2.22,
-   "volume": 1617
+   "volume": 1621
   }
  ],
  "mostActive": [
@@ -95,30 +95,30 @@
   {
    "symbol": "BOAS",
    "shortName": "BOA Sénégal",
-   "close": 8000,
-   "change": 1.14,
-   "volume": 122008
+   "close": 7910,
+   "change": 0,
+   "volume": 122019
   },
   {
    "symbol": "TTLS",
    "shortName": "TotalEnergies Marketing Sénégal",
    "close": 3500,
    "change": 0,
-   "volume": 259954
+   "volume": 260684
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
    "close": 3990,
    "change": -0.13,
-   "volume": 36392
+   "volume": 37954
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 13700,
    "change": 0,
-   "volume": 7298
+   "volume": 7306
   }
  ]
 }
