@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-09T14:45:17.708Z",
+ "updatedAt": "2026-12-09T14:48:13.693Z",
  "sessionDate": "2026-12-09",
- "sessionTime": "14:30",
+ "sessionTime": "14:45",
  "source": "brvm.org",
- "transactionsValue": 3796575086,
- "capitalisationActions": 19087477689600,
+ "transactionsValue": 3806898346,
+ "capitalisationActions": 19069478009750,
  "capitalisationBonds": 13381547402187,
  "advancing": 17,
  "declining": 13,
  "unchanged": 18,
- "totalVolume": 752070,
+ "totalVolume": 753134,
  "gainers": [
   {
    "symbol": "NTLC",
@@ -17,13 +17,6 @@
    "close": 12700,
    "change": 5.79,
    "volume": 266
-  },
-  {
-   "symbol": "SAFC",
-   "shortName": "SAFCA CI",
-   "close": 3375,
-   "change": 5.47,
-   "volume": 1373
   },
   {
    "symbol": "CABC",
@@ -45,6 +38,13 @@
    "close": 5695,
    "change": 3.55,
    "volume": 3638
+  },
+  {
+   "symbol": "SIVC",
+   "shortName": "Erium CI",
+   "close": 1500,
+   "change": 3.45,
+   "volume": 3354
   }
  ],
  "losers": [
@@ -77,11 +77,11 @@
    "volume": 2021
   },
   {
-   "symbol": "SHEC",
-   "shortName": "Vivo Energy CI",
-   "close": 1980,
-   "change": -2.22,
-   "volume": 1621
+   "symbol": "BOAB",
+   "shortName": "BOA Bénin",
+   "close": 8285,
+   "change": -2.47,
+   "volume": 1811
   }
  ],
  "mostActive": [
