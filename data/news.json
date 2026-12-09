@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T17:00:42.972Z",
+ "updatedAt": "2026-12-09T17:15:23.110Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66258",
+   "title": "L'essor du numérique en Côte d'Ivoire : panorama des opportunités professionnelles",
+   "summary": "La digitalisation rapide de la Côte d'Ivoire, portée par un taux de pénétration mobile de 60 %, redéfinit le marché du travail local.",
+   "body": [
+    "Le paysage économique ivoirien connaît une mutation technologique profonde. Grâce à une adoption croissante de l'Internet mobile, qui concerne désormais près de 60 % de la population, les habitudes de consommation et les structures domestiques se modernisent à un rythme soutenu.",
+    "Cette transition numérique accélérée favorise l'émergence de nouveaux secteurs d'activité. Ces évolutions structurelles ouvrent des perspectives inédites pour les profils qualifiés au sein de l'écosystème économique national."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66258",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-09T17:07:00Z",
+   "writtenAt": "2026-12-09T17:15:23.107Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/transformation-numerique-en-cote-divoire-notre-selection-des-metiers-les-plus-lucratifs_66258",
+    "title": "Transformation numérique en Côte d’Ivoire : Notre sélection des métiers les plus lucratifs"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66255",
@@ -3783,32 +3807,6 @@
     "name": "Sika Finance",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUZJLWVaUmkyZjBoLWJrRXpzMUZSZ1NLQlpMWTZoT3BQMHEtNmJrOF9YY2RzMFR1Z0l0WU9qRG54bjBQRzdmXzJBamJsNzlhTWZwN1hOUExObFNET3ZubmdSTGh6VUdmMlo3d2RCalZZMUdRQW16OElpSWNnR1NHU2xTLWdwQlI3Zzl4MWYwT0d0ZmdNcnF5dElR?oc=5",
     "title": "BRVM : L'OPV de Coris CI ravive les couleurs du marché"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66037",
-   "title": "Tensions pétrolières au Niger : Niamey vise les partenaires chinois",
-   "summary": "Le Niger durcit le ton face aux compagnies pétrolières chinoises en raison de retards contractuels, annonçant des sanctions financières et la reprise de gisements.",
-   "body": [
-    "Le gouvernement nigérien a annoncé le 28 novembre 2026 des sanctions financières et la récupération de droits d'exploitation sur des gisements non développés du bassin d'Agadem. Cette décision vise plusieurs filiales du groupe China National Petroleum Corporation, dont CNPC Niger Petroleum, la SORAZ et WAPCO, suite à des manquements constatés dans l'exécution d'un accord signé le 18 mai 2026.",
-    "Au cœur du litige figure notamment la question du rapatriement des recettes d'exportation de brut, amorcées en 2024. En octobre, Niamey avait pointé plus de 3 000 milliards de FCFA de revenus qui n'auraient pas intégré le système bancaire national. Malgré un délai additionnel de 45 jours octroyé en octobre, les autorités jugent les progrès insuffisants.",
-    "En plus des pénalités financières, le Niger prévoit de cesser le financement de certains frais d'entretien de l'oléoduc vers le Bénin, de réclamer le remboursement de charges publiques et d'instaurer de nouveaux frais d'utilisation pour l'infrastructure reliant Agadem à Zinder. Néanmoins, Niamey demeure ouvert au dialogue avec une délégation de la CNODC.",
-    "Ces frictions s'ajoutent à un passif relationnel marqué, en mars 2025, par l'expulsion de responsables chinois sur fond de désaccords salariaux et de représentation des salariés locaux. Les sociétés visées n'avaient pas encore émis de réaction officielle suite à l'annonce de ces mesures."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66037",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-30T15:41:00Z",
-   "writtenAt": "2026-11-30T16:15:33.090Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/niger-niamey-menace-de-reprendre-des-gisements-petroliers-a-ses-partenaires-chinois_66037",
-    "title": "Niger : Niamey menace de reprendre des gisements pétroliers à ses partenaires chinois"
    },
    "rewritten": true
   }

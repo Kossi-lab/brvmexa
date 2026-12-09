@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 9 décembre 2026
 
-> Script généré automatiquement le 2026-12-09 à 17:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (580 mots).
+> Script généré automatiquement le 2026-12-09 à 17:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (570 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La Bourse régionale a clôturé en légère progression ce mardi, portée par l
 Le climat général est resté marqué par une grande prudence. La balance des variations illustre parfaitement cette hésitation : sur 38 mouvements de cours, 19 titres ont terminé en hausse et 19 en repli, tandis que 10 autres valeurs sont restées inchangées.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+L'essor du numérique en Côte d'Ivoire : panorama des opportunités professionnelles. La digitalisation rapide de la Côte d'Ivoire, portée par un taux de pénétration mobile de 60 %, redéfinit le marché du travail local.
 La BOAD s'engage à soutenir le programme béninois de valorisation de l'eau à hauteur de 105 milliards. La BOAD a signé un protocole d'accord avec le gouvernement du Bénin pour financer le programme national de valorisation de l'eau sur la période 2027-2033.
-RDC : Un projet de raffinerie de cuivre et cobalt soutenu par les États-Unis. La DFC américaine s'engage dans le financement du projet de raffinerie de Buenassa Resources en RDC, un complexe industriel estimé à 700 millions USD pour transformer localement les minerais stratégiques.
 
 ## 3:15 · Le mot de la fin
 

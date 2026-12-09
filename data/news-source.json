@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-09T17:00:42.970Z",
+ "updatedAt": "2026-12-09T17:15:23.107Z",
  "items": [
+  {
+   "id": "sika-66258",
+   "title": "Transformation numérique en Côte d’Ivoire : Notre sélection des métiers les plus lucratifs",
+   "summary": "Avec près de 60% d'Ivoiriens connectés à l'Internet mobile et une transformation numérique rapide qui modernise les foy...",
+   "url": "https://www.sikafinance.com/marches/transformation-numerique-en-cote-divoire-notre-selection-des-metiers-les-plus-lucratifs_66258",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-09T17:07:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66255",
    "title": "BRVM : Orange CI dope un marché sans véritable direction",
@@ -4339,20 +4353,6 @@
    "symbols": [
     "SIBC"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65835",
-   "title": "Afrique : 1 800 milliards USD ont transité par les systèmes de paiement instantané en 2025",
-   "summary": "À la fin de l'année 2025, les systèmes de paiement instantané actifs sur le continent ont enregistré près de 71 ...",
-   "url": "https://www.sikafinance.com/marches/afrique-1-800-milliards-usd-ont-transite-par-les-systemes-de-paiement-instantane-en-2025_65835",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-19T12:47:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
