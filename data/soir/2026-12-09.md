@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 9 décembre 2026
 
-> Script généré automatiquement le 2026-12-09 à 13:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (559 mots).
+> Script généré automatiquement le 2026-12-09 à 13:32 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (560 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 9 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
+Au programme ce soir : une BRVM en repli.
 Nestlé CI signe la meilleure performance du jour.
 Et à la une : BRVM : Solibra porte le marché dans une séance sous le signe de la prudence.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,07 %, et le BRVM Prestige en hausse de 0,6 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 485 points, en baisse de 0,3 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,5 %, et le BRVM Prestige en baisse de 0,2 %.
 Sur l’ensemble de la séance, 17 actions ont progressé, 17 ont reculé et 14 sont restées stables.
 Côté activité, environ 2,6 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,8 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,2 %.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 0,3 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,0 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Nestlé CI gagne 6,5 % à 12 790 francs CFA.
 Suivent SAFCA CI, en hausse de 5,8 %, et Erium CI, en hausse de 4,8 %.
-En bas du tableau, CFAO Motors CI cède 7,0 %, Vivo Energy CI 6,4 % et Tractafric Motors CI 4,0 %.
-La valeur la plus échangée du jour est BOA Sénégal, avec 121 812 titres, à 8 000 francs CFA, en hausse de 1,1 %.
+En bas du tableau, CFAO Motors CI cède 7,0 %, Tractafric Motors CI 4,0 % et SITAB CI 3,2 %.
+La valeur la plus échangée du jour est BOA Sénégal, avec 121 852 titres, à 8 000 francs CFA, en hausse de 1,1 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ La Bourse régionale a clôturé en légère progression ce mardi, portée par l
 Le climat général est resté marqué par une grande prudence. La balance des variations illustre parfaitement cette hésitation : sur 38 mouvements de cours, 19 titres ont terminé en hausse et 19 en repli, tandis que 10 autres valeurs sont restées inchangées.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+NSIA Banque CI et Rimco Motors prolongent leur offre de crédit-bail Easy Leasing jusqu'au 23 décembre 2026. NSIA Banque Côte d'Ivoire et Rimco Motors étendent leur offre promotionnelle Easy Leasing jusqu'au 23 décembre 2026, facilitant l'acquisition de véhicules neufs par crédit-bail.
 Dangote envisage la construction d'une troisième grande raffinerie en Égypte. Le groupe nigérian Dangote Industries poursuit son expansion dans le secteur pétrolier africain avec un nouveau projet en Égypte.
-La BAD renforce sa transformation numérique en recrutant des experts en Corée du Sud. En novembre 2026, la Banque africaine de développement a mené une mission de recrutement à Séoul pour attirer des talents technologiques et accélérer sa transition numérique.
 
 ## 3:15 · Le mot de la fin
 
