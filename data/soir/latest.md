@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 9 décembre 2026
 
-> Script généré automatiquement le 2026-12-09 à 10:02 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (439 mots).
+> Script généré automatiquement le 2026-12-09 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (571 mots).
 
 ## 0:00 · Générique
 
@@ -10,17 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 9 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
+Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
+BICI Côte d’Ivoire signe la meilleure performance du jour.
 Et à la une : BRVM : Solibra porte le marché dans une séance sous le signe de la prudence.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, stable.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
-Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 488 points, en hausse de 0,3 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en hausse de 0,06 %.
+Sur l’ensemble de la séance, 15 actions ont progressé, 4 ont reculé et 29 sont restées stables.
+Côté activité, environ 1,0 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,6 %.
 
 ## 1:15 · Le palmarès
+
+Dans le haut du tableau, BICI Côte d’Ivoire gagne 4,5 % à 29 785 francs CFA.
+Suivent BIIC Bénin, en hausse de 3,8 %, et CIE Côte d’Ivoire, en hausse de 3,5 %.
+En bas du tableau, SAFCA CI cède 5,6 %, SOGB CI 0,06 % et Coris Bank International 0,03 %.
+La valeur la plus échangée du jour est BOA Sénégal, avec 117 358 titres, à 7 990 francs CFA, en hausse de 1,0 %.
 
 ## 2:00 · L’actualité du jour
 
