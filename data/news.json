@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T14:45:24.857Z",
+ "updatedAt": "2026-12-09T15:00:45.045Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66251",
+   "title": "RDC : Un projet de raffinerie de cuivre et cobalt soutenu par les États-Unis",
+   "summary": "La DFC américaine s'engage dans le financement du projet de raffinerie de Buenassa Resources en RDC, un complexe industriel estimé à 700 millions USD pour transformer localement les minerais stratégiques.",
+   "body": [
+    "La Société américaine de financement du développement international (DFC) a officialisé le 8 décembre 2026 son soutien au projet de raffinerie de Buenassa Resources, situé dans la province du Lualaba. Ce complexe industriel, dont le coût est estimé à 700 millions USD, vise à traiter le cuivre et le cobalt sur place. Bien que le montant exact de l'apport de la DFC ne soit pas divulgué, cette initiative s'inscrit dans une stratégie régionale de développement de la chaîne de valeur des batteries électriques.",
+    "Le site de Kolwezi prévoit une montée en puissance progressive de ses capacités de production, avec une mise en service de la première phase désormais programmée pour 2029. Le projet, lancé en 2022 par Eddy B.K. Kioni, bénéficie également d'une participation de 10 % de l'État congolais depuis juin 2025 et d'un appui de l'USTDA pour ses études techniques. À terme, cette infrastructure ambitionne de produire des métaux répondant aux standards internationaux, tout en s'intégrant au corridor de Lobito."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66251",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-09T14:45:00Z",
+   "writtenAt": "2026-12-09T15:00:45.042Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/rdc-washington-va-mobiliser-des-financements-pour-un-projet-de-raffinerie-de-cuivre-et-de-cobalt-de-700-millions-usd_66251",
+    "title": "RDC : Washington va mobiliser des financements pour un projet de raffinerie de cuivre et de cobalt de 700 millions USD"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66248",
@@ -3780,30 +3804,6 @@
     "name": "AGENCE ECOFIN",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS2d2VUxoMThmVGtYcFFGSER3NGZocmJlV0MwemtpaWF2clFSQm5fcGU3YXdVWWY0cUNQQU9oZ3RSS1dObXdFSDJqc1N3U1J6NlRweWlSVWpNem1JQVZLN2E3d01sMGdENzhaLUZZVTk2ekJqcDRCekl6ekhveTRmdG5RY0dSdlF4LTRMZV9LdDhib0JEZWNxLVBzSUhQOU1SUXM4aHppaHRqUW5fc3ZSR0NoSTNlSFdCWnlkcmRub0lQUDA2Rm15aFNOTlAyQWc?oc=5",
     "title": "BRVM : après Bridge Bank, Coris Bank CI clôture son OPV en moins de 24 heures"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66032",
-   "title": "Le Niger obtient un financement suisse de 6,8 milliards FCFA pour ses régions",
-   "summary": "Le Niger et la Suisse ont signé deux accords de financement totalisant 6,8 milliards FCFA pour soutenir le développement local, l'autonomisation des femmes et l'insertion des jeunes dans quatre régions.",
-   "body": [
-    "Ce partenariat financier, officialisé le 30 novembre, se décline en deux programmes distincts. Le projet « Narimey » cherche à intégrer les ressources et les contributions de la diaspora dans les stratégies de développement local. Parallèlement, le programme « Jituwa » se concentre sur l'amélioration de la gouvernance territoriale en favorisant une implication accrue des citoyens dans la gestion publique.",
-    "Les fonds seront déployés dans les régions de Niamey, Tillabéri, Dosso et Tahoua. Ces initiatives visent à renforcer la résilience des collectivités locales tout en ciblant prioritairement l'autonomisation des femmes et l'insertion professionnelle des jeunes, piliers jugés essentiels pour la stabilité et la croissance économique du pays."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66032",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-30T12:34:00Z",
-   "writtenAt": "2026-11-30T12:45:22.124Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/niger-pres-de-7-milliards-fcfa-mobilises-aupres-de-la-suisse-pour-accelerer-le-developpement_66032",
-    "title": "Niger : Près de 7 milliards FCFA mobilisés auprès de la Suisse pour accélérer le développement"
    },
    "rewritten": true
   }

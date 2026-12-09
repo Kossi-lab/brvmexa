@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-09T14:45:24.855Z",
+ "updatedAt": "2026-12-09T15:00:45.043Z",
  "items": [
+  {
+   "id": "sika-66251",
+   "title": "RDC : Washington va mobiliser des financements pour un projet de raffinerie de cuivre et de cobalt de 700 millions USD",
+   "summary": "Le 8 décembre 2026, la Société américaine de financement du développement international (DFC) a annoncé un investisseme...",
+   "url": "https://www.sikafinance.com/marches/rdc-washington-va-mobiliser-des-financements-pour-un-projet-de-raffinerie-de-cuivre-et-de-cobalt-de-700-millions-usd_66251",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-09T14:45:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66248",
    "title": "Maurice : Google scelle un accord tripartite pour un nouveau câble sous-marin vers l’Afrique et l’Asie",
@@ -4336,20 +4350,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-19T12:16:33.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65833",
-   "title": "Sénégal : Bassirou Diomaye Faye impose le budget rectificatif 2026 par décret",
-   "summary": "Au Sénégal, le président de la République, Bassirou Diomaye Faye, a décidé de mettre en vigueur le projet de loi de fin...",
-   "url": "https://www.sikafinance.com/marches/senegal-bassirou-diomaye-faye-impose-le-budget-rectificatif-2026-par-decret_65833",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T12:09:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
