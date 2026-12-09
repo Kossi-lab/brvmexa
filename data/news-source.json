@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T21:15:46.564Z",
+ "updatedAt": "2026-12-09T21:30:33.969Z",
  "items": [
   {
    "id": "gn-1s7r45p",
@@ -10,7 +10,7 @@
    "source": "Financial Afrik",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-09T21:01:34.000Z",
+   "publishedAt": "2026-12-09T21:03:06.000Z",
    "symbols": [],
    "status": "skip",
    "tries": 1
@@ -25,6 +25,20 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-09T19:56:17.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-g6m24u",
+   "title": "BRVM Academy : La bourse s'ouvre à tous",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vRlFTeE9pOV9NTm02dVdQRWtRQ3dWUzlXOGZ4bFFoTGZ0ZHlaaXN4U2lLU2NLMGlNcjBtMVRPY0h3R01GTEVHRS1IUmVwaXBlZ0I3ZWpoVmZVMV9t?oc=5",
+   "image": null,
+   "source": "Medi1 News",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T19:35:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4336,20 +4350,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-19T15:49:56.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65845",
-   "title": "Togo : L’État porte à 34 milliards FCFA les subventions aux carburants pour limiter la hausse des prix à la pompe",
-   "summary": "Face à la hausse des cours pétroliers, le Togo desserre les cordons de la bourse pour préserver le pouvoir d'achat des ...",
-   "url": "https://www.sikafinance.com/marches/togo-letat-porte-a-34-milliards-fcfa-les-subventions-aux-carburants-pour-limiter-la-hausse-des-prix-a-la-pompe_65845",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T15:47:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
