@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-09T10:15:28.514Z",
+ "updatedAt": "2026-12-09T10:30:46.305Z",
  "items": [
+  {
+   "id": "sika-66240",
+   "title": "UEMOA : Lancement de BRVM Academy, nouvelle plateforme dédiée à l'éducation financière et à la formation aux métiers des marchés de capitaux",
+   "summary": "La Bourse Régionale des Valeurs Mobilières (BRVM) a procédé ce 8 décembre 2026, au lancement officiel de BRVM Academy, ...",
+   "url": "https://www.sikafinance.com/marches/uemoa-lancement-de-brvm-academy-nouvelle-plateforme-dediee-a-l-education-financiere-et-a-la-formation-aux-metiers-des-marches-de-capitaux_66240",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-09T10:15:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-ba8qx7",
    "title": "La Bourse, comment ça marche ?",
@@ -25,6 +39,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-09T09:26:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-qr6kk9",
+   "title": "UEMOA : Lancement de BRVM Academy, nouvelle plateforme dédiée à l'éducation fina",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPOHZwSEdNblJZOGoyTEg0OEVkTy1Bd29WNEN5UFU0NEJxdWdkaXB1SlJlR0tlZ0ZTQUM5V1J2RjV5RzdaZXRhamJxdWprUjRZVUhLVEhBY0UwN0hsX0I5bGVVTGthd09QRlR2cUc3U0NHZmZZRml3d0JEby12dWFLVGZ1Ym5jX0tTTHdRcE5oSjVTRC1aOGZpeGRmODZjUmQ1WHUxVXBsNXRvcjBOSVg2Z3dwSkdwV0Uxald2dDY4NGhKa2FrdkVlTnJwQk9hekdRV2xnRC1ZdzJpWGFiandBOW1LSnR2a0NmZnFzX2RKZWl2ZmlXb2hvT19SaTNmb19fQzJoVHVqQmZQS2M?oc=5",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T09:15:40.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4320,34 +4348,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-19T08:00:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65820",
-   "title": "Ghana : Dramani Mahama veut transformer localement une plus grande part des 94% de cajou encore exportés bruts",
-   "summary": "Le Ghana ne veut plus voir ses noix de cajou prendre le chemin de l'étranger avant d'avoir alimenté ses propres usines....",
-   "url": "https://www.sikafinance.com/marches/ghana-dramani-mahama-veut-transformer-localement-une-plus-grande-part-des-94-de-cajou-encore-exportes-bruts_65820",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-18T17:52:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65819",
-   "title": "UEMOA : Les réserves de change grimpent à 41 milliards USD en 2025",
-   "summary": "Après avoir frôlé la zone de vulnérabilité en 2023, l'UEMOA a reconstitué une bonne partie de son matelas de sécu...",
-   "url": "https://www.sikafinance.com/marches/uemoa-les-reserves-de-change-grimpent-a-41-milliards-usd-en-2025_65819",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-18T16:55:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
