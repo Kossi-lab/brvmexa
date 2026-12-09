@@ -1,6 +1,6 @@
 # BRVMexa Soir — mercredi 9 décembre 2026
 
-> Script généré automatiquement le 2026-12-09 à 13:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-09 à 13:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (559 mots).
 
 ## 0:00 · Générique
@@ -17,18 +17,18 @@ Et à la une : BRVM : Solibra porte le marché dans une séance sous le signe de
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en baisse de 0,04 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,2 %, et le BRVM Prestige en hausse de 0,1 %.
-Sur l’ensemble de la séance, 18 actions ont progressé, 17 ont reculé et 13 sont restées stables.
-Côté activité, environ 2,5 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 0,6 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,3 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,07 %, et le BRVM Prestige en hausse de 0,6 %.
+Sur l’ensemble de la séance, 17 actions ont progressé, 17 ont reculé et 14 sont restées stables.
+Côté activité, environ 2,6 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,8 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,2 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Nestlé CI gagne 6,5 % à 12 790 francs CFA.
-Suivent SAFCA CI, en hausse de 5,8 %, et Sicable CI, en hausse de 4,2 %.
-En bas du tableau, CFAO Motors CI cède 7,0 %, Tractafric Motors CI 4,0 % et SITAB CI 3,2 %.
-La valeur la plus échangée du jour est BOA Sénégal, avec 121 773 titres, à 8 000 francs CFA, en hausse de 1,1 %.
+Suivent SAFCA CI, en hausse de 5,8 %, et Erium CI, en hausse de 4,8 %.
+En bas du tableau, CFAO Motors CI cède 7,0 %, Vivo Energy CI 6,4 % et Tractafric Motors CI 4,0 %.
+La valeur la plus échangée du jour est BOA Sénégal, avec 121 812 titres, à 8 000 francs CFA, en hausse de 1,1 %.
 
 ## 2:00 · L’actualité du jour
 
