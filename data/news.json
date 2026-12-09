@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T15:00:45.045Z",
+ "updatedAt": "2026-12-09T15:15:28.614Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66253",
+   "title": "La BOAD s'engage à soutenir le programme béninois de valorisation de l'eau à hauteur de 105 milliards",
+   "summary": "La BOAD a signé un protocole d'accord avec le gouvernement du Bénin pour financer le programme national de valorisation de l'eau sur la période 2027-2033.",
+   "body": [
+    "En marge de la Conférence des Nations Unies sur l'eau à Abu Dhabi, la Banque Ouest Africaine de Développement (BOAD) a manifesté son intention de contribuer au financement du Programme intégré de valorisation de l'eau au Bénin. L'enveloppe de 105 milliards FCFA prévue par l'institution soutiendra la phase de démarrage rapide du projet, prévue entre 2027 et 2029, dont le coût total est évalué à 423,1 milliards FCFA.",
+    "Ce programme, dont le coût global atteint 1 821,4 milliards FCFA, vise à transformer l'économie béninoise en misant sur l'accès universel à l'eau potable et la modernisation agricole. L'initiative cherche particulièrement à favoriser l'irrigation pour sécuriser la production alimentaire face aux dérèglements climatiques, alignant ainsi les objectifs de développement du pays avec les priorités stratégiques de la BOAD."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66253",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-09T15:04:00Z",
+   "writtenAt": "2026-12-09T15:15:28.611Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/benin-la-boad-annonce-une-contribution-de-105-milliards-fcfa-au-financement-du-programme-de-valorisation-de-leau_66253",
+    "title": "Bénin : La BOAD annonce une contribution de 105 milliards FCFA au financement du programme de valorisation de l’eau"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66251",
@@ -3777,33 +3801,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/nigeria-dangote-leve-2-milliards-usd-en-bourse-pour-financer-le-doublement-de-sa-raffinerie_66036",
     "title": "Nigeria : Dangote lève 2 milliards USD en Bourse pour financer le doublement de sa raffinerie"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1iwcpdv",
-   "title": "Coris Bank CI clôture son opération publique de vente en moins d'une journée",
-   "summary": "Coris Bank CI a finalisé son offre publique de vente en moins de 24 heures, une performance similaire à celle observée récemment pour Bridge Bank.",
-   "body": [
-    "Le marché financier régional a été témoin d'une opération rapide pour Coris Bank CI. La banque a en effet bouclé son offre publique de vente (OPV) en un temps record, soit moins de 24 heures après son lancement.",
-    "Cette célérité dans la clôture de l'opération s'inscrit dans une dynamique observée récemment sur la BRVM, puisque Bridge Bank avait également atteint ses objectifs de souscription dans un délai équivalent."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1iwcpdv",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-30T13:15:00.000Z",
-   "writtenAt": "2026-11-30T13:31:40.127Z",
-   "symbols": [
-    "BBGC",
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "AGENCE ECOFIN",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS2d2VUxoMThmVGtYcFFGSER3NGZocmJlV0MwemtpaWF2clFSQm5fcGU3YXdVWWY0cUNQQU9oZ3RSS1dObXdFSDJqc1N3U1J6NlRweWlSVWpNem1JQVZLN2E3d01sMGdENzhaLUZZVTk2ekJqcDRCekl6ekhveTRmdG5RY0dSdlF4LTRMZV9LdDhib0JEZWNxLVBzSUhQOU1SUXM4aHppaHRqUW5fc3ZSR0NoSTNlSFdCWnlkcmRub0lQUDA2Rm15aFNOTlAyQWc?oc=5",
-    "title": "BRVM : après Bridge Bank, Coris Bank CI clôture son OPV en moins de 24 heures"
    },
    "rewritten": true
   }

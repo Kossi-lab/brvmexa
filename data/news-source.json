@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-09T15:00:45.043Z",
+ "updatedAt": "2026-12-09T15:15:28.612Z",
  "items": [
+  {
+   "id": "sika-66253",
+   "title": "Bénin : La BOAD annonce une contribution de 105 milliards FCFA au financement du programme de valorisation de l’eau",
+   "summary": "La BOAD pourrait apporter 105 milliards FCFA au financement du programme béninois de valorisation de l'eau. C'est l'eng...",
+   "url": "https://www.sikafinance.com/marches/benin-la-boad-annonce-une-contribution-de-105-milliards-fcfa-au-financement-du-programme-de-valorisation-de-leau_66253",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-09T15:04:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66251",
    "title": "RDC : Washington va mobiliser des financements pour un projet de raffinerie de cuivre et de cobalt de 700 millions USD",
@@ -4336,20 +4350,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-19T12:20:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1g4lzob",
-   "title": "Ape – Bourse régionale des valeurs mobilières : L’emprunt obligataire de Swami Agri admis à la cote",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSlVVZHpuSjJoMjdsdjdDaEU4czNNSVlkQmhrUW50WGVHQ3RaSEZsUWx5MGtqYmNuX21CSlZTb3l0RV9VanZqdHFldzBjRGNud2RycjY0UDN4MWYyVHN0bkJwOXJ4YWRrOE84NnpLeHFsV1lJTldZLUY5TGxVTW5RbTNNV3dGM1c0b21fWFRkWi0zem1IdEZ2NkpzZ0VIbk5QUklaLUtuR2szU2I4U2paeVdpakszUHBJSUE?oc=5",
-   "image": null,
-   "source": "LeQuotidien.sn",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-19T12:16:33.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
