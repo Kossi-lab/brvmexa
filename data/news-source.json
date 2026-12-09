@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T01:30:25.439Z",
+ "updatedAt": "2026-12-09T01:45:32.864Z",
  "items": [
   {
    "id": "gn-pfcddy",
@@ -199,6 +199,20 @@
    "publishedAt": "2026-12-08T16:03:00Z",
    "symbols": [],
    "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "gn-umxc53",
+   "title": "Côte d’Ivoire-AIP/ La BRVM lance son Académie pour démocratiser la Bourse et former les professionnels du marché financier régional - AIP - Agence Ivoirienne de Presse",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcU5fUXAyRWhhMWY5NDNwTkhQdExBamxjYnl2WVRQX3FOanhHLVJKbm5neWxPZ1ZHV0wtUmJhcVdNYlFRS0dzanV3bUJwOVd6Zld6NzIxdmp6dnlBQWFZVkRxNWFWTkFXQmoxR21VUGJXbTZzTlNJNjBKOVhhTXhMN3FyUWFPb0FxYlNUcEtRVG5DcE5jRUxEMy12TlJuNG9xNEZ0Qk12ZkNhTjFiT1NsWlVzak9rbjNyUXVMSXA4dmdkeFliQXM1aTMxaU1vQmQ3LVN0YWpQeUVlMndmcUlaZmNBWQ?oc=5",
+   "image": null,
+   "source": "AIP - Agence Ivoirienne de Presse",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-08T15:54:02.000Z",
+   "symbols": [],
+   "status": "done",
    "tries": 1
   },
   {
@@ -4336,20 +4350,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-18T12:13:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65801",
-   "title": "Bénin : Avec 8,1% de croissance, 2025 signe la meilleure performance en près de 20 ans",
-   "summary": "Après une année 2025 particulièrement dynamique, marquée par une croissance économique de 8,1%, un niveau inédit depuis...",
-   "url": "https://www.sikafinance.com/marches/benin-avec-8-1-de-croissance-2025-signe-la-meilleure-performance-en-pres-de-20-ans_65801",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-18T09:46:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
