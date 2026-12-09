@@ -1,29 +1,29 @@
 {
- "updatedAt": "2026-12-09T13:45:16.735Z",
+ "updatedAt": "2026-12-09T13:48:25.100Z",
  "sessionDate": "2026-12-09",
- "sessionTime": "13:30",
+ "sessionTime": "13:45",
  "source": "brvm.org",
- "transactionsValue": 2582477641,
- "capitalisationActions": 19123322831320,
+ "transactionsValue": 3716604891,
+ "capitalisationActions": 19094996124960,
  "capitalisationBonds": 13381547402187,
- "advancing": 20,
+ "advancing": 19,
  "declining": 14,
- "unchanged": 14,
- "totalVolume": 682052,
+ "unchanged": 15,
+ "totalVolume": 724501,
  "gainers": [
   {
    "symbol": "NTLC",
    "shortName": "Nestlé CI",
-   "close": 12790,
-   "change": 6.54,
-   "volume": 227
+   "close": 12700,
+   "change": 5.79,
+   "volume": 257
   },
   {
    "symbol": "SAFC",
    "shortName": "SAFCA CI",
-   "close": 3385,
-   "change": 5.78,
-   "volume": 1325
+   "close": 3375,
+   "change": 5.47,
+   "volume": 1363
   },
   {
    "symbol": "SIVC",
@@ -53,58 +53,65 @@
    "shortName": "CFAO Motors CI",
    "close": 1195,
    "change": -7,
-   "volume": 1985
+   "volume": 2029
   },
   {
    "symbol": "PRSC",
    "shortName": "Tractafric Motors CI",
    "close": 3650,
    "change": -3.95,
-   "volume": 76
+   "volume": 82
   },
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
    "close": 7750,
    "change": -3.73,
-   "volume": 7529
+   "volume": 9609
+  },
+  {
+   "symbol": "CBIBF",
+   "shortName": "Coris Bank International",
+   "close": 29000,
+   "change": -3.33,
+   "volume": 37332
   },
   {
    "symbol": "STBC",
    "shortName": "SITAB CI",
    "close": 20105,
    "change": -3.16,
-   "volume": 1834
-  },
-  {
-   "symbol": "SHEC",
-   "shortName": "Vivo Energy CI",
-   "close": 1980,
-   "change": -2.22,
-   "volume": 1455
+   "volume": 1931
   }
  ],
  "mostActive": [
+  {
+   "symbol": "CBIBF",
+   "shortName": "Coris Bank International",
+   "close": 29000,
+   "change": -3.33,
+   "volume": 37332
+  },
   {
    "symbol": "BOAS",
    "shortName": "BOA Sénégal",
    "close": 8000,
    "change": 1.14,
-   "volume": 121852
+   "volume": 121881
   },
   {
    "symbol": "TTLS",
    "shortName": "TotalEnergies Marketing Sénégal",
    "close": 3500,
    "change": 0,
-   "volume": 256840
+   "volume": 256952
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
    "close": 4000,
    "change": 0.13,
-   "volume": 34573
+   "volume": 34717
   },
   {
    "symbol": "ECOC",
@@ -112,13 +119,6 @@
    "close": 13700,
    "change": 0,
    "volume": 7122
-  },
-  {
-   "symbol": "SIBC",
-   "shortName": "Société Ivoirienne de Banque",
-   "close": 7550,
-   "change": 0.67,
-   "volume": 8772
   }
  ]
 }
