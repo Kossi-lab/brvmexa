@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 9 décembre 2026
 
-> Script généré automatiquement le 2026-12-09 à 11:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (587 mots).
+> Script généré automatiquement le 2026-12-09 à 11:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (578 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 9 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de hausses que de baisses.
+Au programme ce soir : une BRVM quasiment stable.
 Erium CI signe la meilleure performance du jour.
 Et à la une : BRVM : Solibra porte le marché dans une séance sous le signe de la prudence.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 488 points, en hausse de 0,3 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige en hausse de 0,6 %.
-Sur l’ensemble de la séance, 20 actions ont progressé, 9 ont reculé et 19 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,05 %, et le BRVM Prestige en hausse de 0,6 %.
+Sur l’ensemble de la séance, 19 actions ont progressé, 13 ont reculé et 16 sont restées stables.
 Côté activité, environ 2,2 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,8 %, tandis que la Consommation de base ferme la marche, en baisse de 1,5 %.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,7 %, tandis que la Consommation de base ferme la marche, en baisse de 1,5 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Erium CI gagne 6,9 % à 1 550 francs CFA.
-Suivent BICI Côte d’Ivoire, en hausse de 4,5 %, et Sicable CI, en hausse de 4,2 %.
-En bas du tableau, Vivo Energy CI cède 7,4 %, Solibra CI 3,7 % et SITAB CI 3,7 %.
-La valeur la plus échangée du jour est BOA Sénégal, avec 118 329 titres, à 7 990 francs CFA, en hausse de 1,0 %.
+Suivent SAFCA CI, en hausse de 6,3 %, et BICI Côte d’Ivoire, en hausse de 4,5 %.
+En bas du tableau, Solibra CI cède 3,7 %, SITAB CI 3,7 % et BOA Bénin 2,5 %.
+La valeur la plus échangée du jour est BOA Sénégal, avec 118 359 titres, à 7 880 francs CFA, en baisse de 0,4 %.
 
 ## 2:00 · L’actualité du jour
 
