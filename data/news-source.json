@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T00:00:27.438Z",
+ "updatedAt": "2026-12-09T00:15:20.508Z",
  "items": [
   {
    "id": "sika-66234",
@@ -13,6 +13,20 @@
    "publishedAt": "2026-12-08T21:12:00Z",
    "symbols": [],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-179224q",
+   "title": "Browsing: Bourse régionale des valeurs mobilières-BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yenZucjBXYXc0a1dldXhwWU1wN2hCVkt3N0N2RGRMYmtpUFVDWklQZGlrN0dvR2h6MEpZTE4xQk9RaUFWczE5TjEzcGxWQ3dORmc1OXR3OTBwTklPWmVPSjNodUZaQlpCUXhjdldEZVBaOU0wYWNrYUJNUTg?oc=5",
+   "image": null,
+   "source": "APAnews - Agence de Presse Africaine",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-08T19:11:21.000Z",
+   "symbols": [],
+   "status": "skip",
    "tries": 1
   },
   {
@@ -4339,20 +4353,6 @@
    "symbols": [
     "SHEC"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1fub1n7",
-   "title": "BRVM : Une banque prépare deux introductions en Bourse pour 81 milliards FCFA",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUWQwTmM3ajlNemV2U3NZbmVZZWdZSzI4YU96VTdtZW82encyYkFsWU1vUTcwX243WnI3OHpvODNkVWhnT1RHaVBVbkZzLTZlclNOY3JTRkxSZVBMZEJ3aERoVnVsdUtqdGgtQlk3ZzBPLWJFRTFvNFZuT0dVZ0lFZTFKdDg0dVlJa0dnQklZVDFDVnN2eFNzN0tvZ1RoWXNMVjBKczMwc0hZdVZValdsQzBHeHJ3OVlUNEE?oc=5",
-   "image": null,
-   "source": "Linfodrome",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-18T00:05:55.000Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
