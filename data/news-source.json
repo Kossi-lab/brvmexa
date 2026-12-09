@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-09T07:15:23.184Z",
+ "updatedAt": "2026-12-09T07:30:30.395Z",
  "items": [
+  {
+   "id": "gn-1kmhrmz",
+   "title": "Côte d’Ivoire-AIP/La BRVM lance une plateforme de formation aux métiers des marchés financiers",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQUR4eHlTQkloQW01U3FzREt0dXR6OVBoQUExaWI3cEZjcnFEXzZzQlp6S01GeXpQend1WW94bk9MQVJuZFh5VGV3TkJDVTJkeFN5eHhBZGFNT0pJbkFIR0k1MV9mUk5JZVpvMFpLNHR5QzN6bGlFeTh6MU1xMC1zNmZYLXJraDNJb0ZUU29TaGM3MlNMbXlYNTRwb0RBVmdPeVFMVzJsSkRmUzBkRlpUMGZWOA?oc=5",
+   "image": null,
+   "source": "AIP - Agence Ivoirienne de Presse",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T07:01:31.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-pfcddy",
    "title": "Bridge Bank Group (BBGC) — BRVM",
@@ -4336,20 +4350,6 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-11-18T12:41:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-dvy0wj",
-   "title": "Nexora Securities Intègre le Suivi des Marchés Internationaux et de la BRVM pour Soutenir l'Analyse Transfrontalière",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVDZqbUJyOWZQMGRMTmVpR0FhZW5mX3paMk1YUlNoLUpVbnpDd2tNcUJMRmxKaDRfdFNCaVA4aXVUZU1Ea2NxLWNCdURMbXVRakdWeW9OQjRnN3FuQy12TkFPWjNlZWhsQURFMVVnSUV4d29fbmFraUFGWTdmTWh4MVZPQ2hKQnFxWVVwdFZFcGVMM2JSOUJWN0VhWW1OR19fVFB0Wm56VjBvdGstMEs0MEstVWFYdXlBYXNpYzNBVGExaWZJM3ZSRFJsWEtjODVWaFJJc3dsUW5ybkE1M3dlRE9wUmx1ZTVKdGZBaThsUQ?oc=5",
-   "image": null,
-   "source": "EIN News",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-18T12:13:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1

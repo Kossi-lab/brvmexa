@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 8 décembre 2026
 
-> Script généré automatiquement le 2026-12-09 à 07:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (563 mots).
+> Script généré automatiquement le 2026-12-09 à 07:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (556 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La Bourse régionale des valeurs mobilières renoue avec une tendance haussière
 Cette dynamique haussière se reflète dans les indicateurs globaux. L'indice BRVM-Composite, qui mesure la performance d'ensemble du marché, a enregistré un rebond de 7,76 %, terminant la période à 488,53 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+La BRVM inaugure un nouvel outil pédagogique dédié aux métiers de la finance. La Bourse régionale des valeurs mobilières a officiellement déployé une plateforme numérique destinée à l'apprentissage des professions liées aux marchés financiers.
 Congo : 617 milliards FCFA de dettes à rembourser au dernier trimestre 2026. Le Congo doit régler 617,1 milliards FCFA de dettes entre octobre et décembre 2026, un montant concentré majoritairement sur les échéances intérieures.
-Le défi de l'inclusion des investisseurs africains au cœur de la stratégie de la BRVM. Le Directeur général de la BRVM souligne que l'enjeu majeur pour l'institution est de favoriser l'accès et la participation des populations africaines au marché boursier régional.
 
 ## 3:15 · Le mot de la fin
 

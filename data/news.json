@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T07:15:23.186Z",
+ "updatedAt": "2026-12-09T07:30:30.397Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1kmhrmz",
+   "title": "La BRVM inaugure un nouvel outil pédagogique dédié aux métiers de la finance",
+   "summary": "La Bourse régionale des valeurs mobilières a officiellement déployé une plateforme numérique destinée à l'apprentissage des professions liées aux marchés financiers.",
+   "body": [
+    "Dans une démarche visant à renforcer les compétences sur le marché financier régional, la BRVM a mis en place un espace de formation en ligne. Ce dispositif est spécifiquement conçu pour accompagner les acteurs et les futurs professionnels dans la maîtrise des métiers boursiers.",
+    "Cette initiative, rendue publique le 9 décembre 2026, s'inscrit dans la volonté de l'institution de favoriser une meilleure compréhension des rouages de la Bourse régionale des valeurs mobilières auprès de ses différents publics."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1kmhrmz",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T07:01:31.000Z",
+   "writtenAt": "2026-12-09T07:30:30.394Z",
+   "symbols": [],
+   "origin": {
+    "name": "AIP - Agence Ivoirienne de Presse",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQUR4eHlTQkloQW01U3FzREt0dXR6OVBoQUExaWI3cEZjcnFEXzZzQlp6S01GeXpQend1WW94bk9MQVJuZFh5VGV3TkJDVTJkeFN5eHhBZGFNT0pJbkFIR0k1MV9mUk5JZVpvMFpLNHR5QzN6bGlFeTh6MU1xMC1zNmZYLXJraDNJb0ZUU29TaGM3MlNMbXlYNTRwb0RBVmdPeVFMVzJsSkRmUzBkRlpUMGZWOA?oc=5",
+    "title": "Côte d’Ivoire-AIP/La BRVM lance une plateforme de formation aux métiers des marchés financiers"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66234",
@@ -3784,32 +3808,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNekd1YTJwTnhvb2RwTzBHRUpKZlVfSHZ6VDE2bGhUSU1UZXNLb0ZvREZRVlV6dldYeV8xWUR4dDBpZEpWalEwMU51OXlYeVdvdlFQWmpqbWxQZVpfZ0pjRk5hOGxid3ZGNW1DNTZ4eWNkcWthcGM3OF9PalFYTTB4bTRhcXU4Nmc0MkpFQWFNalNKWW5wNzM2TmxaN3lwUHdZQWpJ?oc=5",
     "title": "Les actions de la BRVM poursuivent leur baisse alors que le marché recule pour la quatrième semaine consécutive"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1f8b0ps",
-   "title": "Analyse de la valorisation boursière de Bridge Bank dans le portefeuille de Yérim Sow",
-   "summary": "Le 29 novembre 2026, une analyse s'est penchée sur la valorisation boursière de Bridge Bank, un actif clé au sein du patrimoine de l'homme d'affaires Yérim Sow.",
-   "body": [
-    "Dans un contexte marqué par les mouvements sur les marchés financiers, l'attention s'est portée ce 29 novembre 2026 sur la capitalisation boursière de Bridge Bank. Cet établissement financier constitue un élément central des investissements détenus par Yérim Sow.",
-    "L'étude de cette valorisation permet de mieux appréhender le poids de Bridge Bank au sein du portefeuille de l'investisseur. Cette évaluation reflète la dynamique actuelle de l'institution bancaire sur la place boursière."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1f8b0ps",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-29T06:38:00.000Z",
-   "writtenAt": "2026-11-29T06:45:18.023Z",
-   "symbols": [
-    "BBGC"
-   ],
-   "origin": {
-    "name": "Afrique sur 7",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGeTlmcm8zR0VGZWNMdk40MmZqYWlEdXFYTFVXM0NSMk1hdEJHSkJ3MGhuU3VYalZldnpQckdXLTZraHJQU2lDV2FHUG5Za1FYQjA0YkgwLXlCX0U2bUZQTUtjdUNQaXlp?oc=5",
-    "title": "Fortune de Yérim Sow : ce que Bridge Bank vaut en bourse"
    },
    "rewritten": true
   }
