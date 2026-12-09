@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-09T12:15:16.072Z",
+ "updatedAt": "2026-12-09T12:18:20.543Z",
  "sessionDate": "2026-12-09",
  "sessionTime": "12:01",
  "source": "brvm.org",
- "transactionsValue": 2284906072,
- "capitalisationActions": 19135869969510,
+ "transactionsValue": 2335398037,
+ "capitalisationActions": 19091490122130,
  "capitalisationBonds": 13380422402187,
- "advancing": 19,
- "declining": 15,
- "unchanged": 14,
- "totalVolume": 605501,
+ "advancing": 20,
+ "declining": 16,
+ "unchanged": 12,
+ "totalVolume": 615089,
  "gainers": [
   {
    "symbol": "SAFC",
@@ -30,7 +30,7 @@
    "shortName": "Sicable CI",
    "close": 2500,
    "change": 4.17,
-   "volume": 501
+   "volume": 721
   },
   {
    "symbol": "BICB",
@@ -49,18 +49,18 @@
  ],
  "losers": [
   {
+   "symbol": "CFAC",
+   "shortName": "CFAO Motors CI",
+   "close": 1195,
+   "change": -7,
+   "volume": 921
+  },
+  {
    "symbol": "PRSC",
    "shortName": "Tractafric Motors CI",
    "close": 3650,
    "change": -3.95,
-   "volume": 46
-  },
-  {
-   "symbol": "BOAB",
-   "shortName": "BOA Bénin",
-   "close": 8285,
-   "change": -2.47,
-   "volume": 355
+   "volume": 51
   },
   {
    "symbol": "LNBB",
@@ -81,7 +81,7 @@
    "shortName": "NSIA Banque CI",
    "close": 16700,
    "change": -1.74,
-   "volume": 646
+   "volume": 647
   }
  ],
  "mostActive": [
@@ -90,35 +90,35 @@
    "shortName": "BOA Sénégal",
    "close": 7910,
    "change": 0,
-   "volume": 118422
+   "volume": 118520
   },
   {
    "symbol": "TTLS",
    "shortName": "TotalEnergies Marketing Sénégal",
    "close": 3500,
    "change": 0,
-   "volume": 256441
+   "volume": 256547
+  },
+  {
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 3950,
+   "change": -1.13,
+   "volume": 23884
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 13700,
    "change": 0,
-   "volume": 6556
+   "volume": 6568
   },
   {
-   "symbol": "SNTS",
-   "shortName": "Sonatel",
-   "close": 3985,
-   "change": -0.25,
-   "volume": 22106
-  },
-  {
-   "symbol": "BBGC",
-   "shortName": "Bridge Bank Group CI",
-   "close": 8000,
-   "change": -0.62,
-   "volume": 3988
+   "symbol": "SIBC",
+   "shortName": "Société Ivoirienne de Banque",
+   "close": 7450,
+   "change": -0.67,
+   "volume": 6050
   }
  ]
 }
