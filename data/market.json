@@ -1,16 +1,23 @@
 {
- "updatedAt": "2026-12-09T12:30:16.654Z",
+ "updatedAt": "2026-12-09T12:33:23.794Z",
  "sessionDate": "2026-12-09",
- "sessionTime": "12:15",
+ "sessionTime": "12:30",
  "source": "brvm.org",
- "transactionsValue": 2335398037,
- "capitalisationActions": 19091490122130,
- "capitalisationBonds": 13380422402187,
- "advancing": 20,
+ "transactionsValue": 2430362500,
+ "capitalisationActions": 19093167144690,
+ "capitalisationBonds": 13381547402187,
+ "advancing": 19,
  "declining": 16,
- "unchanged": 12,
- "totalVolume": 615089,
+ "unchanged": 13,
+ "totalVolume": 626443,
  "gainers": [
+  {
+   "symbol": "NTLC",
+   "shortName": "Nestlé CI",
+   "close": 12795,
+   "change": 6.58,
+   "volume": 204
+  },
   {
    "symbol": "SAFC",
    "shortName": "SAFCA CI",
@@ -33,13 +40,6 @@
    "volume": 721
   },
   {
-   "symbol": "BICB",
-   "shortName": "BIIC Bénin",
-   "close": 7430,
-   "change": 3.63,
-   "volume": 1147
-  },
-  {
    "symbol": "SIVC",
    "shortName": "Erium CI",
    "close": 1500,
@@ -53,7 +53,7 @@
    "shortName": "CFAO Motors CI",
    "close": 1195,
    "change": -7,
-   "volume": 921
+   "volume": 1046
   },
   {
    "symbol": "PRSC",
@@ -63,25 +63,25 @@
    "volume": 51
   },
   {
+   "symbol": "STBC",
+   "shortName": "SITAB CI",
+   "close": 20105,
+   "change": -3.16,
+   "volume": 1245
+  },
+  {
+   "symbol": "SDSC",
+   "shortName": "Africa Global Logistics CI",
+   "close": 2440,
+   "change": -2.01,
+   "volume": 150
+  },
+  {
    "symbol": "LNBB",
    "shortName": "Loterie Nationale du Bénin",
    "close": 3720,
    "change": -1.98,
    "volume": 35
-  },
-  {
-   "symbol": "SDSC",
-   "shortName": "Africa Global Logistics CI",
-   "close": 2445,
-   "change": -1.81,
-   "volume": 125
-  },
-  {
-   "symbol": "NSBC",
-   "shortName": "NSIA Banque CI",
-   "close": 16700,
-   "change": -1.74,
-   "volume": 647
   }
  ],
  "mostActive": [
@@ -90,35 +90,35 @@
    "shortName": "BOA Sénégal",
    "close": 7910,
    "change": 0,
-   "volume": 118520
+   "volume": 118571
   },
   {
    "symbol": "TTLS",
    "shortName": "TotalEnergies Marketing Sénégal",
    "close": 3500,
    "change": 0,
-   "volume": 256547
+   "volume": 256597
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
    "close": 3950,
    "change": -1.13,
-   "volume": 23884
+   "volume": 26955
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 13700,
    "change": 0,
-   "volume": 6568
+   "volume": 6578
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
-   "close": 7450,
-   "change": -0.67,
-   "volume": 6050
+   "close": 7500,
+   "change": 0,
+   "volume": 8063
   }
  ]
 }
