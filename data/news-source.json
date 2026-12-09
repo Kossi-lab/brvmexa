@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T08:45:25.017Z",
+ "updatedAt": "2026-12-09T09:00:23.676Z",
  "items": [
   {
    "id": "gn-1kmhrmz",
@@ -1633,22 +1633,6 @@
    "publishedAt": "2026-12-02T08:11:26.000Z",
    "symbols": [],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "ONTBF (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-02T01:49:36.000Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "status": "done",
    "tries": 1
   },
   {
@@ -4353,6 +4337,20 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-43jmjm",
+   "title": "BRVM : Le groupe Coris prépare l’introduction en bourse de ses filiales de Côte d’Ivoire et du Bénin",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNzhmU1NWRUVlWTcxV2xmWENRSWt3b2tsc1lhM1dGNWJpaDUtcGp6MFMzbHdfbXN5RUNnSHQ0RW9MZHFjTld1Z01hRklGcDZ4cXliaUZfUEtKcENOcWlnYkR6STdGakxKRTFWWW1pMkNreWVnaWJjdFdNUG8wakhjbTd5OElIRmx0NmdTcUZjNU5vc1V1MnhCc213YUp3WUk2b2pNdFlPZnRmZUlmbW5ob21BMXZlcWloeGhIQUllcEJKTFNDSE5VaTcycmxwTU5FWUVfZg?oc=5",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-17T08:00:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   }
  ]
 }

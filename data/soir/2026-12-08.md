@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 8 décembre 2026
 
-> Script généré automatiquement le 2026-12-09 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (556 mots).
+> Script généré automatiquement le 2026-12-09 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (456 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 8 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
 SOGB CI signe la meilleure performance du jour.
-Et à la une : BRVM : Un rebond spectaculaire porté par la dynamique de Coris Bank BF.
+Et dans l’actualité : La BRVM inaugure un nouvel outil pédagogique dédié aux métiers de la finance.
 
 ## 0:30 · La séance
 
@@ -32,11 +32,7 @@ La valeur la plus échangée du jour est Sonatel, avec 50 835 titres, à 3 995 f
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : BRVM : Un rebond spectaculaire porté par la dynamique de Coris Bank BF.
-La Bourse régionale des valeurs mobilières renoue avec une tendance haussière marquée après plusieurs semaines de repli. Ce redressement est soutenu par une série de cinq séances de hausse consécutives et la solidité de titres phares comme Coris Bank BF.
-Cette dynamique haussière se reflète dans les indicateurs globaux. L'indice BRVM-Composite, qui mesure la performance d'ensemble du marché, a enregistré un rebond de 7,76 %, terminant la période à 488,53 points.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
 La BRVM inaugure un nouvel outil pédagogique dédié aux métiers de la finance. La Bourse régionale des valeurs mobilières a officiellement déployé une plateforme numérique destinée à l'apprentissage des professions liées aux marchés financiers.
 Congo : 617 milliards FCFA de dettes à rembourser au dernier trimestre 2026. Le Congo doit régler 617,1 milliards FCFA de dettes entre octobre et décembre 2026, un montant concentré majoritairement sur les échéances intérieures.
 
