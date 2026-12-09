@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T14:15:52.263Z",
+ "updatedAt": "2026-12-09T14:30:28.479Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66248",
+   "title": "Maurice : Google et les opérateurs locaux lancent le projet de câble sous-marin MAAC",
+   "summary": "Google, Mauritius Telecom et Emtel ont signé un accord pour la construction du câble sous-marin MAAC, visant à renforcer la connectivité numérique de l'île Maurice vers l'Afrique et l'Asie.",
+   "body": [
+    "Lors du 18e Sommet des affaires États-Unis-Afrique tenu le 7 décembre à Pailles, un accord tripartite a été officialisé entre Google, Mauritius Telecom et Emtel. Ce contrat porte sur le déploiement du Mauritius Africa-Asia Cable (MAAC), une infrastructure destinée à relier l'île Maurice au réseau mondial America-India Connect. Le financement de ce projet est assuré par Google, avec un investissement paritaire des deux opérateurs mauriciens.",
+    "Ce sixième câble sous-marin, dont les études marines débuteront au premier trimestre 2027, vise à diversifier les routes numériques de l'île. En offrant une connectivité à faible latence vers l'Afrique, l'Inde et le Golfe, cette infrastructure ambitionne de transformer Maurice en un pôle régional majeur pour les données et l'intelligence artificielle. La mise en service de cet équipement est prévue dans un délai de deux à trois ans."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66248",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-09T14:11:00Z",
+   "writtenAt": "2026-12-09T14:30:28.477Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/maurice-google-scelle-un-accord-tripartite-pour-un-nouveau-cable-sous-marin-vers-lafrique-et-lasie_66248",
+    "title": "Maurice : Google scelle un accord tripartite pour un nouveau câble sous-marin vers l’Afrique et l’Asie"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66247",
@@ -3780,31 +3804,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/niger-pres-de-7-milliards-fcfa-mobilises-aupres-de-la-suisse-pour-accelerer-le-developpement_66032",
     "title": "Niger : Près de 7 milliards FCFA mobilisés auprès de la Suisse pour accélérer le développement"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66030",
-   "title": "La BAD investit 10 millions d'euros dans Scanning Systems pour fluidifier le commerce",
-   "summary": "La Banque africaine de développement soutient l'expansion de l'entreprise ivoirienne Scanning Systems afin de moderniser les postes frontaliers et stimuler les échanges commerciaux en Afrique de l'Ouest.",
-   "body": [
-    "Le 25 novembre, le conseil d'administration de la Banque africaine de développement (BAD) a validé un financement de 10 millions d'euros, équivalant à 6,36 milliards FCFA, en faveur de Scanning Systems SA. Cette société ivoirienne, spécialisée dans la gestion de postes frontières conjoints, utilisera ces fonds pour étendre son réseau sur des corridors commerciaux clés, sous l'égide de concessions octroyées par l'UEMOA.",
-    "L'initiative vise à lever les freins logistiques qui limitent le commerce intra-régional, actuellement restreint à 13,2 % du total des échanges en Afrique de l'Ouest. En regroupant les services de contrôle douanier, policier et sanitaire au sein de plateformes numériques intégrées, ce modèle a déjà prouvé son efficacité : les délais de passage ont été réduits de plusieurs jours à quelques heures, favorisant ainsi la compétitivité et la hausse des recettes douanières.",
-    "Par cet engagement, la BAD cherche à stimuler l'implication du secteur privé dans les infrastructures régionales. En s'inscrivant dans la Nouvelle Architecture financière africaine pour le développement (NAFAD), cette opération ambitionne de créer une nouvelle classe d'actifs tout en soutenant l'intégration économique continentale, notamment dans le cadre de la ZLECAf."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66030",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-30T11:35:00Z",
-   "writtenAt": "2026-11-30T11:46:02.858Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/infrastructures-la-bad-injecte-10-millions-deuros-dans-livoirien-scanning-systems-pour-fluidifier-le-commerce-africain_66030",
-    "title": "Infrastructures : La BAD injecte 10 millions d’euros dans l’ivoirien Scanning Systems pour fluidifier le commerce africain"
    },
    "rewritten": true
   }
