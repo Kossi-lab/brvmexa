@@ -1,7 +1,7 @@
-# BRVMexa Soir — mardi 8 décembre 2026
+# BRVMexa Soir — mercredi 9 décembre 2026
 
-> Script généré automatiquement le 2026-12-09 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (456 mots).
+> Script généré automatiquement le 2026-12-09 à 09:17 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (426 mots).
 
 ## 0:00 · Générique
 
@@ -9,36 +9,32 @@
 
 ## 0:10 · Les titres
 
-Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 8 décembre 2026.
+Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 9 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
-SOGB CI signe la meilleure performance du jour.
-Et dans l’actualité : La BRVM inaugure un nouvel outil pédagogique dédié aux métiers de la finance.
+Et à la une : BRVM : Solibra porte le marché dans une séance sous le signe de la prudence.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 0,07 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,4 %, et le BRVM Prestige en baisse de 0,1 %.
-Sur l’ensemble de la séance, 19 actions ont progressé, 19 ont reculé et 10 sont restées stables.
-Côté activité, environ 809 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Industriels, en hausse de 2,9 %, tandis que l’Énergie ferme la marche, en baisse de 0,3 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, stable.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
+Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, SOGB CI gagne 6,1 % à 7 800 francs CFA.
-Suivent Africa Global Logistics CI, en hausse de 6,0 %, et Bernabé CI, en hausse de 5,7 %.
-En bas du tableau, SAFCA CI cède 7,1 %, BIIC Bénin 5,7 % et BICI Côte d’Ivoire 5,0 %.
-La valeur la plus échangée du jour est Sonatel, avec 50 835 titres, à 3 995 francs CFA, en baisse de 0,1 %.
-
 ## 2:00 · L’actualité du jour
 
-Dans l’actualité du jour :
-La BRVM inaugure un nouvel outil pédagogique dédié aux métiers de la finance. La Bourse régionale des valeurs mobilières a officiellement déployé une plateforme numérique destinée à l'apprentissage des professions liées aux marchés financiers.
-Congo : 617 milliards FCFA de dettes à rembourser au dernier trimestre 2026. Le Congo doit régler 617,1 milliards FCFA de dettes entre octobre et décembre 2026, un montant concentré majoritairement sur les échéances intérieures.
+Notre sujet principal ce soir : BRVM : Solibra porte le marché dans une séance sous le signe de la prudence.
+La Bourse régionale a clôturé en légère progression ce mardi, portée par la performance de Solibra. Malgré une activité modérée, les investisseurs privilégient une approche sélective et prudente.
+Le climat général est resté marqué par une grande prudence. La balance des variations illustre parfaitement cette hésitation : sur 38 mouvements de cours, 19 titres ont terminé en hausse et 19 en repli, tandis que 10 autres valeurs sont restées inchangées.
+Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
+En bref :
+La BRVM lance six nouveaux programmes de formation pour les acteurs du marché financier. La Bourse régionale des valeurs mobilières enrichit son offre de compétences en introduisant six parcours de spécialisation destinés aux professionnels du secteur.
+La BRVM lance une campagne de formation boursière destinée aux investisseurs particuliers. La Bourse régionale des valeurs mobilières propose un nouveau programme éducatif pour accompagner les particuliers de l'UEMOA dans leur apprentissage des mécanismes boursiers.
 
 ## 3:15 · Le mot de la fin
 
-Le mot du jour : « PER ». Le PER compare le prix d’une action au bénéfice qu’elle rapporte. Un PER de 10 signifie que l’on paie l’action dix fois le bénéfice annuel par action. Il se compare surtout entre sociétés d’un même secteur.
+Le mot du jour : « rendement du dividende ». C’est le dividende annuel divisé par le cours de l’action. Il indique ce que le dividende représente par rapport au prix payé, mais un rendement élevé peut aussi signaler un risque.
 
 ## 3:35 · BRVMexa, partout avec vous
 

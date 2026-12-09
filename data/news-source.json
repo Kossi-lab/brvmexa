@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-09T09:00:23.676Z",
+ "updatedAt": "2026-12-09T09:17:06.625Z",
  "items": [
+  {
+   "id": "gn-nzh7yi",
+   "title": "Marché financier ouest-africain : la BRVM crée six parcours spécialisés pour les professionnels",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSFhySXBsOHdDSjJHVHktUFhEYWwwSjV2dlNXVTBWLXJoTnlYOFVNbmF6LUpZbktHaEZMU0NtdEZGN3BpSEFtTFVEQmZuWmwtTDd3UmtqVVQxWTVvVGwxS19SRmUwMkRMR0hMMmo4ek5sVnJQT2J1WVRVSDBoMEJCQS0wdXJ4Q0wtV3ROVEtSekk?oc=5",
+   "image": null,
+   "source": "BENIN WEB TV",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T07:44:49.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1toa9x1",
+   "title": "UEMOA: BRVM opens registration to train individuals on the stock exchange",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOanE2ZW5YdVZKNFVIeFo1Rk5JWmxFUEVoY2l5dlZQTWsySkdLaTF5UEhHcTRzdFRSUUVBNUJ6SDVmYWsyaDJlUE1CNDYxdTcxY2NhS3ZqVlFqeXJBcjNKNE1Dd3M3T0hDZ1IxVmhpYnVnRVlic05VcXRySTlra2h1c1RjclJSeWZvRFMxVThkUzE4ZHVsS1FwN1NfWFVPREE?oc=5",
+   "image": null,
+   "source": "Bénin Web TV",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T07:20:42.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1nvwm5q",
+   "title": "UEMOA : la BRVM ouvre ses inscriptions pour former les particuliers à la Bourse",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdGlRbnBXTk5DSzFMZFJ1NUdUVkhTa2NoRGZTb0pfNVpvZDdTSEU2TDdyZEJGMTJOQU4wNXhtdmhfUG9YT1MyQWlvRjY1WlVhWmxxVkpIUG91RU9lNmpBUlFFbWNwX091elRHVnNJYzVPa2V2bU1TNjFwaE1jRlN5dnFDTzZmeGJqUmRLZg?oc=5",
+   "image": null,
+   "source": "Bénin Web TV",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T07:19:58.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1kmhrmz",
    "title": "Côte d’Ivoire-AIP/La BRVM lance une plateforme de formation aux métiers des marchés financiers",
@@ -3973,6 +4015,20 @@
    "tries": 1
   },
   {
+   "id": "gn-7jwtmw",
+   "title": "Bourse Bénin : la BRVM, Cotonou et le Coton",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WMUk1RE5FN3k1ZEpGZWxXY3NhRW45aHB5V25hakFmYnV3cl9pbG0xUjBNelZROV8zX3I0c2NRbXFoV0FjOEh6elM2dmh3S2p4RDVlU3VnOW53N3VYLThQRVE1YW9ualM4QmRKNHRfNmpvdw?oc=5",
+   "image": null,
+   "source": "EduBourse",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-20T03:13:37.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
+  },
+  {
    "id": "sika-65851",
    "title": "Transport aérien : Alors que la demande mondiale de passagers recule de 0,5% en septembre, l’Afrique affiche une croissance de 8%",
    "summary": "Le transport aérien mondial peine à retrouver son altitude de croisière. En septembre 2026, la demande de passagers a d...",
@@ -4295,62 +4351,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "sika-65815",
-   "title": "Sénégal : Où vont les 447 milliards FCFA de salaires versés par les entreprises formelles au 1er trimestre ?",
-   "summary": "Au premier trimestre 2026, la masse salariale au Sénégal s'est établie à 447,1 milliards FCFA selon un rapport de l'Age...",
-   "url": "https://www.sikafinance.com/marches/senegal-ou-vont-les-447-milliards-fcfa-de-salaires-verses-par-les-entreprises-formelles-au-1er-trimestre-_65815",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-18T14:52:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65811",
-   "title": "Comptes inactifs, croissance record, PI-SPI… Le défi du mobile money dans l’UEMOA derrière les 219 000 milliards FCFA de transactions",
-   "summary": "En 2025, l'inclusion financière a bondi dans l'UEMOA avec 16,36 milliards de transactions pour un total exact de 219 15...",
-   "url": "https://www.sikafinance.com/marches/comptes-inactifs-croissance-record-pi-spi-le-defi-du-mobile-money-dans-luemoa-derriere-les-219-000-milliards-fcfa-de-transactions_65811",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-18T12:49:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65810",
-   "title": "UEMOA : Le risque souverain pèse sur 37,6% des actifs bancaires",
-   "summary": "Le financement des États prend une place grandissante dans les bilans bancaires de l'UEMOA, au risque de réduire...",
-   "url": "https://www.sikafinance.com/marches/uemoa-le-risque-souverain-pese-sur-37-6-des-actifs-bancaires_65810",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-18T12:41:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-43jmjm",
-   "title": "BRVM : Le groupe Coris prépare l’introduction en bourse de ses filiales de Côte d’Ivoire et du Bénin",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNzhmU1NWRUVlWTcxV2xmWENRSWt3b2tsc1lhM1dGNWJpaDUtcGp6MFMzbHdfbXN5RUNnSHQ0RW9MZHFjTld1Z01hRklGcDZ4cXliaUZfUEtKcENOcWlnYkR6STdGakxKRTFWWW1pMkNreWVnaWJjdFdNUG8wakhjbTd5OElIRmx0NmdTcUZjNU5vc1V1MnhCc213YUp3WUk2b2pNdFlPZnRmZUlmbW5ob21BMXZlcWloeGhIQUllcEJKTFNDSE5VaTcycmxwTU5FWUVfZg?oc=5",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-17T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
