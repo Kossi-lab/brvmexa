@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T17:15:23.107Z",
+ "updatedAt": "2026-12-09T17:30:26.537Z",
  "items": [
   {
    "id": "sika-66258",
@@ -653,6 +653,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-08T09:03:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-i9gz1v",
+   "title": "La Bourse d’Abidjan est-elle en passe d’entrer dans une nouvelle dimension ?",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYlA4NFJFdjQzUThBNWpoSGJTNEgwMGNOV1ZMeWVXaW5CR2hNZFFDT19jVUp3c3RRbXRxX2oxZ2FKUklQMHl0OVJWc3lyWDV6UzB0T0g3WVBoSVdlVVo4dFFFWTBnZnFuNVJfY0tsOUZYSk5BSzVCRjBlLXVaYzhNNGtGMHdRcHpQYXhuQjJ3VlJpQjJHMm5ZOUhQNFE5MUZxRF9Jc2J4SThvU2xaZzVlR1FhUEtJdU9OVHZmd2xZMjN2TDVRWU1lc3pyNA?oc=5",
+   "image": null,
+   "source": "Jeune Afrique",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-08T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4337,22 +4351,6 @@
    "premium": false,
    "publishedAt": "2026-11-19T14:27:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65839",
-   "title": "90 collaborateurs distingués : La SIB célèbre l’engagement et la fidélité de son personnel",
-   "summary": "La Société Ivoirienne de Banque (SIB) a célébré, le vendredi 13 novembre 2026, l'engagement et la fidélité de ses colla...",
-   "url": "https://www.sikafinance.com/marches/90-collaborateurs-distingues-la-sib-celebre-lengagement-et-la-fidelite-de-son-personnel_65839",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T13:53:00Z",
-   "symbols": [
-    "SIBC"
-   ],
    "status": "done",
    "tries": 1
   }
