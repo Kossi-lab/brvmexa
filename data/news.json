@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T02:15:24.246Z",
+ "updatedAt": "2026-12-10T02:30:27.593Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-sceab0",
+   "title": "La BRVM inaugure BRVM Academy pour renforcer l'éducation financière dans l'UEMOA",
+   "summary": "La Bourse régionale des valeurs mobilières lance une nouvelle plateforme numérique consacrée à l'apprentissage des marchés financiers et des compétences professionnelles associées.",
+   "body": [
+    "Ce 10 décembre 2026, la place boursière de l'UEMOA a officiellement ouvert l'accès à BRVM Academy. Ce portail en ligne a pour vocation principale de vulgariser les mécanismes de la bourse auprès du grand public tout en proposant des ressources spécialisées sur les métiers liés aux marchés de capitaux.",
+    "À travers cette initiative, l'institution souhaite accompagner le développement des compétences financières au sein de la zone. Cette plateforme se positionne comme un outil pédagogique central pour les investisseurs et les professionnels désireux d'approfondir leurs connaissances techniques sur le fonctionnement du marché régional."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-sceab0",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T00:30:21.000Z",
+   "writtenAt": "2026-12-10T02:30:27.590Z",
+   "symbols": [],
+   "origin": {
+    "name": "leFaso.net - L'actualité au Burkina Faso",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JYVZtOF9IMVd2QWMtVGVVWUN5aGUzOXZhS0sxZXpkcFRkNGJCem1FN1otTWYyeFdhelNxdUQ2YnVmX1VKWktDTzFvU3FSdHdGTWswa3hNcjhyQTJUTjQtaDhuSQ?oc=5",
+    "title": "UEMOA : La Bourse régionale lance BRVM Academy, une plateforme dédiée à l’éducation financière et aux métiers des marchés de capitaux"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-dmtuff",
@@ -3768,39 +3792,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/la-rdc-signe-un-accord-avec-le-nigerian-dangote-pour-securiser-ses-approvisionnements-en-carburants_66041",
     "title": "La RDC signe un accord avec le Nigérian Dangote pour sécuriser ses approvisionnements en carburants"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66038",
-   "title": "La BRVM rebondit grâce au groupe Coris et met fin à sa série de baisses",
-   "summary": "Après dix séances de repli, la BRVM repart à la hausse ce lundi, soutenue par le succès de l'OPV de Coris CI et la performance de Coris Bank International BF.",
-   "body": [
-    "La Bourse régionale des valeurs mobilières a retrouvé des couleurs en ce début de semaine, mettant un terme à une série de plus de dix séances consécutives dans le rouge. Le mouvement haussier a profité au BRVM-Composite qui monte de 0,59 % à 456,03 points. De leur côté, le BRVM-30 s'octroie 0,63 % à 220,84 points et le BRVM-Prestige s'accroît de 0,25 % à 172,45 points. Néanmoins, ce rebond demeure sélectif puisque 23 actions ont fini en repli contre 21 en progression, sur un total de 44 titres ayant varié.",
-    "L'actualité a été marquée par les activités du groupe Coris. L'introduction en Bourse de sa filiale en Côte d'Ivoire, lancée ce lundi, s'est conclue par une clôture anticipée dès avant la fin de la matinée en raison de la vente totale des actions proposées. Sur le marché secondaire, l'action Coris Bank International BF a affiché la plus forte hausse en grimpant de 7,50 % pour atteindre 25 800 FCFA, générant un apport de 57,6 milliards FCFA à la capitalisation boursière. D'autres valeurs ont participé à cette dynamique, à l'instar de Servair Abidjan CI en progression de 6,04 % à 2 545 FCFA et de SAFCA Côte d'Ivoire en hausse de 5,94 % à 3 300 FCFA.",
-    "À l'inverse, plusieurs valeurs ont subi des pressions vendeuses, emmenées par Erium Côte d'Ivoire qui a perdu 7,33 % à 1 265 FCFA, NEI-CEDA Côte d'Ivoire en baisse de 6,46 % à 1 665 FCFA, ainsi que NSIA Banque Côte d'Ivoire en repli de 6,22 % à 15 000 FCFA. Les échanges totaux de la séance se sont chiffrés à 1,38 milliard FCFA. Le titre Sonatel Sénégal a dominé les volumes d'échanges en mobilisant 401,9 millions FCFA, soit près de 29,12 % du montant global de la journée."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66038",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-30T16:43:00Z",
-   "writtenAt": "2026-11-30T17:00:36.706Z",
-   "symbols": [
-    "ABJC",
-    "CBIBF",
-    "NEIC",
-    "NSBC",
-    "SAFC",
-    "SIVC",
-    "SNTS"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-l-opv-de-coris-ci-ravive-les-couleurs-du-marche_66038",
-    "title": "BRVM: L'OPV de Coris CI ravive les couleurs du marché"
    },
    "rewritten": true
   }
