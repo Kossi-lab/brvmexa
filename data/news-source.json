@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T14:45:25.454Z",
+ "updatedAt": "2026-12-10T15:01:36.647Z",
  "items": [
   {
    "id": "sika-66273",
@@ -13,6 +13,20 @@
    "publishedAt": "2026-12-10T11:26:00Z",
    "symbols": [],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1dl726g",
+   "title": "Développement du marché financier régional : La Brvm annonce de nouveaux chantiers",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEs5TC1DRDZLdEZXZmlDNDZqdE5hTDVlZURqTzFsdi1pWXI0Um9uNzRadjJIV0F5RTlwQW1ydXVXeVZGTnJqZ2JITHF4V3JFRFBSOEFjZVRCc0xGenNCd2o4cnlVY2pJMWI4Mk5yXy05cFNxSmFnWERhYjkxZHAwWUdzOEhrbGhIR0dmdTQxT0owa0FsOGh2TE9PTE9zZ2VsMTRwdGw5Yw?oc=5",
+   "image": null,
+   "source": "LeQuotidien.sn",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T11:22:05.000Z",
+   "symbols": [],
+   "status": "skip",
    "tries": 1
   },
   {
@@ -89,14 +103,14 @@
   },
   {
    "id": "gn-1ej1pcr",
-   "title": "Célébration du 30è anniversaire de la BRVM : L’Antenne Nationale de Bourse du Niger organise une journée portes ouvertes à Niamey – Le Sahel",
+   "title": "Célébration du 30è anniversaire de la BRVM : L’Antenne Nationale de Bourse du Niger organise une journée portes ouvertes à Niamey",
    "summary": null,
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaFpUeVZDQmJVbzhWY3Y4NWRZOVdRRE9haTBScDJoM2lPdVIzTFFEUzdaZXBqNkZkczVJZHRSYVMzblhFd1ZhaEdjVzExRUFSdF9QZlFVUVBDejREWUpId3dWamUtSFFZU1RZV3F6NTRYUnVXem9QZm9IbVN1NGNfT3M5ZUNaWmNpbklWOVA0SjV3OXpNenF5Qm04NktPY1pYR19TbEtOOERpbTE1REo4OWNFa2VLY1I0ODc2TWxIWlowZlBqQTNLYkJnM2VaQnhocVNPNl9UTldsRkFVMm55ZGhPU2dGQQ?oc=5",
    "image": null,
    "source": "Le Sahel.org",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-10T08:50:33.000Z",
+   "publishedAt": "2026-12-10T08:48:17.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4338,20 +4352,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-20T11:51:23.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65860",
-   "title": "SIREXE 2026 : Pour Schneider Electric, la fiabilité de l’énergie conditionne l’industrialisation",
-   "summary": "Ouvert ce mercredi au Parc des expositions d'Abidjan, le Salon international des ressources extractives et de l'énergie ...",
-   "url": "https://www.sikafinance.com/marches/sirexe-2026-pour-schneider-electric-la-fiabilite-de-lenergie-conditionne-lindustrialisation_65860",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-20T11:12:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
