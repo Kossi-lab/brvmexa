@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-10T11:45:19.250Z",
+ "updatedAt": "2026-12-10T11:48:29.153Z",
  "sessionDate": "2026-12-10",
- "sessionTime": "11:30",
+ "sessionTime": "11:45",
  "source": "brvm.org",
- "transactionsValue": 381597830,
- "capitalisationActions": 19031018552065,
+ "transactionsValue": 468290405,
+ "capitalisationActions": 19105725200325,
  "capitalisationBonds": 13353687186237,
- "advancing": 16,
- "declining": 16,
- "unchanged": 16,
- "totalVolume": 156271,
+ "advancing": 14,
+ "declining": 19,
+ "unchanged": 15,
+ "totalVolume": 190239,
  "gainers": [
   {
    "symbol": "SIVC",
@@ -33,18 +33,18 @@
    "volume": 31
   },
   {
-   "symbol": "CBIBF",
-   "shortName": "Coris Bank International",
-   "close": 29800,
-   "change": 2.76,
-   "volume": 67
-  },
-  {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
    "close": 7950,
    "change": 2.58,
-   "volume": 791
+   "volume": 816
+  },
+  {
+   "symbol": "CBIBF",
+   "shortName": "Coris Bank International",
+   "close": 29700,
+   "change": 2.41,
+   "volume": 72
   }
  ],
  "losers": [
@@ -58,9 +58,9 @@
   {
    "symbol": "SDSC",
    "shortName": "Africa Global Logistics CI",
-   "close": 2300,
-   "change": -5.74,
-   "volume": 2555
+   "close": 2285,
+   "change": -6.35,
+   "volume": 3125
   },
   {
    "symbol": "BNBC",
@@ -70,55 +70,55 @@
    "volume": 544
   },
   {
-   "symbol": "TTLC",
-   "shortName": "TotalEnergies Marketing CI",
-   "close": 2760,
-   "change": -4.83,
-   "volume": 511
-  },
-  {
    "symbol": "NTLC",
    "shortName": "Nestlé CI",
    "close": 12200,
    "change": -3.94,
-   "volume": 49
+   "volume": 61
+  },
+  {
+   "symbol": "SDCC",
+   "shortName": "SODECI",
+   "close": 10150,
+   "change": -2.87,
+   "volume": 1643
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3900,
-   "change": -2.26,
-   "volume": 34558
+   "close": 3980,
+   "change": -0.25,
+   "volume": 46203
   },
   {
    "symbol": "BOAC",
    "shortName": "BOA Côte d’Ivoire",
-   "close": 11700,
-   "change": 0.43,
-   "volume": 5834
+   "close": 11605,
+   "change": -0.39,
+   "volume": 7741
   },
   {
    "symbol": "BOAM",
    "shortName": "BOA Mali",
-   "close": 5655,
-   "change": -0.7,
-   "volume": 3363
+   "close": 5600,
+   "change": -1.67,
+   "volume": 3487
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 37100,
-   "change": -0.72,
-   "volume": 497
+   "close": 37370,
+   "change": 0,
+   "volume": 502
   },
   {
    "symbol": "SDCC",
    "shortName": "SODECI",
-   "close": 10100,
-   "change": -3.35,
-   "volume": 1633
+   "close": 10150,
+   "change": -2.87,
+   "volume": 1643
   }
  ]
 }
