@@ -1,124 +1,16 @@
 {
- "updatedAt": "2026-12-10T09:00:19.751Z",
+ "updatedAt": "2026-12-10T09:03:25.972Z",
  "sessionDate": "2026-12-09",
  "sessionTime": "22:45",
  "source": "brvm.org",
- "transactionsValue": 3806898346,
+ "transactionsValue": 0,
  "capitalisationActions": 19069478009750,
- "capitalisationBonds": 13381547402187,
- "advancing": 17,
- "declining": 13,
- "unchanged": 18,
- "totalVolume": 753134,
- "gainers": [
-  {
-   "symbol": "NTLC",
-   "shortName": "Nestlé CI",
-   "close": 12700,
-   "change": 5.79,
-   "volume": 266
-  },
-  {
-   "symbol": "CABC",
-   "shortName": "Sicable CI",
-   "close": 2500,
-   "change": 4.17,
-   "volume": 779
-  },
-  {
-   "symbol": "BOABF",
-   "shortName": "BOA Burkina Faso",
-   "close": 7890,
-   "change": 3.82,
-   "volume": 2656
-  },
-  {
-   "symbol": "BOAM",
-   "shortName": "BOA Mali",
-   "close": 5695,
-   "change": 3.55,
-   "volume": 3638
-  },
-  {
-   "symbol": "SIVC",
-   "shortName": "Erium CI",
-   "close": 1500,
-   "change": 3.45,
-   "volume": 3354
-  }
- ],
- "losers": [
-  {
-   "symbol": "CFAC",
-   "shortName": "CFAO Motors CI",
-   "close": 1195,
-   "change": -7,
-   "volume": 2157
-  },
-  {
-   "symbol": "BBGC",
-   "shortName": "Bridge Bank Group CI",
-   "close": 7750,
-   "change": -3.73,
-   "volume": 11427
-  },
-  {
-   "symbol": "CBIBF",
-   "shortName": "Coris Bank International",
-   "close": 29000,
-   "change": -3.33,
-   "volume": 37332
-  },
-  {
-   "symbol": "STBC",
-   "shortName": "SITAB CI",
-   "close": 20105,
-   "change": -3.16,
-   "volume": 2021
-  },
-  {
-   "symbol": "BOAB",
-   "shortName": "BOA Bénin",
-   "close": 8285,
-   "change": -2.47,
-   "volume": 1811
-  }
- ],
- "mostActive": [
-  {
-   "symbol": "CBIBF",
-   "shortName": "Coris Bank International",
-   "close": 29000,
-   "change": -3.33,
-   "volume": 37332
-  },
-  {
-   "symbol": "BOAS",
-   "shortName": "BOA Sénégal",
-   "close": 7910,
-   "change": 0,
-   "volume": 122019
-  },
-  {
-   "symbol": "TTLS",
-   "shortName": "TotalEnergies Marketing Sénégal",
-   "close": 3500,
-   "change": 0,
-   "volume": 260684
-  },
-  {
-   "symbol": "SNTS",
-   "shortName": "Sonatel",
-   "close": 3990,
-   "change": -0.13,
-   "volume": 37954
-  },
-  {
-   "symbol": "ECOC",
-   "shortName": "Ecobank Côte d’Ivoire",
-   "close": 13700,
-   "change": 0,
-   "volume": 7306
-  }
- ]
+ "capitalisationBonds": 13346612446737,
+ "advancing": 0,
+ "declining": 0,
+ "unchanged": 48,
+ "totalVolume": 0,
+ "gainers": [],
+ "losers": [],
+ "mostActive": []
 }
