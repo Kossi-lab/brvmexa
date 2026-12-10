@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 10 décembre 2026
 
-> Script généré automatiquement le 2026-12-10 à 11:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (556 mots).
+> Script généré automatiquement le 2026-12-10 à 11:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (544 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 10 décembre 2026.
-Au programme ce soir : une BRVM en repli.
+Au programme ce soir : une BRVM quasiment stable.
 Erium CI signe la meilleure performance du jour.
 Et à la une : Easy Leasing : NSIA Banque CI et Rimco Motors prolongent leur campagne.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 482 points, en baisse de 0,9 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 1,1 %, et le BRVM Prestige en baisse de 1,6 %.
-Sur l’ensemble de la séance, 13 actions ont progressé, 15 ont reculé et 20 sont restées stables.
-Côté activité, environ 270 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 1,8 %, tandis que les Télécommunications ferme la marche, en baisse de 3,1 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige en baisse de 0,07 %.
+Sur l’ensemble de la séance, 12 actions ont progressé, 14 ont reculé et 22 sont restées stables.
+Côté activité, environ 279 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 1,9 %, tandis que les Services publics ferme la marche, en baisse de 2,2 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Erium CI gagne 6,3 % à 1 595 francs CFA.
-Suivent CFAO Motors CI, en hausse de 4,2 %, et BICI Côte d’Ivoire, en hausse de 3,1 %.
-En bas du tableau, SETAO CI cède 7,4 %, Orange Côte d’Ivoire 4,5 % et Nestlé CI 3,9 %.
-La valeur la plus échangée du jour est Sonatel, avec 29 094 titres, à 3 900 francs CFA, en baisse de 2,3 %.
+Suivent CFAO Motors CI, en hausse de 4,6 %, et BICI Côte d’Ivoire, en hausse de 3,1 %.
+En bas du tableau, SETAO CI cède 7,0 %, Nestlé CI 3,9 % et Bernabé CI 3,8 %.
+La valeur la plus échangée du jour est Sonatel, avec 29 237 titres, à 3 980 francs CFA, en baisse de 0,3 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ NSIA Banque Côte d'Ivoire et Rimco Motors décident de prolonger jusqu'au 23 d�
 Le dispositif propose des conditions préférentielles pour l'acquisition de véhicules neufs tout en préservant la santé financière et la capacité d'investissement des souscripteurs. Les clients bénéficient également d'un accompagnement individualisé de la part des conseillers bancaires pour finaliser leur dossier de financement.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Partenariat stratégique entre le FIRCA et Deloitte pour l'IA agricole. Le FIRCA et Deloitte Côte d'Ivoire unissent leurs forces pour moderniser le secteur agricole en intégrant l'intelligence artificielle.
 BRVM Niger : Une implication restreinte sur le marché financier régional. Le Niger affiche une présence encore timide sur la place boursière régionale, marquée par un faible attrait des entreprises locales pour la cote.
-Côte d'Ivoire : le mobile money domine les transferts mais nourrit la consommation. En Côte d'Ivoire, le mobile money capte la grande majorité des transferts de fonds des migrants, mais ces ressources financent essentiellement la consommation courante plutôt que l'investissement.
 
 ## 3:15 · Le mot de la fin
 

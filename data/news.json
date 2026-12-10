@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T11:15:26.530Z",
+ "updatedAt": "2026-12-10T11:30:28.815Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66273",
+   "title": "Partenariat stratégique entre le FIRCA et Deloitte pour l'IA agricole",
+   "summary": "Le FIRCA et Deloitte Côte d'Ivoire unissent leurs forces pour moderniser le secteur agricole en intégrant l'intelligence artificielle.",
+   "body": [
+    "Le mardi 8 décembre 2026 à Abidjan, le Fonds interprofessionnel pour la recherche et le conseil agricoles (FIRCA) et Deloitte Côte d'Ivoire ont officialisé un partenariat stratégique. Un mémorandum d'entente a été signé par N'Diaye Oumar, directeur exécutif du FIRCA, et Damien Jacquart, Managing Partner de Deloitte Côte d'Ivoire, afin de moderniser les filières agricoles du pays en s'appuyant sur l'intelligence artificielle.",
+    "Cette collaboration associe la maîtrise du terrain des organisations professionnelles aux compétences technologiques du cabinet. Ce projet s'inscrit dans la planification stratégique 2027-2032 du FIRCA, qui cherche à relever les défis climatiques et économiques. La Côte d'Ivoire vise notamment, à l'horizon 2030, une rentabilité supérieure à 30 % par hectare et la sortie de l'insécurité alimentaire de 6 à 7 millions de personnes.",
+    "Au cours d'une matinée de sensibilisation animée par des experts de Deloitte, les participants ont examiné les applications concrètes de l'intelligence artificielle. Les technologies présentées, telles que l'analyse d'images par algorithmes, l'utilisation de drones ou la valorisation de données satellitaires, visent à améliorer les rendements, à optimiser la gestion des ressources et à renforcer la traçabilité des produits."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66273",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-10T11:26:00Z",
+   "writtenAt": "2026-12-10T11:30:28.812Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-le-firca-et-deloitte-signent-un-partenariat-lia-agricole-en-premiere-ligne_66273",
+    "title": "Côte d’Ivoire : Le FIRCA et Deloitte signent un partenariat, l’IA agricole en première ligne"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-8gckbh",
@@ -3761,30 +3786,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cdc-senegal-et-cote-divoire-nouent-un-partenariat-pour-plus-de-performances-et-dimpacts_66049",
     "title": "CDC Sénégal et Côte d’Ivoire nouent un partenariat pour plus de performances et d’impacts"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-11qcu2d",
-   "title": "AFINHAB marque l'histoire avec une double cotation à la BRVM et à Luxembourg",
-   "summary": "La société AFINHAB franchit une étape stratégique en lançant une double cotation simultanée sur la Bourse régionale des valeurs mobilières et la Bourse de Luxembourg.",
-   "body": [
-    "Ce 1er décembre 2026, l'entreprise AFINHAB a officialisé le début de sa double cotation. Cette opération inédite permet à la société d'être présente simultanément sur le marché financier de l'UEMOA et sur la place boursière luxembourgeoise.",
-    "Cette initiative marque un tournant pour l'émetteur, renforçant ainsi sa visibilité internationale tout en consolidant ses liens avec les investisseurs régionaux et européens."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-11qcu2d",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-01T08:46:08.000Z",
-   "writtenAt": "2026-12-01T10:30:32.520Z",
-   "symbols": [],
-   "origin": {
-    "name": "Financial Afrik",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYlN6NlE1WGVnYjRiOHFWcFFYZHVjVWZUX2x6eHRpZ0lfZFN2anc4ODRxRHI0LWxTV1lvYkFabmcwSlJlRnl4QkhDLWxlQlVqNVhqMzhoc0ZSWFU3ZWdDa3lBZlBzSDg5SjVqZURHdlRzQUNNTDZNQ094OGloS0lJZDhueU5sYS1KTnF5UjVrelNuUXV0dnFGUUxrM3NKR1JLYTB4cURRSUY2cFNvVmpwWmpYb1hCRzU0dGgzUmdKbml2UQ?oc=5",
-    "title": "BRVM : AFINHAB inaugure une double cotation historique avec la Bourse de Luxembourg"
    },
    "rewritten": true
   }

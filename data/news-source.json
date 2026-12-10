@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-10T11:15:26.528Z",
+ "updatedAt": "2026-12-10T11:30:28.813Z",
  "items": [
+  {
+   "id": "sika-66273",
+   "title": "Côte d’Ivoire : Le FIRCA et Deloitte signent un partenariat, l’IA agricole en première ligne",
+   "summary": "Le Fonds interprofessionnel pour la recherche et le conseil agricoles (FIRCA) et Deloitte Côte d'Ivoire officialis...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-le-firca-et-deloitte-signent-un-partenariat-lia-agricole-en-premiere-ligne_66273",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-10T11:26:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-8gckbh",
    "title": "BRVM Niger : Une participation limitée au marché boursier, des sociétés qui rechignent à se faire coter",
@@ -4338,20 +4352,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-20T11:12:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65858",
-   "title": "SIREXE/Gaz : La Côte d’Ivoire, le Bénin et le Togo posent les bases d’un marché régional",
-   "summary": "En signant un accord de coopération gazière au SIREXE 2026, les 3 pays ouvrent la voie à une mutualisation de leurs app...",
-   "url": "https://www.sikafinance.com/marches/sirexegaz-la-cote-divoire-le-benin-et-le-togo-posent-les-bases-dun-marche-regional_65858",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-20T10:22:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
