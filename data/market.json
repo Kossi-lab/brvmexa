@@ -1,29 +1,29 @@
 {
- "updatedAt": "2026-12-10T12:30:20.906Z",
+ "updatedAt": "2026-12-10T12:33:01.631Z",
  "sessionDate": "2026-12-10",
- "sessionTime": "12:15",
+ "sessionTime": "12:30",
  "source": "brvm.org",
- "transactionsValue": 518892075,
- "capitalisationActions": 19038286038675,
+ "transactionsValue": 545466420,
+ "capitalisationActions": 19041460193725,
  "capitalisationBonds": 13353687186237,
  "advancing": 11,
- "declining": 19,
- "unchanged": 18,
- "totalVolume": 208923,
+ "declining": 17,
+ "unchanged": 20,
+ "totalVolume": 214821,
  "gainers": [
   {
    "symbol": "SIVC",
    "shortName": "Erium CI",
    "close": 1590,
    "change": 6,
-   "volume": 332
+   "volume": 334
   },
   {
    "symbol": "CFAC",
    "shortName": "CFAO Motors CI",
    "close": 1250,
    "change": 4.6,
-   "volume": 1097
+   "volume": 1167
   },
   {
    "symbol": "BICC",
@@ -42,9 +42,9 @@
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
-   "close": 7950,
-   "change": 2.58,
-   "volume": 1014
+   "close": 7945,
+   "change": 2.52,
+   "volume": 1020
   }
  ],
  "losers": [
@@ -60,14 +60,7 @@
    "shortName": "Africa Global Logistics CI",
    "close": 2300,
    "change": -5.74,
-   "volume": 3188
-  },
-  {
-   "symbol": "NTLC",
-   "shortName": "Nestlé CI",
-   "close": 12200,
-   "change": -3.94,
-   "volume": 61
+   "volume": 3228
   },
   {
    "symbol": "SDCC",
@@ -81,7 +74,14 @@
    "shortName": "SOGB CI",
    "close": 7600,
    "change": -2.56,
-   "volume": 43
+   "volume": 51
+  },
+  {
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 3900,
+   "change": -2.26,
+   "volume": 52100
   }
  ],
  "mostActive": [
@@ -90,14 +90,21 @@
    "shortName": "Sonatel",
    "close": 3900,
    "change": -2.26,
-   "volume": 50364
+   "volume": 52100
   },
   {
    "symbol": "BOAC",
    "shortName": "BOA Côte d’Ivoire",
    "close": 11605,
    "change": -0.39,
-   "volume": 7951
+   "volume": 8651
+  },
+  {
+   "symbol": "SGBC",
+   "shortName": "Société Générale CI",
+   "close": 37350,
+   "change": -0.05,
+   "volume": 589
   },
   {
    "symbol": "BOAM",
@@ -107,18 +114,11 @@
    "volume": 3516
   },
   {
-   "symbol": "SGBC",
-   "shortName": "Société Générale CI",
-   "close": 37370,
-   "change": 0,
-   "volume": 523
-  },
-  {
    "symbol": "ORAC",
    "shortName": "Orange Côte d’Ivoire",
    "close": 20000,
    "change": 0,
-   "volume": 904
+   "volume": 942
   }
  ]
 }
