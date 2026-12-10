@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 9 décembre 2026
 
-> Script généré automatiquement le 2026-12-10 à 07:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (567 mots).
+> Script généré automatiquement le 2026-12-10 à 07:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (565 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La Bourse régionale a clôturé en légère progression ce mardi, portée par l
 Le climat général est resté marqué par une grande prudence. La balance des variations illustre parfaitement cette hésitation : sur 38 mouvements de cours, 19 titres ont terminé en hausse et 19 en repli, tandis que 10 autres valeurs sont restées inchangées.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Forte progression du résultat net pour Bernabé Côte d’Ivoire à la BRVM. La société Bernabé Côte d’Ivoire affiche une performance financière en nette hausse, avec un bénéfice en augmentation de 189 %.
 BRVM Academy : une nouvelle initiative pour démocratiser l'accès au marché boursier. La BRVM lance son programme « BRVM Academy » ce 9 décembre 2026, marquant une étape clé dans sa stratégie de vulgarisation financière auprès du grand public.
-L'essor du numérique en Côte d'Ivoire : panorama des opportunités professionnelles. La digitalisation rapide de la Côte d'Ivoire, portée par un taux de pénétration mobile de 60 %, redéfinit le marché du travail local.
 
 ## 3:15 · Le mot de la fin
 

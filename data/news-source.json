@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-10T07:15:22.613Z",
+ "updatedAt": "2026-12-10T07:30:31.982Z",
  "items": [
+  {
+   "id": "gn-10o4vls",
+   "title": "BRVM : Le bénéfice de la société Bernabé Côte d’Ivoire fait un bond de 189%",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNemV6U25HcTRxazRVUUNFTmdaMVF1MS02TjMyN0RyZkhBaE91dDZYZjJpcDc4V1V5RXRJdFlMOF9vS0ZiOEhrNkh1SXNJd0pBMVU1SS16bjVTdFFNMjhVNWdQQUFCcFJHVzRxRXAtUUtHOTg3QjlTeDVnbGV6Q2VKS0J4U3gyaXdRVEpfNU0zaGtQU09ncHFGbDhjYUE4N2RNV2E0VXFjR0JEM2YwVXBWNkE3RWg?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T07:21:40.000Z",
+   "symbols": [
+    "BNBC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1s7r45p",
    "title": "La Quotidienne des marchés financiers africains |",
@@ -4336,20 +4352,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-19T17:03:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65847",
-   "title": "BGFIBank Côte d’Ivoire mobilise 100 millions d’euros pour financer la campagne cacao",
-   "summary": "Kafèhè Silué, directeur général de BGFIBank Côte d'Ivoire La banque a obtenu un crédit syndiqué de 100 millio...",
-   "url": "https://www.sikafinance.com/marches/bgfibank-cote-divoire-mobilise-100-millions-deuros-pour-financer-la-campagne-cacao_65847",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T16:28:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

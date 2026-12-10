@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T07:15:22.615Z",
+ "updatedAt": "2026-12-10T07:30:31.984Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-10o4vls",
+   "title": "Forte progression du résultat net pour Bernabé Côte d’Ivoire à la BRVM",
+   "summary": "La société Bernabé Côte d’Ivoire affiche une performance financière en nette hausse, avec un bénéfice en augmentation de 189 %.",
+   "body": [
+    "La société Bernabé Côte d’Ivoire a dévoilé des résultats financiers en forte croissance. L'entreprise enregistre en effet une progression de 189 % de son bénéfice, selon les données publiées ce 10 décembre 2026.",
+    "Cette évolution significative souligne une dynamique positive pour la structure cotée sur le marché financier régional. Ces chiffres témoignent d'une amélioration notable de la rentabilité de la société sur la période analysée."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-10o4vls",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T07:21:40.000Z",
+   "writtenAt": "2026-12-10T07:30:31.981Z",
+   "symbols": [
+    "BNBC"
+   ],
+   "origin": {
+    "name": "Financial Afrik",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNemV6U25HcTRxazRVUUNFTmdaMVF1MS02TjMyN0RyZkhBaE91dDZYZjJpcDc4V1V5RXRJdFlMOF9vS0ZiOEhrNkh1SXNJd0pBMVU1SS16bjVTdFFNMjhVNWdQQUFCcFJHVzRxRXAtUUtHOTg3QjlTeDVnbGV6Q2VKS0J4U3gyaXdRVEpfNU0zaGtQU09ncHFGbDhjYUE4N2RNV2E0VXFjR0JEM2YwVXBWNkE3RWg?oc=5",
+    "title": "BRVM : Le bénéfice de la société Bernabé Côte d’Ivoire fait un bond de 189%"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-sceab0",
@@ -3768,30 +3794,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/percee-de-lia-dans-les-pays-emergents-56-dadoption-contre-la-fraude-financiere_66043",
     "title": "Percée de l’IA dans les pays émergents : 56% d’adoption contre la fraude financière"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66041",
-   "title": "La RDC s'associe à la raffinerie Dangote pour sécuriser ses approvisionnements en carburants",
-   "summary": "La République démocratique du Congo a signé un protocole d'accord avec Dangote Petroleum Refinery pour diversifier ses sources d'approvisionnement en produits pétroliers et optimiser ses coûts d'achat.",
-   "body": [
-    "Le 28 novembre 2026, Kinshasa et le groupe nigérian Dangote ont formalisé un cadre de coopération à Lagos. Ce protocole d'accord non exclusif constitue une étape préliminaire visant à préparer des transactions ponctuelles, puis un contrat à long terme. Les modalités opérationnelles, les volumes de livraison et les tarifs restent toutefois à définir lors de prochaines négociations impliquant les entreprises publiques du secteur pétrolier congolais.",
-    "L'objectif de cette démarche est de privilégier les relations directes avec les producteurs pour améliorer la compétitivité des achats et réduire la dépendance aux intermédiaires. Cette stratégie s'inscrit dans une dynamique régionale plus large, Dangote ayant récemment conclu des partenariats similaires au Cameroun et entamé des discussions pour du raffinage à façon avec la Guinée équatoriale."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66041",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-30T18:02:00Z",
-   "writtenAt": "2026-11-30T18:15:34.394Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/la-rdc-signe-un-accord-avec-le-nigerian-dangote-pour-securiser-ses-approvisionnements-en-carburants_66041",
-    "title": "La RDC signe un accord avec le Nigérian Dangote pour sécuriser ses approvisionnements en carburants"
    },
    "rewritten": true
   }
