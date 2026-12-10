@@ -1,43 +1,36 @@
 {
- "updatedAt": "2026-12-10T11:15:16.957Z",
+ "updatedAt": "2026-12-10T11:18:28.717Z",
  "sessionDate": "2026-12-10",
- "sessionTime": "11:01",
+ "sessionTime": "11:15",
  "source": "brvm.org",
- "transactionsValue": 269522014,
- "capitalisationActions": 18893701446175,
+ "transactionsValue": 279059310,
+ "capitalisationActions": 19106340102775,
  "capitalisationBonds": 13353687186237,
- "advancing": 13,
- "declining": 15,
- "unchanged": 20,
- "totalVolume": 131173,
+ "advancing": 12,
+ "declining": 14,
+ "unchanged": 22,
+ "totalVolume": 135722,
  "gainers": [
   {
    "symbol": "SIVC",
    "shortName": "Erium CI",
    "close": 1595,
    "change": 6.33,
-   "volume": 300
+   "volume": 306
   },
   {
    "symbol": "CFAC",
    "shortName": "CFAO Motors CI",
-   "close": 1245,
-   "change": 4.18,
-   "volume": 929
+   "close": 1250,
+   "change": 4.6,
+   "volume": 1045
   },
   {
    "symbol": "BICC",
    "shortName": "BICI Côte d’Ivoire",
    "close": 29790,
    "change": 3.08,
-   "volume": 4
-  },
-  {
-   "symbol": "BBGC",
-   "shortName": "Bridge Bank Group CI",
-   "close": 7980,
-   "change": 2.97,
-   "volume": 507
+   "volume": 31
   },
   {
    "symbol": "CBIBF",
@@ -45,22 +38,22 @@
    "close": 29800,
    "change": 2.76,
    "volume": 67
+  },
+  {
+   "symbol": "BBGC",
+   "shortName": "Bridge Bank Group CI",
+   "close": 7950,
+   "change": 2.58,
+   "volume": 614
   }
  ],
  "losers": [
   {
    "symbol": "STAC",
    "shortName": "SETAO CI",
-   "close": 1990,
-   "change": -7.44,
-   "volume": 216
-  },
-  {
-   "symbol": "ORAC",
-   "shortName": "Orange Côte d’Ivoire",
-   "close": 19100,
-   "change": -4.5,
-   "volume": 338
+   "close": 2000,
+   "change": -6.98,
+   "volume": 232
   },
   {
    "symbol": "NTLC",
@@ -70,34 +63,41 @@
    "volume": 49
   },
   {
+   "symbol": "BNBC",
+   "shortName": "Bernabé CI",
+   "close": 1790,
+   "change": -3.76,
+   "volume": 204
+  },
+  {
+   "symbol": "SOGC",
+   "shortName": "SOGB CI",
+   "close": 7600,
+   "change": -2.56,
+   "volume": 43
+  },
+  {
    "symbol": "SDCC",
    "shortName": "SODECI",
    "close": 10200,
    "change": -2.39,
    "volume": 1573
-  },
-  {
-   "symbol": "SNTS",
-   "shortName": "Sonatel",
-   "close": 3900,
-   "change": -2.26,
-   "volume": 29094
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3900,
-   "change": -2.26,
-   "volume": 29094
+   "close": 3980,
+   "change": -0.25,
+   "volume": 29237
   },
   {
    "symbol": "BOAM",
    "shortName": "BOA Mali",
    "close": 5655,
    "change": -0.7,
-   "volume": 3266
+   "volume": 3288
   },
   {
    "symbol": "SDCC",
@@ -118,7 +118,7 @@
    "shortName": "BOA Sénégal",
    "close": 7910,
    "change": 0,
-   "volume": 1434
+   "volume": 1450
   }
  ]
 }
