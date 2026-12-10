@@ -1,6 +1,6 @@
 # BRVMexa Soir — mercredi 9 décembre 2026
 
-> Script généré automatiquement le 2026-12-10 à 08:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-10 à 08:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (565 mots).
 
 ## 0:00 · Générique
@@ -37,8 +37,8 @@ La Bourse régionale a clôturé en légère progression ce mardi, portée par l
 Le climat général est resté marqué par une grande prudence. La balance des variations illustre parfaitement cette hésitation : sur 38 mouvements de cours, 19 titres ont terminé en hausse et 19 en repli, tandis que 10 autres valeurs sont restées inchangées.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Le Mali mobilise 32,89 milliards de FCFA sur le marché financier régional. Le Trésor public malien a réussi une opération de levée de fonds sur le marché financier de l'UEMOA, attirant les investisseurs avec des rendements atteignant 7,67 %.
 Forte progression du résultat net pour Bernabé Côte d’Ivoire à la BRVM. La société Bernabé Côte d’Ivoire affiche une performance financière en nette hausse, avec un bénéfice en augmentation de 189 %.
-BRVM Academy : une nouvelle initiative pour démocratiser l'accès au marché boursier. La BRVM lance son programme « BRVM Academy » ce 9 décembre 2026, marquant une étape clé dans sa stratégie de vulgarisation financière auprès du grand public.
 
 ## 3:15 · Le mot de la fin
 

@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-10T08:15:23.876Z",
+ "updatedAt": "2026-12-10T08:30:48.069Z",
  "items": [
+  {
+   "id": "gn-1xqtmc1",
+   "title": "Mali : 32,89 milliards de FCFA levés, des rendements jusqu’à 7,67 %",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWVlFNFBFQlZheWZtelRGbEdfTlN2R09FQ0VmUmdvbW4wQ21JZWEwc2xrMWJ1bmIwaUh0eklqc3FxYWViS2lRYXVLME1lMHFuTVUzWWw1SEt1YXo1bGcxaDhYWnN0NDllVy02OXZYOU1FQndIQ0s5V0cydWJOeVcxS0NlSExMNExxRC1ybHZFQ2xYOEZEZ0Y1bEt1RGY4eHhNSlE5Uw?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T08:23:35.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-10o4vls",
    "title": "BRVM : Le bénéfice de la société Bernabé Côte d’Ivoire fait un bond de 189%",
@@ -4338,20 +4352,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-19T17:46:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65849",
-   "title": "SIREXE 2026 : Sangafowa-Coulibaly lance ''SIREXE Invest'' pour rapprocher projets et capitaux",
-   "summary": "La plateforme met en relation des porteurs de projets miniers, pétroliers et énergétiques avec des investisseurs. Pour ...",
-   "url": "https://www.sikafinance.com/marches/sirexe-2026-sangafowa-coulibaly-lance--sirexe-invest--pour-rapprocher-projets-et-capitaux_65849",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T17:03:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
