@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-10T23:15:20.848Z",
+ "updatedAt": "2026-12-10T23:30:24.063Z",
  "items": [
+  {
+   "id": "gn-1q0qbcn",
+   "title": "La BRVM lance son Académie à l’approche de ses 30 ans",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbHo5VGZMX0l2cERqVXQ5a1VUU1h1T2RyZWNodl9fbWRUV1JKVEp2VXV4eHhhUWtVYW40enUwM211MXZwU1JnSlRRVTRseEFMUlBnSEFGdHBFbGRiSFVranNndlRLZTZYLWV2Zmc1WjgyYjgtYXF3dWlxeVc0UEtlZ0pXRDRxR19rVDM4NHA0MXg4R1p4aTFNT28wdw?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T23:26:50.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1ej1pcr",
    "title": "Célébration du 30è anniversaire de la BRVM : L’Antenne Nationale de Bourse du Niger organise une journée portes ouvertes à Niamey",
@@ -4333,22 +4347,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-21T09:12:16.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-gcnnja",
-   "title": "Côte d’Ivoire : Coris Bank International ouvre 20 % de son capital au public à 7 720 FCFA l’action",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV2JreEl2OEQzSkxTY2Zxb0tweTk3YXc0MlFSNlpwWW4xbVppWDc5VUFKQmpXT3pvUEtTYjZIeG1pMmVZYlo1NUxVSFYxdjNaOURfc2tsT1pNUFl5di1jUGdwZEFzNWZid0g3V3hRajVlSFpJVXoxQkFvbWpGU1hPRm1wZzROSXdqM2k3UjBZS2Jmd1lrRkxSOHB5cjdCZkpzU0ROSUtRcGd3NnI3ODlfZmhaQU1OUDBXQXUzQUdBc1NtSlo2?oc=5",
-   "image": null,
-   "source": "Burkina24.com",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-21T04:41:22.000Z",
    "symbols": [
     "CBIBF"
    ],
