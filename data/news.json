@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T10:45:26.963Z",
+ "updatedAt": "2026-12-10T11:00:31.651Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66269",
+   "title": "Côte d'Ivoire : le mobile money domine les transferts mais nourrit la consommation",
+   "summary": "En Côte d'Ivoire, le mobile money capte la grande majorité des transferts de fonds des migrants, mais ces ressources financent essentiellement la consommation courante plutôt que l'investissement.",
+   "body": [
+    "D'après l'Enquête nationale sur la migration 2025 de l'Agence nationale de la statistique (ANStat), le mobile money est le canal privilégié pour les envois d'argent des migrants. Il concentre 78% des flux des migrants internes et 72,5% de ceux provenant de l'international. Les solutions bancaires numériques et les acteurs transfrontaliers traditionnels comme Western Union, Ria ou MoneyGram se partagent le reste des parts de marché.",
+    "Cependant, ces flux financiers servent en premier lieu à faire face aux besoins immédiats. L'alimentation arrive en tête des affectations, absorbant 62,1% des montants internes et 56,1% des sommes internationales. Les envois profitent principalement aux parents et à la famille, finançant les dépenses de santé, de scolarité et les cérémonies, tandis que les parts dédiées à l'investissement productif restent limitées à 11,6% pour les flux internes et 20% pour l'international.",
+    "Pour transformer cette manne financière en capital durable, le rapport suggère d'intégrer des solutions d'épargne bloquée, de crédit et d'assurance au sein des portefeuilles mobiles. L'objectif est de structurer l'épargne longue pour faire de la fintech un levier de croissance économique en Côte d'Ivoire."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66269",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-10T10:49:00Z",
+   "writtenAt": "2026-12-10T11:00:31.648Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-le-mobile-money-capte-jusqua-78-des-transferts-des-migrants-mais-la-consommation-absorbe-tout_66269",
+    "title": "Côte d’Ivoire : Le mobile money capte jusqu’à 78% des transferts des migrants, mais la consommation absorbe tout"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66266",
@@ -3762,32 +3787,6 @@
     "name": "Forbes Afrique",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeTJGUkxVajhEV0tEQ1cyNDRWWDNZcG9rcTUwTzZvamRUaEpkLVkxNTgtakJBdnFhZ0xLTHg4T0xPZHo5aHByY2txRThwUFJxZ2N4dzlSUFpRazRFQk1nME12ZTlSbGtsdlRjQ0pobXF5RG94SUs1cVNtaWtqRkhPTUlBWTNQOC1PRGVfNU9mMFZTVzRraHdmcHc3bFlJd2s?oc=5",
     "title": "Bourse : Coris Bank Côte d’Ivoire signe une offre publique de vente éclair"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "Actualité de la société Onatel Burkina Faso sur le marché boursier régional",
-   "summary": "La société Onatel Burkina Faso, cotée à la BRVM, fait l'objet d'un suivi boursier en ce début de mois de décembre 2026.",
-   "body": [
-    "La valeur Onatel Burkina Faso, identifiée sous le mnémonique ONTBF, demeure une composante suivie au sein de la Bourse régionale des valeurs mobilières (BRVM).",
-    "Les investisseurs et observateurs du marché financier régional portent une attention particulière à l'évolution de ce titre en cette journée du 1er décembre 2026."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1lr0nmy",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-01T02:38:40.000Z",
-   "writtenAt": "2026-12-01T08:30:26.672Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "origin": {
-    "name": "Dabafinance",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-    "title": "Onatel Burkina Faso (ONTBF) — BRVM"
    },
    "rewritten": true
   }
