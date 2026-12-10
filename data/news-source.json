@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T05:15:24.056Z",
+ "updatedAt": "2026-12-10T05:30:39.566Z",
  "items": [
   {
    "id": "gn-1s7r45p",
@@ -71,6 +71,20 @@
     "CBIBF"
    ],
    "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "gn-i9gz1v",
+   "title": "La Bourse d’Abidjan est-elle en passe d’entrer dans une nouvelle dimension ?",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYlA4NFJFdjQzUThBNWpoSGJTNEgwMGNOV1ZMeWVXaW5CR2hNZFFDT19jVUp3c3RRbXRxX2oxZ2FKUklQMHl0OVJWc3lyWDV6UzB0T0g3WVBoSVdlVVo4dFFFWTBnZnFuNVJfY0tsOUZYSk5BSzVCRjBlLXVaYzhNNGtGMHdRcHpQYXhuQjJ3VlJpQjJHMm5ZOUhQNFE5MUZxRF9Jc2J4SThvU2xaZzVlR1FhUEtJdU9OVHZmd2xZMjN2TDVRWU1lc3pyNA?oc=5",
+   "image": null,
+   "source": "Jeune Afrique",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T17:18:46.000Z",
+   "symbols": [],
+   "status": "done",
    "tries": 1
   },
   {
@@ -725,20 +739,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-08T09:03:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-i9gz1v",
-   "title": "La Bourse d’Abidjan est-elle en passe d’entrer dans une nouvelle dimension ?",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYlA4NFJFdjQzUThBNWpoSGJTNEgwMGNOV1ZMeWVXaW5CR2hNZFFDT19jVUp3c3RRbXRxX2oxZ2FKUklQMHl0OVJWc3lyWDV6UzB0T0g3WVBoSVdlVVo4dFFFWTBnZnFuNVJfY0tsOUZYSk5BSzVCRjBlLXVaYzhNNGtGMHdRcHpQYXhuQjJ3VlJpQjJHMm5ZOUhQNFE5MUZxRF9Jc2J4SThvU2xaZzVlR1FhUEtJdU9OVHZmd2xZMjN2TDVRWU1lc3pyNA?oc=5",
-   "image": null,
-   "source": "Jeune Afrique",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
