@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-10T15:45:34.582Z",
+ "updatedAt": "2026-12-10T16:02:34.560Z",
  "items": [
+  {
+   "id": "sika-66277",
+   "title": "Afrique : Ces pays qui ont affiché un excédent budgétaire en 2025",
+   "summary": "Les caisses publiques africaines restent largement sous pression. En 2025, les déficits budgétaires ont constitué la si...",
+   "url": "https://www.sikafinance.com/marches/afrique-ces-pays-qui-ont-affiche-un-excedent-budgetaire-en-2025_66277",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-10T15:51:00Z",
+   "symbols": [],
+   "status": "skip",
+   "tries": 1
+  },
   {
    "id": "sika-66276",
    "title": "UEMOA : Grâce à l'accompagnement de CGF Bourse, Baobab Côte d'Ivoire et Sénégal consolident la dynamique de la finance inclusive et durable",
@@ -4338,20 +4352,6 @@
    "publishedAt": "2026-11-20T15:27:52.000Z",
    "symbols": [],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "sika-65863",
-   "title": "Immobilier de luxe : Un projet de 13 milliards FCFA pour installer SAINT JOSEPH INNOPLAZA CENTER au cœur du Plateau",
-   "summary": "La commune du Plateau au cœur d'Abidjan, s'apprête à accueillir un nouveau complexe immobilier mixte d'envergure....",
-   "url": "https://www.sikafinance.com/marches/immobilier-de-luxe-un-projet-de-13-milliards-fcfa-pour-installer-saint-joseph-innoplaza-center-au-c%C5%93ur-du-plateau_65863",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-20T15:26:00Z",
-   "symbols": [],
-   "status": "done",
    "tries": 1
   }
  ]
