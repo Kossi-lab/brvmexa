@@ -1,20 +1,6 @@
 {
- "updatedAt": "2026-12-10T04:45:20.923Z",
+ "updatedAt": "2026-12-10T05:00:25.018Z",
  "items": [
-  {
-   "id": "gn-sceab0",
-   "title": "UEMOA : La Bourse régionale lance BRVM Academy, une plateforme dédiée à l’éducation financière et aux métiers des marchés de capitaux",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JYVZtOF9IMVd2QWMtVGVVWUN5aGUzOXZhS0sxZXpkcFRkNGJCem1FN1otTWYyeFdhelNxdUQ2YnVmX1VKWktDTzFvU3FSdHdGTWswa3hNcjhyQTJUTjQtaDhuSQ?oc=5",
-   "image": null,
-   "source": "leFaso.net - L'actualité au Burkina Faso",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-10T00:30:21.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
-  },
   {
    "id": "gn-1s7r45p",
    "title": "La Quotidienne des marchés financiers africains |",
@@ -28,6 +14,20 @@
    "symbols": [],
    "status": "skip",
    "tries": 1
+  },
+  {
+   "id": "gn-dmtuff",
+   "title": "UEMOA : La Bourse régionale lance BRVM Academy, une plateforme dédiée à l’éducation financière et aux métiers des marchés de capitaux",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSbk9iVG1RcTZhOGdUaU9aM3NsNVAyMENNY1lOOGdpZzYxM3ptZmxpTzVMaDJmbnFGb0FvcVdxd21QMUhNTEN2WXJDdXVoRnIyWkEw?oc=5",
+   "image": null,
+   "source": "leFaso.net - L'actualité au Burkina Faso",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T20:03:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-15368yr",
