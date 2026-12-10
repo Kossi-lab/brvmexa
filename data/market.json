@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-10T14:15:15.450Z",
+ "updatedAt": "2026-12-10T14:18:04.686Z",
  "sessionDate": "2026-12-10",
- "sessionTime": "14:01",
+ "sessionTime": "14:15",
  "source": "brvm.org",
- "transactionsValue": 3314420551,
- "capitalisationActions": 19043683047618,
+ "transactionsValue": 3315165331,
+ "capitalisationActions": 19049231056818,
  "capitalisationBonds": 13342611951210,
  "advancing": 14,
- "declining": 20,
- "unchanged": 14,
- "totalVolume": 1995585,
+ "declining": 19,
+ "unchanged": 15,
+ "totalVolume": 1995815,
  "gainers": [
   {
    "symbol": "SDCC",
@@ -63,13 +63,6 @@
    "volume": 207
   },
   {
-   "symbol": "ONTBF",
-   "shortName": "Onatel Burkina Faso",
-   "close": 2795,
-   "change": -2.78,
-   "volume": 11184
-  },
-  {
    "symbol": "PRSC",
    "shortName": "Tractafric Motors CI",
    "close": 3700,
@@ -77,11 +70,18 @@
    "volume": 1977
   },
   {
+   "symbol": "PALC",
+   "shortName": "Palm CI",
+   "close": 7310,
+   "change": -2.53,
+   "volume": 23502
+  },
+  {
    "symbol": "SOGC",
    "shortName": "SOGB CI",
-   "close": 7600,
-   "change": -2.56,
-   "volume": 51
+   "close": 7605,
+   "change": -2.5,
+   "volume": 68
   }
  ],
  "mostActive": [
