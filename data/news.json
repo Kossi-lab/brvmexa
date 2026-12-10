@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T16:02:34.563Z",
+ "updatedAt": "2026-12-10T16:16:40.668Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66278",
+   "title": "Côte d'Ivoire : La BAD valide un prêt de 78,5 milliards FCFA pour la gouvernance et l'énergie",
+   "summary": "Le Conseil d'administration de la BAD a validé un prêt de 78,5 milliards FCFA en faveur d'Abidjan. Ce fonds appuiera la gouvernance financière, les transports et l'énergie.",
+   "body": [
+    "Le 10 décembre 2026, la Banque africaine de développement a octroyé une enveloppe de 119,75 millions d'euros, soit 78,5 milliards FCFA, au gouvernement ivoirien. Ce montant s'inscrit dans la seconde phase du Programme d'appui à la transformation économique et à la gouvernance inclusive (PATEGI-II). Il servira en priorité à améliorer le recouvrement fiscal en digitalisant la douane, en généralisant la facture électronique et en limitant les exonérations du Code des investissements.",
+    "Les ressources allouées toucheront aussi la modernisation des infrastructures. Dans les transports, la création d'une plateforme numérique pour la Bourse de fret vise à réduire les frais logistiques et améliorer le suivi du fret. Sur le volet énergétique, un cadre normatif fixera le fonctionnement des bornes de recharge pour véhicules électriques afin de stimuler l'investissement privé.",
+    "D'après Joseph Ribeiro, directeur général adjoint de l'institution pour l'Afrique de l'Ouest, cet appui fortifiera la résilience économique du pays face aux chocs extérieurs. Il permettra également d'intégrer des critères de durabilité environnementale et de genre dans la gestion des dépenses publiques."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66278",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-10T16:00:00Z",
+   "writtenAt": "2026-12-10T16:16:32.003Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-la-bad-approuve-un-pret-de-79-milliards-fcfa-pour-soutenir-les-reformes-economiques_66278",
+    "title": "Côte d’Ivoire : La BAD approuve un prêt de 79 milliards FCFA pour soutenir les réformes économiques"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66276",
@@ -3761,32 +3786,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/nigeria-1-75-million-de-telephones-de-contrefacon-detectes-par-le-regulateur_66052",
     "title": "Nigeria : 1,75 million de téléphones de contrefaçon détectés par le régulateur"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66053",
-   "title": "Unilever Côte d'Ivoire : une situation atypique sur le marché boursier",
-   "summary": "La récente modification du contrôle d'Unilever Côte d'Ivoire met en lumière une structure de capital singulière au sein de la BRVM, marquée par un flottant extrêmement réduit.",
-   "body": [
-    "La société Unilever Côte d'Ivoire présente une configuration inhabituelle à la Bourse régionale des valeurs mobilières. À la suite d'un changement de contrôle, le flottant de l'entreprise est tombé à un niveau très bas, atteignant seulement 0,22 %.",
-    "Cette donnée soulève des interrogations sur la nature actuelle de la cotation de la valeur. Cette situation atypique place l'entreprise dans une position particulière au sein du marché financier régional en ce mois de décembre 2026."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66053",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-01T11:22:00Z",
-   "writtenAt": "2026-12-01T11:45:48.307Z",
-   "symbols": [
-    "UNLC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-avec-un-flottant-a-0-22--unilever-ci-est-elle-toujours-une-action-cotee-_66053",
-    "title": "BRVM : Avec un flottant à 0,22 %, Unilever CI est-elle toujours une action cotée ?"
    },
    "rewritten": true
   }
