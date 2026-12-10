@@ -31,6 +31,20 @@ export function dropCopiedSessions(rows) {
   return out;
 }
 
+/**
+ * Point du jour d'une action. Le robot lit les cours toutes les 30 s pendant la séance : il garde le cours le plus
+ * haut (h) et le plus bas (l) observés depuis le premier échange du jour, pour dessiner la mèche des bougies.
+ * Sans échange (pas d'ouverture), pas de plus haut / plus bas.
+ */
+export function dayPoint(prev, date, { o, c, v }) {
+  const row = { d: date, o, c, v };
+  if (o > 0 && c > 0) {
+    const seen = [o, c, ...(prev && prev.d === date && prev.h > 0 && prev.l > 0 ? [prev.h, prev.l] : [])];
+    row.h = Math.max(...seen); row.l = Math.min(...seen);
+  }
+  return row;
+}
+
 /** Écriture compacte (une séance par ligne) : fichiers légers à télécharger sur mobile */
 export async function writeHistory(file, rows) {
   const out = dropCopiedSessions([...rows].sort((a, b) => a.d.localeCompare(b.d))).slice(-HISTORY_MAX_DAYS);

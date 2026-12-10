@@ -9,7 +9,7 @@ import {
   parseSikaNewsList, parseRss, tagSymbols,
 } from './parse.mjs';
 import { COMPANIES, COUNTRIES, SECTORS, countryFromSymbol } from './companies.mjs';
-import { readHistory, writeHistory, ensureHistory } from './history.mjs';
+import { readHistory, writeHistory, ensureHistory, dayPoint } from './history.mjs';
 import { updateDividends } from './dividends.mjs';
 import { writePerformance } from './performance.mjs';
 import { rewriteItem, extractArticle, writer, QuotaError, PAUSE_MS, AUTHOR } from './rewrite.mjs';
@@ -76,7 +76,7 @@ async function appendHistory(id, date, point) {
   const file = path.join(DATA, 'history', `${id}.json`);
   const hist = await readHistory(file);
   const idx = hist.findIndex((p) => p.d === date);
-  const row = { d: date, ...point };
+  const row = 'o' in point ? dayPoint(idx >= 0 ? hist[idx] : null, date, point) : { d: date, ...point };
   if (idx >= 0) hist[idx] = row; else hist.push(row);
   await writeHistory(file, hist);
 }

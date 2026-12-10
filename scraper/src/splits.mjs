@@ -26,6 +26,8 @@ export function adjustPoint(sym, p) {
     ...p,
     ...(p.o != null ? { o: r4(p.o / f) } : {}),
     ...(p.c != null ? { c: r4(p.c / f) } : {}),
+    ...(p.h != null ? { h: r4(p.h / f) } : {}),
+    ...(p.l != null ? { l: r4(p.l / f) } : {}),
     ...(p.v != null ? { v: Math.round(p.v * f) } : {}),
   };
 }
@@ -56,6 +58,8 @@ export async function applySplitsToHistory(dataDir, { log = console.log, readHis
           ...p,
           ...(p.o != null ? { o: r4(p.o / s.r) } : {}),
           ...(p.c != null ? { c: r4(p.c / s.r) } : {}),
+          ...(p.h != null ? { h: r4(p.h / s.r) } : {}),
+          ...(p.l != null ? { l: r4(p.l / s.r) } : {}),
           ...(p.v != null ? { v: Math.round(p.v * s.r) } : {}),
         } : p));
         await writeHistory(file, out);

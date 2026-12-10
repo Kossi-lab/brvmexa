@@ -7,7 +7,7 @@
 
   var C = {
     bg: '#0D1422', grid: 'rgba(163,174,194,.07)', text: '#A3AEC2', border: '#1F2A3D',
-    up: '#16C47F', down: '#F0526B', gold: '#F2B33D', blue: '#4C9BFF', violet: '#B07CFF', cyan: '#2EC5CE', white: '#F3F6FB'
+    up: '#16C47F', down: '#F0526B', flat: '#6B768A', gold: '#F2B33D', blue: '#4C9BFF', violet: '#B07CFF', cyan: '#2EC5CE', white: '#F3F6FB'
   };
 
   // ───────── Calculs ─────────
@@ -171,7 +171,7 @@
       '<div class="cx-bar">' +
         '<div class="cx-seg" role="group" aria-label="Période">' + PERIODS.map(function (p) { return '<button type="button" data-period="' + p[0] + '">' + p[0] + '</button>'; }).join('') + '</div>' +
         '<div class="cx-seg" role="group" aria-label="Type de graphique">' +
-          '<button type="button" data-type="area" title="Aire">Aire</button><button type="button" data-type="line" title="Ligne">Ligne</button><button type="button" data-type="candle" title="Chandeliers ouverture / clôture">Bougies</button></div>' +
+          '<button type="button" data-type="area" title="Aire">Aire</button><button type="button" data-type="line" title="Ligne">Ligne</button><button type="button" data-type="candle" title="Chandeliers japonais : ouverture, plus haut, plus bas, clôture">Bougies</button></div>' +
         '<details class="cx-menu"><summary>Indicateurs</summary><div class="cx-pop">' +
           IND.map(function (x) { return '<label><input type="checkbox" data-ind="' + x[0] + '"' + (x[2] ? ' checked' : '') + '> ' + esc(x[1]) + '</label>'; }).join('') + '</div></details>' +
         '<label class="cx-cmp"><span class="screen-reader-text">Comparer avec</span><select data-compare><option value="">Comparer…</option>' +
@@ -241,16 +241,35 @@
     var S = {};
     S.area = chart.addAreaSeries({ lineColor: C.up, topColor: 'rgba(22,196,127,.32)', bottomColor: 'rgba(22,196,127,0)', lineWidth: 2, priceLineColor: C.up, lastValueVisible: true });
     S.line = chart.addLineSeries({ color: C.up, lineWidth: 2, visible: false });
-    S.candle = chart.addCandlestickSeries({ upColor: C.up, downColor: C.down, borderUpColor: C.up, borderDownColor: C.down, wickVisible: false, visible: false });
+    // Chandeliers japonais (comme sur TradingView) : le corps va de l'ouverture à la clôture (vert si la clôture est
+    // au-dessus de l'ouverture, rouge sinon) ; les mèches vont jusqu'au plus haut et au plus bas de la séance.
+    // Séance sans échange : pas d'ouverture, on dessine un simple trait gris au cours de référence (aucun corps inventé).
+    S.candle = chart.addCandlestickSeries({
+      upColor: C.up, downColor: C.down, borderVisible: true, borderUpColor: C.up, borderDownColor: C.down,
+      wickVisible: true, wickUpColor: C.up, wickDownColor: C.down, priceLineVisible: true, visible: false
+    });
     var closeData = pts.map(function (p) { return { time: p.d, value: p.c }; });
     S.area.setData(closeData); S.line.setData(closeData);
+    var bars = pts.map(function (p) {
+      var traded = p.o > 0, o = traded ? p.o : p.c;
+      var hi = Math.max(o, p.c, p.h > 0 ? p.h : 0), lo = Math.min(o, p.c, p.l > 0 ? p.l : Infinity);
+      return { traded: traded, open: o, high: hi, low: lo, close: p.c };
+    });
     S.candle.setData(pts.map(function (p, i) {
-      var o = p.o > 0 ? p.o : (i ? pts[i - 1].c : p.c);
-      return { time: p.d, open: o, close: p.c, high: Math.max(o, p.c), low: Math.min(o, p.c) };
+      var b = bars[i], row = { time: p.d, open: b.open, high: b.high, low: b.low, close: b.close };
+      if (!b.traded) { row.color = C.flat; row.borderColor = C.flat; row.wickColor = C.flat; }
+      return row;
     }));
     S.vol = chart.addHistogramSeries({ priceScaleId: 'vol', priceFormat: { type: 'volume' }, lastValueVisible: false, priceLineVisible: false });
     chart.priceScale('vol').applyOptions({ scaleMargins: { top: 0.82, bottom: 0 } });
-    S.vol.setData(pts.map(function (p, i) { return { time: p.d, value: p.v || 0, color: i && p.c < pts[i - 1].c ? 'rgba(240,82,107,.38)' : 'rgba(22,196,127,.38)' }; }));
+    // Volume : coloré selon la variation du jour (aire, ligne) ou selon la bougie (chandeliers), comme sur TradingView
+    var volData = function (candle) {
+      return pts.map(function (p, i) {
+        var dn = candle ? bars[i].close < bars[i].open : (i && p.c < pts[i - 1].c);
+        return { time: p.d, value: p.v || 0, color: dn ? 'rgba(240,82,107,.38)' : 'rgba(22,196,127,.38)' };
+      });
+    };
+    S.vol.setData(volData(false));
     var mk = function (color, width, style) { return chart.addLineSeries({ color: color, lineWidth: width || 1.5, lineStyle: style || 0, lastValueVisible: false, priceLineVisible: false, crosshairMarkerVisible: false }); };
     S.ma20 = mk(C.cyan); S.ma20.setData(line(data.ma20));
     S.ma50 = mk(C.gold); S.ma50.setData(line(data.ma50));
@@ -285,6 +304,11 @@
     var clearLines = function (k) { priceLines[k].forEach(function (pl) { try { pl.s.removePriceLine(pl.l); } catch (e) {} }); priceLines[k] = []; };
     var addLine = function (k, p, color, title, style) { var s = mainSeries(); priceLines[k].push({ s: s, l: s.createPriceLine({ price: p, color: color, lineWidth: 1, lineStyle: style == null ? 2 : style, axisLabelVisible: true, title: title }) }); };
     var aiLevels = null;
+    function year52() {
+      var from = shift(pts[pts.length - 1].d, -365), hi = -Infinity, lo = Infinity;
+      pts.forEach(function (p, i) { if (p.d >= from) { hi = Math.max(hi, bars[i].high); lo = Math.min(lo, bars[i].low); } });
+      return { hi: hi, lo: lo };
+    }
     function drawLevels() {
       ['sr', 'hl', 'ai'].forEach(clearLines);
       if (on.sr) {
@@ -292,9 +316,9 @@
         data.levels.resistances.forEach(function (z, i) { addLine('sr', z.p, C.down, 'Résistance ' + (i + 1)); });
       }
       if (on.hl) {
-        var y = pts.filter(function (p) { return p.d >= shift(pts[pts.length - 1].d, -365); }).map(function (p) { return p.c; });
-        addLine('hl', Math.max.apply(null, y), C.white, 'Plus haut 52 s.', 1);
-        addLine('hl', Math.min.apply(null, y), C.white, 'Plus bas 52 s.', 1);
+        var y = year52();
+        addLine('hl', y.hi, C.white, 'Plus haut 52 s.', 1);
+        addLine('hl', y.lo, C.white, 'Plus bas 52 s.', 1);
       }
       if (aiLevels) aiLevels.forEach(function (l) { addLine('ai', l.p, l.color, l.title, 0); });
     }
@@ -326,14 +350,23 @@
       for (var i = 0; i < pts.length; i++) { if (pts[i].d >= from && a == null) a = pts[i]; if (pts[i].d <= to) b = pts[i]; }
       return a && b ? (b.c / a.c - 1) * 100 : null;
     };
+    // Légende des chandeliers : ouverture, plus haut, plus bas, clôture (couleur de la bougie)
+    function ohlc(k) {
+      var b = bars[k], cls = !b.traded ? '' : b.close > b.open ? 'up' : b.close < b.open ? 'down' : '';
+      if (!b.traded) return '<span><small>Sans échange</small><b class="num">' + price(b.close) + '</b></span>';
+      return ['O', b.open, 'H', b.high, 'B', b.low, 'C', b.close].reduce(function (acc, v, j, a) {
+        return j % 2 ? acc : acc + '<span title="' + { O: 'Ouverture', H: 'Plus haut', B: 'Plus bas', C: 'Clôture' }[v] + '"><small>' + v + '</small><b class="num ' + cls + '">' + price(a[j + 1]) + '</b></span>';
+      }, '');
+    }
     function legend(i) {
       var k = i == null ? pts.length - 1 : i, p = pts[k], prev = k ? pts[k - 1].c : null;
       var ch = prev ? (p.c / prev - 1) * 100 : null, vc = visibleChange();
       var item = function (l, v, cls) { return '<span><small>' + l + '</small><b class="num ' + (cls || '') + '">' + v + '</b></span>'; };
       var ma = function (key, label, color) { return on[key] && data[key][k] != null ? '<span><small style="color:' + color + '">' + label + '</small><b class="num">' + price(data[key][k]) + '</b></span>' : ''; };
       legendEl.innerHTML = '<span class="cx-name">' + esc(opts.name) + ' <em>' + esc(opts.sym) + '</em></span>' +
-        item('Séance', dateFr(p.d)) + item('Ouv.', price(p.o)) + item('Clôt.', price(p.c)) +
-        item('Var.', pct(ch), ch > 0 ? 'up' : ch < 0 ? 'down' : '') + item('Volume', tidy(nf0.format(p.v || 0))) +
+        item('Séance', dateFr(p.d)) + (type === 'candle' ? ohlc(k) : item('Ouv.', price(p.o)) + item('Clôt.', price(p.c))) +
+        item('Var.', (ch != null && prev ? (p.c - prev > 0 ? '+' : '') + price(p.c - prev) + ' (' + pct(ch) + ')' : pct(ch)), ch > 0 ? 'up' : ch < 0 ? 'down' : '') +
+        item('Volume', tidy(nf0.format(p.v || 0))) +
         item('Sur la période', pct(vc), vc > 0 ? 'up' : vc < 0 ? 'down' : '') +
         ma('ma20', 'MM20', C.cyan) + ma('ma50', 'MM50', C.gold) + ma('ma200', 'MM200', C.violet) +
         (on.rsi && data.rsi[k] != null ? item('RSI', tidy(nf0.format(data.rsi[k]))) : '') +
@@ -384,6 +417,8 @@
     // Affichage
     function applyType() {
       ['area', 'line', 'candle'].forEach(function (k) { S[k].applyOptions({ visible: k === type }); });
+      S.vol.setData(volData(type === 'candle'));
+      legend();
       if (typeof draw !== 'undefined' && draw) draw.redraw();
       root.querySelectorAll('[data-type]').forEach(function (b) { b.classList.toggle('is-on', b.getAttribute('data-type') === type); });
       drawLevels();
@@ -407,8 +442,8 @@
     }
     var statsEl = $('[data-stats]');
     (function () {
-      var y = pts.filter(function (p) { return p.d >= shift(pts[pts.length - 1].d, -365); }).map(function (p) { return p.c; });
-      statsEl.textContent = 'Historique depuis le ' + dateFr(pts[0].d) + ' · ' + pts.length + ' séances · Plus haut 52 s. : ' + price(Math.max.apply(null, y)) + ' · Plus bas 52 s. : ' + price(Math.min.apply(null, y));
+      var y = year52();
+      statsEl.textContent = 'Historique depuis le ' + dateFr(pts[0].d) + ' · ' + pts.length + ' séances · Plus haut 52 s. : ' + price(y.hi) + ' · Plus bas 52 s. : ' + price(y.lo);
     })();
 
     root.addEventListener('click', function (e) {
