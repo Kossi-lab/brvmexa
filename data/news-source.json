@@ -1,6 +1,36 @@
 {
- "updatedAt": "2026-12-10T09:45:23.524Z",
+ "updatedAt": "2026-12-10T10:00:41.925Z",
  "items": [
+  {
+   "id": "sika-66265",
+   "title": "Dangote vise plus de 50% du marché africain des carburants avec un objectif de raffinage de 2,8 millions de barils/jour d’ici 2032",
+   "summary": "Aliko Dangote ne veut plus seulement être le roi du ciment africain ou le propriétaire de la plus grande raffinerie du ...",
+   "url": "https://www.sikafinance.com/marches/dangote-vise-plus-de-50-du-marche-africain-des-carburants-avec-un-objectif-de-raffinage-de-2-8-millions-de-barilsjour-dici-2032_66265",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-10T09:56:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66263",
+   "title": "Oragroup : Optimus Holding de Sidy Kagnassy signe un accord pour acquérir 47,2 % du capital",
+   "summary": "La société d'investissement basée à Abidjan s'est entendue avec ECP Financial Holding pour reprendre la totalité de sa ...",
+   "url": "https://www.sikafinance.com/marches/oragroup-optimus-holding-de-sidy-kagnassy-signe-un-accord-pour-acquerir-47-2-du-capital_66263",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-10T09:46:00Z",
+   "symbols": [
+    "ORGT"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1ej1pcr",
    "title": "Célébration du 30è anniversaire de la BRVM : L’Antenne Nationale de Bourse du Niger organise une journée portes ouvertes à Niamey – Le Sahel",
@@ -4323,36 +4353,6 @@
    "premium": false,
    "publishedAt": "2026-11-20T08:00:00.000Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1645qsk",
-   "title": "La BRVM n'est pas PetronPay, et les arbres ne montent pas jusqu'au ciel",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3ZITU1GaUxYcmFjbVllMEloUHBBZG5GX3Jhb0Z0VnVNZmQ5RzlSdF9GQU1aclkzSmZwVnJXaG80Z2hFVHZSWGZ0VDNFQXRzUU9OWUlFTzdDYmhEdmJfRGJEcjBlbURzU1NLNVdqQnhGTWE4TE1KYmNEb2tqME1TZ01oWlVDZ25jdU1XU0RYQlJRWkMyNW05Yy1KU3M3NV90eUJkUmhiT2c0cllram44WkFMcVhwUQ?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T08:00:00.000Z",
-   "symbols": [],
-   "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "gn-1tppuot",
-   "title": "BRVM : Coris Bank CI ouvre son capital aux investisseurs dès le lundi 30 novembre",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ3JlYnM2RXpSTXpjNEJZUU9tR2NiVWJvdWJrb3prWlFFdi11YmxLZ0NNckVXSjY0ZFNlYTNHcTIzd3lYNHZnZlJhMHZfVmRzRE5kOG5HOHlOV2hrVWVLVVNWNTF1TVdHNi1KblVsU18xbG9CLUNGeGZCalBrdlQyemQ5N0Q5X2ZuMUxKSEtrNlV4anVtLWVsVDVPYjl3dU1oeGVOOHcxYVhTLW55cWJFOUdwUFctWWZ5dnRaM2lZSEVpeGRiRGsxbkwxeTZadmdhYUFyNXVn?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T08:00:00.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
    "status": "done",
    "tries": 1
   }

@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 10 décembre 2026
 
-> Script généré automatiquement le 2026-12-10 à 09:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (421 mots).
+> Script généré automatiquement le 2026-12-10 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (423 mots).
 
 ## 0:00 · Générique
 
@@ -29,8 +29,8 @@ NSIA Banque Côte d'Ivoire et Rimco Motors décident de prolonger jusqu'au 23 d�
 Le dispositif propose des conditions préférentielles pour l'acquisition de véhicules neufs tout en préservant la santé financière et la capacité d'investissement des souscripteurs. Les clients bénéficient également d'un accompagnement individualisé de la part des conseillers bancaires pour finaliser leur dossier de financement.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-Journée portes ouvertes à Niamey pour les 30 ans de la BRVM. L'Antenne Nationale de Bourse du Niger célèbre le trentième anniversaire de la BRVM à travers une journée portes ouvertes organisée à Niamey.
-Le Mali mobilise 32,89 milliards de FCFA sur le marché financier régional. Le Trésor public malien a réussi une opération de levée de fonds sur le marché financier de l'UEMOA, attirant les investisseurs avec des rendements atteignant 7,67 %.
+Dangote ambitionne de capter plus de 50 % du marché africain des carburants d'ici 2032. Le groupe Dangote projette de porter sa capacité de raffinage à 2,8 millions de barils par jour pour dominer le secteur des carburants en Afrique.
+Optimus Holding en route pour acquérir 47,2 % d'Oragroup. L'entité ivoirienne Optimus Holding a paraphé un accord pour racheter la participation d'ECP Financial Holding dans le groupe bancaire, une transaction soumise à des validations réglementaires.
 
 ## 3:15 · Le mot de la fin
 
