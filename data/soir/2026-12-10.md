@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 10 décembre 2026
 
-> Script généré automatiquement le 2026-12-10 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (423 mots).
+> Script généré automatiquement le 2026-12-10 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (556 mots).
 
 ## 0:00 · Générique
 
@@ -11,16 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 10 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
+Bridge Bank Group CI signe la meilleure performance du jour.
 Et à la une : Easy Leasing : NSIA Banque CI et Rimco Motors prolongent leur campagne.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, stable.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
-Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,06 %, et le BRVM Prestige en baisse de 0,2 %.
+Sur l’ensemble de la séance, 13 actions ont progressé, 9 ont reculé et 26 sont restées stables.
+Côté activité, environ 87 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 0,3 %, tandis que les Industriels ferme la marche, en baisse de 3,5 %.
 
 ## 1:15 · Le palmarès
+
+Dans le haut du tableau, Bridge Bank Group CI gagne 3,0 % à 7 985 francs CFA.
+Suivent BOA Bénin, en hausse de 1,4 %, et Oragroup Togo, en hausse de 1,1 %.
+En bas du tableau, Africa Global Logistics CI cède 5,7 %, Sicable CI 3,0 % et SETAO CI 2,3 %.
+La valeur la plus échangée du jour est Sonatel, avec 5 713 titres, à 3 985 francs CFA, en baisse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 
