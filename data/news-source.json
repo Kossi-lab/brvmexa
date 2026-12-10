@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-10T15:01:36.647Z",
+ "updatedAt": "2026-12-10T15:15:27.506Z",
  "items": [
+  {
+   "id": "sika-66275",
+   "title": "Côte d’Ivoire : avec un investissement pouvant atteindre 223 milliards FCFA, Bouaké ambitionne de devenir un hub logistique ouest-africain",
+   "summary": "Sur une superficie de 549,5 hectares, la Côte d'Ivoire envisage de développer à Bouaké une plateforme logistique m...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-avec-un-investissement-pouvant-atteindre-223-milliards-fcfa-bouake-ambitionne-de-devenir-un-hub-logistique-ouest-africain_66275",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-10T15:07:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66273",
    "title": "Côte d’Ivoire : Le FIRCA et Deloitte signent un partenariat, l’IA agricole en première ligne",
@@ -4339,20 +4353,6 @@
    "symbols": [
     "CBIBF"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-2p1cl9",
-   "title": "Premier Agri Green Bond de l’UEMOA : SWAMI AGRI franchit une étape historique à la BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOG5JLUtLUGJqb0x1SFAwZVQ5Qk1XRUFLd2xwZWE3d2FNWENVak9Ed0VSTE92dzVyTF9Gd1ktVGZibWFOS3NUc1VCVDdpZFRITnA5QU1iNWowQ3Y2WTV2TE1CcFczU0RMdFJXZmZzVGJiZ254STIzRVQyY3hNWTVoa0Y2Vm5fUDk0SXhJNEZvVTdEcXJtLVFGS1lURE4xaGxIX3I2TzV2WVJ1c3JFMXAwdjFOS2JBWWpPd05jTEMtSDEtYzRWb1V2Ymg0WWpBd2Y5RExocUhYRTM?oc=5",
-   "image": null,
-   "source": "Seneweb",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T11:51:23.000Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T15:01:36.651Z",
+ "updatedAt": "2026-12-10T15:15:27.508Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66275",
+   "title": "Bouaké se dote d'une plateforme logistique pour un coût maximal de 223 milliards FCFA",
+   "summary": "La ville de Bouaké prévoit d'implanter une vaste plateforme logistique de 549,5 hectares. Son coût varie de 185,9 à 222,9 milliards FCFA selon l'option ferroviaire retenue.",
+   "body": [
+    "La ville de Bouaké ambitionne de s'affirmer comme un carrefour logistique incontournable en Afrique de l'Ouest grâce à la création d'une infrastructure dédiée s'étendant sur 549,5 hectares. Validé lors d'un atelier qui s'est tenu le 4 décembre 2026 sous la conduite du ministre des Transports et des Affaires Maritimes, Amadou Koné, l'avant-projet sommaire établi par le BNETD évalue le coût de cette réalisation entre 185,9 milliards FCFA hors taxes pour une simple desserte routière, et 222,9 milliards FCFA si l'on intègre un raccordement au réseau ferroviaire Abidjan-Ouagadougou.",
+    "Ce projet d'envergure vise à stimuler l'activité industrielle du centre ivoirien tout en optimisant la gestion des flux de marchandises, dans un contexte marqué par la progression du trafic au sein des ports autonomes d'Abidjan et de San Pedro. L'infrastructure ambitionne également de remédier aux difficultés logistiques fréquemment rencontrées par les entreprises locales, telles que les pertes de marchandises et l'immobilisation des véhicules de transport. En parallèle, la municipalité envisage de se tourner vers le marché obligataire régional pour financer trois de ses programmes économiques."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66275",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-10T15:07:00Z",
+   "writtenAt": "2026-12-10T15:15:27.505Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-avec-un-investissement-pouvant-atteindre-223-milliards-fcfa-bouake-ambitionne-de-devenir-un-hub-logistique-ouest-africain_66275",
+    "title": "Côte d’Ivoire : avec un investissement pouvant atteindre 223 milliards FCFA, Bouaké ambitionne de devenir un hub logistique ouest-africain"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66273",
@@ -3762,30 +3786,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/sirexe-2026-a-abidjan-lafrique-sengage-a-miser-sur-les-infrastructures-transnationales-pour-accelerer-son-industrialisation_66050",
     "title": "SIREXE 2026 : A Abidjan, l’Afrique s’engage à miser sur les infrastructures transnationales pour accélérer son industrialisation"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66049",
-   "title": "Coopération stratégique entre les Caisses des Dépôts de Côte d’Ivoire et du Sénégal",
-   "summary": "Les Caisses des Dépôts et Consignations ivoirienne et sénégalaise ont officialisé un partenariat technique et opérationnel le 30 novembre à Dakar pour renforcer leurs synergies.",
-   "body": [
-    "Signé par Sidy Cissé, Amadou Lamine Guissé et Zackya Diop, cet accord vise à mutualiser les expertises des deux institutions dans des secteurs clés. La collaboration portera notamment sur les solutions informatiques via Synapsys Conseils SA, la gestion des dépôts réglementés, ainsi que sur l'harmonisation des pratiques juridiques et organisationnelles au sein de l'espace OHADA et UMOA.",
-    "Ce rapprochement entre les deux principales économies de la zone UEMOA ambitionne de stimuler la coopération Sud-Sud. À titre informatif, la CDC de Côte d'Ivoire affichait 137 milliards FCFA de ressources sous gestion au 31 décembre 2025, tandis que la CDC du Sénégal a vu ses dépôts progresser de 34 % entre 2024 et 2025, atteignant 145 milliards FCFA."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66049",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-01T10:34:00Z",
-   "writtenAt": "2026-12-01T10:46:21.506Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cdc-senegal-et-cote-divoire-nouent-un-partenariat-pour-plus-de-performances-et-dimpacts_66049",
-    "title": "CDC Sénégal et Côte d’Ivoire nouent un partenariat pour plus de performances et d’impacts"
    },
    "rewritten": true
   }

@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 10 décembre 2026
 
-> Script généré automatiquement le 2026-12-10 à 15:01 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (543 mots).
+> Script généré automatiquement le 2026-12-10 à 15:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (536 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ NSIA Banque Côte d'Ivoire et Rimco Motors décident de prolonger jusqu'au 23 d�
 Le dispositif propose des conditions préférentielles pour l'acquisition de véhicules neufs tout en préservant la santé financière et la capacité d'investissement des souscripteurs. Les clients bénéficient également d'un accompagnement individualisé de la part des conseillers bancaires pour finaliser leur dossier de financement.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Bouaké se dote d'une plateforme logistique pour un coût maximal de 223 milliards FCFA. La ville de Bouaké prévoit d'implanter une vaste plateforme logistique de 549,5 hectares.
 Partenariat stratégique entre le FIRCA et Deloitte pour l'IA agricole. Le FIRCA et Deloitte Côte d'Ivoire unissent leurs forces pour moderniser le secteur agricole en intégrant l'intelligence artificielle.
-BRVM Niger : Une implication restreinte sur le marché financier régional. Le Niger affiche une présence encore timide sur la place boursière régionale, marquée par un faible attrait des entreprises locales pour la cote.
 
 ## 3:15 · Le mot de la fin
 
