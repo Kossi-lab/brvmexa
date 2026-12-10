@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-10T11:00:31.649Z",
+ "updatedAt": "2026-12-10T11:15:26.528Z",
  "items": [
+  {
+   "id": "gn-8gckbh",
+   "title": "BRVM Niger : Une participation limitée au marché boursier, des sociétés qui rechignent à se faire coter",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTHBNaGsxaU9CZnAtazBUOVF2X1FUZTFtRTF1VVdzeFZoQmhWMTFrYVMxLVd4ZDB6c0FVNWtZTk9MdE50V2RhNkEzZkJTZDd5bmNqS1dBX1FGWndXUktNZWZkMzlMb2lveTNnVE44aVFSU190ZEJrVWhzaXNTMEp1TDJEZmlkUnIyaE9CTUxoczU5SExrM0tEWDBHdXFNbDQ4VjdUYVlmTlk4eUc3TmwyLWV4NWZyVms?oc=5",
+   "image": null,
+   "source": "Agence Nigérienne de Presse",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T11:04:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66269",
    "title": "Côte d’Ivoire : Le mobile money capte jusqu’à 78% des transferts des migrants, mais la consommation absorbe tout",
@@ -98,22 +112,6 @@
    "premium": false,
    "publishedAt": "2026-12-10T08:23:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-pfcddy",
-   "title": "Bridge Bank Group (BBGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-10T07:52:54.000Z",
-   "symbols": [
-    "BBGC"
-   ],
    "status": "done",
    "tries": 1
   },
@@ -486,6 +484,22 @@
    "premium": false,
    "publishedAt": "2026-12-09T07:01:31.000Z",
    "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-pfcddy",
+   "title": "Bridge Bank Group (BBGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-08T22:39:57.000Z",
+   "symbols": [
+    "BBGC"
+   ],
    "status": "done",
    "tries": 1
   },
@@ -4338,20 +4352,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-20T10:22:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65856",
-   "title": "Sénégal : Controverse autour de la ‘’légalité’’ de l’acte de mise en vigueur de la LFR 2026",
-   "summary": "Malgré la mise en vigueur d'un décret présidentiel, le débat sur la Loi de finances rectificative LFR 2026 ne s'éteint ...",
-   "url": "https://www.sikafinance.com/marches/senegal-controverse-autour-de-la-legalite-de-lacte-de-mise-en-vigueur-de-la-lfr-2026_65856",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-20T09:57:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
