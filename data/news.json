@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T15:15:27.508Z",
+ "updatedAt": "2026-12-10T15:30:51.971Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66276",
+   "title": "Baobab Côte d'Ivoire et Sénégal lèvent 30 milliards de FCFA via des obligations durables",
+   "summary": "Sous la conduite de CGF Bourse, Baobab Côte d'Ivoire et Baobab Sénégal ont mobilisé un total de 30 milliards de FCFA grâce aux premières obligations durables du marché financier de l'UEMOA.",
+   "body": [
+    "Les filiales ivoirienne et sénégalaise du groupe Baobab ont achevé avec succès des levées de fonds d'un montant global de 30 milliards de FCFA sur le marché financier régional de l'UEMOA. Orchestrées par la société d'intermédiation CGF Bourse, ces opérations ont permis de récolter 20 milliards de FCFA pour Baobab Côte d'Ivoire entre le 10 et le 24 septembre 2026, et 10 milliards de FCFA pour Baobab Sénégal du 22 septembre au 6 octobre 2026, cette dernière émission ayant d'ailleurs connu une clôture anticipée.",
+    "Il s'agit des premières obligations liées au développement durable émises par des institutions de microfinance dans la zone monétaire. Structurés sous forme de Sustainability-Linked Bonds, ces titres visent à renforcer les ressources de long terme de ces établissements pour soutenir les micro, petites et moyennes entreprises, en accordant une priorité marquée à l'entrepreneuriat féminin et à l'atteinte de plusieurs objectifs de développement durable des Nations unies.",
+    "Pour chaque entité, l'utilisation des fonds répond à des critères précis et mesurables évalués jusqu'en 2031. En Côte d'Ivoire, 80 % des capitaux sont fléchés vers les MPME dirigées par des femmes, tandis que les 20 % restants se répartissent entre l'éducation et les projets verts. Au Sénégal, ce taux atteint 90 % pour l'entrepreneuriat des femmes, le reliquat étant dédié à l'impact social et environnemental."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66276",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-10T15:16:00Z",
+   "writtenAt": "2026-12-10T15:30:51.967Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/uemoa-grace-a-l-accompagnement-de-cgf-bourse-baobab-cote-d-ivoire-et-senegal-consolident-la-dynamique-de-la-finance-inclusive-et-durable_66276",
+    "title": "UEMOA : Grâce à l'accompagnement de CGF Bourse, Baobab Côte d'Ivoire et Sénégal consolident la dynamique de la finance inclusive et durable"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66275",
@@ -3762,30 +3787,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-avec-un-flottant-a-0-22--unilever-ci-est-elle-toujours-une-action-cotee-_66053",
     "title": "BRVM : Avec un flottant à 0,22 %, Unilever CI est-elle toujours une action cotée ?"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66050",
-   "title": "SIREXE 2026 : Vers une intégration régionale des infrastructures énergétiques et minières",
-   "summary": "Réunis à Abidjan le 18 novembre, des ministres africains et la BAD ont acté une coopération renforcée pour développer des infrastructures transnationales, levier clé de l'industrialisation du continent.",
-   "body": [
-    "Lors de la deuxième édition du SIREXE, tenue le 18 novembre 2026 à Abidjan, les responsables africains des secteurs minier, pétrolier et énergétique ont adopté la « Déclaration d'Abidjan ». Co-présidée par Mamadou Sangafowa Coulibaly, ministre ivoirien de tutelle, et Sidi Ould Tah, président de la Banque africaine de développement (BAD), cette initiative vise à lever les freins réglementaires et financiers entravant les projets structurants à l'échelle continentale.",
-    "L'objectif est de dépasser les limites des marchés nationaux en mutualisant des infrastructures telles que les corridors ferroviaires, les gazoducs et les centrales électriques. En harmonisant les cadres réglementaires et les conditions de transit, les États entendent accroître la rentabilité des investissements et attirer davantage de capitaux. La BAD s'est engagée à soutenir cette dynamique, de la phase d'étude jusqu'à l'exploitation, afin de favoriser la transformation locale des ressources et renforcer les échanges intra-africains."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66050",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-01T10:36:00Z",
-   "writtenAt": "2026-12-01T10:46:12.855Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/sirexe-2026-a-abidjan-lafrique-sengage-a-miser-sur-les-infrastructures-transnationales-pour-accelerer-son-industrialisation_66050",
-    "title": "SIREXE 2026 : A Abidjan, l’Afrique s’engage à miser sur les infrastructures transnationales pour accélérer son industrialisation"
    },
    "rewritten": true
   }
