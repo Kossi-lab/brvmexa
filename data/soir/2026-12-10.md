@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 10 décembre 2026
 
-> Script généré automatiquement le 2026-12-10 à 13:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (552 mots).
+> Script généré automatiquement le 2026-12-10 à 13:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (544 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 10 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
+Au programme ce soir : une BRVM quasiment stable.
 Erium CI signe la meilleure performance du jour.
 Et à la une : Easy Leasing : NSIA Banque CI et Rimco Motors prolongent leur campagne.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,06 %, et le BRVM Prestige en hausse de 0,04 %.
-Sur l’ensemble de la séance, 9 actions ont progressé, 18 ont reculé et 21 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,1 %, et le BRVM Prestige en hausse de 0,1 %.
+Sur l’ensemble de la séance, 12 actions ont progressé, 16 ont reculé et 20 sont restées stables.
 Côté activité, environ 1,6 milliards de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 2,0 %, tandis que les Industriels ferme la marche, en baisse de 3,6 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Erium CI gagne 6,0 % à 1 590 francs CFA.
-Suivent CFAO Motors CI, en hausse de 4,6 %, et BICI Côte d’Ivoire, en hausse de 3,1 %.
-En bas du tableau, SETAO CI cède 7,0 %, Africa Global Logistics CI 5,7 % et SODECI 2,9 %.
-La valeur la plus échangée du jour est Sonatel, avec 56 363 titres, à 3 970 francs CFA, en baisse de 0,5 %.
+Suivent CFAO Motors CI, en hausse de 4,6 %, et SAFCA CI, en hausse de 3,1 %.
+En bas du tableau, SETAO CI cède 7,0 %, Africa Global Logistics CI 5,7 % et SOGB CI 2,6 %.
+La valeur la plus échangée du jour est Sonatel, avec 56 634 titres, à 3 970 francs CFA, en baisse de 0,5 %.
 
 ## 2:00 · L’actualité du jour
 
