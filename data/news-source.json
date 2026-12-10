@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T08:30:48.069Z",
+ "updatedAt": "2026-12-10T08:45:23.673Z",
  "items": [
   {
    "id": "gn-1xqtmc1",
@@ -11,6 +11,20 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-10T08:23:35.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66260",
+   "title": "Sénégal : 100 milliards FCFA mobilisés pour l’achat de 250 000 tonnes d’arachide",
+   "summary": "Au Sénégal, le gouvernement veut mettre les bouchées doubles pour une campagne arachidière réussie. Ainsi la SONACOS, p...",
+   "url": "https://www.sikafinance.com/marches/senegal-100-milliards-fcfa-mobilises-pour-lachat-de-250-000-tonnes-darachide_66260",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-10T08:23:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4341,20 +4355,6 @@
    "symbols": [],
    "status": "new",
    "tries": 0
-  },
-  {
-   "id": "sika-65851",
-   "title": "Transport aérien : Alors que la demande mondiale de passagers recule de 0,5% en septembre, l’Afrique affiche une croissance de 8%",
-   "summary": "Le transport aérien mondial peine à retrouver son altitude de croisière. En septembre 2026, la demande de passagers a d...",
-   "url": "https://www.sikafinance.com/marches/transport-aerien-alors-que-la-demande-mondiale-de-passagers-recule-de-0-5-en-septembre-lafrique-affiche-une-croissance-de-8_65851",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-19T17:46:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
   }
  ]
 }

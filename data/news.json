@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T08:30:48.072Z",
+ "updatedAt": "2026-12-10T08:45:23.675Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -56,6 +56,31 @@
     "name": "Financial Afrik",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWVlFNFBFQlZheWZtelRGbEdfTlN2R09FQ0VmUmdvbW4wQ21JZWEwc2xrMWJ1bmIwaUh0eklqc3FxYWViS2lRYXVLME1lMHFuTVUzWWw1SEt1YXo1bGcxaDhYWnN0NDllVy02OXZYOU1FQndIQ0s5V0cydWJOeVcxS0NlSExMNExxRC1ybHZFQ2xYOEZEZ0Y1bEt1RGY4eHhNSlE5Uw?oc=5",
     "title": "Mali : 32,89 milliards de FCFA levés, des rendements jusqu’à 7,67 %"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66260",
+   "title": "Sénégal : 100 milliards de FCFA mobilisés pour la campagne d'arachide 2026-2027",
+   "summary": "La SONACOS a réuni 100 milliards de FCFA pour acquérir 250 000 tonnes d'arachides au Sénégal, avec un prix plancher maintenu à 305 FCFA le kilo pour la saison 2026-2027.",
+   "body": [
+    "Le directeur général de la SONACOS, Cheikh Ahmeth Tidiane Guèye, a annoncé le 9 décembre à Louga le déploiement de 100 milliards de FCFA afin de collecter 250 000 tonnes de graines lors de la saison 2026-2027. Lancée le 3 décembre 2026, cette campagne maintient le tarif d'achat du kilogramme à 305 FCFA, identique à celui de l'exercice précédent. Tout achat en dessous de ce seuil réglementaire est considéré comme illégal et passible de sanctions.",
+    "Le dispositif réglementaire impose un encadrement strict des opérations à travers les 14 régions sénégalaises. Les transactions doivent s'effectuer exclusivement dans des points de collecte agréés et dotés d'un numéro d'identification unique. De plus, le criblage des graines est rendu obligatoire sur l'ensemble des sites de réception pour garantir le respect des normes de qualité.",
+    "La traçabilité des volumes est également renforcée par l'obligation d'une lettre de voiture validée par les autorités pour tout transport de marchandises. Les intervenants de la filière devront tenir des registres précis et communiquer régulièrement leurs données d'activité, tandis qu'un basculement vers une plateforme numérique est prévu pour le suivi des transactions."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66260",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-10T08:23:00Z",
+   "writtenAt": "2026-12-10T08:45:23.672Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/senegal-100-milliards-fcfa-mobilises-pour-lachat-de-250-000-tonnes-darachide_66260",
+    "title": "Sénégal : 100 milliards FCFA mobilisés pour l’achat de 250 000 tonnes d’arachide"
    },
    "rewritten": true
   },
@@ -3768,32 +3793,6 @@
     "name": "Bénin Web TV",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcnhFUlN6MFRfNm1QdHc3RlJSeXBrQ3NvSmlfbHpLRG5mUExQdy1lSGRyaVN4UEF6ZFFWdUhMUFBrLTlXVkdUSl9ockZoTENESUhDQjZKYldQN3dBYmZWcXJDMlk2b0t3SS16Wkx5d2FsYUwxcU5XWnRPcXZnbDBPcldhbFI?oc=5",
     "title": "BRVM : Coris Bank Côte d’Ivoire clôture son offre de vente dès le premier jour"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1t22rtm",
-   "title": "Coris Bank Côte d’Ivoire : succès immédiat pour l'emprunt obligataire de 62,7 milliards FCFA",
-   "summary": "L'opération de levée de fonds lancée par Coris Bank Côte d’Ivoire a été intégralement souscrite dès son ouverture, atteignant son objectif de 62,7 milliards FCFA en une seule journée.",
-   "body": [
-    "La séance du 30 novembre 2026 a été marquée par une clôture rapide pour Coris Bank Côte d’Ivoire. L'établissement financier a réussi à mobiliser la totalité des 62,7 milliards FCFA recherchés à travers son offre obligataire dès le premier jour de lancement.",
-    "Ce résultat témoigne d'un vif intérêt des investisseurs pour cette opération sur le marché financier régional. Le montant cible ayant été atteint immédiatement, la période de souscription s'est achevée sans délai supplémentaire."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1t22rtm",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-30T18:55:59.000Z",
-   "writtenAt": "2026-11-30T19:00:47.936Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "beninwebtv.com",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQnlIenAtbnRlUEJqQ0pYd0h2N0xpR1UwaGxlaHVtQ3Vwb0xLTmlHN1VkdHRhaDhlNG9qUkhCbHcyUTFHUEMydlpqck5tU2ZuSFNwRkk1ZE1yTkpkb3pyVUl5YndNZk93cXVSVXFMX3NPczNIU1hlZnMtS2ZsNk9nZVNQMHduLXNWeVh6M0J5aVFEeVk?oc=5",
-    "title": "BRVM : Coris Bank Côte d’Ivoire clôture son offre de 62,7 milliards FCFA dès le premier jour"
    },
    "rewritten": true
   }
