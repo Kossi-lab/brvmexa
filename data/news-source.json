@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-10T10:30:28.337Z",
+ "updatedAt": "2026-12-10T10:45:26.961Z",
  "items": [
+  {
+   "id": "sika-66266",
+   "title": "Côte d’Ivoire : À compter du 1er janvier 2027, la carte biométrique de la CMU sera l’unique carte d’assurance maladie",
+   "summary": "Les citoyens résidant en Côte d'Ivoire n'auront plus besoin de transporter ni de présenter simultanément la carte...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-a-compter-du-1er-janvier-2027-la-carte-biometrique-de-la-cmu-sera-lunique-carte-dassurance-maladie_66266",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-10T10:27:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66265",
    "title": "Dangote vise plus de 50% du marché africain des carburants avec un objectif de raffinage de 2,8 millions de barils/jour d’ici 2032",
@@ -70,22 +84,6 @@
    "premium": false,
    "publishedAt": "2026-12-10T08:23:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-pfcddy",
-   "title": "Bridge Bank Group (BBGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-10T07:52:54.000Z",
-   "symbols": [
-    "BBGC"
-   ],
    "status": "done",
    "tries": 1
   },
@@ -458,6 +456,22 @@
    "premium": false,
    "publishedAt": "2026-12-09T07:01:31.000Z",
    "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-pfcddy",
+   "title": "Bridge Bank Group (BBGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-08T22:39:57.000Z",
+   "symbols": [
+    "BBGC"
+   ],
    "status": "done",
    "tries": 1
   },
@@ -4338,20 +4352,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-20T09:35:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1bai590",
-   "title": "Financement de l’Afrique : la BRVM appelle à mobiliser 4 000 milliards de dollars d’actifs africains",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWWZ1ZS1OWUxHVnNtZXFqWlVLcFQ1b04yNEVpV2llMThyUmxobm5ETkM4a0p5V3BWUjFBaGZmdVBxY1V5RFBhSkJUZDZlX2RlYkJDdE9DVUxvNV94MjBPbXJYNkRtaktYaTF5bncxckxMYi13TmhjZTd3T1dLelQ1M2p5N0tMRUpYX1lrRDNFOG1SblpKV28tZHBkOF93dWZ0clZ2LWxaTmZvczBLMlBJUHZ0OXR3b0ZGUnNOd3FMamNBblQxQ1EzREJoT0dFSzFSQy0yVXZR?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1

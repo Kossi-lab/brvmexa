@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T10:30:28.340Z",
+ "updatedAt": "2026-12-10T10:45:26.963Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66266",
+   "title": "Côte d'Ivoire : la carte biométrique CMU unique dès 2027",
+   "summary": "À partir de 2027, la carte biométrique de la CMU deviendra l'unique justificatif d'assurance santé en Côte d'Ivoire.",
+   "body": [
+    "À partir du 1er janvier 2027, les habitants résidant en Côte d'Ivoire n'auront plus besoin de présenter qu'une seule carte dans les structures de santé et les officines. La carte biométrique de la Couverture maladie universelle (CMU) deviendra l'unique support requis, éliminant l'obligation de s'équiper simultanément d'une carte d'assureur privé.",
+    "Cette évolution découle d'une transformation numérique menée par la Caisse nationale d'assurance maladie, basée sur l'interopérabilité des systèmes. Les données des mutuelles et des assurances privées sont désormais rattachées à l'identifiant unique de la CMU, ce qui simplifie les démarches au guichet sans modifier les rôles des assureurs ni les règles de remboursement."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66266",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-10T10:27:00Z",
+   "writtenAt": "2026-12-10T10:45:26.960Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-a-compter-du-1er-janvier-2027-la-carte-biometrique-de-la-cmu-sera-lunique-carte-dassurance-maladie_66266",
+    "title": "Côte d’Ivoire : À compter du 1er janvier 2027, la carte biométrique de la CMU sera l’unique carte d’assurance maladie"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66265",
@@ -3764,32 +3788,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
     "title": "Onatel Burkina Faso (ONTBF) — BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-12fqo2j",
-   "title": "BRVM : L'offre publique de vente de Coris Bank CI redonne des couleurs aux indices",
-   "summary": "Après plusieurs journées de repli, les indices de la Bourse régionale des valeurs mobilières repartent à la hausse grâce à l'opération sur le titre Coris Bank CI.",
-   "body": [
-    "Le marché financier régional renoue avec une dynamique positive. Après avoir enchaîné plusieurs séances de baisse, les indices de la BRVM ont inversé la tendance ce 1er décembre 2026.",
-    "Ce regain d'activité est porté par l'offre publique de vente (OPV) concernant Coris Bank CI, qui permet au marché de retrouver des couleurs après une période marquée par le pessimisme des investisseurs."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-12fqo2j",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-01T00:34:00.000Z",
-   "writtenAt": "2026-12-01T09:00:54.780Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Capmad",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXFCdXJkN3hWaVgyU1d3aDh1OU9vSk9aazVUcFp2eTRZRTE1YjNLWUdjYkVNT1dwZU54V2lzcm0tSzVCaXBJTl9BMWY2Ulh5TzJYc2EtLUNuUUMxQVQzZlJoQ04tczZtTnlBN2dRMTBHVXFXTFM5a3BBVDBmX0UxRkc0dnpnMENfYjNQS3o2N1pHWGFtVXBsbDdtRThKMElWMENhenBseUhXVEE1ZExfN3Z2WEF3N3Y1T3c?oc=5",
-    "title": "BRVM : l’OPV de Coris Bank CI relance les indices après une série de séances dans le rouge"
    },
    "rewritten": true
   }
