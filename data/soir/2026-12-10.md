@@ -1,6 +1,6 @@
 # BRVMexa Soir — jeudi 10 décembre 2026
 
-> Script généré automatiquement le 2026-12-10 à 14:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-10 à 14:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (551 mots).
 
 ## 0:00 · Générique
@@ -18,8 +18,8 @@ Et à la une : Easy Leasing : NSIA Banque CI et Rimco Motors prolongent leur cam
 
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en baisse de 0,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,2 %, et le BRVM Prestige en baisse de 0,2 %.
-Sur l’ensemble de la séance, 14 actions ont progressé, 20 ont reculé et 14 sont restées stables.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,1 %, et le BRVM Prestige en baisse de 0,1 %.
+Sur l’ensemble de la séance, 14 actions ont progressé, 19 ont reculé et 15 sont restées stables.
 Côté activité, environ 3,3 milliards de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 1,5 %, tandis que la Consommation de base ferme la marche, en baisse de 1,0 %.
 
@@ -27,7 +27,7 @@ Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en
 
 Dans le haut du tableau, SODECI gagne 7,1 % à 11 195 francs CFA.
 Suivent Erium CI, en hausse de 6,0 %, et SAFCA CI, en hausse de 5,5 %.
-En bas du tableau, Servair Abidjan cède 7,3 %, Nestlé CI 4,3 % et Onatel Burkina Faso 2,8 %.
+En bas du tableau, Servair Abidjan cède 7,3 %, Nestlé CI 4,3 % et Tractafric Motors CI 2,6 %.
 La valeur la plus échangée du jour est Coris Bank International, avec 35 474 titres, à 29 000 francs CFA, stable.
 À noter aussi : SODECI, très échangée, progresse de 7,1 %.
 
