@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T08:45:23.675Z",
+ "updatedAt": "2026-12-10T09:00:26.006Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1ej1pcr",
+   "title": "Journée portes ouvertes à Niamey pour les 30 ans de la BRVM",
+   "summary": "L'Antenne Nationale de Bourse du Niger célèbre le trentième anniversaire de la BRVM à travers une journée portes ouvertes organisée à Niamey.",
+   "body": [
+    "Dans le cadre des commémorations du trentième anniversaire de la Bourse Régionale des Valeurs Mobilières (BRVM), l'Antenne Nationale de Bourse du Niger propose un événement particulier à destination du public.",
+    "Cette journée portes ouvertes, qui se déroule dans la capitale nigérienne, vise à marquer cette date anniversaire importante pour l'institution financière sous-régionale."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1ej1pcr",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T08:50:33.000Z",
+   "writtenAt": "2026-12-10T09:00:26.003Z",
+   "symbols": [],
+   "origin": {
+    "name": "Le Sahel.org",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaFpUeVZDQmJVbzhWY3Y4NWRZOVdRRE9haTBScDJoM2lPdVIzTFFEUzdaZXBqNkZkczVJZHRSYVMzblhFd1ZhaEdjVzExRUFSdF9QZlFVUVBDejREWUpId3dWamUtSFFZU1RZV3F6NTRYUnVXem9QZm9IbVN1NGNfT3M5ZUNaWmNpbklWOVA0SjV3OXpNenF5Qm04NktPY1pYR19TbEtOOERpbTE1REo4OWNFa2VLY1I0ODc2TWxIWlowZlBqQTNLYkJnM2VaQnhocVNPNl9UTldsRkFVMm55ZGhPU2dGQQ?oc=5",
+    "title": "Célébration du 30è anniversaire de la BRVM : L’Antenne Nationale de Bourse du Niger organise une journée portes ouvertes à Niamey – Le Sahel"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1xqtmc1",
@@ -3767,32 +3791,6 @@
     "name": "Afrique sur 7",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CSWNnOTFoVjZZQmk2MHpwaEV3eDkwbUJvSUk5cXJ5NGxJam4yaENrVWJqXzk2WHlYR0o0bEp3LTRQb29wclBOYUhNTXl3X0Z3cFJubGxvVmt2SGFwT3hRMjNzZ3IzOXVZNlFhTG5VVTBJeDlNYVVXRUNxWQ?oc=5",
     "title": "Coris Bank Côte d’Ivoire : 62,7 milliards FCFA raflés en un matin"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-7zq6or",
-   "title": "Succès immédiat pour l'offre de vente de Coris Bank Côte d’Ivoire à la BRVM",
-   "summary": "L'opération de vente d'actions lancée par Coris Bank Côte d’Ivoire a atteint ses objectifs dès son ouverture ce 30 novembre 2026.",
-   "body": [
-    "La séance de cotation du 30 novembre 2026 a été marquée par une clôture rapide de l'offre de vente initiée par Coris Bank Côte d’Ivoire. Les investisseurs ont manifesté un intérêt tel que l'opération a été finalisée dès le premier jour.",
-    "Cette clôture précoce témoigne d'une forte dynamique autour de la valeur au sein du marché financier régional. Les souscriptions ont permis d'atteindre les objectifs fixés par la banque dès le lancement de l'opération."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-7zq6or",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-30T19:35:15.000Z",
-   "writtenAt": "2026-11-30T20:15:25.932Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Bénin Web TV",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcnhFUlN6MFRfNm1QdHc3RlJSeXBrQ3NvSmlfbHpLRG5mUExQdy1lSGRyaVN4UEF6ZFFWdUhMUFBrLTlXVkdUSl9ockZoTENESUhDQjZKYldQN3dBYmZWcXJDMlk2b0t3SS16Wkx5d2FsYUwxcU5XWnRPcXZnbDBPcldhbFI?oc=5",
-    "title": "BRVM : Coris Bank Côte d’Ivoire clôture son offre de vente dès le premier jour"
    },
    "rewritten": true
   }

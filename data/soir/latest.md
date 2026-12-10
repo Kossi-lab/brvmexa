@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 9 décembre 2026
 
-> Script généré automatiquement le 2026-12-10 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (575 mots).
+> Script généré automatiquement le 2026-12-10 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (463 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 9 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
 Nestlé CI signe la meilleure performance du jour.
-Et à la une : BRVM : Solibra porte le marché dans une séance sous le signe de la prudence.
+Et dans l’actualité : Journée portes ouvertes à Niamey pour les 30 ans de la BRVM.
 
 ## 0:30 · La séance
 
@@ -32,13 +32,9 @@ La valeur la plus échangée du jour est Coris Bank International, avec 37 332 t
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : BRVM : Solibra porte le marché dans une séance sous le signe de la prudence.
-La Bourse régionale a clôturé en légère progression ce mardi, portée par la performance de Solibra. Malgré une activité modérée, les investisseurs privilégient une approche sélective et prudente.
-Le climat général est resté marqué par une grande prudence. La balance des variations illustre parfaitement cette hésitation : sur 38 mouvements de cours, 19 titres ont terminé en hausse et 19 en repli, tandis que 10 autres valeurs sont restées inchangées.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
+Journée portes ouvertes à Niamey pour les 30 ans de la BRVM. L'Antenne Nationale de Bourse du Niger célèbre le trentième anniversaire de la BRVM à travers une journée portes ouvertes organisée à Niamey.
 Le Mali mobilise 32,89 milliards de FCFA sur le marché financier régional. Le Trésor public malien a réussi une opération de levée de fonds sur le marché financier de l'UEMOA, attirant les investisseurs avec des rendements atteignant 7,67 %.
-Sénégal : 100 milliards de FCFA mobilisés pour la campagne d'arachide 2026-2027. La SONACOS a réuni 100 milliards de FCFA pour acquérir 250 000 tonnes d'arachides au Sénégal, avec un prix plancher maintenu à 305 FCFA le kilo pour la saison 2026-2027.
 
 ## 3:15 · Le mot de la fin
 

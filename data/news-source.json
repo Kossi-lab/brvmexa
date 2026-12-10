@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-10T08:45:23.673Z",
+ "updatedAt": "2026-12-10T09:00:26.004Z",
  "items": [
+  {
+   "id": "gn-1ej1pcr",
+   "title": "Célébration du 30è anniversaire de la BRVM : L’Antenne Nationale de Bourse du Niger organise une journée portes ouvertes à Niamey – Le Sahel",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaFpUeVZDQmJVbzhWY3Y4NWRZOVdRRE9haTBScDJoM2lPdVIzTFFEUzdaZXBqNkZkczVJZHRSYVMzblhFd1ZhaEdjVzExRUFSdF9QZlFVUVBDejREWUpId3dWamUtSFFZU1RZV3F6NTRYUnVXem9QZm9IbVN1NGNfT3M5ZUNaWmNpbklWOVA0SjV3OXpNenF5Qm04NktPY1pYR19TbEtOOERpbTE1REo4OWNFa2VLY1I0ODc2TWxIWlowZlBqQTNLYkJnM2VaQnhocVNPNl9UTldsRkFVMm55ZGhPU2dGQQ?oc=5",
+   "image": null,
+   "source": "Le Sahel.org",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T08:50:33.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1xqtmc1",
    "title": "Mali : 32,89 milliards de FCFA levés, des rendements jusqu’à 7,67 %",
@@ -4341,20 +4355,6 @@
    ],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-7jwtmw",
-   "title": "Bourse Bénin : la BRVM, Cotonou et le Coton",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WMUk1RE5FN3k1ZEpGZWxXY3NhRW45aHB5V25hakFmYnV3cl9pbG0xUjBNelZROV8zX3I0c2NRbXFoV0FjOEh6elM2dmh3S2p4RDVlU3VnOW53N3VYLThQRVE1YW9ualM4QmRKNHRfNmpvdw?oc=5",
-   "image": null,
-   "source": "EduBourse",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T03:13:37.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
