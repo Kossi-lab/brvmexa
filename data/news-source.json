@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T20:00:27.733Z",
+ "updatedAt": "2026-12-10T20:15:33.840Z",
  "items": [
   {
    "id": "sika-66280",
@@ -42,6 +42,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-10T16:00:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-16ygwz1",
+   "title": "BRVM : 30 ans après, le défi de faire entrer davantage d’entreprises maliennes en bourse",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOVBRWkJ0cHEyQUlLbTE1YWdpOGNqUFlqVnMweUtYVUNrdXJ5aFo0ZGFvS3hUUTBaMkU1ZlhVaHNQNWFDdFBlSm94VExHVjNZMzk0MFBSOU41enZiR08yYUdxVFlKUUxvZjJ1Zk1BYXJxTDQwelM5M3dFTXVTbTFqVlFNRndNcVpaOUhLMnZvdTR4RmxuN1p4NUFodmtJYTZzcll5RE5MYkxmQdIBsgFBVV95cUxPakJZb1ZUdHB0czZlSkJOcmJreVpEUVc2UEZIMEpRNTVEQVZkQ2tDQkF4SW9ob0lWVnhYUXNadnhqNXpUV1NncFZhWVBHTDN3MUx1QnhBUnozX1c1eGZnX3BfNEpZTThnc2JjUUVqRzE1QXpZR21ORGRZVjNWSWxGWkJwV1R3aFQ4bEtlWjR3M1hBc0VsNWM1dC10LXVNN09KcUFLVkVidHQxZm1HNGRtQi13?oc=5",
+   "image": null,
+   "source": "Mali Actu",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T15:53:32.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -504,6 +518,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-09T10:15:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-10noe8f",
+   "title": "Point Marché : 7 actions affichent des mouvements notables sur la BRVM et la NGX",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTGh0NnF4aFRJTTMyNEZWN0REMWhXV3ltS1RpU3ctcGw4N2tweDIxMFZHU2JvaHlmcVhVRFdUM1pIR1M3ZF96V0dRcnFLNklDYlNIZ2JYRFdzYzFUemFBbGlmb3NVRlF3OVVqQ296TThBUVNVcWlpOWVKVU9qc2g1NUhBcw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T10:10:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4324,36 +4352,6 @@
    "symbols": [
     "CBIBF"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-zedccu",
-   "title": "BRVM : Coris Bank Côte d’Ivoire vend 20 % de son capital dès le 30 novembre",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZEZuNUdqWE5iUU1GT1dwZVpFN3ZONzFXSHVHU3FGUS1mMFQ4cFNSUzV0UVNMMUF3XzB1UFlBOHZYLXhRWTJJSW05bE00S3VSTFZVR2hFei14aWlFbUVLLTNBNU8wNFVfTTNoeTFpNk9HUEdxdDRGZk1WZDBtd3d3Y3dPVGZCbmU5XzhkWlZybkFqUVRuUll1bFlNc0xOd0Zi?oc=5",
-   "image": null,
-   "source": "BENIN WEB TV",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T23:01:53.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65866",
-   "title": "Côte d’Ivoire : Société Générale et SanlamAllianz célèbrent les 20 ans de leur produit d’épargne retraite, PRZ",
-   "summary": "Préparer sa retraite pendant que l'on dispose encore de revenus professionnels reste un défi pour de nombreux actifs. L...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-societe-generale-et-sanlamallianz-celebrent-les-20-ans-de-leur-produit-depargne-retraite-prz_65866",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-20T16:52:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
