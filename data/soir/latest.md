@@ -1,7 +1,7 @@
-# BRVMexa Soir — mercredi 9 décembre 2026
+# BRVMexa Soir — jeudi 10 décembre 2026
 
-> Script généré automatiquement le 2026-12-10 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (463 mots).
+> Script généré automatiquement le 2026-12-10 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (421 mots).
 
 ## 0:00 · Générique
 
@@ -9,36 +9,32 @@
 
 ## 0:10 · Les titres
 
-Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 9 décembre 2026.
+Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 10 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
-Nestlé CI signe la meilleure performance du jour.
-Et dans l’actualité : Journée portes ouvertes à Niamey pour les 30 ans de la BRVM.
+Et à la une : Easy Leasing : NSIA Banque CI et Rimco Motors prolongent leur campagne.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 0,01 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,07 %, et le BRVM Prestige en hausse de 0,6 %.
-Sur l’ensemble de la séance, 17 actions ont progressé, 13 ont reculé et 18 sont restées stables.
-Côté activité, environ 3,8 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,6 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 3,7 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, stable.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
+Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Nestlé CI gagne 5,8 % à 12 700 francs CFA.
-Suivent Sicable CI, en hausse de 4,2 %, et BOA Burkina Faso, en hausse de 3,8 %.
-En bas du tableau, CFAO Motors CI cède 7,0 %, Bridge Bank Group CI 3,7 % et Coris Bank International 3,3 %.
-La valeur la plus échangée du jour est Coris Bank International, avec 37 332 titres, à 29 000 francs CFA, en baisse de 3,3 %.
-
 ## 2:00 · L’actualité du jour
 
-Dans l’actualité du jour :
+Notre sujet principal ce soir : Easy Leasing : NSIA Banque CI et Rimco Motors prolongent leur campagne.
+NSIA Banque Côte d'Ivoire et Rimco Motors décident de prolonger jusqu'au 23 décembre 2026 leur opération conjointe Easy Leasing. Cette offre de crédit-bail facilite l'acquisition de véhicules neufs pour les particuliers et les entreprises.
+Le dispositif propose des conditions préférentielles pour l'acquisition de véhicules neufs tout en préservant la santé financière et la capacité d'investissement des souscripteurs. Les clients bénéficient également d'un accompagnement individualisé de la part des conseillers bancaires pour finaliser leur dossier de financement.
+Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
+En bref :
 Journée portes ouvertes à Niamey pour les 30 ans de la BRVM. L'Antenne Nationale de Bourse du Niger célèbre le trentième anniversaire de la BRVM à travers une journée portes ouvertes organisée à Niamey.
 Le Mali mobilise 32,89 milliards de FCFA sur le marché financier régional. Le Trésor public malien a réussi une opération de levée de fonds sur le marché financier de l'UEMOA, attirant les investisseurs avec des rendements atteignant 7,67 %.
 
 ## 3:15 · Le mot de la fin
 
-Le mot du jour : « rendement du dividende ». C’est le dividende annuel divisé par le cours de l’action. Il indique ce que le dividende représente par rapport au prix payé, mais un rendement élevé peut aussi signaler un risque.
+Le mot du jour : « diversification ». C’est le fait de répartir son épargne entre plusieurs sociétés et secteurs, pour ne pas dépendre d’un seul titre. Elle réduit le risque, sans le supprimer.
 
 ## 3:35 · BRVMexa, partout avec vous
 
