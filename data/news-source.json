@@ -1,6 +1,23 @@
 {
- "updatedAt": "2026-12-10T16:45:32.050Z",
+ "updatedAt": "2026-12-10T17:00:42.204Z",
  "items": [
+  {
+   "id": "sika-66280",
+   "title": "BRVM : Sonatel pèse sur les indices, Coris Bank BF concentre près de la moitié des échanges",
+   "summary": "Les vendeurs ont légèrement repris l'avantage à la BRVM ce jeudi 10 décembre, entraînant un repli généralisé des ...",
+   "url": "https://www.sikafinance.com/marches/brvm-sonatel-pese-sur-les-indices-coris-bank-bf-concentre-pres-de-la-moitie-des-echanges_66280",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-10T16:49:00Z",
+   "symbols": [
+    "CBIBF",
+    "SNTS"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66279",
    "title": "Côte d’Ivoire : Le FIRCA et Deloitte signent un partenariat, l’IA agricole en première ligne",
@@ -197,6 +214,22 @@
    "publishedAt": "2026-12-10T08:23:00Z",
    "symbols": [],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T08:05:41.000Z",
+   "symbols": [
+    "ONTBF"
+   ],
+   "status": "skip",
    "tries": 1
   },
   {
@@ -2432,7 +2465,7 @@
    "source": "Capmad",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-01T00:34:00.000Z",
+   "publishedAt": "2026-12-01T03:02:00.000Z",
    "symbols": [
     "CBIBF"
    ],
@@ -3063,7 +3096,7 @@
    "source": "AGENCE ECOFIN",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-11-27T07:48:00.000Z",
+   "publishedAt": "2026-11-27T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4323,34 +4356,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "sika-65865",
-   "title": "Le Congo s’associe au russe Geoscan pour mieux évaluer son potentiel minier",
-   "summary": "La société congolaise Papagallo Congo Limited (PCL), spécialisée dans la numérisation et les technologies de l'informat...",
-   "url": "https://www.sikafinance.com/marches/le-congo-sassocie-au-russe-geoscan-pour-mieux-evaluer-son-potentiel-minier_65865",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-20T16:42:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1bai590",
-   "title": "Financement de l’Afrique : la BRVM appelle à mobiliser 4 000 milliards de dollars d’actifs africains",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWWZ1ZS1OWUxHVnNtZXFqWlVLcFQ1b04yNEVpV2llMThyUmxobm5ETkM4a0p5V3BWUjFBaGZmdVBxY1V5RFBhSkJUZDZlX2RlYkJDdE9DVUxvNV94MjBPbXJYNkRtaktYaTF5bncxckxMYi13TmhjZTd3T1dLelQ1M2p5N0tMRUpYX1lrRDNFOG1SblpKV28tZHBkOF93dWZ0clZ2LWxaTmZvczBLMlBJUHZ0OXR3b0ZGUnNOd3FMamNBblQxQ1EzREJoT0dFSzFSQy0yVXZR?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T16:45:32.052Z",
+ "updatedAt": "2026-12-10T17:00:42.206Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,41 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66280",
+   "title": "La Bourse régionale plie sous l'effet de Sonatel ce 10 décembre",
+   "summary": "Ce jeudi, la BRVM a clôturé en baisse, pénalisée par le repli de Sonatel Sénégal, tandis que Coris Bank BF a dominé les échanges.",
+   "body": [
+    "La séance de cotation de ce jeudi 10 décembre s'est soldée par une légère domination des vendeurs à la Bourse régionale des valeurs mobilières. Le marché a ainsi connu un repli généralisé de ses indicateurs phares, avec 17 actions en baisse contre 14 en progression parmi les 31 valeurs ayant fluctué.",
+    "Le baromètre global, le BRVM-Composite, a reculé de 0,52 % pour s'établir à 483,73 points. Le BRVM-30 a perdu 0,55 % à 234,97 points, tandis que le BRVM-Prestige a accusé la baisse la plus prononcée de la journée en cédant 0,86 % à 181,31 points. Cette contraction de la capitalisation globale a été principalement accentuée par Sonatel Sénégal, dont la diminution de valeur a amputé le marché de 85 milliards FCFA.",
+    "Du côté des variations individuelles, Servair Abidjan CI a essuyé la perte la plus lourde en chutant de 7,34 % à 2 400 FCFA, suivie de Nestlé CI (-4,33 % à 12 150 FCFA) et de Tractafric Motors CI (-3,95 % à 3 650 FCFA). À l'opposé, SODECI a réalisé la meilleure performance en s'adjugeant 7,13 % à 11 195 FCFA, devant CFAO Motors CI (+4,60 %) et Erium CI (+3,33 %).",
+    "Les volumes d'échanges ont atteint 2,36 milliards FCFA au total. Coris Bank International BF a capté l'essentiel de l'activité avec 1,03 milliard FCFA, soit 43,75 % du montant global des transactions, en dépit d'un recul de son cours de 1,71 % à 28 505 FCFA."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66280",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-10T16:49:00Z",
+   "writtenAt": "2026-12-10T17:00:34.710Z",
+   "symbols": [
+    "ABJC",
+    "CBIBF",
+    "CFAC",
+    "NTLC",
+    "PRSC",
+    "SDCC",
+    "SIVC",
+    "SNTS"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-sonatel-pese-sur-les-indices-coris-bank-bf-concentre-pres-de-la-moitie-des-echanges_66280",
+    "title": "BRVM : Sonatel pèse sur les indices, Coris Bank BF concentre près de la moitié des échanges"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66279",
@@ -3763,30 +3798,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cynthia-wodie-fondatrice-du-forum-de-limage-et-de-la-reputation-limage-cest-ce-que-lon-montre-c-est-la-perception-on-peut-la-soigner-_66061",
     "title": "Cynthia WODIÉ, fondatrice du forum de l’image et de la réputation : ‘’L’image, c’est ce que l’on montre, c'est la perception ,on peut la soigner''"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66057",
-   "title": "Ghana : La menace cyber pèse sur le secteur financier et alourdit les coûts opérationnels",
-   "summary": "Le secteur financier ghanéen fait face à une recrudescence de cyberattaques sophistiquées, entraînant des pertes financières importantes et des mesures restrictives de la part de la Banque centrale.",
-   "body": [
-    "Entre janvier et septembre 2026, l'Autorité de cybersécurité du Ghana (CSA) a comptabilisé 4 938 incidents numériques. Ces attaques ont engendré des pertes financières estimées à 209,7 millions de cédis ghanéens, soit environ 17,62 millions USD ou 10,61 milliards FCFA. Ce bilan représente une hausse significative, dépassant de neuf fois les pertes totales enregistrées sur l'année 2025.",
-    "Face à cette situation, la Banque du Ghana a instauré des plafonds sur les transactions bancaires et les services de mobile money. Le gouverneur de l'institution a souligné l'émergence d'attaques coordonnées via des agents d'intelligence artificielle, une menace qui préoccupe également les régulateurs au Nigeria et en Inde. Cette vague d'incidents impose désormais aux acteurs financiers locaux des coûts supplémentaires liés au renforcement de la sécurité et à la gestion des perturbations opérationnelles."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66057",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-01T12:40:00Z",
-   "writtenAt": "2026-12-01T13:00:30.642Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/ghana-la-crise-bancaire-risque-dalourdir-le-cout-des-cyberattaques-deja-estime-a-plus-de-17-millions-usd_66057",
-    "title": "Ghana : La crise bancaire risque d’alourdir le coût des cyberattaques déjà estimé à plus de 17 millions USD"
    },
    "rewritten": true
   }
