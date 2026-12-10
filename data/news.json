@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T16:16:40.668Z",
+ "updatedAt": "2026-12-10T16:30:43.854Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66279",
+   "title": "Le FIRCA et Deloitte s'allient pour intégrer l'IA dans l'agriculture",
+   "summary": "Le FIRCA et Deloitte Côte d'Ivoire ont signé un accord de partenariat le 8 décembre 2026 à Abidjan afin de moderniser les filières agricoles grâce à l'intelligence artificielle.",
+   "body": [
+    "Le mardi 8 décembre 2026, au siège du Fonds interprofessionnel pour la recherche et le conseil agricoles (FIRCA) à Abidjan, un mémorandum d'entente a été officialisé entre N'Diaye Oumar, directeur exécutif du FIRCA, et Damien Jacquart, Managing Partner de Deloitte Côte d'Ivoire. Cette collaboration stratégique a pour but de moderniser le secteur agricole ivoirien en s'appuyant sur l'intelligence artificielle (IA), combinant l'expertise technologique du cabinet et la connaissance du terrain des organisations professionnelles.",
+    "Cette alliance s'inscrit dans le cadre des objectifs économiques et écologiques de la Côte d'Ivoire à l'horizon 2030, qui visent notamment une rentabilité accrue par hectare, la réduction de l'insécurité alimentaire, l'augmentation de la couverture forestière et la diminution des émissions de gaz à effet de serre. Face aux pressions climatiques et aux exigences internationales, l'IA est présentée comme un levier pour optimiser les rendements, améliorer la traçabilité et renforcer la prise de décision, de la production à la commercialisation.",
+    "Plusieurs interventions d'experts de Deloitte ont souligné les applications concrètes de ces technologies, telles que l'analyse de données satellitaires et météorologiques, l'utilisation de drones ou encore des outils de diagnostic intelligent. Des expérimentations menées dans divers secteurs ont déjà démontré des impacts mesurables, qu'il s'agisse de la hausse des rendements végétaux, de la réduction des pertes animales liées à la sécheresse ou de l'optimisation de la gestion des ressources en eau."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66279",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-10T16:12:00Z",
+   "writtenAt": "2026-12-10T16:30:43.849Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-le-firca-et-deloitte-signent-un-partenariat-lia-agricole-en-premiere-ligne_66279",
+    "title": "Côte d’Ivoire : Le FIRCA et Deloitte signent un partenariat, l’IA agricole en première ligne"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66278",
@@ -3762,30 +3787,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/ghana-la-crise-bancaire-risque-dalourdir-le-cout-des-cyberattaques-deja-estime-a-plus-de-17-millions-usd_66057",
     "title": "Ghana : La crise bancaire risque d’alourdir le coût des cyberattaques déjà estimé à plus de 17 millions USD"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66052",
-   "title": "Nigeria : 1,75 million de téléphones contrefaits identifiés par le régulateur",
-   "summary": "La Commission nigériane des communications a mis en place un système de contrôle des appareils mobiles pour lutter contre la prolifération des terminaux contrefaits, clonés ou volés sur le marché national.",
-   "body": [
-    "Depuis l'activation de l'outil « Device Checker » le 7 octobre 2026, le régulateur nigérian a repéré 1,75 million d'appareils non conformes. Ce dispositif technique, qui analyse les numéros IMEI en les comparant aux registres de la GSMA, permet de classer les téléphones selon leur fiabilité. Les utilisateurs peuvent désormais vérifier la validité de leur équipement via un code USSD ou le portail dédié de la commission.",
-    "Cette initiative vise à réguler un marché marqué par une forte criminalité liée aux vols de terminaux et à la circulation de produits illicites. Si le volume économique de ce secteur informel reste indéterminé, la NCC impose désormais des contrôles stricts aux importateurs et restreint les transferts de cartes SIM. À terme, l'autorité prévoit de bloquer les terminaux identifiés comme frauduleux, tout en poursuivant ses efforts de sensibilisation auprès des consommateurs."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66052",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-01T11:24:00Z",
-   "writtenAt": "2026-12-01T11:30:26.434Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/nigeria-1-75-million-de-telephones-de-contrefacon-detectes-par-le-regulateur_66052",
-    "title": "Nigeria : 1,75 million de téléphones de contrefaçon détectés par le régulateur"
    },
    "rewritten": true
   }

@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-10T16:16:40.664Z",
+ "updatedAt": "2026-12-10T16:30:43.851Z",
  "items": [
+  {
+   "id": "sika-66279",
+   "title": "Côte d’Ivoire : Le FIRCA et Deloitte signent un partenariat, l’IA agricole en première ligne",
+   "summary": "Le Fonds interprofessionnel pour la recherche et le conseil agricoles (FIRCA) et Deloitte Côte d'Ivoire officialis...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-le-firca-et-deloitte-signent-un-partenariat-lia-agricole-en-premiere-ligne_66279",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-10T16:12:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66278",
    "title": "Côte d’Ivoire : La BAD approuve un prêt de 79 milliards FCFA pour soutenir les réformes économiques",
@@ -53,20 +67,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-10T15:07:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66273",
-   "title": "Côte d’Ivoire : Le FIRCA et Deloitte signent un partenariat, l’IA agricole en première ligne",
-   "summary": "Le Fonds interprofessionnel pour la recherche et le conseil agricoles (FIRCA) et Deloitte Côte d'Ivoire officialis...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-le-firca-et-deloitte-signent-un-partenariat-lia-agricole-en-premiere-ligne_66273",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-10T11:26:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -197,22 +197,6 @@
    "publishedAt": "2026-12-10T08:23:00Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-10T08:05:41.000Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "status": "skip",
    "tries": 1
   },
   {
@@ -3079,7 +3063,7 @@
    "source": "AGENCE ECOFIN",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-11-27T08:00:00.000Z",
+   "publishedAt": "2026-11-27T07:48:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4353,6 +4337,20 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1bai590",
+   "title": "Financement de l’Afrique : la BRVM appelle à mobiliser 4 000 milliards de dollars d’actifs africains",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWWZ1ZS1OWUxHVnNtZXFqWlVLcFQ1b04yNEVpV2llMThyUmxobm5ETkM4a0p5V3BWUjFBaGZmdVBxY1V5RFBhSkJUZDZlX2RlYkJDdE9DVUxvNV94MjBPbXJYNkRtaktYaTF5bncxckxMYi13TmhjZTd3T1dLelQ1M2p5N0tMRUpYX1lrRDNFOG1SblpKV28tZHBkOF93dWZ0clZ2LWxaTmZvczBLMlBJUHZ0OXR3b0ZGUnNOd3FMamNBblQxQ1EzREJoT0dFSzFSQy0yVXZR?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-20T08:00:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   }
  ]
 }

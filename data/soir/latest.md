@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 10 décembre 2026
 
-> Script généré automatiquement le 2026-12-10 à 16:16 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (560 mots).
+> Script généré automatiquement le 2026-12-10 à 16:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (553 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ NSIA Banque Côte d'Ivoire et Rimco Motors décident de prolonger jusqu'au 23 d�
 Le dispositif propose des conditions préférentielles pour l'acquisition de véhicules neufs tout en préservant la santé financière et la capacité d'investissement des souscripteurs. Les clients bénéficient également d'un accompagnement individualisé de la part des conseillers bancaires pour finaliser leur dossier de financement.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Le FIRCA et Deloitte s'allient pour intégrer l'IA dans l'agriculture. Le FIRCA et Deloitte Côte d'Ivoire ont signé un accord de partenariat le 8 décembre 2026 à Abidjan afin de moderniser les filières agricoles grâce à l'intelligence artificielle.
 Côte d'Ivoire : La BAD valide un prêt de 78,5 milliards FCFA pour la gouvernance et l'énergie. Le Conseil d'administration de la BAD a validé un prêt de 78,5 milliards FCFA en faveur d'Abidjan.
-Baobab Côte d'Ivoire et Sénégal lèvent 30 milliards de FCFA via des obligations durables. Sous la conduite de CGF Bourse, Baobab Côte d'Ivoire et Baobab Sénégal ont mobilisé un total de 30 milliards de FCFA grâce aux premières obligations durables du marché financier de l'UEMOA.
 
 ## 3:15 · Le mot de la fin
 
