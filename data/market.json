@@ -1,29 +1,29 @@
 {
- "updatedAt": "2026-12-10T11:30:19.111Z",
+ "updatedAt": "2026-12-10T11:33:29.079Z",
  "sessionDate": "2026-12-10",
- "sessionTime": "11:15",
+ "sessionTime": "11:30",
  "source": "brvm.org",
- "transactionsValue": 279059310,
- "capitalisationActions": 19106340102775,
+ "transactionsValue": 381597830,
+ "capitalisationActions": 19031018552065,
  "capitalisationBonds": 13353687186237,
- "advancing": 12,
- "declining": 14,
- "unchanged": 22,
- "totalVolume": 135722,
+ "advancing": 16,
+ "declining": 16,
+ "unchanged": 16,
+ "totalVolume": 156271,
  "gainers": [
   {
    "symbol": "SIVC",
    "shortName": "Erium CI",
    "close": 1595,
    "change": 6.33,
-   "volume": 306
+   "volume": 330
   },
   {
    "symbol": "CFAC",
    "shortName": "CFAO Motors CI",
    "close": 1250,
    "change": 4.6,
-   "volume": 1045
+   "volume": 1047
   },
   {
    "symbol": "BICC",
@@ -44,7 +44,7 @@
    "shortName": "Bridge Bank Group CI",
    "close": 7950,
    "change": 2.58,
-   "volume": 614
+   "volume": 791
   }
  ],
  "losers": [
@@ -56,69 +56,69 @@
    "volume": 232
   },
   {
+   "symbol": "SDSC",
+   "shortName": "Africa Global Logistics CI",
+   "close": 2300,
+   "change": -5.74,
+   "volume": 2555
+  },
+  {
+   "symbol": "BNBC",
+   "shortName": "Bernabé CI",
+   "close": 1760,
+   "change": -5.38,
+   "volume": 544
+  },
+  {
+   "symbol": "TTLC",
+   "shortName": "TotalEnergies Marketing CI",
+   "close": 2760,
+   "change": -4.83,
+   "volume": 511
+  },
+  {
    "symbol": "NTLC",
    "shortName": "Nestlé CI",
    "close": 12200,
    "change": -3.94,
    "volume": 49
-  },
-  {
-   "symbol": "BNBC",
-   "shortName": "Bernabé CI",
-   "close": 1790,
-   "change": -3.76,
-   "volume": 204
-  },
-  {
-   "symbol": "SOGC",
-   "shortName": "SOGB CI",
-   "close": 7600,
-   "change": -2.56,
-   "volume": 43
-  },
-  {
-   "symbol": "SDCC",
-   "shortName": "SODECI",
-   "close": 10200,
-   "change": -2.39,
-   "volume": 1573
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3980,
-   "change": -0.25,
-   "volume": 29237
+   "close": 3900,
+   "change": -2.26,
+   "volume": 34558
+  },
+  {
+   "symbol": "BOAC",
+   "shortName": "BOA Côte d’Ivoire",
+   "close": 11700,
+   "change": 0.43,
+   "volume": 5834
   },
   {
    "symbol": "BOAM",
    "shortName": "BOA Mali",
    "close": 5655,
    "change": -0.7,
-   "volume": 3288
+   "volume": 3363
+  },
+  {
+   "symbol": "SGBC",
+   "shortName": "Société Générale CI",
+   "close": 37100,
+   "change": -0.72,
+   "volume": 497
   },
   {
    "symbol": "SDCC",
    "shortName": "SODECI",
-   "close": 10200,
-   "change": -2.39,
-   "volume": 1573
-  },
-  {
-   "symbol": "CIEC",
-   "shortName": "CIE Côte d’Ivoire",
-   "close": 4500,
-   "change": -2.17,
-   "volume": 2710
-  },
-  {
-   "symbol": "BOAS",
-   "shortName": "BOA Sénégal",
-   "close": 7910,
-   "change": 0,
-   "volume": 1450
+   "close": 10100,
+   "change": -3.35,
+   "volume": 1633
   }
  ]
 }
