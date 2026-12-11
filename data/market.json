@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-11T13:45:17.613Z",
+ "updatedAt": "2026-12-11T13:48:07.804Z",
  "sessionDate": "2026-12-11",
- "sessionTime": "13:30",
+ "sessionTime": "13:45",
  "source": "brvm.org",
- "transactionsValue": 1823955010,
- "capitalisationActions": 18964818310265,
- "capitalisationBonds": 13349743622143,
- "advancing": 10,
+ "transactionsValue": 1854876370,
+ "capitalisationActions": 18974551234105,
+ "capitalisationBonds": 13354568192143,
+ "advancing": 9,
  "declining": 26,
- "unchanged": 12,
- "totalVolume": 368367,
+ "unchanged": 13,
+ "totalVolume": 377251,
  "gainers": [
   {
    "symbol": "ABJC",
    "shortName": "Servair Abidjan",
    "close": 2575,
    "change": 7.29,
-   "volume": 379
+   "volume": 389
   },
   {
    "symbol": "PALC",
@@ -30,7 +30,7 @@
    "shortName": "Bridge Bank Group CI",
    "close": 7985,
    "change": 2.04,
-   "volume": 2124
+   "volume": 2459
   },
   {
    "symbol": "CBIBF",
@@ -56,13 +56,6 @@
    "volume": 493
   },
   {
-   "symbol": "TTLS",
-   "shortName": "TotalEnergies Marketing Sénégal",
-   "close": 3400,
-   "change": -2.86,
-   "volume": 8796
-  },
-  {
    "symbol": "BOABF",
    "shortName": "BOA Burkina Faso",
    "close": 7700,
@@ -74,51 +67,58 @@
    "shortName": "CIE Côte d’Ivoire",
    "close": 4500,
    "change": -2.07,
-   "volume": 2397
+   "volume": 3440
   },
   {
    "symbol": "ETIT",
    "shortName": "Ecobank Transnational (ETI)",
    "close": 50,
    "change": -1.96,
-   "volume": 210641
+   "volume": 216477
+  },
+  {
+   "symbol": "BOAN",
+   "shortName": "BOA Niger",
+   "close": 4400,
+   "change": -1.79,
+   "volume": 621
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3950,
-   "change": 1.15,
-   "volume": 107757
+   "close": 3960,
+   "change": 1.41,
+   "volume": 108622
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
    "close": 37365,
    "change": -0.01,
-   "volume": 2186
+   "volume": 2266
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 13800,
    "change": -0.14,
-   "volume": 5381
+   "volume": 5505
   },
   {
    "symbol": "SPHC",
    "shortName": "SAPH CI",
    "close": 7500,
    "change": 0,
-   "volume": 4317
+   "volume": 4422
   },
   {
    "symbol": "TTLS",
    "shortName": "TotalEnergies Marketing Sénégal",
-   "close": 3400,
-   "change": -2.86,
-   "volume": 8796
+   "close": 3500,
+   "change": 0,
+   "volume": 8806
   }
  ]
 }
