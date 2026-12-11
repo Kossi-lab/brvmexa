@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T10:30:28.109Z",
+ "updatedAt": "2026-12-11T10:45:24.635Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,35 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66287",
+   "title": "La SIB réaffirme son soutien aux acteurs économiques de San-Pédro",
+   "summary": "Les 7 et 8 décembre 2026, la SIB a tenu ses Journées Portes Ouvertes à San-Pédro afin de renforcer son partenariat avec les entrepreneurs locaux.",
+   "body": [
+    "Les 7 et 8 décembre 2026, la Société Ivoirienne de Banque (SIB) a tenu ses Journées Portes Ouvertes à San-Pédro. Cet événement a réuni les autorités locales, administratives, des entrepreneurs ainsi que des opérateurs économiques pour discuter du potentiel de développement de la région.",
+    "L'ouverture officielle a été prononcée par Ousmane Coulibaly, Préfet de la région, en présence de représentants de la municipalité et du Conseil régional. Les discussions ont notamment mis en avant les besoins de financement des PME, des coopératives, et la promotion de l'entrepreneuriat des jeunes et des femmes.",
+    "Mohamed El Ghazi, Directeur Général de l'établissement, a souligné la volonté de la banque de s'impliquer dans l'avenir économique du territoire. L'offre présentée couvre divers secteurs, allant du financement des campagnes agricoles au soutien des investissements et des unités de transformation.",
+    "Le programme a également inclus un atelier thématique animé par des experts venus d'Abidjan, des visites d'unités de production le 8 décembre, ainsi qu'un dîner officiel présidé par le Sous-préfet central Koné Soumahila.",
+    "Établie en 1962 et filiale du groupe Attijariwafa bank depuis 2009, la banque dispose d'un réseau de 71 agences et s'appuie sur plus de 900 collaborateurs pour accompagner particuliers et entreprises."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66287",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T10:28:00Z",
+   "writtenAt": "2026-12-11T10:45:24.632Z",
+   "symbols": [
+    "SIBC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-a-san-pedro-la-sib-reaffirme-son-engagement-aux-cotes-des-acteurs-economiques_66287",
+    "title": "Côte d’Ivoire : À San-Pédro, la SIB réaffirme son engagement aux côtés des acteurs économiques"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66286",
@@ -3768,30 +3797,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/novembre-rouge-a-la-brvm-les-5-chiffres-qui-expliquent-une-correction-dune-ampleur-inedite_66072",
     "title": "Novembre rouge à la BRVM : Les 5 chiffres qui expliquent une correction d’une ampleur inédite"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66070",
-   "title": "Concurrence accrue dans les télécoms africaines : un marché de 220 milliards USD en jeu",
-   "summary": "L'essor des constellations de satellites en orbite basse bouscule le secteur des télécommunications en Afrique, intensifiant la rivalité avec les opérateurs terrestres traditionnels sur un marché évalué à 220 milliards USD.",
-   "body": [
-    "Le paysage des télécommunications sur le continent africain connaît une mutation profonde avec le déploiement croissant des satellites en orbite basse, dits LEO. Cette technologie nouvelle entre désormais en compétition directe avec les infrastructures terrestres établies, au sein d'un secteur dont la valeur est estimée à 220 milliards USD.",
-    "Cette dynamique concurrentielle soulève des enjeux stratégiques majeurs pour les acteurs locaux. La montée en puissance de ces solutions satellitaires redéfinit les rapports de force et les modèles économiques au sein de l'écosystème numérique africain."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66070",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-01T17:53:00Z",
-   "writtenAt": "2026-12-01T18:00:38.283Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/satellites-contre-operateurs-terrestres-220-milliards-usd-au-c%C5%93ur-de-la-bataille-des-telecoms-africaines_66070",
-    "title": "Satellites contre opérateurs terrestres : 220 milliards USD au cœur de la bataille des télécoms africaines"
    },
    "rewritten": true
   }
