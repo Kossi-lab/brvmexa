@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 10 décembre 2026
 
-> Script généré automatiquement le 2026-12-11 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (542 mots).
+> Script généré automatiquement le 2026-12-11 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (437 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 10 décembre 2026.
 Au programme ce soir : une BRVM en repli.
 SODECI signe la meilleure performance du jour.
-Et à la une : Easy Leasing : NSIA Banque CI et Rimco Motors prolongent leur campagne.
+Et dans l’actualité : La BRVM annonce le lancement officiel d'une académie des marchés financiers.
 
 ## 0:30 · La séance
 
@@ -32,11 +32,7 @@ La valeur la plus échangée du jour est Coris Bank International, avec 35 544 t
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : Easy Leasing : NSIA Banque CI et Rimco Motors prolongent leur campagne.
-NSIA Banque Côte d'Ivoire et Rimco Motors décident de prolonger jusqu'au 23 décembre 2026 leur opération conjointe Easy Leasing. Cette offre de crédit-bail facilite l'acquisition de véhicules neufs pour les particuliers et les entreprises.
-Le dispositif propose des conditions préférentielles pour l'acquisition de véhicules neufs tout en préservant la santé financière et la capacité d'investissement des souscripteurs. Les clients bénéficient également d'un accompagnement individualisé de la part des conseillers bancaires pour finaliser leur dossier de financement.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
 La BRVM annonce le lancement officiel d'une académie des marchés financiers. La Bourse régionale des valeurs mobilières enrichit son offre avec la création d'une structure de formation spécialisée.
 La BRVM inaugure son Académie en amont de son trentième anniversaire. À l'approche de son trentième anniversaire, la Bourse régionale des valeurs mobilières officialise le lancement de sa nouvelle structure de formation, l'Académie.
 
