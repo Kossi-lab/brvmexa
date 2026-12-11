@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-11T11:00:18.234Z",
+ "updatedAt": "2026-12-11T11:03:20.399Z",
  "sessionDate": "2026-12-11",
- "sessionTime": "10:45",
+ "sessionTime": "11:01",
  "source": "brvm.org",
- "transactionsValue": 414665557,
- "capitalisationActions": 19088503408290,
+ "transactionsValue": 429464932,
+ "capitalisationActions": 19088965666105,
  "capitalisationBonds": 13348335384129,
- "advancing": 12,
- "declining": 18,
+ "advancing": 11,
+ "declining": 19,
  "unchanged": 18,
- "totalVolume": 200162,
+ "totalVolume": 207375,
  "gainers": [
   {
    "symbol": "ABJC",
    "shortName": "Servair Abidjan",
-   "close": 2580,
-   "change": 7.5,
-   "volume": 50
+   "close": 2575,
+   "change": 7.29,
+   "volume": 151
   },
   {
    "symbol": "BICB",
@@ -35,16 +35,16 @@
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
-   "close": 7985,
-   "change": 2.04,
-   "volume": 859
+   "close": 7980,
+   "change": 1.98,
+   "volume": 910
   },
   {
-   "symbol": "SDCC",
-   "shortName": "SODECI",
-   "close": 11400,
-   "change": 1.83,
-   "volume": 116
+   "symbol": "BOAM",
+   "shortName": "BOA Mali",
+   "close": 5700,
+   "change": 1.79,
+   "volume": 436
   }
  ],
  "losers": [
@@ -67,21 +67,21 @@
    "shortName": "Ecobank Transnational (ETI)",
    "close": 50,
    "change": -1.96,
-   "volume": 131488
+   "volume": 135743
   },
   {
    "symbol": "BOABF",
    "shortName": "BOA Burkina Faso",
    "close": 7785,
    "change": -1.27,
-   "volume": 33
+   "volume": 44
   },
   {
-   "symbol": "NSBC",
-   "shortName": "NSIA Banque CI",
-   "close": 16500,
-   "change": -1.2,
-   "volume": 74
+   "symbol": "BOAS",
+   "shortName": "BOA Sénégal",
+   "close": 7900,
+   "change": -1.13,
+   "volume": 257
   }
  ],
  "mostActive": [
@@ -90,14 +90,14 @@
    "shortName": "Sonatel",
    "close": 3975,
    "change": 1.79,
-   "volume": 48029
+   "volume": 49147
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 37000,
-   "change": -0.99,
-   "volume": 2055
+   "close": 37365,
+   "change": -0.01,
+   "volume": 2108
   },
   {
    "symbol": "ECOC",
@@ -116,9 +116,9 @@
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
-   "close": 7985,
-   "change": 2.04,
-   "volume": 859
+   "close": 7980,
+   "change": 1.98,
+   "volume": 910
   }
  ]
 }
