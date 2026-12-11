@@ -1,124 +1,16 @@
 {
- "updatedAt": "2026-12-11T09:00:22.128Z",
- "sessionDate": "2026-12-10",
- "sessionTime": "22:45",
+ "updatedAt": "2026-12-11T09:03:19.650Z",
+ "sessionDate": "2026-12-11",
+ "sessionTime": "09:01",
  "source": "brvm.org",
- "transactionsValue": 3355228906,
+ "transactionsValue": 0,
  "capitalisationActions": 18969580868987,
  "capitalisationBonds": 13341891951210,
- "advancing": 14,
- "declining": 17,
- "unchanged": 17,
- "totalVolume": 2006305,
- "gainers": [
-  {
-   "symbol": "SDCC",
-   "shortName": "SODECI",
-   "close": 11195,
-   "change": 7.13,
-   "volume": 7667
-  },
-  {
-   "symbol": "CFAC",
-   "shortName": "CFAO Motors CI",
-   "close": 1250,
-   "change": 4.6,
-   "volume": 1288
-  },
-  {
-   "symbol": "SIVC",
-   "shortName": "Erium CI",
-   "close": 1550,
-   "change": 3.33,
-   "volume": 641
-  },
-  {
-   "symbol": "ETIT",
-   "shortName": "Ecobank Transnational (ETI)",
-   "close": 51,
-   "change": 2,
-   "volume": 1721365
-  },
-  {
-   "symbol": "SIBC",
-   "shortName": "Société Ivoirienne de Banque",
-   "close": 7595,
-   "change": 1.95,
-   "volume": 3034
-  }
- ],
- "losers": [
-  {
-   "symbol": "ABJC",
-   "shortName": "Servair Abidjan",
-   "close": 2400,
-   "change": -7.34,
-   "volume": 3105
-  },
-  {
-   "symbol": "NTLC",
-   "shortName": "Nestlé CI",
-   "close": 12150,
-   "change": -4.33,
-   "volume": 209
-  },
-  {
-   "symbol": "PRSC",
-   "shortName": "Tractafric Motors CI",
-   "close": 3650,
-   "change": -3.95,
-   "volume": 2022
-  },
-  {
-   "symbol": "PALC",
-   "shortName": "Palm CI",
-   "close": 7310,
-   "change": -2.53,
-   "volume": 23644
-  },
-  {
-   "symbol": "SNTS",
-   "shortName": "Sonatel",
-   "close": 3905,
-   "change": -2.13,
-   "volume": 109466
-  }
- ],
- "mostActive": [
-  {
-   "symbol": "CBIBF",
-   "shortName": "Coris Bank International",
-   "close": 28505,
-   "change": -1.71,
-   "volume": 35544
-  },
-  {
-   "symbol": "SNTS",
-   "shortName": "Sonatel",
-   "close": 3905,
-   "change": -2.13,
-   "volume": 109466
-  },
-  {
-   "symbol": "PALC",
-   "shortName": "Palm CI",
-   "close": 7310,
-   "change": -2.53,
-   "volume": 23644
-  },
-  {
-   "symbol": "BOAC",
-   "shortName": "BOA Côte d’Ivoire",
-   "close": 11590,
-   "change": -0.52,
-   "volume": 10401
-  },
-  {
-   "symbol": "ETIT",
-   "shortName": "Ecobank Transnational (ETI)",
-   "close": 51,
-   "change": 2,
-   "volume": 1721365
-  }
- ]
+ "advancing": 0,
+ "declining": 0,
+ "unchanged": 48,
+ "totalVolume": 0,
+ "gainers": [],
+ "losers": [],
+ "mostActive": []
 }
