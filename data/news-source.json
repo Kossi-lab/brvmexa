@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-11T17:45:32.318Z",
+ "updatedAt": "2026-12-11T18:00:34.859Z",
  "items": [
+  {
+   "id": "sika-66305",
+   "title": "Côte d’Ivoire : La ministre Françoise Remarck annonce l’arrivée historique de la monétisation des contenus numériques dès 2027",
+   "summary": "La convention de monétisation des contenus numériques avec le groupe Meta sera lancée au début de l'année 2027, afin de...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-la-ministre-francoise-remarck-annonce-larrivee-historique-de-la-monetisation-des-contenus-numeriques-des-2027_66305",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T17:43:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66304",
    "title": "Côte d’Ivoire : Le budget 2027 de 18 466 milliards FCFA obtient le quitus du Sénat",
@@ -4320,22 +4334,6 @@
    "premium": false,
    "publishedAt": "2026-11-23T12:57:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65881",
-   "title": "Coris Bank International CI prépare son introduction à la BRVM à travers une offre publique de vente de 20% de son capital",
-   "summary": "Coris Bank International Côte d'Ivoire (CBI Côte d'Ivoire), filiale du Groupe Coris présente sur le marché ...",
-   "url": "https://www.sikafinance.com/marches/coris-bank-international-ci-prepare-son-introduction-a-la-brvm-a-travers-une-offre-publique-de-vente-de-20-de-son-capital_65881",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-23T12:48:00Z",
-   "symbols": [
-    "CBIBF"
-   ],
    "status": "done",
    "tries": 1
   }

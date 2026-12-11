@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 11 décembre 2026
 
-> Script généré automatiquement le 2026-12-11 à 17:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (568 mots).
+> Script généré automatiquement le 2026-12-11 à 18:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (567 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La société ivoirienne Optimus Holding a signé un accord pour acquérir 47,2 %
 Si cette transaction aboutit, elle actera le désengagement total du groupe Emerging Capital Partners du capital de la maison mère d'Orabank. Pour l'heure, les détails financiers de cette cession n'ont pas été rendus publics et la structure actuelle de l'actionnariat demeure inchangée dans l'attente de la finalisation du processus.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Côte d’Ivoire : La monétisation des contenus numériques avec Meta prévue pour 2027. La Côte d'Ivoire deviendra en 2027 le premier pays à permettre la monétisation des contenus numériques via Meta, offrant une rémunération équitable aux créateurs locaux.
 Côte d’Ivoire : Le Sénat valide le projet de budget 2027 de 18 466 milliards FCFA. Le projet de loi de finances 2027, arrêté à 18 466,1 milliards FCFA, a reçu l'aval de la commission compétente du Sénat ivoirien.
-Lancement du programme WALI & MASSEKA BAMARA pour soutenir l'entrepreneuriat en Centrafrique. Le gouvernement centrafricain et ses partenaires lancent une initiative de 65 millions de dollars pour accompagner 20 000 entrepreneurs et financer 2 000 entreprises sur cinq ans.
 
 ## 3:15 · Le mot de la fin
 
