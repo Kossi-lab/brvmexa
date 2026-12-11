@@ -1,7 +1,7 @@
-# BRVMexa Soir — jeudi 10 décembre 2026
+# BRVMexa Soir — vendredi 11 décembre 2026
 
-> Script généré automatiquement le 2026-12-11 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (437 mots).
+> Script généré automatiquement le 2026-12-11 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (417 mots).
 
 ## 0:00 · Générique
 
@@ -9,36 +9,32 @@
 
 ## 0:10 · Les titres
 
-Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 10 décembre 2026.
-Au programme ce soir : une BRVM en repli.
-SODECI signe la meilleure performance du jour.
-Et dans l’actualité : La BRVM annonce le lancement officiel d'une académie des marchés financiers.
+Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 11 décembre 2026.
+Au programme ce soir : une BRVM quasiment stable.
+Et à la une : Oragroup : Optimus Holding en passe de devenir l'actionnaire de référence.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 484 points, en baisse de 0,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,6 %, et le BRVM Prestige en baisse de 0,9 %.
-Sur l’ensemble de la séance, 14 actions ont progressé, 17 ont reculé et 17 sont restées stables.
-Côté activité, environ 3,4 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,8 %, tandis que les Télécommunications ferme la marche, en baisse de 1,8 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 484 points, stable.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
+Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, SODECI gagne 7,1 % à 11 195 francs CFA.
-Suivent CFAO Motors CI, en hausse de 4,6 %, et Erium CI, en hausse de 3,3 %.
-En bas du tableau, Servair Abidjan cède 7,3 %, Nestlé CI 4,3 % et Tractafric Motors CI 4,0 %.
-La valeur la plus échangée du jour est Coris Bank International, avec 35 544 titres, à 28 505 francs CFA, en baisse de 1,7 %.
-
 ## 2:00 · L’actualité du jour
 
-Dans l’actualité du jour :
+Notre sujet principal ce soir : Oragroup : Optimus Holding en passe de devenir l'actionnaire de référence.
+La société ivoirienne Optimus Holding a signé un accord pour acquérir 47,2 % du capital d'Oragroup auprès d'ECP Financial Holding. Cette opération majeure, soumise à des autorisations réglementaires, marque un tournant pour le groupe bancaire présent dans douze pays.
+Si cette transaction aboutit, elle actera le désengagement total du groupe Emerging Capital Partners du capital de la maison mère d'Orabank. Pour l'heure, les détails financiers de cette cession n'ont pas été rendus publics et la structure actuelle de l'actionnariat demeure inchangée dans l'attente de la finalisation du processus.
+Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
+En bref :
 La BRVM annonce le lancement officiel d'une académie des marchés financiers. La Bourse régionale des valeurs mobilières enrichit son offre avec la création d'une structure de formation spécialisée.
 La BRVM inaugure son Académie en amont de son trentième anniversaire. À l'approche de son trentième anniversaire, la Bourse régionale des valeurs mobilières officialise le lancement de sa nouvelle structure de formation, l'Académie.
 
 ## 3:15 · Le mot de la fin
 
-Le mot du jour : « diversification ». C’est le fait de répartir son épargne entre plusieurs sociétés et secteurs, pour ne pas dépendre d’un seul titre. Elle réduit le risque, sans le supprimer.
+Le mot du jour : « volume ». C’est le nombre de titres échangés pendant la séance. Un volume faible signifie qu’il peut être difficile d’acheter ou de vendre rapidement une action.
 
 ## 3:35 · BRVMexa, partout avec vous
 
