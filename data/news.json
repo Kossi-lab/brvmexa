@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T16:15:22.138Z",
+ "updatedAt": "2026-12-11T16:30:36.414Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,40 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66297",
+   "title": "Clôture prudente à la BRVM : les indices reculent malgré quelques éclaircies",
+   "summary": "La dernière séance de la semaine s'est soldée par une baisse des principaux indices de la BRVM, pénalisés par de nettes corrections sur plusieurs grandes valeurs.",
+   "body": [
+    "La Bourse régionale des valeurs mobilières a achevé sa dernière séance de cotation de la semaine sur une note de prudence. Les baisses ont légèrement dominé avec 19 titres en repli contre 15 en progression, parmi les 34 actions ayant affiché une variation. Par conséquent, les indicateurs clés de la place boursière ont tous fléchi : le BRVM-Composite s'est contracté de 0,14 % à 483,06 points, le BRVM-30 a perdu 0,28 % pour s'établir à 234,31 points, et le BRVM-Prestige a connu la baisse la plus prononcée en cédant 0,46 % à 180,47 points.",
+    "Cette tendance baissière s'explique en grande partie par la contre-performance d'Orange Côte d'Ivoire. En chutant de 2,56 % à 19 195 FCFA, le titre a entraîné une diminution de 76,08 milliards FCFA de sa capitalisation boursière. Du côté des variations individuelles, SODECI a accusé le recul le plus lourd de la journée en perdant 7,46 % à 10 360 FCFA, suivie par SAFCA CI qui a reculé de 2,97 % à 3 105 FCFA.",
+    "À l'inverse, certaines valeurs ont su tirer leur épingle du jeu. Servair Abidjan CI s'est installée en tête du classement des plus fortes hausses avec un gain de 7,29 % à 2 575 FCFA. Elle a été accompagnée par Palm CI, en progression de 3,83 % à 7 590 FCFA, et par BICI CI, qui a enregistré une augmentation de 3,79 % à 29 995 FCFA. Toutefois, ces dynamiques positives n'ont pas suffi à contrebalancer le poids des replis sur le marché.",
+    "En matière d'activité, les échanges sont restés modérés avec un volume global avoisinant un milliard FCFA. À elle seule, Sonatel Sénégal a capté 431,74 millions FCFA, représentant 42,76 % des flux financiers totaux de cette séance de clôture."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66297",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T16:18:00Z",
+   "writtenAt": "2026-12-11T16:30:36.411Z",
+   "symbols": [
+    "ABJC",
+    "BICC",
+    "ORAC",
+    "PALC",
+    "SAFC",
+    "SDCC",
+    "SNTS"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-quelques-eclaircies-mais-les-indices-terminent-l-ultime-seance-en-retrait_66297",
+    "title": "BRVM : Quelques éclaircies, mais les indices terminent l'ultime séance en retrait"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66296",
@@ -3776,31 +3810,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/mali-la-montee-au-capital-de-lagefau-dans-la-bms-sa-actee-en-marge-dun-budget-de-58-7-milliards-fcfa_66086",
     "title": "Mali : La montée au capital de l’AGEFAU dans la BMS-SA actée en marge d’un budget de 58,7 milliards FCFA"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66085",
-   "title": "Sénégal : importante découverte aurifère pour Endeavour Mining",
-   "summary": "Endeavour Mining a mis au jour un gisement de 62,5 tonnes d'or au Sénégal, augmentant de 39 % les ressources du complexe de Sabodala-Massawa.",
-   "body": [
-    "Le secteur minier sénégalais enregistre une nouvelle avancée notable avec l'annonce par le groupe canadien Endeavour Mining d'un gisement aurifère estimé à 62,5 tonnes en ressources indiquées, complété par 9,6 tonnes supplémentaires. Située sur le projet Kawsara Main dans la région de Kédougou, cette découverte profite d'une localisation proche de la surface et des infrastructures existantes du complexe de Sabodala-Massawa.",
-    "Ces nouveaux volumes permettent de porter les ressources mesurées et indiquées du site à environ 224 tonnes d'or, marquant une progression de 39 % par rapport au précédent bilan. Les forages d'exploration se poursuivront en 2027, avec une étude de préfaisabilité et une première estimation des réserves attendues au cours du second semestre de la même année.",
-    "Le complexe de Sabodala-Massawa est opéré par Endeavour Mining, qui détient une participation de 90 %, le solde étant détenu par l'État du Sénégal. Les analyses devront confirmer l'opportunité d'exploiter ce gisement à ciel ouvert en utilisant l'usine de traitement déjà en service sur le site."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66085",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T11:52:00Z",
-   "writtenAt": "2026-12-02T12:15:34.995Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/senegal-endeavour-mining-decouvre-un-gisement-de-63-tonnes-dor_66085",
-    "title": "Sénégal : Endeavour Mining découvre un gisement de 63 tonnes d’or"
    },
    "rewritten": true
   }

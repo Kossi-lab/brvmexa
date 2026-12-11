@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-11T16:15:22.136Z",
+ "updatedAt": "2026-12-11T16:30:36.412Z",
  "items": [
+  {
+   "id": "sika-66297",
+   "title": "BRVM : Quelques éclaircies, mais les indices terminent l'ultime séance en retrait",
+   "summary": "La dernière séance de cotation de la semaine s'est déroulée dans une atmosphère prudente à la BRVM. Les quelques tentat...",
+   "url": "https://www.sikafinance.com/marches/brvm-quelques-eclaircies-mais-les-indices-terminent-l-ultime-seance-en-retrait_66297",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T16:18:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66296",
    "title": "Orange Summer Challenge 2026 : Sacré à Abidjan, ADIA portera les couleurs de la Côte d’Ivoire à la compétition internationale",
@@ -4325,20 +4339,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-23T09:50:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65878",
-   "title": "BRVM / Semaine 46 : Une semaine difficile pour 43 valeurs",
-   "summary": "La BRVM franchit un nouveau seuil dans sa phase de correction au terme de la semaine du 16 octobre. Après plusieurs séa...",
-   "url": "https://www.sikafinance.com/marches/brvm-semaine-46-une-semaine-difficile-pour-43-valeurs_65878",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-23T09:33:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
