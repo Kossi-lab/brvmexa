@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T17:30:32.051Z",
+ "updatedAt": "2026-12-11T17:45:32.320Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66304",
+   "title": "Côte d’Ivoire : Le Sénat valide le projet de budget 2027 de 18 466 milliards FCFA",
+   "summary": "Le projet de loi de finances 2027, arrêté à 18 466,1 milliards FCFA, a reçu l'aval de la commission compétente du Sénat ivoirien.",
+   "body": [
+    "Le 10 décembre 2026, la Commission des affaires économiques et financières du Sénat a validé à l'unanimité le budget de l'État pour 2027, fixé à 18 466,1 milliards FCFA. Ce texte, déjà adopté par l'Assemblée nationale, a été défendu par Adama Coulibaly, ministre de l'Économie, des Finances et du Budget, au terme de quatre jours d'examen des crédits ministériels.",
+    "Malgré un contexte international complexe, le gouvernement ivoirien anticipe une croissance du PIB de 6,6 % en 2027. La stratégie repose sur le Plan national de développement 2026-2030, avec un accent mis sur l'investissement privé, la maîtrise des dépenses et une réduction du déficit public, visé à 3,5 % du PIB pour l'exercice 2027."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66304",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T17:26:00Z",
+   "writtenAt": "2026-12-11T17:45:32.317Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-le-budget-2027-de-18-466-milliards-fcfa-obtient-le-quitus-du-senat_66304",
+    "title": "Côte d’Ivoire : Le budget 2027 de 18 466 milliards FCFA obtient le quitus du Sénat"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66301",
@@ -3781,31 +3805,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-kouakou-anzoua-abissa-dg-datlantic-group-distingue-pour-la-5e-annee-consecutive-dans-le-choiseul-100-africa_66096",
     "title": "Côte d’Ivoire : Kouakou Anzoua Abissa, DG d’Atlantic Group, distingué pour la 5e année consécutive dans le Choiseul 100 Africa"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66095",
-   "title": "Cybersécurité en Afrique : près de 9 entreprises sur 10 prévoient des hausses de budgets en 2027",
-   "summary": "Une étude récente révèle que la grande majorité des entreprises africaines s'apprête à accroitre ses investissements en cybersécurité pour 2027, plaçant la protection des données au cœur de leurs priorités.",
-   "body": [
-    "D'après une récente enquête internationale menée auprès d'environ 4 000 dirigeants à travers le globe, dont 182 décideurs du continent, près de neuf organisations africaines sur dix prévoient d'augmenter leurs allocations financières dédiées à la protection informatique à l'horizon 2027. Cette orientation stratégique est notamment motivée par de récents incidents survenus dans le secteur financier ghanéen, liés à des attaques orchestrées par des essaims d'agents dotés d'intelligence artificielle. Ainsi, la préservation et la fiabilité des informations constituent le premier poste d'attention pour 55 % des répondants locaux, devançant l'optimisation technologique (42 %) et la conformité réglementaire (41 %).",
-    "Malgré ces ambitions financières, les dispositifs opérationnels restent inégaux sur le terrain. Si la moitié des structures ont instauré des mécanismes contre la perte de données, seules 28 % disposent de solutions pour les identifier et les classer avec précision. Par ailleurs, 48 % des entreprises ciblent la sécurité du cloud et autant optent pour des architectures hybrides ou multi-fournisseurs afin d'atténuer les risques d'interruption. Du côté des menaces liées à l'intelligence artificielle, les attaques adverses, l'empoisonnement des données, les bots et les deepfakes provoquent de vives inquiétudes, conduisant 36 % des sociétés à maintenir une validation humaine obligatoire pour chaque action automatisée.",
-    "Enfin, bien que 51 % des patrons placent les risques numériques de manière permanente à l'agenda de leur conseil d'administration, la mesure concrète de ces enjeux reste perfectible. Un quart seulement des décideurs africains estiment que les indicateurs de sécurité sont véritablement corrulés à la performance commerciale et aux choix stratégiques globaux."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66095",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T16:09:00Z",
-   "writtenAt": "2026-12-02T16:30:54.416Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/neuf-entreprises-africaines-sur-10-prevoient-daugmenter-leurs-depenses-de-cybersecurite-en-2027_66095",
-    "title": "Neuf entreprises africaines sur 10 prévoient d’augmenter leurs dépenses de cybersécurité en 2027"
    },
    "rewritten": true
   }

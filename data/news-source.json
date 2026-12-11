@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-11T17:30:32.042Z",
+ "updatedAt": "2026-12-11T17:45:32.318Z",
  "items": [
+  {
+   "id": "sika-66304",
+   "title": "Côte d’Ivoire : Le budget 2027 de 18 466 milliards FCFA obtient le quitus du Sénat",
+   "summary": "Fixé à 18 466,1 milliards FCFA, le budget de l'État ivoirien pour l'exercice 2027 a franchi une nouvelle étape d...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-le-budget-2027-de-18-466-milliards-fcfa-obtient-le-quitus-du-senat_66304",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T17:26:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66301",
    "title": "Côte d’Ivoire : La Fondation SEPHIS, ONU Femmes et la FAFECA s’allient pour accompagner 20 000 femmes et jeunes entrepreneurs centrafricains",
@@ -4321,22 +4335,6 @@
    "publishedAt": "2026-11-23T12:48:00Z",
    "symbols": [
     "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65889",
-   "title": "Pacôme BOIDI, Manager Senior chez Orange CI : ‘’La connectivité satellite permet aux entreprises d'accéder au même niveau de performance qu'en ville’’",
-   "summary": "Pacôme BOIDI, Manager Senior Coordination Commercialle B2B chez Orange Côte d'Ivoire : La connect...",
-   "url": "https://www.sikafinance.com/marches/pacome-boidi-manager-senior-chez-orange-ci-la-connectivite-satellite-permet-aux-entreprises-d-acceder-au-meme-niveau-de-performance-qu-en-ville_65889",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-23T12:31:00Z",
-   "symbols": [
-    "ORAC"
    ],
    "status": "done",
    "tries": 1
