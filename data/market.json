@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-11T11:45:13.171Z",
+ "updatedAt": "2026-12-11T11:51:21.182Z",
  "sessionDate": "2026-12-11",
- "sessionTime": "11:30",
+ "sessionTime": "11:45",
  "source": "brvm.org",
- "transactionsValue": 587947815,
- "capitalisationActions": 18934027207535,
+ "transactionsValue": 652888634,
+ "capitalisationActions": 18865410415735,
  "capitalisationBonds": 13348343384129,
- "advancing": 12,
- "declining": 19,
- "unchanged": 17,
- "totalVolume": 259366,
+ "advancing": 11,
+ "declining": 21,
+ "unchanged": 16,
+ "totalVolume": 286910,
  "gainers": [
   {
    "symbol": "ABJC",
    "shortName": "Servair Abidjan",
    "close": 2575,
    "change": 7.29,
-   "volume": 202
+   "volume": 223
   },
   {
    "symbol": "BICC",
@@ -26,25 +26,25 @@
    "volume": 97
   },
   {
-   "symbol": "BICB",
-   "shortName": "BIIC Bénin",
-   "close": 7400,
-   "change": 2.78,
-   "volume": 277
-  },
-  {
    "symbol": "PALC",
    "shortName": "Palm CI",
    "close": 7500,
    "change": 2.6,
-   "volume": 23
+   "volume": 27
   },
   {
-   "symbol": "STAC",
-   "shortName": "SETAO CI",
-   "close": 2190,
-   "change": 1.86,
-   "volume": 108
+   "symbol": "BBGC",
+   "shortName": "Bridge Bank Group CI",
+   "close": 7980,
+   "change": 1.98,
+   "volume": 1128
+  },
+  {
+   "symbol": "CBIBF",
+   "shortName": "Coris Bank International",
+   "close": 29000,
+   "change": 1.74,
+   "volume": 19
   }
  ],
  "losers": [
@@ -63,25 +63,25 @@
    "volume": 2038
   },
   {
-   "symbol": "TTLC",
-   "shortName": "TotalEnergies Marketing CI",
-   "close": 2760,
-   "change": -3.16,
-   "volume": 2970
+   "symbol": "STAC",
+   "shortName": "SETAO CI",
+   "close": 2040,
+   "change": -5.12,
+   "volume": 433
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
    "close": 3800,
    "change": -2.69,
-   "volume": 80775
+   "volume": 94285
   },
   {
-   "symbol": "CIEC",
-   "shortName": "CIE Côte d’Ivoire",
-   "close": 4500,
-   "change": -2.07,
-   "volume": 1909
+   "symbol": "SHEC",
+   "shortName": "Vivo Energy CI",
+   "close": 1940,
+   "change": -2.51,
+   "volume": 356
   }
  ],
  "mostActive": [
@@ -90,14 +90,14 @@
    "shortName": "Sonatel",
    "close": 3800,
    "change": -2.69,
-   "volume": 80775
+   "volume": 94285
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
    "close": 37365,
    "change": -0.01,
-   "volume": 2135
+   "volume": 2138
   },
   {
    "symbol": "ECOC",
@@ -116,9 +116,9 @@
   {
    "symbol": "BOAM",
    "shortName": "BOA Mali",
-   "close": 5700,
-   "change": 1.79,
-   "volume": 1660
+   "close": 5600,
+   "change": 0,
+   "volume": 1680
   }
  ]
 }
