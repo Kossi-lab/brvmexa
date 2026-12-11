@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-11T14:45:15.210Z",
+ "updatedAt": "2026-12-11T14:48:10.047Z",
  "sessionDate": "2026-12-11",
- "sessionTime": "14:30",
+ "sessionTime": "14:45",
  "source": "brvm.org",
  "items": [
   {
@@ -22,7 +22,7 @@
   {
    "symbol": "BBGC",
    "name": "BRIDGE BANK GROUP COTE D'IVOIRE",
-   "volume": 5982,
+   "volume": 6002,
    "prevClose": 7825,
    "refPrice": 7900,
    "open": 7900,
@@ -442,13 +442,13 @@
   {
    "symbol": "SDCC",
    "name": "SODE COTE D'IVOIRE",
-   "volume": 560,
+   "volume": 623,
    "prevClose": 11195,
-   "refPrice": 11310,
+   "refPrice": 10360,
    "open": 11500,
-   "close": 11310,
-   "change": 1.03,
-   "changeAbs": 115,
+   "close": 10360,
+   "change": -7.46,
+   "changeAbs": -835,
    "shortName": "SODECI",
    "sector": "Services publics",
    "country": "CI",

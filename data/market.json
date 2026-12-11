@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-11T14:45:15.210Z",
+ "updatedAt": "2026-12-11T14:48:10.047Z",
  "sessionDate": "2026-12-11",
- "sessionTime": "14:30",
+ "sessionTime": "14:45",
  "source": "brvm.org",
- "transactionsValue": 2053030822,
- "capitalisationActions": 18951652508375,
+ "transactionsValue": 2053843302,
+ "capitalisationActions": 18943102508375,
  "capitalisationBonds": 13354568192143,
- "advancing": 16,
- "declining": 18,
+ "advancing": 15,
+ "declining": 19,
  "unchanged": 14,
- "totalVolume": 443694,
+ "totalVolume": 443777,
  "gainers": [
   {
    "symbol": "ABJC",
@@ -44,10 +44,17 @@
    "shortName": "Bridge Bank Group CI",
    "close": 7990,
    "change": 2.11,
-   "volume": 5982
+   "volume": 6002
   }
  ],
  "losers": [
+  {
+   "symbol": "SDCC",
+   "shortName": "SODECI",
+   "close": 10360,
+   "change": -7.46,
+   "volume": 623
+  },
   {
    "symbol": "SAFC",
    "shortName": "SAFCA CI",
@@ -75,13 +82,6 @@
    "close": 50,
    "change": -1.96,
    "volume": 260687
-  },
-  {
-   "symbol": "SMBC",
-   "shortName": "SMB CI",
-   "close": 17550,
-   "change": -1.4,
-   "volume": 66
   }
  ],
  "mostActive": [
@@ -111,7 +111,7 @@
    "shortName": "Bridge Bank Group CI",
    "close": 7990,
    "change": 2.11,
-   "volume": 5982
+   "volume": 6002
   },
   {
    "symbol": "BOAB",

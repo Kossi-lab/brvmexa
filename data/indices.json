@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-11T14:45:15.210Z",
+ "updatedAt": "2026-12-11T14:48:10.047Z",
  "sessionDate": "2026-12-11",
- "sessionTime": "14:30",
+ "sessionTime": "14:45",
  "source": "brvm.org",
  "items": [
   {
@@ -18,8 +18,8 @@
    "name": "BRVM Composite",
    "group": "main",
    "prevClose": 483.73,
-   "close": 483.28,
-   "change": -0.09,
+   "close": 483.06,
+   "change": -0.14,
    "ytd": 1.7
   },
   {
@@ -36,8 +36,8 @@
    "name": "BRVM Principal",
    "group": "main",
    "prevClose": 333.68,
-   "close": 335.86,
-   "change": 0.65,
+   "close": 335.51,
+   "change": 0.55,
    "ytd": 0.78
   },
   {
@@ -90,8 +90,8 @@
    "name": "BRVM Services Publics",
    "group": "main",
    "prevClose": 205.69,
-   "close": 203.23,
-   "change": -1.2,
+   "close": 198.32,
+   "change": -3.58,
    "ytd": 3.3
   },
   {
@@ -108,8 +108,8 @@
    "name": "BRVM Composite Total Return",
    "group": "total_return",
    "prevClose": 194.94,
-   "close": 194.75,
-   "change": -0.1,
+   "close": 194.67,
+   "change": -0.14,
    "ytd": 1.7
   }
  ]
