@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 11 décembre 2026
 
-> Script généré automatiquement le 2026-12-11 à 12:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (574 mots).
+> Script généré automatiquement le 2026-12-11 à 12:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (586 mots).
 
 ## 0:00 · Générique
 
@@ -19,8 +19,8 @@ Et à la une : Oragroup : Optimus Holding en passe de devenir l'actionnaire de r
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 484 points, en hausse de 0,05 %.
 Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,07 %, et le BRVM Prestige en hausse de 0,2 %.
-Sur l’ensemble de la séance, 12 actions ont progressé, 22 ont reculé et 14 sont restées stables.
-Côté activité, environ 659 millions de francs CFA ont été échangés aujourd’hui.
+Sur l’ensemble de la séance, 12 actions ont progressé, 23 ont reculé et 13 sont restées stables.
+Côté activité, environ 661 millions de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,5 %, tandis que les Services publics ferme la marche, en baisse de 3,6 %.
 
 ## 1:15 · Le palmarès
@@ -37,8 +37,8 @@ La société ivoirienne Optimus Holding a signé un accord pour acquérir 47,2 %
 Si cette transaction aboutit, elle actera le désengagement total du groupe Emerging Capital Partners du capital de la maison mère d'Orabank. Pour l'heure, les détails financiers de cette cession n'ont pas été rendus publics et la structure actuelle de l'actionnariat demeure inchangée dans l'attente de la finalisation du processus.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Le Congo crée la Société nationale des mines pour piloter son secteur extractif. Le gouvernement congolais a acté la naissance de la Société nationale des mines du Congo (SNMC), un opérateur public destiné à renforcer le contrôle étatique sur l'exploitation et la transformation des ressources minérales.
 Congo : Kropz conteste le retrait de son permis d'exploitation minière à Hinda. Le groupe britannique Kropz plc s'oppose à la décision du gouvernement congolais de lui retirer son permis d'exploitation du gisement de phosphate de Hinda, invoquant une procédure juridique incomplète.
-Ouverture des frontières africaines : un niveau record atteint en 2026. L'indice d'ouverture des visas en Afrique affiche un niveau historique cette année, avec 30,5 % des trajets intercontinentaux désormais accessibles sans visa préalable.
 
 ## 3:15 · Le mot de la fin
 

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T12:15:54.475Z",
+ "updatedAt": "2026-12-11T12:30:37.173Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66291",
+   "title": "Le Congo crée la Société nationale des mines pour piloter son secteur extractif",
+   "summary": "Le gouvernement congolais a acté la naissance de la Société nationale des mines du Congo (SNMC), un opérateur public destiné à renforcer le contrôle étatique sur l'exploitation et la transformation des ressources minérales.",
+   "body": [
+    "Adopté lors du Conseil des ministres du 9 décembre 2026, ce projet de décret s'appuie sur le Code minier promulgué en avril dernier. La nouvelle entité, structurée en société anonyme sous le droit OHADA, disposera de prérogatives étendues. Au-delà de la simple prise de participation, la SNMC pourra mener directement des activités de recherche, d'extraction, de transformation et de commercialisation des minerais, seule ou en partenariat avec des acteurs privés.",
+    "Cette création s'inscrit dans une stratégie globale visant à accroître la maîtrise de l'État sur ses richesses, alors que le secteur minier, hors hydrocarbures, ne pesait que 0,8 % du PIB en 2022. Le nouveau cadre législatif impose désormais la transformation locale des produits avant exportation et instaure un régime de partage de production, complété par une participation gratuite de 10 % de l'État dans les sociétés en phase d'exploitation.",
+    "Le pays dispose pourtant d'un sous-sol riche, avec des réserves estimées à 25 milliards de tonnes de fer et 3,2 milliards de tonnes de potasse. Si plusieurs projets d'envergure sont identifiés, comme ceux de Zanaga Iron Ore ou Sintoukola Potash, la production industrielle reste encore limitée. La SNMC a donc pour mission de dynamiser cette chaîne de valeur tout en assurant une gestion rigoureuse des gisements nationaux."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66291",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T12:22:00Z",
+   "writtenAt": "2026-12-11T12:30:37.171Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/le-congo-annonce-la-creation-dune-compagnie-miniere-nationale-pour-renforcer-son-controle-sur-les-ressources-du-sous-sol_66291",
+    "title": "Le Congo annonce la création d’une compagnie minière nationale pour renforcer son contrôle sur les ressources du sous-sol"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66290",
@@ -3773,30 +3798,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/burkina-pres-de-26-milliards-fcfa-investis-dans-un-complexe-industriel-pour-produire-des-equipements-hydrauliques_66078",
     "title": "Burkina : Près de 26 milliards FCFA investis dans un complexe industriel pour produire des équipements hydrauliques"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66076",
-   "title": "Sénégal : fin du gel des importations de bananes dès le 1er décembre 2026",
-   "summary": "Le gouvernement sénégalais autorise à nouveau l'importation de bananes afin de stabiliser l'approvisionnement du marché national face à une baisse saisonnière de la production locale.",
-   "body": [
-    "En vigueur depuis le 29 juin 2026, l'interdiction d'importer des bananes a été levée ce 1er décembre. Cette mesure initiale visait à protéger les revenus des producteurs locaux et à favoriser la consommation nationale. Selon l'Agence de Régulation des Marchés (ARM), cette stratégie a permis d'écouler 50 000 tonnes de bananes locales entre juillet et novembre 2026. Toutefois, face à une diminution des disponibilités de production en fin d'année, l'État a instauré un comité de suivi pour réguler les importations tout en préservant l'équilibre du marché.",
-    "La filière banane affiche une progression notable, avec une production de plantain estimée à 115 000 tonnes en 2026, contre 105 000 tonnes l'année précédente. Plus largement, le Sénégal intensifie ses investissements agricoles, le budget dédié à la campagne ayant progressé de 90 milliards FCFA en cinq ans pour atteindre 130 milliards FCFA sur la période 2025-2026. Ces efforts concernent diverses cultures, notamment l'oignon, dont la production 2026 devrait générer un excédent de 100 000 tonnes par rapport aux besoins nationaux."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66076",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T09:25:00Z",
-   "writtenAt": "2026-12-02T09:46:49.551Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/senegal-le-gel-des-importations-de-banane-leve-a-partir-du-1er-decembre-2026_66076",
-    "title": "Sénégal : Le gel des importations de banane levé à partir du 1er décembre 2026"
    },
    "rewritten": true
   }

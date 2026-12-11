@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-11T12:15:54.472Z",
+ "updatedAt": "2026-12-11T12:30:37.171Z",
  "items": [
+  {
+   "id": "sika-66291",
+   "title": "Le Congo annonce la création d’une compagnie minière nationale pour renforcer son contrôle sur les ressources du sous-sol",
+   "summary": "Le gouvernement congolais prévoit de créer la Société nationale des mines du Congo (SNMC), un opérateur public appelé à...",
+   "url": "https://www.sikafinance.com/marches/le-congo-annonce-la-creation-dune-compagnie-miniere-nationale-pour-renforcer-son-controle-sur-les-ressources-du-sous-sol_66291",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T12:22:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66290",
    "title": "Congo : Evincé du projet de phosphate de Hinda, le britannique Kropz menace de saisir la justice",
@@ -329,22 +343,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-10T08:05:41.000Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "gn-pfcddy",
@@ -2547,7 +2545,7 @@
    "source": "Financial Afrik",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-01T08:57:10.000Z",
+   "publishedAt": "2026-12-01T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
