@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 11 décembre 2026
 
-> Script généré automatiquement le 2026-12-11 à 17:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (577 mots).
+> Script généré automatiquement le 2026-12-11 à 17:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (568 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La société ivoirienne Optimus Holding a signé un accord pour acquérir 47,2 %
 Si cette transaction aboutit, elle actera le désengagement total du groupe Emerging Capital Partners du capital de la maison mère d'Orabank. Pour l'heure, les détails financiers de cette cession n'ont pas été rendus publics et la structure actuelle de l'actionnariat demeure inchangée dans l'attente de la finalisation du processus.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-Sénégal : les conditions du FMI pour valider un programme de 2,2 milliards de dollars. Le FMI conditionne l'examen du programme de financement du Sénégal à l'adoption du budget 2027 et à l'obtention de garanties financières, malgré des avancées sur le budget rectificatif 2026.
-Développement humain en Afrique : le contraste entre les nations du continent. Le rapport IDH 2025 souligne une fracture persistante en Afrique, où seuls quelques pays parviennent à transformer efficacement leur richesse en une amélioration concrète du niveau de vie de leur population.
+Lancement du programme WALI & MASSEKA BAMARA pour soutenir l'entrepreneuriat en Centrafrique. Le gouvernement centrafricain et ses partenaires lancent une initiative de 65 millions de dollars pour accompagner 20 000 entrepreneurs et financer 2 000 entreprises sur cinq ans.
+GNA Assurances Côte d'Ivoire réaffirme son soutien à la création artistique. Pour la cinquième année consécutive, GNA Assurances Côte d'Ivoire a mis en lumière de jeunes artistes plasticiens lors d'un événement culturel dédié à la transmission et au patrimoine.
 
 ## 3:15 · Le mot de la fin
 
