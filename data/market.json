@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-11T12:45:19.714Z",
+ "updatedAt": "2026-12-11T12:48:22.067Z",
  "sessionDate": "2026-12-11",
- "sessionTime": "12:30",
+ "sessionTime": "12:45",
  "source": "brvm.org",
- "transactionsValue": 1685792284,
- "capitalisationActions": 18950990778163,
+ "transactionsValue": 1698135644,
+ "capitalisationActions": 18943416717913,
  "capitalisationBonds": 13348343384129,
- "advancing": 11,
- "declining": 22,
+ "advancing": 10,
+ "declining": 23,
  "unchanged": 15,
- "totalVolume": 295760,
+ "totalVolume": 298748,
  "gainers": [
   {
    "symbol": "ABJC",
@@ -70,18 +70,18 @@
    "volume": 165377
   },
   {
+   "symbol": "TTLC",
+   "shortName": "TotalEnergies Marketing CI",
+   "close": 2750,
+   "change": -3.51,
+   "volume": 5003
+  },
+  {
    "symbol": "CIEC",
    "shortName": "CIE Côte d’Ivoire",
    "close": 4500,
    "change": -2.07,
    "volume": 2097
-  },
-  {
-   "symbol": "SMBC",
-   "shortName": "SMB CI",
-   "close": 17500,
-   "change": -1.69,
-   "volume": 60
   }
  ],
  "mostActive": [
@@ -90,7 +90,7 @@
    "shortName": "Sonatel",
    "close": 3900,
    "change": -0.13,
-   "volume": 95526
+   "volume": 95691
   },
   {
    "symbol": "SGBC",
@@ -109,16 +109,16 @@
   {
    "symbol": "SPHC",
    "shortName": "SAPH CI",
-   "close": 7550,
-   "change": 0.67,
-   "volume": 3534
+   "close": 7500,
+   "change": 0,
+   "volume": 4257
   },
   {
-   "symbol": "BBGC",
-   "shortName": "Bridge Bank Group CI",
-   "close": 7980,
-   "change": 1.98,
-   "volume": 1287
+   "symbol": "TTLC",
+   "shortName": "TotalEnergies Marketing CI",
+   "close": 2750,
+   "change": -3.51,
+   "volume": 5003
   }
  ]
 }
