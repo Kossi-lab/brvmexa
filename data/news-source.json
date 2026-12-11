@@ -1,6 +1,34 @@
 {
- "updatedAt": "2026-12-11T12:00:29.574Z",
+ "updatedAt": "2026-12-11T12:15:54.472Z",
  "items": [
+  {
+   "id": "sika-66290",
+   "title": "Congo : Evincé du projet de phosphate de Hinda, le britannique Kropz menace de saisir la justice",
+   "summary": "Le groupe minier britannique Kropz plc entend contester le retrait annoncé du permis d'exploitation de Hinda, son proje...",
+   "url": "https://www.sikafinance.com/marches/congo-evince-du-projet-de-phosphate-de-hinda-le-britannique-kropz-menace-de-saisir-la-justice_66290",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T12:08:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66289",
+   "title": "Afrique : Les voyages sans visa atteignent un record, mais la moitié des trajets exigent encore un visa préalable",
+   "summary": "En 2026, les ressortissants africains peuvent se rendre sans visa dans 30,5 % des cas de voyage entre pays du continent...",
+   "url": "https://www.sikafinance.com/marches/afrique-les-voyages-sans-visa-atteignent-un-record-mais-la-moitie-des-trajets-exigent-encore-un-visa-prealable_66289",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T11:53:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66287",
    "title": "Côte d’Ivoire : À San-Pédro, la SIB réaffirme son engagement aux côtés des acteurs économiques",
@@ -301,6 +329,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T08:05:41.000Z",
+   "symbols": [
+    "ONTBF"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-pfcddy",
@@ -2503,7 +2547,7 @@
    "source": "Financial Afrik",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-01T08:00:00.000Z",
+   "publishedAt": "2026-12-01T08:57:10.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4302,50 +4346,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1i0i1wv",
-   "title": "Bourse : Une institution financière ouvre 20 % de son capital au public",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYy1ZSGFjdTZUZHVTdDluakp0UjA4OUpzdWVtR2RGSGJkYlBCRU0zMDlhR0JwdUo0bEE3YVVuTjNnaE9aOXQ5Y0pNZnRJS1ZWYXM2b3Nwc0JhSU5TRmpOdkR2Q205T08tOW5qaDdpY2Y5Q3pFYlVXTEVvcW0zVGl0NDdqSlpUVUxNREw0WFB3WXMtcVRGdDJpTV9uS04tUGZUcndNNkR2U3lvMzNkWERYRDVuV1JwUUd4?oc=5",
-   "image": null,
-   "source": "FratMat",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-21T15:54:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1y9w9h",
-   "title": "Introduction en bourse : Coris Bank CI vend 20 % à 7 720 FCFA",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObjE3Y3hZYkdHa2d1ZUx6SHNJNGNwRk5wLVY4eDhJV0dvekwwdGJVNlEwVjMtQV9meFVlUjJmcEl4MzNTQTMyVElLMTBDOTk4VzEwT0g0UGp3QVRpZnJhWlpSQ1BUNVA2NGYzUEotVzZrZkoya1c3Q2Z6QnVBZ1VpTTAycmozUQ?oc=5",
-   "image": null,
-   "source": "Afrique sur 7",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-21T12:17:20.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1645qsk",
-   "title": "La BRVM n'est pas PetronPay, et les arbres ne montent pas jusqu'au ciel",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3ZITU1GaUxYcmFjbVllMEloUHBBZG5GX3Jhb0Z0VnVNZmQ5RzlSdF9GQU1aclkzSmZwVnJXaG80Z2hFVHZSWGZ0VDNFQXRzUU9OWUlFTzdDYmhEdmJfRGJEcjBlbURzU1NLNVdqQnhGTWE4TE1KYmNEb2tqME1TZ01oWlVDZ25jdU1XU0RYQlJRWkMyNW05Yy1KU3M3NV90eUJkUmhiT2c0cllram44WkFMcVhwUQ?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }

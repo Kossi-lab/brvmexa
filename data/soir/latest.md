@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 11 décembre 2026
 
-> Script généré automatiquement le 2026-12-11 à 12:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (572 mots).
+> Script généré automatiquement le 2026-12-11 à 12:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (574 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 11 décembre 2026.
-Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
+Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
 Servair Abidjan signe la meilleure performance du jour.
 Et à la une : Oragroup : Optimus Holding en passe de devenir l'actionnaire de référence.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 481 points, en baisse de 0,6 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,8 %, et le BRVM Prestige en baisse de 0,6 %.
-Sur l’ensemble de la séance, 11 actions ont progressé, 21 ont reculé et 16 sont restées stables.
-Côté activité, environ 653 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,4 %, tandis que les Industriels ferme la marche, en baisse de 4,0 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 484 points, en hausse de 0,05 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,07 %, et le BRVM Prestige en hausse de 0,2 %.
+Sur l’ensemble de la séance, 12 actions ont progressé, 22 ont reculé et 14 sont restées stables.
+Côté activité, environ 659 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,5 %, tandis que les Services publics ferme la marche, en baisse de 3,6 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Servair Abidjan gagne 7,3 % à 2 575 francs CFA.
-Suivent BICI Côte d’Ivoire, en hausse de 3,8 %, et Palm CI, en hausse de 2,6 %.
-En bas du tableau, Filtisac CI cède 5,7 %, Africa Global Logistics CI 5,4 % et SETAO CI 5,1 %.
-La valeur la plus échangée du jour est Sonatel, avec 94 285 titres, à 3 800 francs CFA, en baisse de 2,7 %.
+Suivent Palm CI, en hausse de 4,0 %, et BICI Côte d’Ivoire, en hausse de 3,8 %.
+En bas du tableau, SODECI cède 7,5 %, SETAO CI 5,1 % et Ecobank Transnational (ETI) 3,9 %.
+La valeur la plus échangée du jour est Sonatel, avec 94 303 titres, à 3 935 francs CFA, en hausse de 0,8 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ La société ivoirienne Optimus Holding a signé un accord pour acquérir 47,2 %
 Si cette transaction aboutit, elle actera le désengagement total du groupe Emerging Capital Partners du capital de la maison mère d'Orabank. Pour l'heure, les détails financiers de cette cession n'ont pas été rendus publics et la structure actuelle de l'actionnariat demeure inchangée dans l'attente de la finalisation du processus.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-La SIB réaffirme son soutien aux acteurs économiques de San-Pédro. Les 7 et 8 décembre 2026, la SIB a tenu ses Journées Portes Ouvertes à San-Pédro afin de renforcer son partenariat avec les entrepreneurs locaux.
-Côte d'Ivoire : le gouvernement rassure après le recul des livraisons d'électricité du Ghana. Le ministre Mamadou Sangafowa-Coulibaly a assuré que la baisse des exportations d'électricité ghanéennes ne menacera pas l'approvisionnement ivoirien, grâce à des capacités nationales suffisantes.
+Congo : Kropz conteste le retrait de son permis d'exploitation minière à Hinda. Le groupe britannique Kropz plc s'oppose à la décision du gouvernement congolais de lui retirer son permis d'exploitation du gisement de phosphate de Hinda, invoquant une procédure juridique incomplète.
+Ouverture des frontières africaines : un niveau record atteint en 2026. L'indice d'ouverture des visas en Afrique affiche un niveau historique cette année, avec 30,5 % des trajets intercontinentaux désormais accessibles sans visa préalable.
 
 ## 3:15 · Le mot de la fin
 
