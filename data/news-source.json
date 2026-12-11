@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-11T14:45:23.535Z",
+ "updatedAt": "2026-12-11T15:00:29.639Z",
  "items": [
+  {
+   "id": "sika-66295",
+   "title": "L'UA s'attaque aux inégalités d'accès à l'éducation numérique dans les zones dépourvues d’électricité et de connectivité fiables",
+   "summary": "Le 10 décembre 2026 à Accra au Ghana, l'Agence de développement de l'Union africaine (AUDA-NEPAD) et la Fondation Spix ...",
+   "url": "https://www.sikafinance.com/marches/l-ua-s-attaque-aux-inegalites-d-acces-a-l-education-numerique-dans-les-zones-depourvues-delectricite-et-de-connectivite-fiables_66295",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T14:49:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66294",
    "title": "Après le GAFI, l’UE va retirer la Côte d’Ivoire de sa liste des juridictions à haut risque",
@@ -4326,22 +4340,6 @@
    "premium": false,
    "publishedAt": "2026-11-23T08:56:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1lha5z2",
-   "title": "Le Groupe Coris met en vente 20% du capital de Coris Bank Côte d’Ivoire avant son entrée à la BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc1pCZ2NzYUhPWW9VZTJiaXI4czhoNk5rYVZtb2g5SExyM3ZTQTluSHU2TzBpbnBHeEMwaHNmT3hqZ3VFVnY0c3FlTFNzakNKdXlRRk1yNElCTEZvUHEzYmM3WEVPZ0tSNlNEa0JCMmc0YkNYSjFtVEVGVjB5RE85UUNkQ05JYmlfbHJ5TlFzRU1DWVY5NVN6cUFMaDhreHAzQ1BGNHlZOUZoeUlfay1QbGJONEVLX2xmdmthamwtb3Z4ZkJubzhlWGJjRkNmM1U2bFB1aA?oc=5",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-23T08:23:06.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
    "status": "done",
    "tries": 1
   }

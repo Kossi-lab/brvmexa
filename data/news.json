@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T14:45:23.538Z",
+ "updatedAt": "2026-12-11T15:00:29.641Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66295",
+   "title": "L'AUDA-NEPAD et la Fondation Spix s'allient pour l'éducation numérique en Afrique",
+   "summary": "L'Agence de développement de l'Union africaine et la Fondation Spix ont conclu un partenariat pour favoriser l'apprentissage numérique dans les zones africaines isolées et dépourvues d'infrastructures.",
+   "body": [
+    "Signé le 10 décembre 2026 à Accra, cet accord ambitionne de concrétiser le Plan African EdTech 2030. L'initiative cible particulièrement les établissements scolaires souffrant d'un manque d'accès à l'électricité et à une connexion internet stable.",
+    "Le programme s'appuiera sur la plateforme RESPECT, utilisable hors ligne, et sur le mouvement Mwanga wa Elimu pour accompagner les politiques nationales. Ce projet, qui s'inscrit dans la Stratégie continentale d'éducation 2026-2035, prévoit également une collecte de données pour mesurer l'impact réel de ces déploiements technologiques."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66295",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T14:49:00Z",
+   "writtenAt": "2026-12-11T15:00:29.639Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/l-ua-s-attaque-aux-inegalites-d-acces-a-l-education-numerique-dans-les-zones-depourvues-delectricite-et-de-connectivite-fiables_66295",
+    "title": "L'UA s'attaque aux inégalités d'accès à l'éducation numérique dans les zones dépourvues d’électricité et de connectivité fiables"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66294",
@@ -3775,30 +3799,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/le-congo-leve-18-2-milliards-fcfa-sur-le-marche-des-titres-publics-mais-echoue-une-nouvelle-fois-a-atteindre-sa-cible_66083",
     "title": "Le Congo lève 18,2 milliards FCFA sur le marché des titres publics, mais échoue une nouvelle fois à atteindre sa cible."
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66080",
-   "title": "Mali : le projet aurifère Kandiolé-Nord de Roscan Gold obtient son permis d'exploitation",
-   "summary": "La société canadienne Roscan Gold a reçu l'aval des autorités maliennes pour exploiter le projet aurifère de Kandiolé-Nord, un investissement estimé à 218,7 millions de dollars.",
-   "body": [
-    "Le Conseil des ministres malien a officiellement validé, le 27 novembre 2026, l'octroi d'un permis d'exploitation à la filiale locale de Roscan Gold Corporation. Ce projet, situé dans la région de Kayes, nécessite un investissement initial de 218,7 millions de dollars, soit environ 127,3 milliards FCFA. L'entreprise doit désormais mobiliser les financements nécessaires pour débuter la construction des infrastructures minières.",
-    "Le site de Kandiolé-Nord, dont les travaux d'exploration ont débuté fin 2018, ambitionne de produire environ 835 000 onces d'or au total, avec une moyenne annuelle de 92 786 onces sur les quatre premières années. Le permis, accordé pour une durée maximale de douze ans, s'inscrit dans le cadre du Code minier de 2023, prévoyant une participation de l'État et d'investisseurs nationaux pouvant atteindre 35 % du capital de la société d'exploitation."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66080",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T11:25:00Z",
-   "writtenAt": "2026-12-02T11:45:52.754Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/mali-roscan-gold-obtient-lapprobation-pour-une-mine-dor-de-219-millions-usd_66080",
-    "title": "Mali : Roscan Gold obtient l’approbation pour une mine d’or de 219 millions USD"
    },
    "rewritten": true
   }

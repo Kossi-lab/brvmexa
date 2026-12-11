@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 11 décembre 2026
 
-> Script généré automatiquement le 2026-12-11 à 14:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (587 mots).
+> Script généré automatiquement le 2026-12-11 à 15:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (576 mots).
 
 ## 0:00 · Générique
 
@@ -17,17 +17,17 @@ Et à la une : Oragroup : Optimus Holding en passe de devenir l'actionnaire de r
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en baisse de 0,09 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en baisse de 0,1 %.
 Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,3 %, et le BRVM Prestige en baisse de 0,5 %.
-Sur l’ensemble de la séance, 16 actions ont progressé, 18 ont reculé et 14 sont restées stables.
+Sur l’ensemble de la séance, 15 actions ont progressé, 19 ont reculé et 14 sont restées stables.
 Côté activité, environ 2,1 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 1,2 %, tandis que les Services publics ferme la marche, en baisse de 1,2 %.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 1,2 %, tandis que les Services publics ferme la marche, en baisse de 3,6 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Servair Abidjan gagne 7,3 % à 2 575 francs CFA.
 Suivent Palm CI, en hausse de 3,8 %, et BICI Côte d’Ivoire, en hausse de 3,8 %.
-En bas du tableau, SAFCA CI cède 3,0 %, Orange Côte d’Ivoire 2,6 % et CIE Côte d’Ivoire 2,1 %.
+En bas du tableau, SODECI cède 7,5 %, SAFCA CI 3,0 % et Orange Côte d’Ivoire 2,6 %.
 La valeur la plus échangée du jour est Sonatel, avec 112 402 titres, à 3 900 francs CFA, en baisse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
@@ -37,8 +37,8 @@ La société ivoirienne Optimus Holding a signé un accord pour acquérir 47,2 %
 Si cette transaction aboutit, elle actera le désengagement total du groupe Emerging Capital Partners du capital de la maison mère d'Orabank. Pour l'heure, les détails financiers de cette cession n'ont pas été rendus publics et la structure actuelle de l'actionnariat demeure inchangée dans l'attente de la finalisation du processus.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+L'AUDA-NEPAD et la Fondation Spix s'allient pour l'éducation numérique en Afrique. L'Agence de développement de l'Union africaine et la Fondation Spix ont conclu un partenariat pour favoriser l'apprentissage numérique dans les zones africaines isolées et dépourvues d'infrastructures.
 Lutte contre la criminalité financière : la Côte d'Ivoire bientôt retirée de la liste de l'UE. Après le GAFI, la Commission européenne a acté le retrait prochain de la Côte d'Ivoire de sa liste des juridictions à haut risque, saluant les progrès du pays en matière de conformité financière.
-Le Congo crée la Société nationale des mines pour piloter son secteur extractif. Le gouvernement congolais a acté la naissance de la Société nationale des mines du Congo (SNMC), un opérateur public destiné à renforcer le contrôle étatique sur l'exploitation et la transformation des ressources minérales.
 
 ## 3:15 · Le mot de la fin
 
