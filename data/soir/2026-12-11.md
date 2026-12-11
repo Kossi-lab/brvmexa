@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 11 décembre 2026
 
-> Script généré automatiquement le 2026-12-11 à 14:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (588 mots).
+> Script généré automatiquement le 2026-12-11 à 14:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (587 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 11 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
+Au programme ce soir : une BRVM quasiment stable.
 Servair Abidjan signe la meilleure performance du jour.
 Et à la une : Oragroup : Optimus Holding en passe de devenir l'actionnaire de référence.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 484 points, en hausse de 0,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,05 %, et le BRVM Prestige en baisse de 0,1 %.
-Sur l’ensemble de la séance, 14 actions ont progressé, 22 ont reculé et 12 sont restées stables.
-Côté activité, environ 1,9 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 1,4 %, tandis que les Services publics ferme la marche, en baisse de 1,2 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en baisse de 0,09 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,3 %, et le BRVM Prestige en baisse de 0,5 %.
+Sur l’ensemble de la séance, 16 actions ont progressé, 18 ont reculé et 14 sont restées stables.
+Côté activité, environ 2,1 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 1,2 %, tandis que les Services publics ferme la marche, en baisse de 1,2 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Servair Abidjan gagne 7,3 % à 2 575 francs CFA.
 Suivent Palm CI, en hausse de 3,8 %, et BICI Côte d’Ivoire, en hausse de 3,8 %.
-En bas du tableau, SAFCA CI cède 3,0 %, CIE Côte d’Ivoire 2,1 % et Ecobank Transnational (ETI) 2,0 %.
-La valeur la plus échangée du jour est Sonatel, avec 110 073 titres, à 3 900 francs CFA, en baisse de 0,1 %.
+En bas du tableau, SAFCA CI cède 3,0 %, Orange Côte d’Ivoire 2,6 % et CIE Côte d’Ivoire 2,1 %.
+La valeur la plus échangée du jour est Sonatel, avec 112 402 titres, à 3 900 francs CFA, en baisse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ La société ivoirienne Optimus Holding a signé un accord pour acquérir 47,2 %
 Si cette transaction aboutit, elle actera le désengagement total du groupe Emerging Capital Partners du capital de la maison mère d'Orabank. Pour l'heure, les détails financiers de cette cession n'ont pas été rendus publics et la structure actuelle de l'actionnariat demeure inchangée dans l'attente de la finalisation du processus.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Lutte contre la criminalité financière : la Côte d'Ivoire bientôt retirée de la liste de l'UE. Après le GAFI, la Commission européenne a acté le retrait prochain de la Côte d'Ivoire de sa liste des juridictions à haut risque, saluant les progrès du pays en matière de conformité financière.
 Le Congo crée la Société nationale des mines pour piloter son secteur extractif. Le gouvernement congolais a acté la naissance de la Société nationale des mines du Congo (SNMC), un opérateur public destiné à renforcer le contrôle étatique sur l'exploitation et la transformation des ressources minérales.
-Congo : Kropz conteste le retrait de son permis d'exploitation minière à Hinda. Le groupe britannique Kropz plc s'oppose à la décision du gouvernement congolais de lui retirer son permis d'exploitation du gisement de phosphate de Hinda, invoquant une procédure juridique incomplète.
 
 ## 3:15 · Le mot de la fin
 

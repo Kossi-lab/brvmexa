@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T14:30:30.905Z",
+ "updatedAt": "2026-12-11T14:45:23.538Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66294",
+   "title": "Lutte contre la criminalité financière : la Côte d'Ivoire bientôt retirée de la liste de l'UE",
+   "summary": "Après le GAFI, la Commission européenne a acté le retrait prochain de la Côte d'Ivoire de sa liste des juridictions à haut risque, saluant les progrès du pays en matière de conformité financière.",
+   "body": [
+    "La Commission européenne a validé, le 7 décembre 2026, la sortie de la Côte d'Ivoire de sa liste des pays présentant des risques élevés en matière de lutte contre le blanchiment de capitaux et le financement du terrorisme. Cette décision fait suite à une avancée similaire auprès du Groupe d'action financière (GAFI), qui avait retiré le pays de sa liste grise le 30 octobre 2026.",
+    "Bien que cette mesure soit actée, sa mise en application reste soumise à l'examen du Parlement européen et du Conseil de l'UE. Une fois cette étape franchie, le retrait sera effectif 20 jours après sa publication au Journal officiel de l'Union européenne. Cette évolution récompense les efforts nationaux pour corriger les défaillances stratégiques identifiées depuis l'inscription du pays sur cette liste le 5 août 2025.",
+    "L'inscription sur cette liste impose aux institutions financières et aux professions réglementées de l'UE une vigilance accrue sur les transactions liées aux pays concernés. Parallèlement à ce retrait, la Commission a intégré l'Irak, le Koweït et la Papouasie-Nouvelle-Guinée à ce dispositif de surveillance."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66294",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T14:30:00Z",
+   "writtenAt": "2026-12-11T14:45:23.535Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/apres-le-gafi-lue-va-retirer-la-cote-divoire-de-sa-liste-des-juridictions-a-haut-risque_66294",
+    "title": "Après le GAFI, l’UE va retirer la Côte d’Ivoire de sa liste des juridictions à haut risque"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66291",
@@ -3774,30 +3799,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/mali-roscan-gold-obtient-lapprobation-pour-une-mine-dor-de-219-millions-usd_66080",
     "title": "Mali : Roscan Gold obtient l’approbation pour une mine d’or de 219 millions USD"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66078",
-   "title": "Burkina Faso : un complexe industriel de 26 milliards FCFA pour l'équipement hydraulique",
-   "summary": "Le Burkina Faso lance la construction d'un complexe industriel à Banankélédaga pour produire localement des équipements hydrauliques, visant à réduire la dépendance aux importations et soutenir l'irrigation nationale.",
-   "body": [
-    "Le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a officiellement lancé les travaux de la Société industrielle burkinabè de matériels hydrauliques (SOCIMAH). Situé sur 16 hectares à Banankélédaga, ce projet représente un investissement total de 25,73 milliards FCFA. L'objectif est de produire sur place des compteurs d'eau intelligents, des tubes en PVC et PEHD, ainsi que des systèmes de traitement de l'eau, afin de répondre aux besoins massifs de l'Office national de l'eau et de l'assainissement (ONEA) et du secteur agricole.",
-    "Le déploiement s'effectuera en deux phases entre 2026 et 2029. La première étape, dotée de 7,48 milliards FCFA, se concentrera sur l'assemblage de 150 000 compteurs annuels et la production de canalisations. La seconde phase, chiffrée à 18,25 milliards FCFA, ajoutera une fonderie et des unités d'injection plastique. Ce complexe, détenu à 70 % par l'État et à 30 % par des investisseurs privés, devrait créer 300 emplois directs tout en renforçant la souveraineté industrielle du pays."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66078",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T10:08:00Z",
-   "writtenAt": "2026-12-02T10:30:25.865Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/burkina-pres-de-26-milliards-fcfa-investis-dans-un-complexe-industriel-pour-produire-des-equipements-hydrauliques_66078",
-    "title": "Burkina : Près de 26 milliards FCFA investis dans un complexe industriel pour produire des équipements hydrauliques"
    },
    "rewritten": true
   }

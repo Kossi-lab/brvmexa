@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-11T14:30:30.903Z",
+ "updatedAt": "2026-12-11T14:45:23.535Z",
  "items": [
+  {
+   "id": "sika-66294",
+   "title": "Après le GAFI, l’UE va retirer la Côte d’Ivoire de sa liste des juridictions à haut risque",
+   "summary": "La Côte d'Ivoire devrait prochainement sortir d'un deuxième dispositif international de surveillance en matière d...",
+   "url": "https://www.sikafinance.com/marches/apres-le-gafi-lue-va-retirer-la-cote-divoire-de-sa-liste-des-juridictions-a-haut-risque_66294",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T14:30:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66291",
    "title": "Le Congo annonce la création d’une compagnie minière nationale pour renforcer son contrôle sur les ressources du sous-sol",
@@ -4325,22 +4339,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-23T08:23:06.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-i40t2e",
-   "title": "BRVM : Coris Holding ramènera sa participation à 64,6 % après l’OPV de Coris Bank CI",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQVpaTFJaa3BsMDR6NElvalBDQVZ6R3M4YXI0UE9VaTJRMUZtQ0R4TGdjMEdTVno4R1ZKSjlMWV9LQ1hOR3hBd2dfM1I5akp6eURWQU5ueE91RE10VXVZVzRfRWRKX3U5YjV6ZTB1bzhVcVB2clJxX1dtbjFBdl9uVEMyTmVDbUVfby1SM0MyLWluNWZOWHd0Slh5dGRhbElCZ0VSY2EtWHM4cG96V1Nha1F0cmQ1dXdYdHZnbzJZRmtKUGhXOEZyMmxEN19wbzNqcmZELWJQYw?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-23T08:00:00.000Z",
    "symbols": [
     "CBIBF"
    ],
