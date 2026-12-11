@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-11T10:00:32.557Z",
+ "updatedAt": "2026-12-11T10:15:24.306Z",
  "items": [
+  {
+   "id": "sika-66285",
+   "title": "Le DC/BR de l’UMOA rejoint le réseau SWIFT et s’ouvre aux dépositaires internationaux",
+   "summary": "Cette adhésion aligne l'infrastructure post-marché régionale sur les standards internationaux et ouvre la voie à des lie...",
+   "url": "https://www.sikafinance.com/marches/le-dcbr-de-lumoa-rejoint-le-reseau-swift-et-souvre-aux-depositaires-internationaux_66285",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T09:57:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1hoar9h",
    "title": "BRVM : lancement d’une académie dédiée aux métiers des marchés financiers",
@@ -4334,20 +4348,6 @@
    ],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1645qsk",
-   "title": "La BRVM n'est pas PetronPay, et les arbres ne montent pas jusqu'au ciel",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3ZITU1GaUxYcmFjbVllMEloUHBBZG5GX3Jhb0Z0VnVNZmQ5RzlSdF9GQU1aclkzSmZwVnJXaG80Z2hFVHZSWGZ0VDNFQXRzUU9OWUlFTzdDYmhEdmJfRGJEcjBlbURzU1NLNVdqQnhGTWE4TE1KYmNEb2tqME1TZ01oWlVDZ25jdU1XU0RYQlJRWkMyNW05Yy1KU3M3NV90eUJkUmhiT2c0cllram44WkFMcVhwUQ?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-20T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }

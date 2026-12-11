@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T10:00:32.559Z",
+ "updatedAt": "2026-12-11T10:15:24.309Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66285",
+   "title": "Le DC/BR de l'UMOA intègre le réseau SWIFT pour se connecter à l'international",
+   "summary": "Le Dépositaire Central/Banque de Règlement de l'UMOA a officialisé son entrée dans le réseau SWIFT, modernisant ainsi son infrastructure post-marché selon les normes mondiales.",
+   "body": [
+    "Le Dépositaire Central/Banque de Règlement (DC/BR) de l'UMOA a officiellement intégré le réseau de messagerie financière sécurisée SWIFT le 10 décembre 2026. Cette connexion permet à l'infrastructure post-marché régionale de se conformer aux standards internationaux en utilisant le langage commun des marchés de capitaux mondiaux.",
+    "Grâce à cette adhésion, le DC/BR peut désormais communiquer de façon normalisée et sécurisée avec plus de 11 000 institutions financières à travers le globe, incluant les banques, les conservateurs globaux et les dépositaires centraux internationaux de titres (ICSD). D'après le Directeur Général Birahim Diouf, ce projet de longue haleine vise à soutenir les adhérents et l'écosystème régional dans leurs activités mondiales.",
+    "Concrètement, les membres du DC/BR profitent de services améliorés tels que la confirmation de transactions, la gestion des opérations sur titres, les nantissements et les opérations de refinancement, tout en préparant l'ouverture du marché régional aux investisseurs étrangers. Cette évolution s'inscrit dans le Plan stratégique 2026-2030 de l'institution basée à Abidjan."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66285",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T09:57:00Z",
+   "writtenAt": "2026-12-11T10:15:24.306Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/le-dcbr-de-lumoa-rejoint-le-reseau-swift-et-souvre-aux-depositaires-internationaux_66285",
+    "title": "Le DC/BR de l’UMOA rejoint le réseau SWIFT et s’ouvre aux dépositaires internationaux"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1hoar9h",
@@ -3764,38 +3789,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/mali-les-echanges-commerciaux-avec-la-chine-franchissent-les-2-milliards-usd-en-hausse-de-pres-de-80-en-9-mois_66068",
     "title": "Mali : Les échanges commerciaux avec la Chine franchissent les 2 milliards USD, en hausse de près de 80% en 9 mois"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66067",
-   "title": "La BRVM enregistre une progression marquée portée par Orange Côte d'Ivoire",
-   "summary": "La Bourse régionale des valeurs mobilières a clôturé la séance du 1er décembre sur une dynamique haussière vigoureuse, portée par une majorité de titres en hausse et une activité soutenue.",
-   "body": [
-    "La séance de ce mardi a été marquée par une accélération notable des indices boursiers. Le BRVM-Composite a progressé de 2,79 % pour atteindre 468,75 points, tandis que le BRVM-30 et le BRVM-Prestige ont gagné respectivement 2,82 % et 2,34 %. Cette tendance positive a concerné 35 des 41 valeurs ayant fait l'objet de transactions, avec cinq titres enregistrant des gains supérieurs à 7 %.",
-    "Orange Côte d'Ivoire a joué un rôle moteur en augmentant la capitalisation boursière de 90,39 milliards FCFA. Parmi les meilleures performances, Coris Bank International BF s'est distinguée avec une hausse de 7,50 % à 27 735 FCFA, suivie par SAFCA Côte d'Ivoire et SICABLE CI. En parallèle, les replis, comme celui d'Africa Global Logistics Côte d'Ivoire (-7,16 %), sont restés isolés.",
-    "Le volume total des échanges s'est élevé à 1,16 milliard FCFA. L'action Sonatel Sénégal a été la plus active de la journée, totalisant 361 millions FCFA de transactions, ce qui représente plus de 31 % du montant global négocié sur le marché."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66067",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-01T16:33:00Z",
-   "writtenAt": "2026-12-01T16:46:14.114Z",
-   "symbols": [
-    "CABC",
-    "CBIBF",
-    "ORAC",
-    "SAFC",
-    "SDSC",
-    "SNTS"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-orange-ci-donne-le-tempo-a-une-seance-largement-haussiere_66067",
-    "title": "BRVM : Orange CI donne le tempo à une séance largement haussière"
    },
    "rewritten": true
   }
