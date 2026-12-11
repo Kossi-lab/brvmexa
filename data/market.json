@@ -1,16 +1,117 @@
 {
- "updatedAt": "2026-12-11T09:45:23.358Z",
+ "updatedAt": "2026-12-11T09:48:19.736Z",
  "sessionDate": "2026-12-11",
- "sessionTime": "09:30",
+ "sessionTime": "09:45",
  "source": "brvm.org",
- "transactionsValue": 0,
- "capitalisationActions": 18969580868987,
+ "transactionsValue": 133734363,
+ "capitalisationActions": 19074353789892,
  "capitalisationBonds": 13341891951210,
- "advancing": 0,
- "declining": 0,
- "unchanged": 48,
- "totalVolume": 0,
- "gainers": [],
- "losers": [],
- "mostActive": []
+ "advancing": 7,
+ "declining": 4,
+ "unchanged": 37,
+ "totalVolume": 54903,
+ "gainers": [
+  {
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 3980,
+   "change": 1.92,
+   "volume": 4502
+  },
+  {
+   "symbol": "BOAM",
+   "shortName": "BOA Mali",
+   "close": 5695,
+   "change": 1.7,
+   "volume": 73
+  },
+  {
+   "symbol": "ORAC",
+   "shortName": "Orange Côte d’Ivoire",
+   "close": 19995,
+   "change": 1.5,
+   "volume": 46
+  },
+  {
+   "symbol": "UNXC",
+   "shortName": "Uniwax CI",
+   "close": 1810,
+   "change": 0.28,
+   "volume": 130
+  },
+  {
+   "symbol": "ORGT",
+   "shortName": "Oragroup Togo",
+   "close": 2785,
+   "change": 0.18,
+   "volume": 25
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "SGBC",
+   "shortName": "Société Générale CI",
+   "close": 36900,
+   "change": -1.26,
+   "volume": 2000
+  },
+  {
+   "symbol": "FTSC",
+   "shortName": "Filtisac CI",
+   "close": 1570,
+   "change": -1.26,
+   "volume": 41
+  },
+  {
+   "symbol": "ECOC",
+   "shortName": "Ecobank Côte d’Ivoire",
+   "close": 13755,
+   "change": -0.47,
+   "volume": 1586
+  },
+  {
+   "symbol": "BICB",
+   "shortName": "BIIC Bénin",
+   "close": 7185,
+   "change": -0.21,
+   "volume": 7
+  }
+ ],
+ "mostActive": [
+  {
+   "symbol": "SGBC",
+   "shortName": "Société Générale CI",
+   "close": 36900,
+   "change": -1.26,
+   "volume": 2000
+  },
+  {
+   "symbol": "ECOC",
+   "shortName": "Ecobank Côte d’Ivoire",
+   "close": 13755,
+   "change": -0.47,
+   "volume": 1586
+  },
+  {
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 3980,
+   "change": 1.92,
+   "volume": 4502
+  },
+  {
+   "symbol": "ETIT",
+   "shortName": "Ecobank Transnational (ETI)",
+   "close": 51,
+   "change": 0,
+   "volume": 43778
+  },
+  {
+   "symbol": "STBC",
+   "shortName": "SITAB CI",
+   "close": 20105,
+   "change": 0,
+   "volume": 100
+  }
+ ]
 }
