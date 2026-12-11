@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T12:45:27.579Z",
+ "updatedAt": "2026-12-11T13:00:26.003Z",
  "items": [
   {
    "id": "sika-66291",
@@ -343,6 +343,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T08:05:41.000Z",
+   "symbols": [
+    "ONTBF"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-pfcddy",
@@ -4328,20 +4344,6 @@
    "symbols": [
     "CBIBF"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1x1c30v",
-   "title": "Côte d’Ivoire-AIP/ Un groupe bancaire ouvre 20 % de son capital aux investisseurs pour son introduction à la BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLXhZeV9mb21ndzYtV3JlOFhiSno0cHl5SlpFRWRHdnl0cDdnRV9XWDRJZ0lodjVIZC15WVVFQU1EOHJSRGt3aW9FMGxtNTV1aWxOT3VnWTh3SlBVYkJxLVJrNldrN2NfQUswNmx5ajU5cW9fS1JaSHhSS0JpWkU0SUhvRWgyd0dHbHdLX0oxdllOb3ZvMWFGREZnSzJIc01wQldHOHF0QVZjSEtvRlloSGNWLXNqblR2ZWNDeG5pT0JxWkVVaXgzdg?oc=5",
-   "image": null,
-   "source": "AIP - Agence Ivoirienne de Presse",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-21T16:49:32.000Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
