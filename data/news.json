@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T01:15:20.121Z",
+ "updatedAt": "2026-12-11T01:26:41.337Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -436,6 +436,32 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-100-milliards-fcfa-mobilises-pour-lachat-de-250-000-tonnes-darachide_66260",
     "title": "Sénégal : 100 milliards FCFA mobilisés pour l’achat de 250 000 tonnes d’arachide"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Actualité de la valeur Onatel Burkina Faso sur le marché de la BRVM",
+   "summary": "La rédaction de BRVMexa fait le point sur la situation boursière de l'opérateur de télécommunications Onatel Burkina Faso, coté sur le marché financier régional.",
+   "body": [
+    "La société Onatel Burkina Faso, identifiée sous le mnémonique ONTBF, fait l'objet d'un suivi au sein de la Bourse régionale des valeurs mobilières (BRVM).",
+    "Cette information, enregistrée le 10 décembre 2026, souligne la présence continue de l'opérateur parmi les titres suivis par les investisseurs sur la place boursière de l'UEMOA."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1lr0nmy",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T08:05:41.000Z",
+   "writtenAt": "2026-12-11T01:26:41.335Z",
+   "symbols": [
+    "ONTBF"
+   ],
+   "origin": {
+    "name": "Dabafinance",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+    "title": "Onatel Burkina Faso (ONTBF) — BRVM"
    },
    "rewritten": true
   },
@@ -3772,31 +3798,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/coris-bank-international-senegal-accompagne-rysamm-holding-sa-dans-lacquisition-des-actifs-doryx-energies-sa_66066",
     "title": "Coris Bank International Sénégal accompagne RYSAMM Holding S.A dans l’acquisition des actifs d’Oryx Energies SA"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66064",
-   "title": "Entrée en bourse historique pour la raffinerie Dangote au Nigeria",
-   "summary": "La raffinerie Dangote a fait une entrée remarquée à la bourse nigériane, s'imposant comme la première capitalisation du marché après une levée de fonds record.",
-   "body": [
-    "Ce 1er décembre, la raffinerie du milliardaire Aliko Dangote a réalisé une introduction en bourse spectaculaire. Après avoir ouvert à 525 nairas, le titre a clôturé à 629 nairas, enregistrant une progression de 20%. Cette opération, la plus importante jamais vue sur le continent, a permis de lever 2 798 milliards de nairas, soit environ 2,05 milliards de dollars. Avec une valorisation proche de 48 milliards de dollars, l'entreprise devient la première capitalisation boursière du Nigeria.",
-    "L'engouement populaire a été massif, avec 3,7 millions de demandes de souscription, majoritairement issues d'investisseurs particuliers. Pour favoriser cette accessibilité, le seuil minimal avait été fixé à 10 actions, soit environ 4 dollars. Face à une demande atteignant 4,3 milliards de dollars, l'entreprise a dû augmenter son volume de titres de 30%. En parallèle, la direction a annoncé un dividende total de 2 050 milliards de nairas pour les actionnaires enregistrés avant le 15 janvier.",
-    "Située près de Lagos, cette infrastructure stratégique, capable de traiter 700 000 barils par jour, joue un rôle clé dans la souveraineté énergétique du Nigeria. Depuis son lancement en 2024, elle permet au pays de réduire sa dépendance aux importations de carburants tout en renforçant ses capacités d'exportation, profitant ainsi des tensions géopolitiques mondiales pour accroître ses débouchés."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66064",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-01T16:04:00Z",
-   "writtenAt": "2026-12-01T16:15:25.348Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/nigeria-les-actions-de-la-raffinerie-dangote-flambent-de-20-pour-leur-premiere-cotation_66064",
-    "title": "Nigeria : Les actions de la raffinerie Dangote flambent de 20% pour leur première cotation"
    },
    "rewritten": true
   }
