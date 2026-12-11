@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 11 décembre 2026
 
-> Script généré automatiquement le 2026-12-11 à 13:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (586 mots).
+> Script généré automatiquement le 2026-12-11 à 13:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (587 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Oragroup : Optimus Holding en passe de devenir l'actionnaire de r
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en baisse de 0,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,3 %, et le BRVM Prestige en baisse de 0,2 %.
-Sur l’ensemble de la séance, 10 actions ont progressé, 23 ont reculé et 15 sont restées stables.
-Côté activité, environ 1,7 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,5 %, tandis que les Services publics ferme la marche, en baisse de 3,6 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 484 points, en hausse de 0,04 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,06 %, et le BRVM Prestige en hausse de 0,1 %.
+Sur l’ensemble de la séance, 10 actions ont progressé, 25 ont reculé et 13 sont restées stables.
+Côté activité, environ 1,8 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,5 %, tandis que les Services publics ferme la marche, en baisse de 3,5 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Servair Abidjan gagne 7,3 % à 2 575 francs CFA.
-Suivent Palm CI, en hausse de 4,0 %, et BICI Côte d’Ivoire, en hausse de 3,8 %.
-En bas du tableau, SODECI cède 7,5 %, SETAO CI 5,1 % et Ecobank Transnational (ETI) 3,9 %.
-La valeur la plus échangée du jour est Sonatel, avec 95 691 titres, à 3 900 francs CFA, en baisse de 0,1 %.
+Suivent Palm CI, en hausse de 4,0 %, et Bridge Bank Group CI, en hausse de 2,0 %.
+En bas du tableau, SODECI cède 7,1 %, SETAO CI 5,1 % et CIE Côte d’Ivoire 2,1 %.
+La valeur la plus échangée du jour est Sonatel, avec 99 252 titres, à 3 960 francs CFA, en hausse de 1,4 %.
 
 ## 2:00 · L’actualité du jour
 
