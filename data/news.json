@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T10:15:24.309Z",
+ "updatedAt": "2026-12-11T10:30:28.109Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,33 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66286",
+   "title": "Côte d'Ivoire : le gouvernement rassure après le recul des livraisons d'électricité du Ghana",
+   "summary": "Le ministre Mamadou Sangafowa-Coulibaly a assuré que la baisse des exportations d'électricité ghanéennes ne menacera pas l'approvisionnement ivoirien, grâce à des capacités nationales suffisantes.",
+   "body": [
+    "Interrogé le 10 décembre 2026 à Yamoussoukro par la Commission des affaires économiques et financières du Sénat, le ministre des Mines, du Pétrole et de l'Énergie, Mamadou Sangafowa-Coulibaly, s'est voulu rassurant. Il a affirmé que le recul des livraisons en provenance du Ghana n'aurait pas d'impact négatif sur la distribution d'électricité en Côte d'Ivoire.",
+    "Pour appuyer ces propos, le membre du gouvernement a mis en avant le potentiel énergétique national. La capacité installée dépasse actuellement les 3 000 mégawatts (MW), un volume supérieur aux besoins du pays, évalués à un peu plus de 2 000 MW, et qui continuera de croître pour accompagner la demande.",
+    "Le ministre a également rappelé la nature bilatérale des relations énergétiques avec le Ghana, qui compte parmi les six nations approvisionnées par la Côte d'Ivoire tout en étant capable de lui fournir de l'énergie. La Compagnie ivoirienne d'électricité (CIE) a pour sa part confirmé, dans un communiqué, que ces variations de volumes s'inscrivent dans le cadre normal du Système d'échanges d'énergie électrique ouest-africain et que la continuité du service est garantie sur le territoire."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66286",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T10:14:00Z",
+   "writtenAt": "2026-12-11T10:30:28.106Z",
+   "symbols": [
+    "CIEC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/baisse-des-exportations-d-electricite-du-ghana-vers-la-cote-d-ivoire-le-ministre-sangafowa-coulibaly-rassure-sur-la-capacite-de-production-nationale_66286",
+    "title": "Baisse des exportations d'électricité du Ghana vers la Côte d'Ivoire : Le ministre Sangafowa-Coulibaly rassure sur la capacité de production nationale"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66285",
@@ -3765,30 +3792,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/satellites-contre-operateurs-terrestres-220-milliards-usd-au-c%C5%93ur-de-la-bataille-des-telecoms-africaines_66070",
     "title": "Satellites contre opérateurs terrestres : 220 milliards USD au cœur de la bataille des télécoms africaines"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66068",
-   "title": "Mali et Chine : les échanges commerciaux atteignent un sommet historique de 2 milliards USD",
-   "summary": "Le volume des transactions commerciales entre le Mali et la Chine a connu une progression spectaculaire de près de 80 % sur les neuf premiers mois de l'année 2026.",
-   "body": [
-    "Les relations économiques sino-maliennes ont franchi un palier significatif. Au terme des trois premiers trimestres de 2026, la valeur cumulée des échanges entre les deux pays a dépassé la barre des 2 milliards de dollars américains.",
-    "Cette dynamique commerciale affiche une croissance robuste de presque 80 % par rapport à la période précédente. Ce bond souligne l'intensification des flux d'affaires entre Bamako et Pékin au cours de l'année en cours."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66068",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-01T16:36:00Z",
-   "writtenAt": "2026-12-01T16:45:43.598Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/mali-les-echanges-commerciaux-avec-la-chine-franchissent-les-2-milliards-usd-en-hausse-de-pres-de-80-en-9-mois_66068",
-    "title": "Mali : Les échanges commerciaux avec la Chine franchissent les 2 milliards USD, en hausse de près de 80% en 9 mois"
    },
    "rewritten": true
   }

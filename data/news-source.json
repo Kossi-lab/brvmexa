@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-11T10:15:24.306Z",
+ "updatedAt": "2026-12-11T10:30:28.106Z",
  "items": [
+  {
+   "id": "sika-66286",
+   "title": "Baisse des exportations d'électricité du Ghana vers la Côte d'Ivoire : Le ministre Sangafowa-Coulibaly rassure sur la capacité de production nationale",
+   "summary": "Devant les sénateurs, le ministre des Mines, du Pétrole et de l'Energie Mamadou Sangafowa-Coulibaly a fait état d'une c...",
+   "url": "https://www.sikafinance.com/marches/baisse-des-exportations-d-electricite-du-ghana-vers-la-cote-d-ivoire-le-ministre-sangafowa-coulibaly-rassure-sur-la-capacite-de-production-nationale_66286",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T10:14:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66285",
    "title": "Le DC/BR de l’UMOA rejoint le réseau SWIFT et s’ouvre aux dépositaires internationaux",
@@ -916,7 +930,7 @@
   },
   {
    "id": "gn-ut5vww",
-   "title": "Quotidien SidwayaMarché boursier : la SA2IF et la BRVM outillent des journalistes pour mieux informer",
+   "title": "Marché boursier : la SA2IF et la BRVM outillent des journalistes pour mieux informer",
    "summary": null,
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS1BmMEo0dXJlVmNUUEhqblFreFc5SnNhMmlfdnZUUERYbWRmVEp3bGQ0SXdBMzNzcEtORHdIMG5KR2V6OW9qYlFNWHRyM2FnSklsZUFpbm1WTWhWUDFQMjQtbHoyNGdsWmZmUWVVTm9ZbkZJUW5zQWd2S05FcUFSX0RIcnpPaTlhaW1rTThac0VBakJfTW5PX25VYXBHVFZCYzlVOFRaUzk2ZFJNaW5VODl6akJYZnBoMVo0?oc=5",
    "image": null,
@@ -4330,22 +4344,6 @@
    "premium": false,
    "publishedAt": "2026-11-21T11:06:37.000Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-xovbr8",
-   "title": "Coris Bank Côte d’Ivoire cède 20 % de son capital pour 62,74 milliards FCFA",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdnpObzUtVmg0RXlpWGhKOGczZFdmUTlDcGJBUHFvakdTVF9Beld2VmtIQnpXekI0NUFEMzhIQWR0QUZ0Vzgycjl6NHZkZm13Y1VueVJMTzQxdHZNTHBOWGcxTE9BYXZpRjdfQ2VPNXNaY2ZtWk9qQkN2T2ZGblplc3FPSGVzdUhDUWVOelJSV3c1TkF3MG5DWkM3MWpfOTBCRkRuMktSaw?oc=5",
-   "image": null,
-   "source": "Africtelegraph",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-21T11:06:20.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
    "status": "done",
    "tries": 1
   }

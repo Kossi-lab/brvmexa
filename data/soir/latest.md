@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 11 décembre 2026
 
-> Script généré automatiquement le 2026-12-11 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (552 mots).
+> Script généré automatiquement le 2026-12-11 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (564 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 11 décembre 2026.
-Au programme ce soir : une BRVM en hausse.
+Au programme ce soir : une BRVM quasiment stable.
 Servair Abidjan signe la meilleure performance du jour.
 Et à la une : Oragroup : Optimus Holding en passe de devenir l'actionnaire de référence.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 0,6 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,6 %, et le BRVM Prestige en hausse de 0,6 %.
-Sur l’ensemble de la séance, 12 actions ont progressé, 10 ont reculé et 26 sont restées stables.
-Côté activité, environ 221 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 1,4 %, tandis que les Industriels ferme la marche, en baisse de 0,9 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en baisse de 0,06 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,1 %, et le BRVM Prestige en baisse de 0,07 %.
+Sur l’ensemble de la séance, 10 actions ont progressé, 14 ont reculé et 24 sont restées stables.
+Côté activité, environ 312 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 0,9 %, tandis que les Industriels ferme la marche, en baisse de 0,9 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Servair Abidjan gagne 7,3 % à 2 575 francs CFA.
-Suivent SODECI, en hausse de 2,7 %, et Sonatel, en hausse de 1,8 %.
-En bas du tableau, SETAO CI cède 7,0 %, Ecobank Transnational (ETI) 2,0 % et SMB CI 1,7 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 2 050 titres, à 37 000 francs CFA, en baisse de 1,0 %.
+Dans le haut du tableau, Servair Abidjan gagne 7,5 % à 2 580 francs CFA.
+Suivent SODECI, en hausse de 2,7 %, et Bridge Bank Group CI, en hausse de 2,1 %.
+En bas du tableau, SETAO CI cède 7,0 %, Oragroup Togo 4,7 % et Ecobank Transnational (ETI) 2,0 %.
+La valeur la plus échangée du jour est Sonatel, avec 27 651 titres, à 3 850 francs CFA, en baisse de 1,4 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ La société ivoirienne Optimus Holding a signé un accord pour acquérir 47,2 %
 Si cette transaction aboutit, elle actera le désengagement total du groupe Emerging Capital Partners du capital de la maison mère d'Orabank. Pour l'heure, les détails financiers de cette cession n'ont pas été rendus publics et la structure actuelle de l'actionnariat demeure inchangée dans l'attente de la finalisation du processus.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Côte d'Ivoire : le gouvernement rassure après le recul des livraisons d'électricité du Ghana. Le ministre Mamadou Sangafowa-Coulibaly a assuré que la baisse des exportations d'électricité ghanéennes ne menacera pas l'approvisionnement ivoirien, grâce à des capacités nationales suffisantes.
 Le DC/BR de l'UMOA intègre le réseau SWIFT pour se connecter à l'international. Le Dépositaire Central/Banque de Règlement de l'UMOA a officialisé son entrée dans le réseau SWIFT, modernisant ainsi son infrastructure post-marché selon les normes mondiales.
-La BRVM annonce le lancement officiel d'une académie des marchés financiers. La Bourse régionale des valeurs mobilières enrichit son offre avec la création d'une structure de formation spécialisée.
 
 ## 3:15 · Le mot de la fin
 
