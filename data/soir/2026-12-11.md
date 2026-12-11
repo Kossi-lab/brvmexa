@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 11 décembre 2026
 
-> Script généré automatiquement le 2026-12-11 à 15:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (576 mots).
+> Script généré automatiquement le 2026-12-11 à 15:31 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (567 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La société ivoirienne Optimus Holding a signé un accord pour acquérir 47,2 %
 Si cette transaction aboutit, elle actera le désengagement total du groupe Emerging Capital Partners du capital de la maison mère d'Orabank. Pour l'heure, les détails financiers de cette cession n'ont pas été rendus publics et la structure actuelle de l'actionnariat demeure inchangée dans l'attente de la finalisation du processus.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Orange Summer Challenge : le projet d'IA Adia remporte l'édition ivoirienne. L'équipe Adia a remporté la sixième édition de l'Orange Summer Challenge en Côte d'Ivoire, décrochant 4 millions FCFA et une qualification internationale grâce à son assistant interactif en agence.
 L'AUDA-NEPAD et la Fondation Spix s'allient pour l'éducation numérique en Afrique. L'Agence de développement de l'Union africaine et la Fondation Spix ont conclu un partenariat pour favoriser l'apprentissage numérique dans les zones africaines isolées et dépourvues d'infrastructures.
-Lutte contre la criminalité financière : la Côte d'Ivoire bientôt retirée de la liste de l'UE. Après le GAFI, la Commission européenne a acté le retrait prochain de la Côte d'Ivoire de sa liste des juridictions à haut risque, saluant les progrès du pays en matière de conformité financière.
 
 ## 3:15 · Le mot de la fin
 

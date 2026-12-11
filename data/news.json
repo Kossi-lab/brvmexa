@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T15:15:21.798Z",
+ "updatedAt": "2026-12-11T15:30:59.557Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66296",
+   "title": "Orange Summer Challenge : le projet d'IA Adia remporte l'édition ivoirienne",
+   "summary": "L'équipe Adia a remporté la sixième édition de l'Orange Summer Challenge en Côte d'Ivoire, décrochant 4 millions FCFA et une qualification internationale grâce à son assistant interactif en agence.",
+   "body": [
+    "Organisée le 10 décembre 2026 à l'Orange Digital Center d'Abidjan, la finale locale de cette compétition technologique s'articulait autour de l'intelligence artificielle appliquée aux besoins opérationnels des entreprises. Au terme des présentations, quatre équipes finalistes se sont partagé une enveloppe globale de 10,5 millions FCFA allouée selon le vote du public.",
+    "Grand vainqueur du concours, le projet Adia a développé une borne intelligente destinée à fluidifier l'accueil physique des clients en agence. L'appareil permet de traiter des requêtes courantes, à l'oral comme à l'écrit, en français mais également en dioula et en baoulé. Cette première place lui octroie 4 millions FCFA ainsi que l'opportunité de concourir face aux lauréats de quinze autres pays.",
+    "La deuxième place a été attribuée à Cortex, récompensé à hauteur de 2,5 millions FCFA pour une plateforme de suivi du déploiement et de la maintenance de la fibre optique. Les équipes Oyo, dédiée à l'optimisation de la consommation de carburant sur les infrastructures télécoms, et Sira, intégrant des services de proximité au sein d'une application mobile, ont quant à elles reçu 2 millions FCFA chacune.",
+    "Cette démarche s'inscrit dans le renforcement des compétences numériques locales soutenu par le réseau des Orange Digital Centers. Déjà déployé à Abidjan, San Pedro et Yamoussoukro, ce dispositif d'apprentissage et d'incubation prévoit l'inauguration de deux espaces supplémentaires sur le territoire ivoirien en 2027."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66296",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T15:15:00Z",
+   "writtenAt": "2026-12-11T15:30:59.554Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/orange-summer-challenge-2026-sacre-a-abidjan-adia-portera-les-couleurs-de-la-cote-divoire-a-la-competition-internationale_66296",
+    "title": "Orange Summer Challenge 2026 : Sacré à Abidjan, ADIA portera les couleurs de la Côte d’Ivoire à la compétition internationale"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66295",
@@ -3775,30 +3801,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-endeavour-mining-decouvre-un-gisement-de-63-tonnes-dor_66085",
     "title": "Sénégal : Endeavour Mining découvre un gisement de 63 tonnes d’or"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66083",
-   "title": "Le Congo mobilise 18,2 milliards FCFA sur le marché de la BEAC sans atteindre ses objectifs",
-   "summary": "Le Trésor public congolais a levé 18,2 milliards FCFA lors d'adjudications le 17 novembre 2026, affichant une amélioration de la participation des investisseurs malgré des objectifs de financement non totalement atteints.",
-   "body": [
-    "Le 17 novembre 2026, la République du Congo a sollicité le marché des titres publics de la BEAC pour deux opérations distinctes. Concernant les Bons du Trésor assimilables (BTA), le Trésor a retenu 9,9 milliards FCFA sur les 10 milliards recherchés, soit un taux de couverture de 98,8 %. Parallèlement, l'émission d'Obligations du Trésor assimilables (OTA) a permis de lever 8,3 milliards FCFA sur un objectif de 8,3 milliards, avec un taux de couverture de 99,9 %.",
-    "Ces résultats marquent un redressement notable par rapport aux adjudications précédentes, notamment celle du 15 septembre 2026 où le pays n'avait mobilisé que 19,1 milliards FCFA sur 35 milliards demandés. Malgré ce regain d'intérêt, le gouvernement congolais fait face à des défis structurels. En septembre dernier, les banques avaient exprimé leurs inquiétudes quant à leur forte exposition aux titres publics, ce qui pourrait limiter les futures capacités de financement de l'État sur le marché régional."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66083",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T11:46:00Z",
-   "writtenAt": "2026-12-02T12:00:31.872Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/le-congo-leve-18-2-milliards-fcfa-sur-le-marche-des-titres-publics-mais-echoue-une-nouvelle-fois-a-atteindre-sa-cible_66083",
-    "title": "Le Congo lève 18,2 milliards FCFA sur le marché des titres publics, mais échoue une nouvelle fois à atteindre sa cible."
    },
    "rewritten": true
   }
