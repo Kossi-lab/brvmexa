@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T16:45:26.251Z",
+ "updatedAt": "2026-12-11T17:00:57.297Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66299",
+   "title": "Sénégal : les conditions du FMI pour valider un programme de 2,2 milliards de dollars",
+   "summary": "Le FMI conditionne l'examen du programme de financement du Sénégal à l'adoption du budget 2027 et à l'obtention de garanties financières, malgré des avancées sur le budget rectificatif 2026.",
+   "body": [
+    "Le Sénégal a progressé dans ses discussions avec le Fonds monétaire international concernant un prêt de 2,2 milliards de dollars. La porte-parole du FMI, Julie Kozack, a souligné l'importance de l'entrée en vigueur du budget rectificatif 2026, actée par décret le 19 novembre dernier. Toutefois, cette étape ne constitue pas encore une approbation définitive du programme par le conseil d'administration de l'institution.",
+    "Pour débloquer ce dossier, Dakar doit impérativement finaliser l'entrée en vigueur du budget 2027, réunir les garanties de financement nécessaires auprès de ses partenaires et clore les procédures liées à la dette mal déclarée, identifiée en 2024. Le pays a par ailleurs sollicité un traitement de sa dette via le Cadre commun du G20, une démarche qui relève désormais des négociations entre le gouvernement sénégalais et ses créanciers sous la supervision du FMI."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66299",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T16:42:00Z",
+   "writtenAt": "2026-12-11T17:00:57.294Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/senegal-le-fmi-attend-le-budget-2027-et-des-garanties-de-financement-avant-dexaminer-le-programme-de-2-2-milliards-de-dollars_66299",
+    "title": "Sénégal : Le FMI attend le budget 2027 et des garanties de financement avant d’examiner le programme de 2,2 milliards de dollars"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66298",
@@ -3785,31 +3809,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/berkshire-hathaway-lempire-de-warren-buffett-detient-un-tresor-de-guerre-de-377-milliards-usd_66090",
     "title": "Berkshire Hathaway, l’empire de Warren Buffett, détient un trésor de guerre de 377 milliards USD"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66087",
-   "title": "Niger : Un budget record de 3 429 milliards FCFA programmé pour l'exercice 2027",
-   "summary": "Le Niger s'apprête à porter son budget de l'État à 3 429,21 milliards FCFA en 2027, affichant une hausse de 15 % portée notamment par le pétrole et l'agriculture.",
-   "body": [
-    "Pour l'exercice 2027, l'État nigérien a fixé son budget à l'équilibre, avec des ressources et des charges évaluées à 3 429,21 milliards FCFA. Ce montant marque une augmentation de 448,66 milliards FCFA, soit une progression de 15,05 % comparativement au budget initial de l'année précédente fixé à 2 922,22 milliards FCFA. Cette enveloppe dépasse également le niveau de 2023, qui s'établissait à 3 291,62 milliards FCFA avant les événements du 26 juillet.",
-    "Cette croissance des finances publiques s'appuie principalement sur les anticipations de recettes issues des exportations de pétrole brut ainsi que sur les performances attendues de la production agricole. Le Programme grande irrigation (PGI) figure parmi les initiatives destinées à stimuler ce secteur. Par ailleurs, l'exécutif mise sur quatre axes majeurs : la maîtrise du déficit, le soutien aux chantiers structurants, la sanctuarisation des budgets dédiés à la sécurité et au social, et une gestion rigoureuse de la dette.",
-    "Ce niveau budgétaire dépasse les précédents exercices marqués par des rectifications, à l'instar de l'enveloppe initiale de 2024 établie à 2 653 milliards FCFA et du budget 2025 revu à la baisse à 2 749,55 milliards FCFA. La réussite de cette trajectoire pour 2027 dépendra toutefois de la capacité de l'administration à mobiliser les fonds nécessaires et à exécuter les programmes prévus."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66087",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T12:52:00Z",
-   "writtenAt": "2026-12-02T13:16:55.758Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/niger-le-budget-2027-en-hausse-de-15-atteignant-un-niveau-record-de-3-429-milliards-fcfa_66087",
-    "title": "Niger : Le budget 2027 en hausse de 15%, atteignant un niveau record de 3 429 milliards FCFA"
    },
    "rewritten": true
   }

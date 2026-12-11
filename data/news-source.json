@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-11T16:45:26.248Z",
+ "updatedAt": "2026-12-11T17:00:57.295Z",
  "items": [
+  {
+   "id": "sika-66299",
+   "title": "Sénégal : Le FMI attend le budget 2027 et des garanties de financement avant d’examiner le programme de 2,2 milliards de dollars",
+   "summary": "L'entrée en vigueur du budget rectificatif 2026 marque une avancée, selon le Fonds. L'examen du programme reste t...",
+   "url": "https://www.sikafinance.com/marches/senegal-le-fmi-attend-le-budget-2027-et-des-garanties-de-financement-avant-dexaminer-le-programme-de-2-2-milliards-de-dollars_66299",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-11T16:42:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66298",
    "title": "IDH 2025 : Ces pays africains qui tirent mieux parti de leur richesse pour améliorer le niveau de vie",
@@ -4326,20 +4340,6 @@
    "symbols": [
     "CBIBF"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65882",
-   "title": "SIKA COMMODITIES WEEKLY 46 : Le robusta tombe à un plus bas de plusieurs années",
-   "summary": "La semaine 47 est marquée par un repli généralisé sur l'ensemble du complexe. Le robusta s'effondre de près de 10 % jus...",
-   "url": "https://www.sikafinance.com/marches/sika-commodities-weekly-46-le-robusta-tombe-a-un-plus-bas-de-plusieurs-annees_65882",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-23T10:59:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
