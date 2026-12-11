@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T13:30:29.662Z",
+ "updatedAt": "2026-12-11T13:45:23.653Z",
  "items": [
   {
    "id": "sika-66291",
@@ -11,6 +11,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-11T12:22:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1hoar9h",
+   "title": "BRVM : lancement d’une académie dédiée aux métiers des marchés financiers",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRHhGTHdNTFkxdEJkaklNTnVTdHhzek95S2NFUUVQWEM5THVOU1FRRnhCZ3lBcnBab2Ytank4V3ItczB2NE04UHkyQ2VmZzhhbEFseTdVSHJWS1hEa2hIdS1OR3JKODBvWllnbG5KSGQ0UVRlZC1heEF0MGRvRFpvbnl3SERBaWoyUndqMkU0djRsTHVqWThKVjFaajQzSzZnLVY0?oc=5",
+   "image": null,
+   "source": "Le Nouveau Reporter",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-11T12:12:03.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -83,20 +97,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-11T09:57:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1hoar9h",
-   "title": "BRVM : lancement d’une académie dédiée aux métiers des marchés financiers",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRHhGTHdNTFkxdEJkaklNTnVTdHhzek95S2NFUUVQWEM5THVOU1FRRnhCZ3lBcnBab2Ytank4V3ItczB2NE04UHkyQ2VmZzhhbEFseTdVSHJWS1hEa2hIdS1OR3JKODBvWllnbG5KSGQ0UVRlZC1heEF0MGRvRFpvbnl3SERBaWoyUndqMkU0djRsTHVqWThKVjFaajQzSzZnLVY0?oc=5",
-   "image": null,
-   "source": "Le Nouveau Reporter",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-11T07:16:03.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
