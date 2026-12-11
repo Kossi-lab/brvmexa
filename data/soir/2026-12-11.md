@@ -1,6 +1,6 @@
 # BRVMexa Soir — vendredi 11 décembre 2026
 
-> Script généré automatiquement le 2026-12-11 à 13:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-11 à 14:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (589 mots).
 
 ## 0:00 · Générique
@@ -19,16 +19,16 @@ Et à la une : Oragroup : Optimus Holding en passe de devenir l'actionnaire de r
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 484 points, en baisse de 0,02 %.
 Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,04 %, et le BRVM Prestige en hausse de 0,01 %.
-Sur l’ensemble de la séance, 10 actions ont progressé, 26 ont reculé et 12 sont restées stables.
-Côté activité, environ 1,8 milliards de francs CFA ont été échangés aujourd’hui.
+Sur l’ensemble de la séance, 9 actions ont progressé, 26 ont reculé et 13 sont restées stables.
+Côté activité, environ 1,9 milliards de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,5 %, tandis que les Services publics ferme la marche, en baisse de 1,2 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Servair Abidjan gagne 7,3 % à 2 575 francs CFA.
 Suivent Palm CI, en hausse de 3,8 %, et Bridge Bank Group CI, en hausse de 2,0 %.
-En bas du tableau, SETAO CI cède 5,1 %, TotalEnergies Marketing Sénégal 2,9 % et BOA Burkina Faso 2,4 %.
-La valeur la plus échangée du jour est Sonatel, avec 107 757 titres, à 3 950 francs CFA, en hausse de 1,2 %.
+En bas du tableau, SETAO CI cède 5,1 %, BOA Burkina Faso 2,4 % et CIE Côte d’Ivoire 2,1 %.
+La valeur la plus échangée du jour est Sonatel, avec 108 622 titres, à 3 960 francs CFA, en hausse de 1,4 %.
 
 ## 2:00 · L’actualité du jour
 
