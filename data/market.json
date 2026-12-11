@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-11T12:15:22.061Z",
+ "updatedAt": "2026-12-11T12:18:21.662Z",
  "sessionDate": "2026-12-11",
- "sessionTime": "12:01",
+ "sessionTime": "12:15",
  "source": "brvm.org",
- "transactionsValue": 658954419,
- "capitalisationActions": 18977996525063,
+ "transactionsValue": 661309869,
+ "capitalisationActions": 18978296525063,
  "capitalisationBonds": 13348343384129,
  "advancing": 12,
- "declining": 22,
- "unchanged": 14,
- "totalVolume": 293987,
+ "declining": 23,
+ "unchanged": 13,
+ "totalVolume": 294237,
  "gainers": [
   {
    "symbol": "ABJC",
@@ -35,9 +35,9 @@
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
-   "close": 7970,
-   "change": 1.85,
-   "volume": 1137
+   "close": 7980,
+   "change": 1.98,
+   "volume": 1287
   },
   {
    "symbol": "CBIBF",
@@ -114,11 +114,11 @@
    "volume": 3534
   },
   {
-   "symbol": "BOAM",
-   "shortName": "BOA Mali",
-   "close": 5600,
-   "change": 0,
-   "volume": 1700
+   "symbol": "BBGC",
+   "shortName": "Bridge Bank Group CI",
+   "close": 7980,
+   "change": 1.98,
+   "volume": 1287
   }
  ]
 }
