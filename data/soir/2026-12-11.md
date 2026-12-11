@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 11 décembre 2026
 
-> Script généré automatiquement le 2026-12-11 à 11:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (563 mots).
+> Script généré automatiquement le 2026-12-11 à 11:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (570 mots).
 
 ## 0:00 · Générique
 
@@ -10,7 +10,7 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 11 décembre 2026.
-Au programme ce soir : une BRVM en hausse.
+Au programme ce soir : une BRVM en hausse, avec nettement plus de baisses que de hausses.
 Servair Abidjan signe la meilleure performance du jour.
 Et à la une : Oragroup : Optimus Holding en passe de devenir l'actionnaire de référence.
 
@@ -18,17 +18,17 @@ Et à la une : Oragroup : Optimus Holding en passe de devenir l'actionnaire de r
 
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,6 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,6 %, et le BRVM Prestige en hausse de 0,7 %.
-Sur l’ensemble de la séance, 12 actions ont progressé, 18 ont reculé et 18 sont restées stables.
-Côté activité, environ 415 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 1,5 %, tandis que la Consommation de base ferme la marche, en baisse de 0,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,7 %, et le BRVM Prestige en hausse de 0,8 %.
+Sur l’ensemble de la séance, 11 actions ont progressé, 19 ont reculé et 18 sont restées stables.
+Côté activité, environ 429 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 1,5 %, tandis que les Services publics ferme la marche, en baisse de 0,7 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Servair Abidjan gagne 7,5 % à 2 580 francs CFA.
+Dans le haut du tableau, Servair Abidjan gagne 7,3 % à 2 575 francs CFA.
 Suivent BIIC Bénin, en hausse de 2,8 %, et SETAO CI, en hausse de 2,1 %.
 En bas du tableau, SOGB CI cède 5,1 %, Onatel Burkina Faso 2,6 % et Ecobank Transnational (ETI) 2,0 %.
-La valeur la plus échangée du jour est Sonatel, avec 48 029 titres, à 3 975 francs CFA, en hausse de 1,8 %.
+La valeur la plus échangée du jour est Sonatel, avec 49 147 titres, à 3 975 francs CFA, en hausse de 1,8 %.
 
 ## 2:00 · L’actualité du jour
 
