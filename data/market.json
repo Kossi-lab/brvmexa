@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-11T12:30:25.421Z",
+ "updatedAt": "2026-12-11T12:33:22.591Z",
  "sessionDate": "2026-12-11",
- "sessionTime": "12:15",
+ "sessionTime": "12:30",
  "source": "brvm.org",
- "transactionsValue": 661309869,
- "capitalisationActions": 18978296525063,
+ "transactionsValue": 1685792284,
+ "capitalisationActions": 18950990778163,
  "capitalisationBonds": 13348343384129,
- "advancing": 12,
- "declining": 23,
- "unchanged": 13,
- "totalVolume": 294237,
+ "advancing": 11,
+ "declining": 22,
+ "unchanged": 15,
+ "totalVolume": 295760,
  "gainers": [
   {
    "symbol": "ABJC",
@@ -44,7 +44,7 @@
    "shortName": "Coris Bank International",
    "close": 29000,
    "change": 1.74,
-   "volume": 20
+   "volume": 90
   }
  ],
  "losers": [
@@ -88,9 +88,9 @@
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3935,
-   "change": 0.77,
-   "volume": 94303
+   "close": 3900,
+   "change": -0.13,
+   "volume": 95526
   },
   {
    "symbol": "SGBC",

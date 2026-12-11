@@ -3,7 +3,10 @@
  "sent": [
   "pin-app-google-play",
   "pin-lemag-n2",
+<<<<<<< Updated upstream
   "sika-66291",
+=======
+>>>>>>> Stashed changes
   "sika-66290",
   "sika-66289",
   "sika-66287",
@@ -152,6 +155,11 @@
   "sika-66085",
   "sika-66083",
   "sika-66080",
+<<<<<<< Updated upstream
   "sika-66078"
+=======
+  "sika-66078",
+  "sika-66076"
+>>>>>>> Stashed changes
  ]
 }
