@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T08:30:31.056Z",
+ "updatedAt": "2026-12-11T08:45:24.223Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1hoar9h",
+   "title": "La BRVM annonce le lancement officiel d'une académie des marchés financiers",
+   "summary": "La Bourse régionale des valeurs mobilières enrichit son offre avec la création d'une structure de formation spécialisée.",
+   "body": [
+    "Une nouvelle structure dédiée à la formation fait son apparition sur la place boursière régionale. En date du 11 décembre 2026, la Bourse régionale des valeurs mobilières (BRVM) a officialisé l'ouverture d'une académie orientée vers les métiers des marchés financiers.",
+    "Cette initiative vise à renforcer les compétences et l'expertise au sein de l'écosystème financier de l'Afrique de l'Ouest, en proposant un apprentissage adapté aux exigences de la bourse régionale."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1hoar9h",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-11T07:16:03.000Z",
+   "writtenAt": "2026-12-11T08:45:24.220Z",
+   "symbols": [],
+   "origin": {
+    "name": "Le Nouveau Reporter",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRHhGTHdNTFkxdEJkaklNTnVTdHhzek95S2NFUUVQWEM5THVOU1FRRnhCZ3lBcnBab2Ytank4V3ItczB2NE04UHkyQ2VmZzhhbEFseTdVSHJWS1hEa2hIdS1OR3JKODBvWllnbG5KSGQ0UVRlZC1heEF0MGRvRFpvbnl3SERBaWoyUndqMkU0djRsTHVqWThKVjFaajQzSzZnLVY0?oc=5",
+    "title": "BRVM : lancement d’une académie dédiée aux métiers des marchés financiers"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1q0qbcn",
@@ -3772,32 +3796,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-orange-ci-donne-le-tempo-a-une-seance-largement-haussiere_66067",
     "title": "BRVM : Orange CI donne le tempo à une séance largement haussière"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66066",
-   "title": "CBI Sénégal finance le rachat des actifs d'Oryx Energies par RYSAMM Holding",
-   "summary": "Coris Bank International Sénégal soutient RYSAMM Holding dans l'acquisition des activités locales d'Oryx Energies, une opération stratégique évaluée à près de 46 milliards FCFA.",
-   "body": [
-    "La banque Coris Bank International Sénégal (CBI Sénégal) a officialisé ce 1er décembre 2026 un accord de financement avec RYSAMM Holding S.A. Ce partenariat facilite la reprise des actifs d'Oryx Energies au Sénégal, faisant suite à une opération de rachat par les dirigeants Moussa Diao et Hervé Bouvet via un Management Buy Out (MBO).",
-    "D'un montant global avoisinant les 46 milliards FCFA, cette transaction permet à RYSAMM Holding de prendre le contrôle de cinq structures clés : Oryx Energies Sénégal S.A, Oryx Gaz Sénégal S.A, Sen Terminal Pétrolier S.A, Petroleum Terminals of Senegal et Terangaz S.A. Ce mouvement stratégique renforce la position du groupe dans le stockage et la distribution de produits pétroliers et gaziers tout en assurant la pérennité des emplois locaux."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66066",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-01T16:13:00Z",
-   "writtenAt": "2026-12-01T16:30:27.631Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/coris-bank-international-senegal-accompagne-rysamm-holding-sa-dans-lacquisition-des-actifs-doryx-energies-sa_66066",
-    "title": "Coris Bank International Sénégal accompagne RYSAMM Holding S.A dans l’acquisition des actifs d’Oryx Energies SA"
    },
    "rewritten": true
   }

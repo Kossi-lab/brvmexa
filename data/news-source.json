@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-11T08:30:31.053Z",
+ "updatedAt": "2026-12-11T08:45:24.221Z",
  "items": [
+  {
+   "id": "gn-1hoar9h",
+   "title": "BRVM : lancement d’une académie dédiée aux métiers des marchés financiers",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRHhGTHdNTFkxdEJkaklNTnVTdHhzek95S2NFUUVQWEM5THVOU1FRRnhCZ3lBcnBab2Ytank4V3ItczB2NE04UHkyQ2VmZzhhbEFseTdVSHJWS1hEa2hIdS1OR3JKODBvWllnbG5KSGQ0UVRlZC1heEF0MGRvRFpvbnl3SERBaWoyUndqMkU0djRsTHVqWThKVjFaajQzSzZnLVY0?oc=5",
+   "image": null,
+   "source": "Le Nouveau Reporter",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-11T07:16:03.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1q0qbcn",
    "title": "La BRVM lance son Académie à l’approche de ses 30 ans",
@@ -4331,22 +4345,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-21T11:06:20.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-hvpvxb",
-   "title": "Guide pratique : où et comment souscrire à l’OPV de Coris Bank Côte d’Ivoire ?",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRElnSFhxVTVnNHpoa2stS1hmR3VPQUE2azA0MmJDNG1uT3hrZU5kdks3VTZLdXg3T05jcVlQa1ZEZ2R6ckdUNU5XWDlybjRTMDRCNHR4NXM3TnlpUEFlUDNha1RkSXlkZXFwX0ZsUEVHMHdpYU1ZOVhrRUxjUE1nTENacWZubHVQcTBVY0RJRDN2OW90YlZsUC1UeE9VRTBfYWg0cUdBRXJiNF8xSVVPaUZfdDhVZw?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-21T09:12:16.000Z",
    "symbols": [
     "CBIBF"
    ],

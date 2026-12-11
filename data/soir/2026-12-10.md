@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 10 décembre 2026
 
-> Script généré automatiquement le 2026-12-11 à 08:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (552 mots).
+> Script généré automatiquement le 2026-12-11 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (542 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ NSIA Banque Côte d'Ivoire et Rimco Motors décident de prolonger jusqu'au 23 d�
 Le dispositif propose des conditions préférentielles pour l'acquisition de véhicules neufs tout en préservant la santé financière et la capacité d'investissement des souscripteurs. Les clients bénéficient également d'un accompagnement individualisé de la part des conseillers bancaires pour finaliser leur dossier de financement.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+La BRVM annonce le lancement officiel d'une académie des marchés financiers. La Bourse régionale des valeurs mobilières enrichit son offre avec la création d'une structure de formation spécialisée.
 La BRVM inaugure son Académie en amont de son trentième anniversaire. À l'approche de son trentième anniversaire, la Bourse régionale des valeurs mobilières officialise le lancement de sa nouvelle structure de formation, l'Académie.
-Le FIRCA et Deloitte s'allient pour intégrer l'IA dans l'agriculture. Le FIRCA et Deloitte Côte d'Ivoire ont signé un accord de partenariat le 8 décembre 2026 à Abidjan afin de moderniser les filières agricoles grâce à l'intelligence artificielle.
 
 ## 3:15 · Le mot de la fin
 
