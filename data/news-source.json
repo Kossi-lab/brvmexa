@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T05:15:13.687Z",
+ "updatedAt": "2026-12-12T05:30:16.399Z",
  "items": [
   {
    "id": "sika-66305",
@@ -533,6 +533,20 @@
    "tries": 1
   },
   {
+   "id": "gn-i9gz1v",
+   "title": "La Bourse d’Abidjan est-elle en passe d’entrer dans une nouvelle dimension ?",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYlA4NFJFdjQzUThBNWpoSGJTNEgwMGNOV1ZMeWVXaW5CR2hNZFFDT19jVUp3c3RRbXRxX2oxZ2FKUklQMHl0OVJWc3lyWDV6UzB0T0g3WVBoSVdlVVo4dFFFWTBnZnFuNVJfY0tsOUZYSk5BSzVCRjBlLXVaYzhNNGtGMHdRcHpQYXhuQjJ3VlJpQjJHMm5ZOUhQNFE5MUZxRF9Jc2J4SThvU2xaZzVlR1FhUEtJdU9OVHZmd2xZMjN2TDVRWU1lc3pyNA?oc=5",
+   "image": null,
+   "source": "Jeune Afrique",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T02:18:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "gn-1s7r45p",
    "title": "La Quotidienne des marchés financiers africains |",
    "summary": null,
@@ -584,20 +598,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-09T19:35:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-i9gz1v",
-   "title": "La Bourse d’Abidjan est-elle en passe d’entrer dans une nouvelle dimension ?",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYlA4NFJFdjQzUThBNWpoSGJTNEgwMGNOV1ZMeWVXaW5CR2hNZFFDT19jVUp3c3RRbXRxX2oxZ2FKUklQMHl0OVJWc3lyWDV6UzB0T0g3WVBoSVdlVVo4dFFFWTBnZnFuNVJfY0tsOUZYSk5BSzVCRjBlLXVaYzhNNGtGMHdRcHpQYXhuQjJ3VlJpQjJHMm5ZOUhQNFE5MUZxRF9Jc2J4SThvU2xaZzVlR1FhUEtJdU9OVHZmd2xZMjN2TDVRWU1lc3pyNA?oc=5",
-   "image": null,
-   "source": "Jeune Afrique",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T17:18:46.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -3064,6 +3064,22 @@
    "tries": 1
   },
   {
+   "id": "gn-1mknoba",
+   "title": "L'introduction en bourse de Coris Bank, d'un montant de 105 millions de dollars, à la BRVM bat tous les records : la vente des actions s'est conclue en quelques heures",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOeHZUeF9idG4yNlJfSDVyQzhMVGNxeGVBajJ3VjBtOFlxLTNnR1YzUFVqMWp5bkhFNjg4Nk9vNUVfUGh6S25hajFDYlVQeEx4ZmRxMlRLdUhtUS1nbDRkblNueFgtbHJwb0NzQ1hoR2diSkpabUx2MmQ4WERIc2VFMkpQbUNkOUVlY3NiVTJvWjUtZThkcWp0ejZkQ05RNFllbVlTS19lUWZIWjFsZTZrTVBWNFRtcm1GTWpkMXpZcDNsamVlTjd4aUtjTUVmR3hneS1LbUVId0NTWWJkY19KV0drcnhKVE1mZmpBQlZDMXgwa2M0N0RleGNtU19qMVkzYnc?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T08:00:00.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "gn-1iwcpdv",
    "title": "BRVM : après Bridge Bank, Coris Bank CI clôture son OPV en moins de 24 heures",
    "summary": null,
@@ -3075,22 +3091,6 @@
    "publishedAt": "2026-11-30T08:00:00.000Z",
    "symbols": [
     "BBGC",
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1mknoba",
-   "title": "L'introduction en bourse de Coris Bank, d'un montant de 105 millions de dollars, à la BRVM bat tous les records : la vente des actions s'est conclue en quelques heures",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOeHZUeF9idG4yNlJfSDVyQzhMVGNxeGVBajJ3VjBtOFlxLTNnR1YzUFVqMWp5bkhFNjg4Nk9vNUVfUGh6S25hajFDYlVQeEx4ZmRxMlRLdUhtUS1nbDRkblNueFgtbHJwb0NzQ1hoR2diSkpabUx2MmQ4WERIc2VFMkpQbUNkOUVlY3NiVTJvWjUtZThkcWp0ejZkQ05RNFllbVlTS19lUWZIWjFsZTZrTVBWNFRtcm1GTWpkMXpZcDNsamVlTjd4aUtjTUVmR3hneS1LbUVId0NTWWJkY19KV0drcnhKVE1mZmpBQlZDMXgwa2M0N0RleGNtU19qMVkzYnc?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-30T08:00:00.000Z",
-   "symbols": [
     "CBIBF"
    ],
    "status": "done",
