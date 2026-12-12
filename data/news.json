@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T18:00:21.234Z",
+ "updatedAt": "2026-12-12T18:15:17.168Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66313",
+   "title": "Le marché ivoirien de l'e-commerce atteint 248 milliards FCFA malgré les défis sécuritaires",
+   "summary": "Le commerce électronique en Côte d'Ivoire affiche une croissance dynamique portée par le mobile money, tout en faisant face à des enjeux majeurs de cybersécurité et de protection des données.",
+   "body": [
+    "Le secteur du commerce en ligne en Côte d'Ivoire est en pleine expansion, porté par une adoption croissante des services de mobile money, qui comptaient 26,8 millions d'abonnements actifs fin mars 2026. Selon les données du ministère du Commerce et de l'Artisanat, ce marché est aujourd'hui évalué à 248 milliards FCFA, avec des prévisions de croissance annuelle de 11 % jusqu'en 2030.",
+    "Malgré cet essor, le secteur est confronté à une cybercriminalité persistante. En 2024, l'Agence nationale de la sécurité des systèmes d'information a recensé 12 100 dossiers liés à des actes malveillants, occasionnant un préjudice financier global de 6,9 milliards FCFA. Les escroqueries via des faux achats, ventes en ligne, bourses fictives ou fausses locations immobilières pèsent lourdement sur les consommateurs.",
+    "Pour sécuriser cet écosystème, des mesures techniques et juridiques sont déployées. Depuis août 2025, la plateforme régionale d'interopérabilité du GIM-UEMOA permet de traiter et de compenser localement les transactions par cartes bancaires. Parallèlement, les autorités insistent sur la nécessité de renforcer la littératie numérique et la protection des données personnelles pour accompagner la maturité des usagers face aux risques du commerce en ligne."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66313",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-12T17:58:00Z",
+   "writtenAt": "2026-12-12T18:15:17.164Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/e-commerce-ivoirien-un-marche-de-248-milliards-fcfa-face-au-defi-de-la-maturite_66313",
+    "title": "E-commerce ivoirien : un marché de 248 milliards FCFA face au défi de la maturité"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66311",
@@ -3770,32 +3795,6 @@
     "name": "Financial Afrik",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb2RNQ0Ztc2l2Z2NIQ05NOUc3ejZEX3NrQ25rVW5YR0wxck9tYjF4eXluWUhKX20tYzJ3bTBCZkJ4bEJLVEl4UDVBal9TSm11Uk16ajl2a1RrSlpmZWF0dFlhWVkzMWRWTWEybEJlcFRtMEdnNG53VTBqR2tNbDhzcmVtb3JrQ3NRa2R1WHVtSkR6b2JuMUFLakd4b0NBVUo1U1hhaC1ORG16RTlCOVZZMTctVDVjemRiYlNNbExDcC1MZUJuU0tKRnNrdFk?oc=5",
     "title": "Le Burkina Faso du capitaine Ibrahim Traoré engrange 30 milliards de FCFA sur UMOA-Titres"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66100",
-   "title": "La Loterie Nationale du Bénin affiche des résultats financiers en forte progression en 2026",
-   "summary": "La LNB S.A. renoue avec la croissance en 2026, portée par l'essor des paris en ligne et une gestion rigoureuse de ses coûts opérationnels.",
-   "body": [
-    "La Loterie Nationale du Bénin (LNB S.A.) enregistre une performance financière solide sur les neuf premiers mois de l'année 2026. Le chiffre d'affaires cumulé atteint 77,95 milliards FCFA, marquant une progression de 7,5 % par rapport à la même période en 2025. Cette dynamique est soutenue par une accélération notable au troisième trimestre, durant lequel les ventes ont bondi de 15,1 % sur un an, atteignant 28,01 milliards FCFA.",
-    "Le succès de cette période repose largement sur la digitalisation, les paris en ligne ayant progressé de 36,3 % pour représenter près de la moitié du chiffre d'affaires total. Parallèlement, la société a optimisé sa rentabilité grâce à une réduction de 16,5 % de ses charges nettes d'exploitation, lesquelles s'élèvent à 11,72 milliards FCFA. Ces efforts permettent à la LNB S.A. d'afficher un résultat net de 1,78 milliard FCFA au 30 septembre 2026."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66100",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T18:16:00Z",
-   "writtenAt": "2026-12-02T18:31:10.017Z",
-   "symbols": [
-    "LNBB"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/la-loterie-nationale-du-benin-realise-chiffre-daffaires-record-a-fin-septembre-2026_66100",
-    "title": "La Loterie Nationale du Bénin réalise chiffre d’affaires record à fin septembre 2026"
    },
    "rewritten": true
   }

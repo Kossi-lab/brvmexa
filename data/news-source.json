@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-12T18:00:21.232Z",
+ "updatedAt": "2026-12-12T18:15:17.165Z",
  "items": [
+  {
+   "id": "sika-66313",
+   "title": "E-commerce ivoirien : un marché de 248 milliards FCFA face au défi de la maturité",
+   "summary": "L'e-commerce ivoirien connaît une forte expansion multisectorielle portée par le mobile money et la multiplication...",
+   "url": "https://www.sikafinance.com/marches/e-commerce-ivoirien-un-marche-de-248-milliards-fcfa-face-au-defi-de-la-maturite_66313",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-12T17:58:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66311",
    "title": "Ghana : Avec une croissance de 6,4% sur 9 mois, le pays pourrait dépasser son objectif de 5,7% à fin 2026",
@@ -4317,20 +4331,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-23T17:28:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65895",
-   "title": "BRVM : La SIB fait figure d'exception dans un marché en repli",
-   "summary": "La BRVM démarre la semaine sous forte pression. Dans le prolongement des turbulences de la semaine précédente, la séanc...",
-   "url": "https://www.sikafinance.com/marches/brvm-la-sib-fait-figure-d-exception-dans-un-marche-en-repli_65895",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-23T16:52:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
