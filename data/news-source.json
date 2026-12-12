@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-12T12:30:18.176Z",
+ "updatedAt": "2026-12-12T12:45:19.591Z",
  "items": [
+  {
+   "id": "sika-66308",
+   "title": "Niger : Avec la Turquie, le pays lance sa 1ère production industrielle d’or à Dargol et vise près de 100 millions USD de retombées",
+   "summary": "Le Niger passe une étape nouvelle dans la valorisation de son potentiel minier. En effet, le pays a officiellement lanc...",
+   "url": "https://www.sikafinance.com/marches/niger-avec-la-turquie-le-pays-lance-sa-1ere-production-industrielle-dor-a-dargol-et-vise-pres-de-100-millions-usd-de-retombees_66308",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-12T11:20:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66305",
    "title": "Côte d’Ivoire : La ministre Françoise Remarck annonce l’arrivée historique de la monétisation des contenus numériques dès 2027",
@@ -3064,6 +3078,22 @@
    "tries": 1
   },
   {
+   "id": "gn-1mknoba",
+   "title": "L'introduction en bourse de Coris Bank, d'un montant de 105 millions de dollars, à la BRVM bat tous les records : la vente des actions s'est conclue en quelques heures",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOeHZUeF9idG4yNlJfSDVyQzhMVGNxeGVBajJ3VjBtOFlxLTNnR1YzUFVqMWp5bkhFNjg4Nk9vNUVfUGh6S25hajFDYlVQeEx4ZmRxMlRLdUhtUS1nbDRkblNueFgtbHJwb0NzQ1hoR2diSkpabUx2MmQ4WERIc2VFMkpQbUNkOUVlY3NiVTJvWjUtZThkcWp0ejZkQ05RNFllbVlTS19lUWZIWjFsZTZrTVBWNFRtcm1GTWpkMXpZcDNsamVlTjd4aUtjTUVmR3hneS1LbUVId0NTWWJkY19KV0drcnhKVE1mZmpBQlZDMXgwa2M0N0RleGNtU19qMVkzYnc?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-30T08:00:00.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "gn-1iwcpdv",
    "title": "BRVM : après Bridge Bank, Coris Bank CI clôture son OPV en moins de 24 heures",
    "summary": null,
@@ -3075,22 +3105,6 @@
    "publishedAt": "2026-11-30T08:00:00.000Z",
    "symbols": [
     "BBGC",
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1mknoba",
-   "title": "L'introduction en bourse de Coris Bank, d'un montant de 105 millions de dollars, à la BRVM bat tous les records : la vente des actions s'est conclue en quelques heures",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOeHZUeF9idG4yNlJfSDVyQzhMVGNxeGVBajJ3VjBtOFlxLTNnR1YzUFVqMWp5bkhFNjg4Nk9vNUVfUGh6S25hajFDYlVQeEx4ZmRxMlRLdUhtUS1nbDRkblNueFgtbHJwb0NzQ1hoR2diSkpabUx2MmQ4WERIc2VFMkpQbUNkOUVlY3NiVTJvWjUtZThkcWp0ejZkQ05RNFllbVlTS19lUWZIWjFsZTZrTVBWNFRtcm1GTWpkMXpZcDNsamVlTjd4aUtjTUVmR3hneS1LbUVId0NTWWJkY19KV0drcnhKVE1mZmpBQlZDMXgwa2M0N0RleGNtU19qMVkzYnc?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-30T08:00:00.000Z",
-   "symbols": [
     "CBIBF"
    ],
    "status": "done",
@@ -4321,20 +4335,6 @@
    "publishedAt": "2026-11-23T16:13:00Z",
    "symbols": [],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "sika-65887",
-   "title": "Côte d’Ivoire : Perseus Mining célèbre ses partenaires et mise sur des relations durables avec les communautés",
-   "summary": "Dix ans après son implantation en Côte d'Ivoire, Perseus Mining entend inscrire son développement dans la durée, ...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-perseus-mining-celebre-ses-partenaires-et-mise-sur-des-relations-durables-avec-les-communautes_65887",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-23T12:57:00Z",
-   "symbols": [],
-   "status": "done",
    "tries": 1
   }
  ]

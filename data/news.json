@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T12:30:18.179Z",
+ "updatedAt": "2026-12-12T12:45:19.593Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66308",
+   "title": "Le Niger inaugure sa première exploitation aurifère industrielle à Dargol avec la Turquie",
+   "summary": "Le Niger a officiellement lancé l'exploitation industrielle du site aurifère de Dargol. Ce projet en partenariat avec la Turquie prévoit 100 millions de dollars de recettes pour l'État sur quatre ans.",
+   "body": [
+    "Le 10 décembre 2026, le Niger a franchi une étape majeure avec le lancement de sa première production industrielle d'or à Dargol, dans la région de Tillabéri. Piloté par la Niger Türkiye Mining Company (NTMC), ce projet repose sur une structure actionnariale composée à 70 % par la société turque MTA-IC et à 30 % par l'État nigérien. Le gisement dispose d'un potentiel estimé à 4,08 tonnes d'or extractible.",
+    "Ce partenariat stratégique ambitionne de générer près de 100 millions de dollars de revenus pour les finances publiques au cours des quatre premières années d'exploitation, via des taxes, redevances et dividendes. Sur le plan social, l'initiative prévoit la création de 450 emplois directs, dont 90 % sont destinés à la main-d'œuvre locale, marquant ainsi une transition significative vers une exploitation industrielle plus structurée par rapport à l'orpaillage traditionnel."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66308",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-12T11:20:00Z",
+   "writtenAt": "2026-12-12T12:45:19.590Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/niger-avec-la-turquie-le-pays-lance-sa-1ere-production-industrielle-dor-a-dargol-et-vise-pres-de-100-millions-usd-de-retombees_66308",
+    "title": "Niger : Avec la Turquie, le pays lance sa 1ère production industrielle d’or à Dargol et vise près de 100 millions USD de retombées"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66305",
@@ -3772,38 +3796,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-le-gouvernement-et-woodside-vont-mener-des-etudes-pour-le-developpement-dun-champ-supplementaire-de-sangomar_66099",
     "title": "Sénégal : Le gouvernement et Woodside vont mener des études pour le développement d’un champ supplémentaire de Sangomar"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66097",
-   "title": "La BRVM prolonge sa dynamique haussière avec une troisième séance consécutive",
-   "summary": "Portée par Solibra, Coris Bank et Sonatel, la Bourse régionale signe une troisième séance de hausse consécutive, soutenue par 27 valeurs en progression.",
-   "body": [
-    "La Bourse régionale poursuit sa embellie pour la troisième journée d'affilée, confirmant l'emprise des acheteurs sur le marché. Parmi les 40 titres ayant fluctué, 27 affichent une hausse tandis que 13 se replient. Cette tendance positive propulse le BRVM-Composite en progression de 2,49 % à 480,43 points. Le BRVM-30 s'adjuge 2,52 % à 232,79 points et le BRVM-Prestige gagne 1,78 % à 179,63 points.",
-    "Au sommet du classement, Solibra Côte d'Ivoire et Coris Bank International Burkina Faso s'imposent en tête avec une augmentation identique de 7,50 %, s'établissant respectivement à 38 700 FCFA et 29 815 FCFA. BICI Côte d'Ivoire suit de près avec un bond de 7,39 % à 30 605 FCFA. De son côté, Sonatel Sénégal progresse de 7,34 % à 3 950 FCFA, injectant 270 milliards de FCFA de plus dans la capitalisation globale.",
-    "Du côté des baisses, les mouvements demeurent limités. SETAO Côte d'Ivoire subit la correction la plus lourde de la journée en perdant 7,28 % à 2 165 FCFA, suivie par LNB (-5,06 % à 3 655 FCFA) et SMB Côte d'Ivoire (-2,86 % à 17 000 FCFA). Les transactions globales atteignent 1,71 milliard de FCFA, dont 402,58 millions concentrés sur le titre Sonatel Sénégal."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66097",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T16:33:00Z",
-   "writtenAt": "2026-12-02T16:45:31.986Z",
-   "symbols": [
-    "BICC",
-    "CBIBF",
-    "LNBB",
-    "SLBC",
-    "SNTS",
-    "STAC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-le-marche-confirme-son-reveil-solibra-et-coris-bf-en-vedette_66097",
-    "title": "BRVM : Le marché confirme son réveil, Solibra et Coris BF en vedette"
    },
    "rewritten": true
   }
