@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T21:15:16.574Z",
+ "updatedAt": "2026-12-12T21:30:15.631Z",
  "items": [
   {
    "id": "sika-66314",
@@ -110,22 +110,6 @@
    "premium": false,
    "publishedAt": "2026-12-11T17:03:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-pfcddy",
-   "title": "Bridge Bank Group (BBGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-11T16:47:02.000Z",
-   "symbols": [
-    "BBGC"
-   ],
    "status": "done",
    "tries": 1
   },
@@ -585,6 +569,22 @@
    ],
    "status": "new",
    "tries": 0
+  },
+  {
+   "id": "gn-pfcddy",
+   "title": "Bridge Bank Group (BBGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T07:52:54.000Z",
+   "symbols": [
+    "BBGC"
+   ],
+   "status": "done",
+   "tries": 1
   },
   {
    "id": "gn-10o4vls",
@@ -2757,7 +2757,7 @@
    "source": "Financial Afrik",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-01T08:00:00.000Z",
+   "publishedAt": "2026-12-01T08:57:10.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
