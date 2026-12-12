@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T00:45:16.136Z",
+ "updatedAt": "2026-12-12T01:00:19.084Z",
  "items": [
   {
    "id": "sika-66305",
@@ -499,22 +499,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-10T08:05:41.000Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "gn-10o4vls",
@@ -4336,6 +4320,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-i40t2e",
+   "title": "BRVM : Coris Holding ramènera sa participation à 64,6 % après l’OPV de Coris Bank CI",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQVpaTFJaa3BsMDR6NElvalBDQVZ6R3M4YXI0UE9VaTJRMUZtQ0R4TGdjMEdTVno4R1ZKSjlMWV9LQ1hOR3hBd2dfM1I5akp6eURWQU5ueE91RE10VXVZVzRfRWRKX3U5YjV6ZTB1bzhVcVB2clJxX1dtbjFBdl9uVEMyTmVDbUVfby1SM0MyLWluNWZOWHd0Slh5dGRhbElCZ0VSY2EtWHM4cG96V1Nha1F0cmQ1dXdYdHZnbzJZRmtKUGhXOEZyMmxEN19wbzNqcmZELWJQYw?oc=5",
+   "image": null,
+   "source": "AGENCE ECOFIN",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-23T08:00:00.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "new",
+   "tries": 0
   }
  ]
 }
