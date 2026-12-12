@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-12T13:45:15.973Z",
+ "updatedAt": "2026-12-12T14:00:25.907Z",
  "items": [
+  {
+   "id": "sika-66309",
+   "title": "Togo : Après quatre années de croissance supérieure à 6 %, la Banque mondiale appelle à accélérer les réformes",
+   "summary": "L'économie togolaise devrait enregistrer un ralentissement de sa croissance en 2026, avant de renouer avec une dynamiqu...",
+   "url": "https://www.sikafinance.com/marches/togo-apres-quatre-annees-de-croissance-superieure-a-6--la-banque-mondiale-appelle-a-accelerer-les-reformes_66309",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-12T13:39:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66308",
    "title": "Niger : Avec la Turquie, le pays lance sa 1ère production industrielle d’or à Dargol et vise près de 100 millions USD de retombées",
@@ -4322,20 +4336,6 @@
    ],
    "status": "done",
    "tries": 2
-  },
-  {
-   "id": "sika-65894",
-   "title": "Côte d’Ivoire : Quelles sont les banques qui rémunèrent le mieux leurs cadres ?",
-   "summary": "Si l'activité des banques repose en grande partie sur les mêmes opérations, notamment la collecte des dépôts et l...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-quelles-sont-les-banques-qui-remunerent-le-mieux-leurs-cadres-_65894",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-23T16:13:00Z",
-   "symbols": [],
-   "status": "skip",
-   "tries": 1
   }
  ]
 }
