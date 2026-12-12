@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-12T18:45:26.756Z",
+ "updatedAt": "2026-12-12T19:00:29.442Z",
  "items": [
+  {
+   "id": "sika-66314",
+   "title": "Nigeria : Face à un déficit de financement de 100 milliards USD des PME, la SFI appelle à une mobilisation accrue des capitaux privés",
+   "summary": "Le financement des Petites et moyennes entreprises (PME) constitue l'un des principaux défis de la transformation écono...",
+   "url": "https://www.sikafinance.com/marches/nigeria-face-a-un-deficit-de-financement-de-100-milliards-usd-des-pme-la-sfi-appelle-a-une-mobilisation-accrue-des-capitaux-prives_66314",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-12T18:44:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66313",
    "title": "E-commerce ivoirien : un marché de 248 milliards FCFA face au défi de la maturité",
@@ -4317,20 +4331,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-23T17:38:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65896",
-   "title": "Afrique : Afreximbank vise 240 milliards d’euros d’affacturage pour financer les PME",
-   "summary": "Les factures impayées pourraient devenir l'une des principales sources de financement des PME africaines. C'est le pari...",
-   "url": "https://www.sikafinance.com/marches/afrique-afreximbank-vise-240-milliards-deuros-daffacturage-pour-financer-les-pme_65896",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-23T17:28:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
