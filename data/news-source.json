@@ -1,11 +1,25 @@
 {
- "updatedAt": "2026-12-12T17:45:16.285Z",
+ "updatedAt": "2026-12-12T18:00:21.232Z",
  "items": [
   {
+   "id": "sika-66311",
+   "title": "Ghana : Avec une croissance de 6,4% sur 9 mois, le pays pourrait dépasser son objectif de 5,7% à fin 2026",
+   "summary": "L'économie ghanéenne affiche une performance supérieure aux prévisions du gouvernement, portée notamment par le dynamis...",
+   "url": "https://www.sikafinance.com/marches/ghana-avec-une-croissance-de-6-4-sur-9-mois-le-pays-pourrait-depasser-son-objectif-de-5-7-a-fin-2026_66311",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-12T17:44:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "sika-66309",
-   "title": "Togo : Après quatre années de croissance supérieure à 6 %, la Banque mondiale appelle à accélérer les réformes",
+   "title": "Togo : Après 4 années de croissance supérieure à 6%, la Banque mondiale appelle à accélérer les réformes",
    "summary": "L'économie togolaise devrait enregistrer un ralentissement de sa croissance en 2026, avant de renouer avec une dynamiqu...",
-   "url": "https://www.sikafinance.com/marches/togo-apres-quatre-annees-de-croissance-superieure-a-6--la-banque-mondiale-appelle-a-accelerer-les-reformes_66309",
+   "url": "https://www.sikafinance.com/marches/togo-apres-4-annees-de-croissance-superieure-a-6-la-banque-mondiale-appelle-a-accelerer-les-reformes_66309",
    "image": null,
    "source": "Sika Finance",
    "category": "Marchés",
@@ -4320,22 +4334,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "sika-65892",
-   "title": "Télécoms : Orange Côte d’Ivoire mise sur la transparence pour consolider la confiance des consommateurs",
-   "summary": "La confiance des consommateurs ne se décrète pas, elle se construit. C'est le pari que fait Orange Côte d'Ivoire ...",
-   "url": "https://www.sikafinance.com/marches/telecoms-orange-cote-divoire-mise-sur-la-transparence-pour-consolider-la-confiance-des-consommateurs_65892",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-23T16:20:00Z",
-   "symbols": [
-    "ORAC"
-   ],
-   "status": "done",
-   "tries": 2
   }
  ]
 }
