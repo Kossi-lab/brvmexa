@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-13T22:45:15.020Z",
+ "updatedAt": "2026-12-13T23:00:22.296Z",
  "items": [
+  {
+   "id": "gn-1h9h90y",
+   "title": "BRVM : Brice Kouao analyse la baisse du marché dans le podcast Entrepreneur State Of Africa",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUndBUWRWZUJsSEJVVGZsY0wwYmdadnFTUmJFdlN3dWYyb1pvMUliU1RqaU1keGFTQ3R6cmdVUXgzV0ZjRW5hdzFtaE1qblFRRk8zc0tpbmhzVzhpazVNTFdZNUxsVGhEREwwX1JNc1QwM05tZE5udmV3Q09UNlNwREllaEd0TUNXbVpDMw?oc=5",
+   "image": null,
+   "source": "Socialnetlink",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-13T21:08:10.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66317",
    "title": "Bénin : Fitch Ratings relève la note souveraine du pays à ‘’BB-‘’, une consécration des performances économiques",
@@ -4317,20 +4331,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-24T09:42:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65898",
-   "title": "Burkina : Inauguration d’une académie technologique de plus de 37 milliards FCFA pour accélérer la souveraineté industrielle",
-   "summary": "Le Burkina Faso entend faire de la maîtrise technologique un nouveau moteur de sa transformation économique. Pour...",
-   "url": "https://www.sikafinance.com/marches/burkina-inauguration-dune-academie-technologique-de-plus-de-37-milliards-fcfa-pour-accelerer-la-souverainete-industrielle_65898",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-23T17:58:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

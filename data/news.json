@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T22:45:15.023Z",
+ "updatedAt": "2026-12-13T23:00:22.299Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1h9h90y",
+   "title": "BRVM : Brice Kouao décrypte les facteurs de la baisse du marché",
+   "summary": "Dans le podcast Entrepreneur State Of Africa, l'analyste Brice Kouao revient sur les causes du repli observé sur la Bourse régionale des valeurs mobilières.",
+   "body": [
+    "Le 13 décembre 2026, l'expert Brice Kouao a pris la parole au sein du podcast Entrepreneur State Of Africa. Son intervention était consacrée à une analyse détaillée de la tendance baissière qui touche actuellement la BRVM.",
+    "Cette émission permet aux investisseurs de mieux comprendre les dynamiques à l'œuvre sur le marché financier régional à travers l'expertise de M. Kouao."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1h9h90y",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-13T21:08:10.000Z",
+   "writtenAt": "2026-12-13T23:00:22.295Z",
+   "symbols": [],
+   "origin": {
+    "name": "Socialnetlink",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUndBUWRWZUJsSEJVVGZsY0wwYmdadnFTUmJFdlN3dWYyb1pvMUliU1RqaU1keGFTQ3R6cmdVUXgzV0ZjRW5hdzFtaE1qblFRRk8zc0tpbmhzVzhpazVNTFdZNUxsVGhEREwwX1JNc1QwM05tZE5udmV3Q09UNlNwREllaEd0TUNXbVpDMw?oc=5",
+    "title": "BRVM : Brice Kouao analyse la baisse du marché dans le podcast Entrepreneur State Of Africa"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66317",
@@ -3770,31 +3794,6 @@
     "name": "Financial Afrik",
     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVUtJSDVGSE5rQ2lVS0ZUQlg5cUl4SWNsY0NrVGZhLS1fTDNHSkF0T1hRaXhIMmFBenZZa2RrUDNNVUd4OFEwaUoxTy1VemVJZHkybERsWENJd1ZxamRrTW94UDV6QTB2ZVAxLVMzNWJwNTE4YnBVQkJ5d3ZGcEctMkFNanFlVVNHVFlITFhmWktwbDR6T1lEQTI3TkZmRm5KWmpHRERvVWd3aWgtRXNSNHNuZmhFZUhMVWhMMmFTUlRXSkloTkxoSE9NcmY0bF9qamVVSmZBN3N2YW11OGFEY3BBVUZTUTJIOFhlcllOazJOT25pRWpQSzBjTk9xaW1KWWd4SmFpTUdYZw?oc=5",
     "title": "AFINHAB réussit la double cotation de son deuxième Social Bond à la BRVM et à la Bourse de Luxembourg, une première en Afrique de l’Ouest"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66104",
-   "title": "La BAD débloque 250 millions de dollars pour booster la mobilité verte en Afrique",
-   "summary": "La Banque africaine de développement lance la Facilité pour la mobilité verte en Afrique, dotée de 250 millions USD, pour stimuler les transports durables et attirer les investissements privés sur le continent.",
-   "body": [
-    "Face aux enjeux de l'urbanisation et de la dépendance aux énergies fossiles, la Banque africaine de développement (BAD) a approuvé une enveloppe de 250 millions de dollars (145 milliards FCFA) pour soutenir la Facilité pour la mobilité verte en Afrique (GMFA). Ce programme vise à encourager des solutions de transport moins carbonées, comme les véhicules électriques et les infrastructures de recharge, avec l'objectif de mobiliser au total près de 600 millions de dollars d'investissements.",
-    "Le dispositif, qui sera testé au Sénégal, au Nigeria, au Kenya, au Maroc, au Rwanda et en Afrique du Sud, repose sur un mécanisme de financement mixte. Il combine des investissements directs pour les projets et une assistance technique financée par plusieurs fonds partenaires. Cette stratégie cherche à réduire les risques pour les acteurs privés sur un marché dont le potentiel est estimé entre 90 et 100 milliards de dollars d'ici 2040.",
-    "Au-delà de l'impact environnemental, avec plus de 4 millions de tonnes de CO2 évitées, le projet mise sur le développement industriel local. La BAD prévoit la création de plus de 21 000 emplois, dont une part significative sera réservée aux jeunes et aux femmes, tout en favorisant l'émergence de compétences techniques liées à l'assemblage et à la maintenance de flottes de transport propres."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66104",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-03T09:06:00Z",
-   "writtenAt": "2026-12-03T09:30:36.702Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/afrique-la-bad-mobilise-jusqua-250-millions-usd-pour-soutenir-la-mobilite-verte_66104",
-    "title": "Afrique : La BAD mobilise jusqu’à 250 millions USD pour soutenir la mobilité verte"
    },
    "rewritten": true
   }
