@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T09:30:18.999Z",
+ "updatedAt": "2026-12-13T09:45:21.924Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66317",
+   "title": "Le Bénin voit sa note souveraine relevée à BB- par l'agence Fitch Ratings",
+   "summary": "Fitch Ratings a rehaussé la note souveraine du Bénin à « BB- » avec une perspective stable, saluant la discipline budgétaire et les perspectives de croissance soutenues du pays.",
+   "body": [
+    "L'agence de notation Fitch Ratings a officiellement relevé la note souveraine à long terme du Bénin, passant de « B+ » à « BB- ». Cette décision, assortie d'une perspective stable, vient confirmer la trajectoire positive entamée en janvier dernier. Le pays intègre ainsi un cercle restreint d'États d'Afrique subsaharienne classés dans la catégorie « BB » par les trois agences de notation majeures, renforçant par la même occasion sa crédibilité financière et son attractivité auprès des investisseurs internationaux.",
+    "Cette amélioration repose sur des fondamentaux solides, notamment une croissance du PIB réel anticipée au-delà de 7 % jusqu'en 2028, portée par la diversification agricole, l'industrialisation et le secteur des services. Parallèlement, le Bénin maintient une discipline budgétaire rigoureuse, avec des déficits de 2,3 % du PIB en 2024 et 2,5 % en 2025, soit en dessous du plafond de 3 % de l'UEMOA. Enfin, la gestion de la dette publique, qui représentait 50 % du PIB fin 2025 avec une maturité moyenne supérieure à neuf ans, ainsi que l'amélioration prévue des comptes extérieurs, ont été des facteurs déterminants dans cette revalorisation."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66317",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-13T09:35:00Z",
+   "writtenAt": "2026-12-13T09:45:21.920Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/benin-fitch-ratings-releve-la-note-souveraine-du-pays-a-bb--une-consecration-des-performances-economiques_66317",
+    "title": "Bénin : Fitch Ratings relève la note souveraine du pays à ‘’BB-‘’, une consécration des performances économiques"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66314",
@@ -3771,30 +3795,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-avec-400-000-tonnes-de-thon-en-transit-par-an-abidjan-conforte-son-statut-de-hub-halieutique-regional_66102",
     "title": "Côte d’Ivoire : Avec 400 000 tonnes de thon en transit par an, Abidjan conforte son statut de hub halieutique régional"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-jmxko0",
-   "title": "Mouvements boursiers : douze titres en évidence sur la BRVM et le NGX",
-   "summary": "La séance du 3 décembre 2026 est marquée par une activité significative sur douze valeurs cotées à la BRVM et au NGX.",
-   "body": [
-    "Le marché financier régional et le NGX enregistrent ce mercredi 3 décembre 2026 des fluctuations notables concernant douze titres. Ces mouvements témoignent d'une activité particulière sur ces deux places boursières.",
-    "Les investisseurs suivent avec attention l'évolution de ces valeurs, dont les variations animent la séance de cotation du jour."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-jmxko0",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-03T08:15:00.000Z",
-   "writtenAt": "2026-12-03T23:00:29.547Z",
-   "symbols": [],
-   "origin": {
-    "name": "Dabafinance",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTDUwY0dNelZHT3JNR2wwTlBvSTF4MEwweFU0a01MQ3hNZXVORkwwbjZRVzBNVXMwOHlQWVZNS1VQbjNmb045MnVYQTFCQjBFdDdnNU1KaEkzWGdvY0xmOXBzVHc2Xy1ORDA3THpXeVJldDZoTHBiRFg0SUlDcWFYdG5ONXY1UQ?oc=5",
-    "title": "Point Boursier : 12 valeurs affichent des mouvements notables sur la BRVM et le NGX"
    },
    "rewritten": true
   }
