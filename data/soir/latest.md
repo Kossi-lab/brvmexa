@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 11 décembre 2026
 
-> Script généré automatiquement le 2026-12-11 à 23:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (567 mots).
+> Script généré automatiquement le 2026-12-14 à 00:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (465 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 11 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
 Servair Abidjan signe la meilleure performance du jour.
-Et à la une : Oragroup : Optimus Holding en passe de devenir l'actionnaire de référence.
+Et dans l’actualité : Le Bénin voit sa note souveraine relevée à BB- par l'agence Fitch Ratings.
 
 ## 0:30 · La séance
 
@@ -32,13 +32,9 @@ La valeur la plus échangée du jour est Sonatel, avec 112 402 titres, à 3 900 
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : Oragroup : Optimus Holding en passe de devenir l'actionnaire de référence.
-La société ivoirienne Optimus Holding a signé un accord pour acquérir 47,2 % du capital d'Oragroup auprès d'ECP Financial Holding. Cette opération majeure, soumise à des autorisations réglementaires, marque un tournant pour le groupe bancaire présent dans douze pays.
-Si cette transaction aboutit, elle actera le désengagement total du groupe Emerging Capital Partners du capital de la maison mère d'Orabank. Pour l'heure, les détails financiers de cette cession n'ont pas été rendus publics et la structure actuelle de l'actionnariat demeure inchangée dans l'attente de la finalisation du processus.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
-Côte d’Ivoire : La monétisation des contenus numériques avec Meta prévue pour 2027. La Côte d'Ivoire deviendra en 2027 le premier pays à permettre la monétisation des contenus numériques via Meta, offrant une rémunération équitable aux créateurs locaux.
-Côte d’Ivoire : Le Sénat valide le projet de budget 2027 de 18 466 milliards FCFA. Le projet de loi de finances 2027, arrêté à 18 466,1 milliards FCFA, a reçu l'aval de la commission compétente du Sénat ivoirien.
+Dans l’actualité du jour :
+Le Bénin voit sa note souveraine relevée à BB- par l'agence Fitch Ratings. Fitch Ratings a rehaussé la note souveraine du Bénin à « BB- » avec une perspective stable, saluant la discipline budgétaire et les perspectives de croissance soutenues du pays.
+Nigeria : La SFI appelle à mobiliser les capitaux privés pour soutenir les PME. Face à un déficit de financement de 100 milliards de dollars pour les PME nigérianes, la Société financière internationale préconise une implication accrue du secteur privé pour stimuler l'emploi et la croissance.
 
 ## 3:15 · Le mot de la fin
 
