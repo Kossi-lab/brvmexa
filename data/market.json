@@ -1,16 +1,124 @@
 {
- "updatedAt": "2026-12-14T10:00:25.217Z",
+ "updatedAt": "2026-12-14T10:03:13.396Z",
  "sessionDate": "2026-12-14",
- "sessionTime": "09:45",
+ "sessionTime": "10:01",
  "source": "brvm.org",
- "transactionsValue": 0,
- "capitalisationActions": 18943102508375,
+ "transactionsValue": 134112250,
+ "capitalisationActions": 19037587727950,
  "capitalisationBonds": 13351739662143,
- "advancing": 0,
- "declining": 0,
- "unchanged": 48,
- "totalVolume": 0,
- "gainers": [],
- "losers": [],
- "mostActive": []
+ "advancing": 10,
+ "declining": 8,
+ "unchanged": 30,
+ "totalVolume": 59474,
+ "gainers": [
+  {
+   "symbol": "STAC",
+   "shortName": "SETAO CI",
+   "close": 2295,
+   "change": 4.79,
+   "volume": 15
+  },
+  {
+   "symbol": "SAFC",
+   "shortName": "SAFCA CI",
+   "close": 3195,
+   "change": 2.9,
+   "volume": 17
+  },
+  {
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 3980,
+   "change": 2.05,
+   "volume": 3413
+  },
+  {
+   "symbol": "SMBC",
+   "shortName": "SMB CI",
+   "close": 17900,
+   "change": 1.99,
+   "volume": 52
+  },
+  {
+   "symbol": "CBIBF",
+   "shortName": "Coris Bank International",
+   "close": 29500,
+   "change": 1.72,
+   "volume": 8
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "CABC",
+   "shortName": "Sicable CI",
+   "close": 2430,
+   "change": -2.8,
+   "volume": 47
+  },
+  {
+   "symbol": "BOABF",
+   "shortName": "BOA Burkina Faso",
+   "close": 7610,
+   "change": -2.25,
+   "volume": 200
+  },
+  {
+   "symbol": "NEIC",
+   "shortName": "NEI-CEDA CI",
+   "close": 1550,
+   "change": -2.21,
+   "volume": 3
+  },
+  {
+   "symbol": "BOAM",
+   "shortName": "BOA Mali",
+   "close": 5540,
+   "change": -1.07,
+   "volume": 86
+  },
+  {
+   "symbol": "SGBC",
+   "shortName": "Société Générale CI",
+   "close": 37105,
+   "change": -0.71,
+   "volume": 1590
+  }
+ ],
+ "mostActive": [
+  {
+   "symbol": "SGBC",
+   "shortName": "Société Générale CI",
+   "close": 37105,
+   "change": -0.71,
+   "volume": 1590
+  },
+  {
+   "symbol": "TTLS",
+   "shortName": "TotalEnergies Marketing Sénégal",
+   "close": 3500,
+   "change": 0,
+   "volume": 5586
+  },
+  {
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 3980,
+   "change": 2.05,
+   "volume": 3413
+  },
+  {
+   "symbol": "ECOC",
+   "shortName": "Ecobank Côte d’Ivoire",
+   "close": 14000,
+   "change": 0,
+   "volume": 496
+  },
+  {
+   "symbol": "BBGC",
+   "shortName": "Bridge Bank Group CI",
+   "close": 8100,
+   "change": 1.38,
+   "volume": 637
+  }
+ ]
 }
