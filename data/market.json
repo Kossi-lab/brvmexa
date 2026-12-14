@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-14T11:15:17.272Z",
+ "updatedAt": "2026-12-14T11:18:16.491Z",
  "sessionDate": "2026-12-14",
- "sessionTime": "11:01",
+ "sessionTime": "11:15",
  "source": "brvm.org",
- "transactionsValue": 244440376,
- "capitalisationActions": 18974463949713,
+ "transactionsValue": 280296203,
+ "capitalisationActions": 19103564044338,
  "capitalisationBonds": 13351739662143,
- "advancing": 15,
- "declining": 18,
+ "advancing": 17,
+ "declining": 16,
  "unchanged": 15,
- "totalVolume": 179531,
+ "totalVolume": 198065,
  "gainers": [
   {
    "symbol": "ABJC",
@@ -17,6 +17,13 @@
    "close": 2700,
    "change": 4.85,
    "volume": 353
+  },
+  {
+   "symbol": "ORAC",
+   "shortName": "Orange Côte d’Ivoire",
+   "close": 19995,
+   "change": 4.17,
+   "volume": 458
   },
   {
    "symbol": "SPHC",
@@ -37,14 +44,7 @@
    "shortName": "Sonatel",
    "close": 3980,
    "change": 2.05,
-   "volume": 8430
-  },
-  {
-   "symbol": "SMBC",
-   "shortName": "SMB CI",
-   "close": 17890,
-   "change": 1.94,
-   "volume": 66
+   "volume": 14355
   }
  ],
  "losers": [
@@ -77,27 +77,27 @@
    "volume": 13
   },
   {
-   "symbol": "CABC",
-   "shortName": "Sicable CI",
-   "close": 2430,
-   "change": -2.8,
-   "volume": 105
+   "symbol": "NEIC",
+   "shortName": "NEI-CEDA CI",
+   "close": 1550,
+   "change": -2.21,
+   "volume": 44
   }
  ],
  "mostActive": [
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 37110,
-   "change": -0.7,
-   "volume": 1778
+   "close": 37200,
+   "change": -0.45,
+   "volume": 1779
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
    "close": 3980,
    "change": 2.05,
-   "volume": 8430
+   "volume": 14355
   },
   {
    "symbol": "BOAC",
@@ -111,14 +111,14 @@
    "shortName": "TotalEnergies Marketing Sénégal",
    "close": 3500,
    "change": 0,
-   "volume": 6434
+   "volume": 6492
   },
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
    "close": 8100,
    "change": 1.38,
-   "volume": 1922
+   "volume": 2725
   }
  ]
 }
