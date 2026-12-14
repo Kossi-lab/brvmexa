@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-14T09:15:29.217Z",
+ "updatedAt": "2026-12-14T09:30:38.308Z",
  "items": [
+  {
+   "id": "sika-66326",
+   "title": "Cybersécurité : Le Togo lance le premier centre de réponse aux incidents informatiques spécifiques à la microfinance",
+   "summary": "L'Agence nationale de la cybersécurité (ANCy) du Togo et Cyber Defense Africa (CDA) ont officiellement lancé, le jeudi ...",
+   "url": "https://www.sikafinance.com/marches/cybersecurite-le-togo-lance-le-premier-centre-de-reponse-aux-incidents-informatiques-specifiques-a-la-microfinance_66326",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T09:22:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66324",
    "title": "Côte d’Ivoire : Ces champions de la transformation de cajou qui cumulent 449 milliards FCFA de chiffre d’affaires",
@@ -4319,20 +4333,6 @@
    "publishedAt": "2026-11-24T13:24:00Z",
    "symbols": [],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "gn-1cki9kj",
-   "title": "CBI Bénin lance une vente d’actions de plus de 19 milliards FCFA",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNkduNDVmbk5BaFNBOGxMbkxSemRHYjV2bndhR2ozRkdZQl9nOF9KazNleVZtdmdBd1hqaTNqOW5TOFlKcnprTWw0T0J6bmlVNk5rQVdxdkNycndOaVNFVFZTcHcwblcteGVmaEYyd2l6NDFGeE8wVWdVa3RrSE5uYm5HdG9SMjJWS0pDVzZnUjNZU19YSWR3eg?oc=5",
-   "image": null,
-   "source": "24 heures au benin",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-24T12:05:31.000Z",
-   "symbols": [],
-   "status": "done",
    "tries": 1
   }
  ]

@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 14 décembre 2026
 
-> Script généré automatiquement le 2026-12-14 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (538 mots).
+> Script généré automatiquement le 2026-12-14 à 09:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (549 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Le brasseur ivoirien Solibra a dévoilé ses résultats financiers ce 14 décemb
 Cette performance témoigne de la capacité de l'entreprise à accroître ses volumes de ventes sur le marché. Cette croissance des revenus confirme l'attractivité des produits de la société auprès des consommateurs ivoiriens.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Le Togo inaugure le premier centre de cybersécurité dédié à la microfinance. L'Agence nationale de la cybersécurité et Cyber Defense Africa ont inauguré le mFIN-CERT, une structure inédite visant à renforcer la protection numérique des institutions de microfinance au Togo.
 Marchés des matières premières : le pétrole et le robusta sous pression. Le marché des matières premières a connu une semaine contrastée, marquée par une chute du pétrole et du robusta, tandis que le coton a poursuivi sa progression.
-Bouaké ambitionne de devenir un hub logistique majeur avec un projet jusqu'à 223 milliards FCFA. La Côte d'Ivoire prévoit de construire une plateforme logistique de 549,5 hectares à Bouaké.
 
 ## 3:15 · Le mot de la fin
 
