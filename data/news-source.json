@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-14T11:30:32.894Z",
+ "updatedAt": "2026-12-14T11:45:35.739Z",
  "items": [
+  {
+   "id": "sika-66335",
+   "title": "Congo : TotalEnergies cède à Perenco sa participation de 65 % dans deux champs pétroliers",
+   "summary": "TotalEnergies EP Congo a signé, le 14 décembre 2026, un accord avec Perenco Congo portant sur la cession de sa particip...",
+   "url": "https://www.sikafinance.com/marches/congo-totalenergies-cede-a-perenco-sa-participation-de-65-dans-deux-champs-petroliers_66335",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T11:37:00Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 1
+  },
   {
    "id": "sika-66333",
    "title": "Caoutchouc naturel : Une offre sous pression propulse les prix à des sommets pluriannuels en octobre 2026",
@@ -4321,20 +4335,6 @@
    "publishedAt": "2026-11-24T16:08:00Z",
    "symbols": [],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "sika-65918",
-   "title": "Nigeria : Après la forte sursouscription de son IPO, Dangote obtient le feu vert pour augmenter le nombre d’actions à attribuer",
-   "summary": "La Securities and Exchange Commission (SEC), l'autorité de régulation du marché financier nigérian, a approuvé le 23 no...",
-   "url": "https://www.sikafinance.com/marches/nigeria-apres-la-forte-sursouscription-de-son-ipo-dangote-obtient-le-feu-vert-pour-augmenter-le-nombre-dactions-a-attribuer_65918",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-24T16:01:00Z",
-   "symbols": [],
-   "status": "done",
    "tries": 1
   }
  ]
