@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T10:00:40.360Z",
+ "updatedAt": "2026-12-14T10:15:29.177Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66327",
+   "title": "BRVM : Essoufflement du rebond boursier et performance notable de FILTISAC",
+   "summary": "Après une dynamique positive, le marché financier régional marque un temps d'arrêt. Dans ce contexte de repli général, le titre FILTISAC parvient à se démarquer.",
+   "body": [
+    "La Bourse régionale des valeurs mobilières (BRVM) connaît un ralentissement ce 14 décembre 2026. Après avoir enregistré une série de séances fructueuses, l'indice principal subit une correction et perd une partie des gains accumulés au cours de la semaine écoulée.",
+    "Malgré cette tendance baissière globale, l'action FILTISAC réussit à tirer son épingle du jeu. La valeur évolue à contre-courant du marché, affichant une résistance face à la pression vendeuse qui touche actuellement la place boursière ouest-africaine."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66327",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T09:34:00Z",
+   "writtenAt": "2026-12-14T10:15:29.175Z",
+   "symbols": [
+    "FTSC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-le-rebond-fait-face-a-ses-premieres-resistances-filtisac-se-distingue-a-contre-courant_66327",
+    "title": "BRVM : Le rebond fait face à ses premières résistances, FILTISAC se distingue à contre-courant"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66326",
@@ -3769,31 +3795,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/nigeria-un-projet-de-1-6-milliard-usd-pour-etendre-le-reseau-de-fibre-optique-a-120-000-km_66120",
     "title": "Nigeria : Un projet de 1,6 milliard USD pour étendre le réseau de fibre optique à 120 000 km"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66118",
-   "title": "Inauguration de l'usine de dessalement des Mamelles au Sénégal",
-   "summary": "Le président Bassirou Diomaye Faye a inauguré l'usine de dessalement des Mamelles, destinée à sécuriser l'approvisionnement en eau potable de Dakar.",
-   "body": [
-    "Le chef de l'État sénégalais, Bassirou Diomaye Faye, a inauguré le 3 décembre 2026 l'usine de dessalement d'eau de mer des Mamelles, au terme de plus de cinq années de chantier. Lancé sous l'administration précédente de Macky Sall, cet ouvrage pionnier dans le pays dispose actuellement d'un volume de production journalier de 50 000 mètres cubes, avec une perspective d'extension à 100 000 mètres cubes.",
-    "Cette nouvelle infrastructure a pour mission de sécuriser la desserte en eau de seize communes du département de Dakar, parmi lesquelles figurent Ouakam, Ngor, Yoff et les Almadies. Elle doit pallier les récurrentes difficultés d'approvisionnement et réduire la pression sur les sources conventionnelles, dans un contexte de forte croissance démographique et d'expansion urbaine.",
-    "Fonctionnant grâce à la technique de l'osmose inverse, le site intègre un mécanisme de récupération d'énergie de 46 %, estimé à environ 3,5 milliards de FCFA d'économies annuelles sur les charges opérationnelles. Le projet global comprend par ailleurs le renouvellement d'environ 420 kilomètres de canalisations."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66118",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-03T14:01:00Z",
-   "writtenAt": "2026-12-03T15:15:47.653Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/senegal-lusine-de-dessalement-deau-de-mer-des-mamelles-inauguree-apres-plus-de-5-ans-de-travaux_66118",
-    "title": "Sénégal : L’usine de dessalement d’eau de mer des Mamelles inaugurée après plus de 5 ans de travaux"
    },
    "rewritten": true
   }

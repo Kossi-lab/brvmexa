@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-14T10:00:40.357Z",
+ "updatedAt": "2026-12-14T10:15:29.176Z",
  "items": [
+  {
+   "id": "sika-66327",
+   "title": "BRVM : Le rebond fait face à ses premières résistances, FILTISAC se distingue à contre-courant",
+   "summary": "Après une semaine sans faute, la BRVM marque une pause et cède une partie du terrain reconquis. Le mouvement de redress...",
+   "url": "https://www.sikafinance.com/marches/brvm-le-rebond-fait-face-a-ses-premieres-resistances-filtisac-se-distingue-a-contre-courant_66327",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-14T09:34:00Z",
+   "symbols": [
+    "FTSC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66326",
    "title": "Cybersécurité : Le Togo lance le premier centre de réponse aux incidents informatiques spécifiques à la microfinance",
@@ -4319,20 +4335,6 @@
    "publishedAt": "2026-11-24T14:57:00Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65912",
-   "title": "Pour la 1ère fois, la Côte d’Ivoire enregistre un excédent commercial de 412 milliards FCFA vis-à-vis de la France à fin 2025",
-   "summary": "La Côte d'Ivoire renforce progressivement sa position dans les échanges commerciaux avec la France. En 2025, selo...",
-   "url": "https://www.sikafinance.com/marches/pour-la-1ere-fois-la-cote-divoire-enregistre-un-excedent-commercial-de-412-milliards-fcfa-vis-a-vis-de-la-france-a-fin-2025_65912",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-24T13:24:00Z",
-   "symbols": [],
-   "status": "skip",
    "tries": 1
   }
  ]
