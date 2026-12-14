@@ -1,6 +1,36 @@
 {
- "updatedAt": "2026-12-14T08:00:26.188Z",
+ "updatedAt": "2026-12-14T08:15:37.831Z",
  "items": [
+  {
+   "id": "gn-1etsfgf",
+   "title": "Côte d’Ivoire : Solibra dope ses ventes mais voit ses marges s’éroder",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDlSQ01fdkFNSWpSZEc1MXRvM25nNXJadEVrSXl1ODg5MjN2bG8ydVlFbkdrUGZYSFBIZ28xZEVyQmt4LUo4Qkw4MTZHNWZCblJ1UXJsTlg1WnlFV240eUFBRjlfNmtIb29mTU00MUpwanVwTXpHaWI3c1NEMEdMYU56LWZOYlloZE5TbGdJaW43RmdETDk3eVVpOURFaktKNktDTUtfRG02VWRZ?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-14T08:03:41.000Z",
+   "symbols": [
+    "SLBC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66322",
+   "title": "SIKA COMMODITIES WEEKLY 50 : Le pétrole corrige, le robusta tombe à son plus bas niveau en trois ans",
+   "summary": "Le pétrole et le robusta ont subi les plus fortes pressions cette semaine, mais pour des raisons différentes. Le premie...",
+   "url": "https://www.sikafinance.com/marches/sika-commodities-weekly-50-le-petrole-corrige-le-robusta-tombe-a-son-plus-bas-niveau-en-trois-ans_66322",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T07:54:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66320",
    "title": "Côte d’Ivoire : Avec un investissement pouvant atteindre 223 milliards FCFA, Bouaké ambitionne de devenir un hub logistique ouest-africain",
@@ -4301,36 +4331,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-24T11:52:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65907",
-   "title": "Énergie et télécoms : Comment Orange CI utilise les mini-grids pour apporter électricité et Internet aux localités enclavées",
-   "summary": "La convergence entre le hors réseau et les mini-réseaux est une alternative concrète pour bâtir des systèmes déce...",
-   "url": "https://www.sikafinance.com/marches/energie-et-telecoms-comment-orange-ci-utilise-les-mini-grids-pour-apporter-electricite-et-internet-aux-localites-enclavees_65907",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-24T10:25:00Z",
-   "symbols": [
-    "ORAC"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65906",
-   "title": "Côte d’Ivoire : AGF, FIN’Elle et HEC Paris s’unissent pour former 105 femmes entrepreneures",
-   "summary": "Pour propulser l'entrepreneuriat féminin sur le continent africain, l'African Guarantee Fund, acteur incontournable de ...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-agf-finelle-et-hec-paris-sunissent-pour-former-105-femmes-entrepreneures_65906",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-24T10:03:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

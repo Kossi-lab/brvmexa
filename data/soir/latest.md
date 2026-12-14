@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 11 décembre 2026
 
-> Script généré automatiquement le 2026-12-14 à 08:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (439 mots).
+> Script généré automatiquement le 2026-12-14 à 08:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (448 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 11 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
 Servair Abidjan signe la meilleure performance du jour.
-Et dans l’actualité : Bouaké ambitionne de devenir un hub logistique majeur avec un projet jusqu'à 223 milliards FCFA.
+Et dans l’actualité : Solibra affiche une progression de son chiffre d'affaires malgré une baisse de rentabilité.
 
 ## 0:30 · La séance
 
@@ -33,8 +33,8 @@ La valeur la plus échangée du jour est Sonatel, avec 112 402 titres, à 3 900 
 ## 2:00 · L’actualité du jour
 
 Dans l’actualité du jour :
-Bouaké ambitionne de devenir un hub logistique majeur avec un projet jusqu'à 223 milliards FCFA. La Côte d'Ivoire prévoit de construire une plateforme logistique de 549,5 hectares à Bouaké.
-BRVM Academy : la Bourse régionale renforce son engagement dans la formation. La Bourse régionale des valeurs mobilières lance une initiative pédagogique baptisée BRVM Academy pour favoriser l'apprentissage des mécanismes boursiers.
+Solibra affiche une progression de son chiffre d'affaires malgré une baisse de rentabilité. L'entreprise ivoirienne Solibra enregistre une hausse de ses revenus commerciaux, toutefois tempérée par une contraction de ses marges bénéficiaires.
+Marchés des matières premières : le pétrole et le robusta sous pression. Le marché des matières premières a connu une semaine contrastée, marquée par une chute du pétrole et du robusta, tandis que le coton a poursuivi sa progression.
 
 ## 3:15 · Le mot de la fin
 
