@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-14T12:30:32.340Z",
+ "updatedAt": "2026-12-14T12:45:21.449Z",
  "items": [
+  {
+   "id": "sika-66338",
+   "title": "Afrique : La BAD engage 250 millions USD dans le développement des transports verts",
+   "summary": "La Banque africaine de développement (BAD) prévoit de mobiliser jusqu'à 250 millions de dollars pour financer le dévelo...",
+   "url": "https://www.sikafinance.com/marches/afrique-la-bad-engage-250-millions-usd-dans-le-developpement-des-transports-verts_66338",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T12:14:00Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 1
+  },
   {
    "id": "sika-66337",
    "title": "IA : Pour le PDG d’Anthropic, aucun de ses modèles n’est ‘’trop dangereux’’ pour être commercialisé",
@@ -4320,20 +4334,6 @@
    "symbols": [
     "CBIBF"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65920",
-   "title": "Massetou Traoré nommée Directrice générale de CREDAF GROUP",
-   "summary": "CREDAF GROUP annonce la nomination de Massetou Traoré à sa direction générale. Son mandat couvre l'ensemble des activit...",
-   "url": "https://www.sikafinance.com/marches/massetou-traore-nommee-directrice-generale-de-credaf-group_65920",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-24T16:53:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
