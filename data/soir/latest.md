@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 14 décembre 2026
 
-> Script généré automatiquement le 2026-12-14 à 15:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (564 mots).
+> Script généré automatiquement le 2026-12-14 à 15:31 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (562 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Le brasseur ivoirien Solibra a dévoilé ses résultats financiers ce 14 décemb
 Cette performance témoigne de la capacité de l'entreprise à accroître ses volumes de ventes sur le marché. Cette croissance des revenus confirme l'attractivité des produits de la société auprès des consommateurs ivoiriens.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Dangote Petroleum Refinery étend son actionnariat à la Bourse du Botswana. Après une introduction historique au Nigeria, le groupe Dangote poursuit son expansion financière en levant 10 millions de dollars sur le marché boursier botswanais via des certificats de dépôt.
 Le Niger obtient un financement de 120 milliards FCFA du FMI pour ses réformes économiques. Le FMI a validé un programme de 38 mois en faveur du Niger, doté d'une enveloppe de 119,8 milliards FCFA pour soutenir la stabilité macroéconomique et les réformes structurelles du pays.
-BGFIBank déploie son école de management à Kinshasa pour renforcer le capital humain. Le groupe BGFIBank inaugure à Kinshasa le premier campus international de sa BGFI Business School, marquant une étape clé de son expansion régionale et de sa stratégie de formation.
 
 ## 3:15 · Le mot de la fin
 

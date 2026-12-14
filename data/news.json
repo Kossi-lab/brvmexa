@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T15:15:29.543Z",
+ "updatedAt": "2026-12-14T15:31:15.821Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66349",
+   "title": "Dangote Petroleum Refinery étend son actionnariat à la Bourse du Botswana",
+   "summary": "Après une introduction historique au Nigeria, le groupe Dangote poursuit son expansion financière en levant 10 millions de dollars sur le marché boursier botswanais via des certificats de dépôt.",
+   "body": [
+    "Le 14 décembre 2026, Dangote Petroleum Refinery and Petrochemicals FZE a franchi une étape clé en s'introduisant à la Bourse du Botswana. L'opération a porté sur l'émission de 25,94 millions de certificats de dépôt, valorisés à 5,85 pulas l'unité, soit un total d'environ 10 millions de dollars. Cette initiative, soutenue par la filiale locale d'Access Bank Plc, a attiré plus de 3 200 souscripteurs désireux d'investir dans cet actif industriel majeur.",
+    "Cette démarche fait suite à une levée de fonds record réalisée le 1er décembre dernier à Lagos, où la raffinerie a mobilisé 2,04 milliards de dollars, dépassant son objectif initial de 1,6 milliard. En diversifiant ses points d'accès boursiers, le groupe nigérian facilite l'investissement pour les acteurs d'Afrique australe. Cette stratégie vise à mobiliser l'épargne continentale tout en renforçant la présence de l'entreprise sur les places financières régionales."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66349",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T15:24:00Z",
+   "writtenAt": "2026-12-14T15:31:15.817Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/apres-lagos-dangote-debarque-a-la-bourse-du-botswana-avec-une-operation-de-10-millions-usd_66349",
+    "title": "Après Lagos, Dangote débarque à la bourse du Botswana avec une opération de 10 millions USD"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66347",
@@ -3756,31 +3780,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/uemoa-la-bceao-ouvre-les-candidatures-a-son-programme-de-stages-2027_66133",
     "title": "UEMOA : La BCEAO ouvre les candidatures à son programme de stages 2027"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66131",
-   "title": "Niger : Le FMI clôture son programme 2021-2026 et ouvre la voie à un nouveau cycle financier",
-   "summary": "Le FMI a validé le dernier examen du programme FEC avec le Niger, autorisant un décaissement de 33 millions de dollars tout en préparant un nouvel accord de 203 millions de dollars.",
-   "body": [
-    "Le Conseil d'administration du FMI a finalisé le dixième et ultime examen de l'accord de facilité de crédit élargie (FEC) conclu avec le Niger pour la période 2021-2026. Cette étape permet le déblocage immédiat d'environ 33 millions de dollars. Parallèlement, l'institution a examiné un projet de nouvel accord de 38 mois, doté d'environ 203 millions de dollars, destiné à accompagner les ambitions de développement du pays.",
-    "Le bilan du programme sortant est jugé solide, avec des objectifs atteints en matière d'assainissement budgétaire et de gestion des revenus pétroliers. Pour 2027, le FMI anticipe une croissance réelle de 6,7 %, portée par les secteurs extractifs et agricoles. Toutefois, la pérennité de cette dynamique dépendra de la rigueur dans la mobilisation des recettes intérieures, de la maîtrise de la trésorerie et de la gestion prudente de la dette publique, projetée à 49,1 % du PIB en 2027.",
-    "Malgré ces avancées, des défis structurels persistent, notamment dans la gouvernance, la lutte contre la corruption et le renforcement du secteur financier. Le FMI insiste sur la nécessité de poursuivre les réformes fiscales et de maintenir une discipline stricte pour éviter toute accumulation d'arriérés. La réussite du futur programme reposera sur la capacité des autorités à transformer ces engagements en résultats concrets pour renforcer la confiance des investisseurs."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66131",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T08:38:00Z",
-   "writtenAt": "2026-12-04T08:45:23.386Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/niger-la-fin-du-programme-du-fmi-ouvre-une-nouvelle-sequence-financiere_66131",
-    "title": "Niger : La fin du programme du FMI ouvre une nouvelle séquence financière"
    },
    "rewritten": true
   }

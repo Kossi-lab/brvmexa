@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-14T15:15:29.540Z",
+ "updatedAt": "2026-12-14T15:31:15.819Z",
  "items": [
+  {
+   "id": "sika-66349",
+   "title": "Après Lagos, Dangote débarque à la bourse du Botswana avec une opération de 10 millions USD",
+   "summary": "L'homme le plus riche d'Afrique, Aliko Dangote, poursuit sa stratégie de démocratisation de l'actionnariat de son empir...",
+   "url": "https://www.sikafinance.com/marches/apres-lagos-dangote-debarque-a-la-bourse-du-botswana-avec-une-operation-de-10-millions-usd_66349",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T15:24:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66348",
    "title": "Côte d’Ivoire : Entre chômage, déclassement et faibles revenus, le difficile parcours d’insertion des migrants",
@@ -4311,22 +4325,6 @@
    "publishedAt": "2026-11-24T17:12:00Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1ytmkcj",
-   "title": "Après la Côte d’Ivoire, Coris Bank International Bénin se lance à la conquête de la BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQmx4d3lZOEZ2VDVnZENlaFhwOEVvVzlLaVlXa0RNaXV0NmViSzN3aXZOd2ZuVGt4WUVaSXp3WjBzY2R5bUVGLXZPdXFTZUtWRFdpaVZvYlJYZm1tU1RheVQ3cndZM21laDNraVlldmFNMFJFelRQOUpCUFhkM0xsOExETjNxWlRfX2hjR0syMXNKS29zWDZJSXpiQ3FWVnc3Wmx0VkdYNDE2N2xIZXJjLVg1UHZpdTV3TkYyVWw1QmN6OTczSVdRaA?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-24T17:09:30.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "skip",
    "tries": 1
   }
  ]
