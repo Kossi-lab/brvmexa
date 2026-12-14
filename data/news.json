@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T11:15:26.382Z",
+ "updatedAt": "2026-12-14T11:30:32.897Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66333",
+   "title": "Le marché mondial du caoutchouc naturel atteint des niveaux records en octobre 2026",
+   "summary": "En octobre 2026, le cours du caoutchouc naturel a atteint des sommets pluriannuels, porté par une offre mondiale sous forte tension.",
+   "body": [
+    "Le marché international du caoutchouc naturel a connu une dynamique exceptionnelle en octobre 2026. Les prix de cette matière première ont grimpé pour atteindre des niveaux inédits depuis plusieurs années.",
+    "Cette envolée des cours s'explique principalement par une pression persistante sur l'offre mondiale. Cette situation de rareté a propulsé les valorisations du produit à des sommets qui n'avaient pas été observés depuis longtemps par les acteurs de la filière."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66333",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T11:26:00Z",
+   "writtenAt": "2026-12-14T11:30:32.894Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/caoutchouc-naturel-une-offre-sous-pression-propulse-les-prix-a-des-sommets-pluriannuels-en-octobre-2026_66333",
+    "title": "Caoutchouc naturel : Une offre sous pression propulse les prix à des sommets pluriannuels en octobre 2026"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66328",
@@ -3761,38 +3785,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/l-industrie-du-cacao-ivoirien-vaut-1-660-milliards-fcfa-qui-controle-les-usines-_66123",
     "title": "L'industrie du cacao ivoirien vaut 1 660 milliards FCFA : Qui contrôle les usines ?"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66122",
-   "title": "La Bourse régionale prolonge sa hausse portée par Sonatel et les acheteurs",
-   "summary": "Ce jeudi 3 décembre, la BRVM poursuit son mouvement haussier, soutenue par 25 valeurs en progression et une forte contribution de Sonatel.",
-   "body": [
-    "La dynamique positive se poursuit sur la place boursière régionale en ce jeudi 3 décembre, prolongeant l'embellie observée depuis le début de la semaine. La majorité des actions actives participe à ce mouvement, avec 25 progressions enregistrées contre 13 replis et 10 stagnations, sur un total de 38 variations. Cette orientation favorable permet au BRVM-Composite de s'accroître de 1,08 % pour atteindre 485,62 points. De leur côté, le BRVM-30 s'adjuge 1,34 % à 235,92 points et le BRVM-Prestige progresse de 1,14 % à 181,67 points.",
-    "L'action Sonatel Sénégal a joué un rôle moteur dans cette séance en faisant croître la capitalisation globale du marché de 130 milliards de FCFA. Du côté des plus fortes hausses, SETAO CI prend la première place avec un gain de 6,24 % à 2 300 FCFA, devançant CFAO Motors CI qui monte de 5,75 % à 1 195 FCFA et Erium CI qui progresse de 5,70 % à 1 390 FCFA. En sens inverse, quelques titres ont connu des reculs, à l'instar de Nestlé CI qui perd 5,94 % à 12 040 FCFA, TotalEnergies Marketing CI en baisse de 4,75 % à 2 810 FCFA, et Africa Global Logistics CI qui cède 3,60 % à 2 410 FCFA.",
-    "Le volume global des transactions s'est établi à 1,67 milliard de FCFA à la clôture. Sonatel concentre le montant le plus élevé avec 312,13 millions de FCFA échangés, représentant 18,65 % de l'activité totale. Cette proportion modérée illustre une dispersion satisfaisante des flux financiers sur le marché."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66122",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-03T16:32:00Z",
-   "writtenAt": "2026-12-03T16:46:23.097Z",
-   "symbols": [
-    "CFAC",
-    "NTLC",
-    "SDSC",
-    "SIVC",
-    "SNTS",
-    "STAC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-l-elan-haussier-se-prolonge-sous-l-impulsion-de-sonatel_66122",
-    "title": "BRVM : L'élan haussier se prolonge sous l'impulsion de Sonatel"
    },
    "rewritten": true
   }
