@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-14T17:15:20.924Z",
+ "updatedAt": "2026-12-14T17:30:35.066Z",
  "items": [
+  {
+   "id": "sika-66355",
+   "title": "Arnold Yao, Chef de Département chez GNA Côte d’Ivoire/Cyber-risques : ‘’L'élément n°1 à vérifier dans son contrat d'assurance’’",
+   "summary": "Arnold Yao, Chef de Département Courtage et Réassurance chez GNA Côte d'Ivoire/Cyber-risques : L'élément n&de...",
+   "url": "https://www.sikafinance.com/marches/arnold-yao-chef-de-departement-chez-gna-cote-divoirecyber-risques-l-element-n%C2%B01-a-verifier-dans-son-contrat-d-assurance_66355",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T17:02:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66354",
    "title": "Le Nigeria affirme avoir bloqué 72 millions de tentatives de cyberattaques après une fuite de données",
@@ -4311,22 +4325,6 @@
    "publishedAt": "2026-11-25T08:32:00Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-131mbng",
-   "title": "Marché financier régional : Coris Bank International Bénin ouvre 20% de son capital au public",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pVEpSN0dNdEwwOHY5bkJEYjgzUDNvb2psT2hia1REWlZfdUprTnYtYTFUS2JVVTFUamZlRG9Bd2hsU1VZSGg1cmV6cHdHOXFtVTA0?oc=5",
-   "image": null,
-   "source": "leFaso.net - L'actualité au Burkina Faso",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-25T08:00:00.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "skip",
    "tries": 1
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T17:15:20.927Z",
+ "updatedAt": "2026-12-14T17:30:35.070Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66355",
+   "title": "Assurance cyber : comment bien protéger son entreprise contre les risques numériques",
+   "summary": "Arnold Yao, expert chez GNA Côte d'Ivoire, met en garde les entreprises sur les limites des contrats d'hébergement et l'importance cruciale de vérifier les garanties liées aux pertes d'exploitation.",
+   "body": [
+    "Dans un environnement numérique où les interruptions de service peuvent coûter des centaines de millions de FCFA, Arnold Yao, chef de département chez GNA Côte d'Ivoire, souligne une confusion fréquente : l'assurance de l'hébergeur protège ce dernier et non ses clients. Les contrats d'hébergement limitent souvent la responsabilité du prestataire à de simples crédits de service, laissant les pertes d'activité à la charge de l'entreprise cliente.",
+    "Pour se prémunir, l'expert insiste sur l'importance de l'extension « carence de fournisseurs », indispensable pour couvrir les pertes d'exploitation survenant chez un prestataire externe. Il recommande aux dirigeants de collaborer étroitement avec leur courtier pour décrypter les clauses techniques et les délais de carence, tout en vérifiant scrupuleusement le fait générateur de leur garantie, souvent conditionné à un dommage matériel direct dans leurs propres locaux."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66355",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T17:02:00Z",
+   "writtenAt": "2026-12-14T17:30:35.066Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/arnold-yao-chef-de-departement-chez-gna-cote-divoirecyber-risques-l-element-n%C2%B01-a-verifier-dans-son-contrat-d-assurance_66355",
+    "title": "Arnold Yao, Chef de Département chez GNA Côte d’Ivoire/Cyber-risques : ‘’L'élément n°1 à vérifier dans son contrat d'assurance’’"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66354",
@@ -3765,30 +3789,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-le-kilogramme-darachide-fixe-a-305-fcfa-pour-la-campagne-de-commercialisation-2026-2027_66137",
     "title": "Sénégal : Le kilogramme d’arachide fixé à 305 FCFA pour la campagne de commercialisation 2026-2027"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66136",
-   "title": "Lancement de la saison 2 de l'émission Les Nouveaux Boss sur TV5MONDE",
-   "summary": "Le programme panafricain Les Nouveaux Boss revient ce 4 décembre 2026 pour révéler les futurs entrepreneurs africains à fort potentiel devant un jury d'experts.",
-   "body": [
-    "Dès le vendredi 4 décembre 2026, la chaîne TV5MONDE diffuse la deuxième saison du concours Les Nouveaux Boss. Ce programme vise à offrir une visibilité internationale à des jeunes entrepreneurs africains issus de secteurs variés tels que la fintech, l'agritech ou la santé. Près d'un millier de candidats ont postulé, dont 40 ont été sélectionnés pour les phases éliminatoires.",
-    "Le jury, composé notamment d'A'Salfo, de Régis Bamba et d'Evelyne Dioh Simpa, évaluera le potentiel de croissance des projets. Les candidats retenus intégreront La Station en Côte d'Ivoire pour bénéficier d'un accompagnement personnalisé. À l'issue du parcours, dix finalistes présenteront leurs innovations devant des investisseurs internationaux, avec l'ambition de transformer leurs idées en entreprises structurantes pour l'économie africaine."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66136",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T10:01:00Z",
-   "writtenAt": "2026-12-04T10:15:29.775Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/un-jury-d-exception-a-la-recherche-des-futurs-leaders-africains_66136",
-    "title": "Un jury d'exception à la recherche des futurs leaders africains"
    },
    "rewritten": true
   }
