@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 14 décembre 2026
 
-> Script généré automatiquement le 2026-12-14 à 12:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (544 mots).
+> Script généré automatiquement le 2026-12-14 à 13:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (546 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Solibra : une dynamique commerciale forte face au défi de la ren
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 0,6 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,8 %, et le BRVM Prestige en hausse de 1,1 %.
-Sur l’ensemble de la séance, 17 actions ont progressé, 18 ont reculé et 13 sont restées stables.
-Côté activité, environ 403 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 2,2 %, tandis que les Industriels ferme la marche, en baisse de 2,9 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 485 points, en hausse de 0,4 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en hausse de 0,2 %.
+Sur l’ensemble de la séance, 16 actions ont progressé, 23 ont reculé et 9 sont restées stables.
+Côté activité, environ 479 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,0 %, tandis que les Industriels ferme la marche, en baisse de 2,9 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Servair Abidjan gagne 4,9 % à 2 700 francs CFA.
 Suivent SAPH CI, en hausse de 4,1 %, et Orange Côte d’Ivoire, en hausse de 3,1 %.
-En bas du tableau, BICI Côte d’Ivoire cède 6,7 %, Africa Global Logistics CI 5,2 % et Onatel Burkina Faso 3,3 %.
-La valeur la plus échangée du jour est Sonatel, avec 27 263 titres, à 3 970 francs CFA, en hausse de 1,8 %.
+En bas du tableau, Onatel Burkina Faso cède 6,7 %, Société Ivoirienne de Banque 6,5 % et Africa Global Logistics CI 5,2 %.
+La valeur la plus échangée du jour est Sonatel, avec 27 744 titres, à 3 950 francs CFA, en hausse de 1,3 %.
 
 ## 2:00 · L’actualité du jour
 
