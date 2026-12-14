@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 14 décembre 2026
 
-> Script généré automatiquement le 2026-12-14 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,5 minutes (532 mots).
+> Script généré automatiquement le 2026-12-14 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (541 mots).
 
 ## 0:00 · Générique
 
@@ -11,24 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 14 décembre 2026.
 Au programme ce soir : une BRVM en hausse.
-SETAO CI signe la meilleure performance du jour.
+Orange Côte d’Ivoire signe la meilleure performance du jour.
 Et à la une : Solibra : une dynamique commerciale forte face au défi de la rentabilité.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 485 points, en hausse de 0,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,5 %, et le BRVM Prestige en hausse de 0,5 %.
-Sur l’ensemble de la séance, 10 actions ont progressé, 8 ont reculé et 30 sont restées stables.
-Côté activité, environ 134 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 1,1 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 0,09 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 488 points, en hausse de 1,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,3 %, et le BRVM Prestige en hausse de 1,5 %.
+Sur l’ensemble de la séance, 13 actions ont progressé, 13 ont reculé et 22 sont restées stables.
+Côté activité, environ 189 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 2,9 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 0,2 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, SETAO CI gagne 4,8 % à 2 295 francs CFA.
-Suivent SAFCA CI, en hausse de 2,9 %, et Sonatel, en hausse de 2,1 %.
-En bas du tableau, Sicable CI cède 2,8 %, BOA Burkina Faso 2,3 % et NEI-CEDA CI 2,2 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 1 590 titres, à 37 105 francs CFA, en baisse de 0,7 %.
+Dans le haut du tableau, Orange Côte d’Ivoire gagne 4,2 % à 19 995 francs CFA.
+Suivent SETAO CI, en hausse de 3,9 %, et SAFCA CI, en hausse de 2,9 %.
+En bas du tableau, BICI Côte d’Ivoire cède 4,6 %, Sicable CI 2,8 % et BOA Burkina Faso 2,3 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 1 715 titres, à 37 365 francs CFA, en baisse de 0,01 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ Le brasseur ivoirien Solibra a dévoilé ses résultats financiers ce 14 décemb
 Cette performance témoigne de la capacité de l'entreprise à accroître ses volumes de ventes sur le marché. Cette croissance des revenus confirme l'attractivité des produits de la société auprès des consommateurs ivoiriens.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+CEDEAO : le déploiement progressif de la monnaie unique Eco prévu entre 2027 et 2030. Réunis à Abuja, les chefs d'État de la CEDEAO ont confirmé le lancement graduel de l'Eco d'ici 2030, tout en fixant des objectifs sécuritaires et institutionnels majeurs pour la région.
 BRVM : Essoufflement du rebond boursier et performance notable de FILTISAC. Après une dynamique positive, le marché financier régional marque un temps d'arrêt.
-Le Togo inaugure le premier centre de cybersécurité dédié à la microfinance. L'Agence nationale de la cybersécurité et Cyber Defense Africa ont inauguré le mFIN-CERT, une structure inédite visant à renforcer la protection numérique des institutions de microfinance au Togo.
 
 ## 3:15 · Le mot de la fin
 

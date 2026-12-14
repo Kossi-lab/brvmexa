@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T10:15:29.177Z",
+ "updatedAt": "2026-12-14T10:30:35.662Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66328",
+   "title": "CEDEAO : le déploiement progressif de la monnaie unique Eco prévu entre 2027 et 2030",
+   "summary": "Réunis à Abuja, les chefs d'État de la CEDEAO ont confirmé le lancement graduel de l'Eco d'ici 2030, tout en fixant des objectifs sécuritaires et institutionnels majeurs pour la région.",
+   "body": [
+    "Lors du sommet tenu le 13 décembre 2026 à Abuja, les dirigeants ouest-africains ont acté une stratégie réaliste et inclusive pour l'introduction de l'Eco. Ce projet, qui s'étalera de 2027 à 2030, repose sur la convergence des politiques économiques des États membres et la mise en place des structures techniques nécessaires, telles que la future Banque centrale et le système de paiements communautaire.",
+    "Le processus débutera par les pays de l'UEMOA, avant une intégration progressive des autres nations. Parallèlement, la CEDEAO a fixé des échéances sécuritaires, notamment l'activation d'une brigade antiterroriste d'ici juillet 2027 et la poursuite du dialogue avec l'Alliance des États du Sahel. Enfin, l'organisation a officialisé l'usage de la carte d'identité biométrique pour les voyages dès janvier 2027 et a enregistré la prestation de serment du général Birame Diop à la tête de sa Commission."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66328",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T10:17:00Z",
+   "writtenAt": "2026-12-14T10:30:35.659Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/eco-la-cedeao-reaffirme-le-cap-dun-lancement-progressif-de-sa-monnaie-unique-entre-2027-et-2030_66328",
+    "title": "ECO : La CEDEAO réaffirme le cap d’un lancement progressif de sa monnaie unique entre 2027 et 2030"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66327",
@@ -3769,32 +3793,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-l-elan-haussier-se-prolonge-sous-l-impulsion-de-sonatel_66122",
     "title": "BRVM : L'élan haussier se prolonge sous l'impulsion de Sonatel"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66120",
-   "title": "Le Nigeria lance un projet de 1,6 milliard de dollars pour étendre son réseau de fibre optique",
-   "summary": "Le pays le plus peuplé d'Afrique mobilise 1,6 milliard USD pour déployer 90 000 km de fibre optique supplémentaires et porter son réseau à 120 000 km d'ici 2030.",
-   "body": [
-    "Le Nigeria s'apprête à investir 1,6 milliard de dollars, l'équivalent de 929 milliards de francs CFA, dans l'agrandissement de son infrastructure numérique terrestre. Ce vaste plan vise à ajouter 90 000 kilomètres de lignes de fibre optique pour atteindre un total de 120 000 kilomètres à travers le pays.",
-    "Pour mener à bien ce chantier, une société dédiée baptisée Bridge Open Access Ltd. a été mise en place. L'État détiendra une part allant de 25 % à 49 % du capital, le reste étant financé par des acteurs privés. Des discussions sont menées avec des bailleurs internationaux tels que la Banque mondiale, la Banque africaine de développement et la Banque européenne pour la reconstruction et le développement, tandis qu'une sélection est en cours pour retenir environ six opérateurs télécoms parmi onze candidats.",
-    "Aujourd'hui, le réseau existant ne couvre qu'un quart des besoins de cette nation de près de 238 millions d'habitants, laissant plus de 20 millions de personnes sans accès adéquat à Internet. Les travaux permettront de faire progresser le taux de pénétration du haut débit jusqu'à 9 % d'ici 2030, tout en améliorant les connexions transfrontalières avec cinq pays voisins : le Tchad, le Niger, le Burkina Faso, le Cameroun et le Bénin.",
-    "Le calendrier de réalisation s'étendra par étapes, avec une première tranche de 3 187 kilomètres attendue pour septembre 2027, avant l'achèvement global du programme prévu à l'horizon 2030."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66120",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-03T16:17:00Z",
-   "writtenAt": "2026-12-03T16:30:27.772Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/nigeria-un-projet-de-1-6-milliard-usd-pour-etendre-le-reseau-de-fibre-optique-a-120-000-km_66120",
-    "title": "Nigeria : Un projet de 1,6 milliard USD pour étendre le réseau de fibre optique à 120 000 km"
    },
    "rewritten": true
   }
