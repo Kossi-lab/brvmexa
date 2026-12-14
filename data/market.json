@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-14T14:00:22.152Z",
+ "updatedAt": "2026-12-14T14:03:18.471Z",
  "sessionDate": "2026-12-14",
- "sessionTime": "13:45",
+ "sessionTime": "14:01",
  "source": "brvm.org",
- "transactionsValue": 1866462529,
- "capitalisationActions": 18993649449720,
+ "transactionsValue": 1896519132,
+ "capitalisationActions": 18954933543305,
  "capitalisationBonds": 13354181567943,
  "advancing": 11,
- "declining": 26,
- "unchanged": 11,
- "totalVolume": 641579,
+ "declining": 27,
+ "unchanged": 10,
+ "totalVolume": 686304,
  "gainers": [
   {
    "symbol": "ABJC",
@@ -17,13 +17,6 @@
    "close": 2700,
    "change": 4.85,
    "volume": 1045
-  },
-  {
-   "symbol": "SPHC",
-   "shortName": "SAPH CI",
-   "close": 7745,
-   "change": 4.66,
-   "volume": 484
   },
   {
    "symbol": "ORAC",
@@ -40,27 +33,41 @@
    "volume": 282
   },
   {
+   "symbol": "SPHC",
+   "shortName": "SAPH CI",
+   "close": 7550,
+   "change": 2.03,
+   "volume": 485
+  },
+  {
    "symbol": "NSBC",
    "shortName": "NSIA Banque CI",
-   "close": 16895,
-   "change": 1.78,
-   "volume": 448
+   "close": 16850,
+   "change": 1.51,
+   "volume": 457
   }
  ],
  "losers": [
   {
-   "symbol": "ONTBF",
-   "shortName": "Onatel Burkina Faso",
-   "close": 2705,
-   "change": -6.56,
-   "volume": 830
+   "symbol": "SHEC",
+   "shortName": "Vivo Energy CI",
+   "close": 1850,
+   "change": -6.8,
+   "volume": 3275
   },
   {
    "symbol": "BOAN",
    "shortName": "BOA Niger",
    "close": 4205,
    "change": -6.14,
-   "volume": 3040
+   "volume": 4644
+  },
+  {
+   "symbol": "SDSC",
+   "shortName": "Africa Global Logistics CI",
+   "close": 2300,
+   "change": -5.15,
+   "volume": 3558
   },
   {
    "symbol": "SLBC",
@@ -70,18 +77,11 @@
    "volume": 102
   },
   {
-   "symbol": "SDSC",
-   "shortName": "Africa Global Logistics CI",
-   "close": 2310,
-   "change": -4.74,
-   "volume": 3405
-  },
-  {
-   "symbol": "SAFC",
-   "shortName": "SAFCA CI",
-   "close": 3000,
-   "change": -3.38,
-   "volume": 2776
+   "symbol": "FTSC",
+   "shortName": "Filtisac CI",
+   "close": 1505,
+   "change": -4.75,
+   "volume": 1047
   }
  ],
  "mostActive": [
@@ -90,35 +90,35 @@
    "shortName": "Sonatel",
    "close": 3925,
    "change": 0.64,
-   "volume": 351851
+   "volume": 352199
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 37150,
-   "change": -0.59,
-   "volume": 2489
+   "close": 36650,
+   "change": -1.93,
+   "volume": 2665
   },
   {
    "symbol": "BOAC",
    "shortName": "BOA Côte d’Ivoire",
    "close": 11695,
    "change": 0.17,
-   "volume": 4527
+   "volume": 4531
   },
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
-   "close": 8090,
-   "change": 1.25,
-   "volume": 4924
+   "close": 8095,
+   "change": 1.31,
+   "volume": 4999
   },
   {
    "symbol": "TTLS",
    "shortName": "TotalEnergies Marketing Sénégal",
    "close": 3500,
    "change": 0,
-   "volume": 9459
+   "volume": 9524
   }
  ]
 }
