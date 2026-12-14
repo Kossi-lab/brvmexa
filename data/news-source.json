@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-14T14:30:30.227Z",
+ "updatedAt": "2026-12-14T14:46:15.352Z",
  "items": [
+  {
+   "id": "sika-66348",
+   "title": "Côte d’Ivoire : Entre chômage, déclassement et faibles revenus, le difficile parcours d’insertion des migrants",
+   "summary": "Quitter sa région ou son pays ne garantit pas nécessairement une amélioration de sa situation professionnelle. Pour cer...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-entre-chomage-declassement-et-faibles-revenus-le-difficile-parcours-dinsertion-des-migrants_66348",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-14T14:26:00Z",
+   "symbols": [],
+   "status": "skip",
+   "tries": 1
+  },
   {
    "id": "sika-66347",
    "title": "Niger : Le FMI approuve un nouveau financement de 120 milliards FCFA sur 38 mois",
@@ -1595,8 +1609,8 @@
    "symbols": [
     "SIVC"
    ],
-   "status": "new",
-   "tries": 0
+   "status": "skip",
+   "tries": 1
   },
   {
    "id": "gn-1flkopz",
@@ -4313,22 +4327,6 @@
     "CBIBF"
    ],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "gn-630xb3",
-   "title": "Coris Bank Bénin ouvre 20 % de son capital aux investisseurs, devenez actionnaire à partir de 4500 FCFA",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTFZIcjRUVWpmRGVZQmF0MjNqanozQmM5UTVDdXkyM0txQ19WZG00UFJ6bUdnQ1d5eDJhMDJtR0k4ZWtBUmZsUEFJSVlDSjQwdVpKd3VrNE1fb0lmRjdrUXV5bnFFcVJlSEx2VVdRdG1zeEZaOEFxODlPWG02UUdzOHJteFp2TmlxdDJqVTNYbldLLTZ3bkhSYWZfemsySzZ5UThzcUdlajc4dEpyRkdFTEo5c0NFNlVVN2NqWU5vaDJnT0FCSlNVSktVX0pnMEwtLXVYR3N2bFBJdjkxcDFYblBfRQ?oc=5",
-   "image": null,
-   "source": "Banouto.bj",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-24T17:06:03.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
    "tries": 1
   }
  ]
