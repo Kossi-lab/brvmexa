@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 11 décembre 2026
 
-> Script généré automatiquement le 2026-12-14 à 00:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (465 mots).
+> Script généré automatiquement le 2026-12-14 à 00:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (449 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 11 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
 Servair Abidjan signe la meilleure performance du jour.
-Et dans l’actualité : Le Bénin voit sa note souveraine relevée à BB- par l'agence Fitch Ratings.
+Et dans l’actualité : BRVM Academy : la Bourse régionale renforce son engagement dans la formation.
 
 ## 0:30 · La séance
 
@@ -33,8 +33,8 @@ La valeur la plus échangée du jour est Sonatel, avec 112 402 titres, à 3 900 
 ## 2:00 · L’actualité du jour
 
 Dans l’actualité du jour :
+BRVM Academy : la Bourse régionale renforce son engagement dans la formation. La Bourse régionale des valeurs mobilières lance une initiative pédagogique baptisée BRVM Academy pour favoriser l'apprentissage des mécanismes boursiers.
 Le Bénin voit sa note souveraine relevée à BB- par l'agence Fitch Ratings. Fitch Ratings a rehaussé la note souveraine du Bénin à « BB- » avec une perspective stable, saluant la discipline budgétaire et les perspectives de croissance soutenues du pays.
-Nigeria : La SFI appelle à mobiliser les capitaux privés pour soutenir les PME. Face à un déficit de financement de 100 milliards de dollars pour les PME nigérianes, la Société financière internationale préconise une implication accrue du secteur privé pour stimuler l'emploi et la croissance.
 
 ## 3:15 · Le mot de la fin
 

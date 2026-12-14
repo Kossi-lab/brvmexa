@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T00:00:38.082Z",
+ "updatedAt": "2026-12-14T00:15:23.699Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1e8bphq",
+   "title": "BRVM Academy : la Bourse régionale renforce son engagement dans la formation",
+   "summary": "La Bourse régionale des valeurs mobilières lance une initiative pédagogique baptisée BRVM Academy pour favoriser l'apprentissage des mécanismes boursiers.",
+   "body": [
+    "Dans une démarche visant à accroître les compétences sur le marché financier, la Bourse régionale des valeurs mobilières a officiellement inauguré son programme BRVM Academy.",
+    "Ce projet, rendu public le 14 décembre 2026, illustre la volonté de l'institution de miser sur l'éducation financière pour accompagner le développement de ses activités."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1e8bphq",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-14T00:05:08.000Z",
+   "writtenAt": "2026-12-14T00:15:23.696Z",
+   "symbols": [],
+   "origin": {
+    "name": "Afrimag",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCcjZjd3BmT3RIT0NlMnkwX1NFOGJxRGpZcFlhUkd1Z05oMFlxVXBsT3hTa2JpQnpsTDRJLTA5SnFUNGFPT0dEU2xJNVBLXzV5UlhMUmE0YXVidExQdUdmaWF1dzJZWVFxWDBUam5Qa0s4R0o4?oc=5",
+    "title": "BRVM Academy : la Bourse régionale mise sur la formation"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1h9h90y",
@@ -3770,30 +3794,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/niger-le-fmi-debloque-33-millions-usd-et-prepare-un-nouveau-programme-de-203-millions-usd_66106",
     "title": "Niger : Le FMI débloque 33 millions USD et prépare un nouveau programme de 203 millions USD"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-ydlc8p",
-   "title": "AFINHAB réalise une double cotation historique à la BRVM et à la Bourse de Luxembourg",
-   "summary": "L'institution AFINHAB marque une étape inédite en Afrique de l'Ouest en introduisant son second emprunt social simultanément sur les places boursières d'Abidjan et de Luxembourg.",
-   "body": [
-    "Ce 3 décembre 2026, AFINHAB a franchi une nouvelle étape stratégique avec le lancement de son deuxième « Social Bond ». Cette opération se distingue par une double cotation, une première pour un émetteur d'Afrique de l'Ouest, reliant ainsi la Bourse régionale des valeurs mobilières (BRVM) au marché luxembourgeois.",
-    "Cette initiative témoigne de la volonté de l'institution de diversifier ses canaux de financement tout en renforçant sa visibilité internationale. En choisissant de porter cet emprunt social sur deux places financières majeures, AFINHAB confirme son engagement dans le développement d'instruments financiers à impact."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-ydlc8p",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-03T09:20:03.000Z",
-   "writtenAt": "2026-12-03T09:30:27.165Z",
-   "symbols": [],
-   "origin": {
-    "name": "Financial Afrik",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVUtJSDVGSE5rQ2lVS0ZUQlg5cUl4SWNsY0NrVGZhLS1fTDNHSkF0T1hRaXhIMmFBenZZa2RrUDNNVUd4OFEwaUoxTy1VemVJZHkybERsWENJd1ZxamRrTW94UDV6QTB2ZVAxLVMzNWJwNTE4YnBVQkJ5d3ZGcEctMkFNanFlVVNHVFlITFhmWktwbDR6T1lEQTI3TkZmRm5KWmpHRERvVWd3aWgtRXNSNHNuZmhFZUhMVWhMMmFTUlRXSkloTkxoSE9NcmY0bF9qamVVSmZBN3N2YW11OGFEY3BBVUZTUTJIOFhlcllOazJOT25pRWpQSzBjTk9xaW1KWWd4SmFpTUdYZw?oc=5",
-    "title": "AFINHAB réussit la double cotation de son deuxième Social Bond à la BRVM et à la Bourse de Luxembourg, une première en Afrique de l’Ouest"
    },
    "rewritten": true
   }

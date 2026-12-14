@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-14T00:00:38.074Z",
+ "updatedAt": "2026-12-14T00:15:23.696Z",
  "items": [
+  {
+   "id": "gn-1e8bphq",
+   "title": "BRVM Academy : la Bourse régionale mise sur la formation",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCcjZjd3BmT3RIT0NlMnkwX1NFOGJxRGpZcFlhUkd1Z05oMFlxVXBsT3hTa2JpQnpsTDRJLTA5SnFUNGFPT0dEU2xJNVBLXzV5UlhMUmE0YXVidExQdUdmaWF1dzJZWVFxWDBUam5Qa0s4R0o4?oc=5",
+   "image": null,
+   "source": "Afrimag",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-14T00:05:08.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1h9h90y",
    "title": "BRVM : Brice Kouao analyse la baisse du marché dans le podcast Entrepreneur State Of Africa",
@@ -4317,20 +4331,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-24T10:03:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-n56ksx",
-   "title": "Bourse : Africa Diamond Invest obtient l’homologation de ses tarifs au Togo",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR1N1MURnVDdjb3YyWmJMemFDVXUwUF8yWGdOa0ZQVTJNaVJ1dTh3SF9vWlZXbjhrTWtSRC11bWM3WkFDa1pXbklSdkxVMTJaRVhHcUJfTmZ0OGtQYlJwejZ1QTFCam5QR1VWWi1TZDVpMFFsOFFWa1Zvcm9pd0xOajc4Zk1kZzRuTUR5NFJxQndzNU0xbGpGT1pwcFRpREhjOExtS1lBSVBOd1d5VlJRWVJlNTNmN3NlR0UwYkx4dXdQUjBqU0dj?oc=5",
-   "image": null,
-   "source": "Togo First",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-24T09:42:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
