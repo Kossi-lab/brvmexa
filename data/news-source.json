@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-14T16:00:32.083Z",
+ "updatedAt": "2026-12-14T16:15:28.953Z",
  "items": [
+  {
+   "id": "sika-66351",
+   "title": "Bloomfield maintient les notes ‘’A+’’ et ‘’A1−‘’ de la Loterie nationale du Bénin, portée par une trésorerie solide",
+   "summary": "La solidité financière de la Loterie nationale du Bénin (LNB S.A.) conserve la confiance de Bloomfield Investment Corpo...",
+   "url": "https://www.sikafinance.com/marches/bloomfield-maintient-les-notes-a-et-a1%E2%88%92-de-la-loterie-nationale-du-benin-portee-par-une-tresorerie-solide_66351",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T16:09:00Z",
+   "symbols": [
+    "LNBB"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66349",
    "title": "Après Lagos, Dangote débarque à la bourse du Botswana avec une opération de 10 millions USD",
@@ -4309,20 +4325,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-24T17:22:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65921",
-   "title": "BRVM : La pression retombe d’un cran, TotalEnergies Marketing CI s’illustre",
-   "summary": "La BRVM achève la séance de ce mardi dans une dynamique nettement plus calme que celle observée à l'ouverture de ...",
-   "url": "https://www.sikafinance.com/marches/brvm-la-pression-retombe-dun-cran-totalenergies-marketing-ci-sillustre_65921",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-24T17:12:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

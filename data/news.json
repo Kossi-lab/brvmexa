@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T16:00:32.085Z",
+ "updatedAt": "2026-12-14T16:15:28.955Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66351",
+   "title": "Bloomfield confirme la notation financière de la Loterie nationale du Bénin",
+   "summary": "L'agence Bloomfield maintient les notes « A+ » et « A1- » de la Loterie nationale du Bénin, saluant la solidité de sa trésorerie et son faible niveau d'endettement.",
+   "body": [
+    "L'agence Bloomfield Investment Corporation a renouvelé sa confiance envers la Loterie nationale du Bénin (LNB S.A.). La société, cotée à la BRVM, conserve ses notes de crédit « A+ » à long terme et « A1- » à court terme, assorties d'une perspective stable pour la période allant d'août 2026 à juillet 2027. Cette évaluation souligne la robustesse des liquidités de l'entreprise ainsi qu'un endettement financier limité.",
+    "Le bilan au 31 décembre 2025 illustre cette santé financière, avec des disponibilités atteignant 7,98 milliards FCFA, contre 5,70 milliards FCFA l'année précédente, tandis que les dettes financières se sont maintenues à 562 millions FCFA. Malgré un résultat net en retrait à 4,62 milliards FCFA contre 7,18 milliards FCFA en 2024, le résultat d'exploitation a progressé, passant de 4,56 milliards à 6,38 milliards FCFA. Ces indicateurs, couplés à une réorganisation du recouvrement des mises, confortent la capacité de l'opérateur à respecter ses engagements financiers."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66351",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T16:09:00Z",
+   "writtenAt": "2026-12-14T16:15:28.952Z",
+   "symbols": [
+    "LNBB"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/bloomfield-maintient-les-notes-a-et-a1%E2%88%92-de-la-loterie-nationale-du-benin-portee-par-une-tresorerie-solide_66351",
+    "title": "Bloomfield maintient les notes ‘’A+’’ et ‘’A1−‘’ de la Loterie nationale du Bénin, portée par une trésorerie solide"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66349",
@@ -3756,30 +3782,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-pres-de-60-milliards-fcfa-de-lafd-pour-la-mobilite-urbaine-et-la-prevision-des-risques-climatiques_66132",
     "title": "Côte d’Ivoire : Près de 60 milliards FCFA de l’AFD pour la mobilité urbaine et la prévision des risques climatiques"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66133",
-   "title": "La BCEAO lance son programme de stages 2027 pour les étudiants de l'UMOA",
-   "summary": "La Banque centrale des États de l'Afrique de l'Ouest invite les étudiants en Master 2 à postuler pour son programme de stages 2027 avant le 31 décembre 2026.",
-   "body": [
-    "La BCEAO propose aux étudiants de l'Union monétaire ouest-africaine (UMOA) une opportunité d'immersion professionnelle au sein de ses services. Ce programme, ouvert aux candidats de 26 ans au plus inscrits en deuxième année de Master, couvre des domaines variés allant de l'économie et la finance aux fonctions supports comme l'informatique ou la comptabilité. Les dossiers doivent être déposés en ligne sur le site officiel de l'institution avant le 31 décembre 2026 à 13h00 TU.",
-    "Les stagiaires sélectionnés, dont les candidatures féminines sont particulièrement encouragées, seront accueillis au siège à Dakar ou dans les agences principales pour une période de trois à six mois. Outre une indemnité mensuelle, ils bénéficieront d'un accès aux infrastructures sociales de la Banque. Les frais de déplacement et d'hébergement restent à la charge des participants, qui devront également fournir une assurance maladie et responsabilité civile pour valider leur convention de stage."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66133",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T08:56:00Z",
-   "writtenAt": "2026-12-04T09:15:30.996Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/uemoa-la-bceao-ouvre-les-candidatures-a-son-programme-de-stages-2027_66133",
-    "title": "UEMOA : La BCEAO ouvre les candidatures à son programme de stages 2027"
    },
    "rewritten": true
   }
