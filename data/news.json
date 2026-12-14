@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T13:00:40.345Z",
+ "updatedAt": "2026-12-14T13:15:48.294Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66339",
+   "title": "Sénégal : ce qu'il faut retenir de la réforme du Code général des impôts",
+   "summary": "Validé en Conseil des ministres le 10 décembre 2026, le nouveau projet de Code général des impôts sénégalais vise à élargir l'assiette fiscale tout en favorisant l'emploi des jeunes et l'investissement.",
+   "body": [
+    "Le gouvernement sénégalais ambitionne de porter la pression fiscale, actuellement estimée à 18 % du PIB, vers la norme communautaire de 20 %. Fruit d'une concertation de vingt mois, ce projet s'inscrit dans la stratégie Sénégal 2050 et prévoit une refonte majeure du Code général des impôts. L'objectif est de simplifier les démarches administratives en regroupant onze textes distincts au sein d'un document unique, tout en modernisant la collecte via la dématérialisation des procédures.",
+    "La réforme cible particulièrement le secteur numérique, en imposant les entreprises étrangères ayant une présence significative dans le pays et en instaurant une contribution sur le chiffre d'affaires des opérateurs de monnaie électronique. Parallèlement, le texte encourage l'emploi des jeunes de moins de 30 ans en allégeant les charges patronales et soutient des secteurs prioritaires comme l'industrie pharmaceutique, la recherche et la responsabilité sociale des entreprises.",
+    "Enfin, le projet élargit l'assiette fiscale à divers domaines, incluant les professions libérales, les droits d'auteur et le patrimoine foncier. Des mesures environnementales, telles qu'une taxe sur la pollution automobile compensée par des avantages pour les véhicules électriques, complètent ce dispositif. La réussite de cette réforme reposera sur l'efficacité de l'administration à recouvrer ces nouvelles recettes, dont le montant global n'a pas encore été chiffré."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66339",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T13:00:00Z",
+   "writtenAt": "2026-12-14T13:15:34.320Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/senegal-les-grandes-lignes-de-la-nouvelle-reforme-fiscale_66339",
+    "title": "Sénégal : Les grandes lignes de la nouvelle réforme fiscale"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66337",
@@ -3759,31 +3784,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
     "title": "Setao Côte d'Ivoire (STAC) — BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66128",
-   "title": "Loftyinc Capital mobilise 60 millions USD pour propulser 20 startups africaines",
-   "summary": "Le fonds Alpha de Loftyinc Capital atteint 60 millions USD pour financer au moins 20 jeunes entreprises innovantes d'ici 2029.",
-   "body": [
-    "La société Loftyinc Capital a finalisé la levée de son fonds Alpha à hauteur de 60 millions USD, ce qui équivaut à environ 36,2 milliards FCFA. Cette ressource financière a pour ambition d'accompagner au moins 20 startups africaines prometteuses d'ici 2029, en facilitant leur transition entre la phase de lancement et l'obtention de tours de table ultérieurs.",
-    "Pour chaque investissement, la structure prévoit des montants moyens avoisinant 1 million USD, pouvant atteindre 2 millions USD pour les projets les plus rentables. De plus, 40 % de l'enveloppe totale sont mis de côté afin de financer des tours de suivi, ciblant des domaines clés comme la logistique, la mobilité urbaine, la cybersécurité et les services aux entreprises.",
-    "Initié en 2023, ce véhicule d'investissement rassemble désormais 38 commanditaires de renom, comprenant des fonds souverains et des institutions financières internationales. Cette enveloppe dépasse largement le précédent fonds de 14 millions USD, s'appuyant sur l'expérience d'un gestionnaire qui affiche déjà plus de 150 participations à son actif sur le continent."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66128",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-03T17:34:00Z",
-   "writtenAt": "2026-12-03T17:45:29.157Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/loftyinc-capital-leve-60-millions-usd-pour-financer-linnovation-africaine-dans-la-mobilite-la-logistique-et-la-cybersecurite_66128",
-    "title": "Loftyinc Capital lève 60 millions USD pour financer l’innovation africaine dans la mobilité, la logistique et la cybersécurité"
    },
    "rewritten": true
   }

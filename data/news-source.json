@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-14T13:00:40.343Z",
+ "updatedAt": "2026-12-14T13:15:48.292Z",
  "items": [
+  {
+   "id": "sika-66339",
+   "title": "Sénégal : Les grandes lignes de la nouvelle réforme fiscale",
+   "summary": "Adopté en Conseil des ministres le 10 décembre 2026, le projet de nouveau Code général des impôts élargit la base...",
+   "url": "https://www.sikafinance.com/marches/senegal-les-grandes-lignes-de-la-nouvelle-reforme-fiscale_66339",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T13:00:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66338",
    "title": "Afrique : La BAD engage 250 millions USD dans le développement des transports verts",
@@ -13,7 +27,7 @@
    "publishedAt": "2026-12-14T12:14:00Z",
    "symbols": [],
    "status": "new",
-   "tries": 2
+   "tries": 3
   },
   {
    "id": "sika-66337",
@@ -4315,22 +4329,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-24T16:57:11.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1r6k7i4",
-   "title": "Bénin : Coris Bank International ouvre son capital au public à partir de 4 700 FCFA",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGZSRVhBcDVOYlVmZFducW5aX1JxLUtjQi10c2xSdG5yTTBiU0N3ZzJ4bXJ5cUhIMkhBajlJS3JndnRqVF9YQndwVmZHc3MxSnpvOWpFaE1WaHJTWGU2YlQyM3pnUTRTem1IS2c5d3hGQ25jQWE0Y25RVjZEZGZCcVY1cTRsdVBwZ21yRzhxM3JaZW5NOEFKcm03LTZJUVBMalFPVGhLbzlidU9WQUpfMWZqWnVqU1dFV3BiUjhn?oc=5",
-   "image": null,
-   "source": "La Nouvelle Tribune",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-24T16:53:10.000Z",
    "symbols": [
     "CBIBF"
    ],

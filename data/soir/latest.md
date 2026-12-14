@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 14 décembre 2026
 
-> Script généré automatiquement le 2026-12-14 à 13:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (546 mots).
+> Script généré automatiquement le 2026-12-14 à 13:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (568 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,26 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 14 décembre 2026.
-Au programme ce soir : une BRVM en hausse.
+Au programme ce soir : une BRVM quasiment stable.
 Servair Abidjan signe la meilleure performance du jour.
 Et à la une : Solibra : une dynamique commerciale forte face au défi de la rentabilité.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 485 points, en hausse de 0,4 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en hausse de 0,2 %.
-Sur l’ensemble de la séance, 16 actions ont progressé, 23 ont reculé et 9 sont restées stables.
-Côté activité, environ 479 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,0 %, tandis que les Industriels ferme la marche, en baisse de 2,9 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en hausse de 0,07 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,03 %, et le BRVM Prestige en hausse de 0,4 %.
+Sur l’ensemble de la séance, 15 actions ont progressé, 20 ont reculé et 13 sont restées stables.
+Côté activité, environ 533 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,9 %, tandis que les Industriels ferme la marche, en baisse de 2,9 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Servair Abidjan gagne 4,9 % à 2 700 francs CFA.
-Suivent SAPH CI, en hausse de 4,1 %, et Orange Côte d’Ivoire, en hausse de 3,1 %.
-En bas du tableau, Onatel Burkina Faso cède 6,7 %, Société Ivoirienne de Banque 6,5 % et Africa Global Logistics CI 5,2 %.
-La valeur la plus échangée du jour est Sonatel, avec 27 744 titres, à 3 950 francs CFA, en hausse de 1,3 %.
+Suivent Orange Côte d’Ivoire, en hausse de 2,9 %, et SAFCA CI, en hausse de 2,7 %.
+En bas du tableau, Vivo Energy CI cède 6,8 %, Onatel Burkina Faso 6,7 % et BOA Côte d’Ivoire 5,8 %.
+La valeur la plus échangée du jour est Sonatel, avec 31 374 titres, à 3 930 francs CFA, en hausse de 0,8 %.
+À noter aussi : BOA Côte d’Ivoire, très échangée, recule de 5,8 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +38,8 @@ Le brasseur ivoirien Solibra a dévoilé ses résultats financiers ce 14 décemb
 Cette performance témoigne de la capacité de l'entreprise à accroître ses volumes de ventes sur le marché. Cette croissance des revenus confirme l'attractivité des produits de la société auprès des consommateurs ivoiriens.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Sénégal : ce qu'il faut retenir de la réforme du Code général des impôts. Validé en Conseil des ministres le 10 décembre 2026, le nouveau projet de Code général des impôts sénégalais vise à élargir l'assiette fiscale tout en favorisant l'emploi des jeunes et l'investissement.
 Intelligence artificielle : Dario Amodei défend la sécurité des modèles d'Anthropic. Le PDG d'Anthropic, Dario Amodei, assure que ses systèmes d'IA ne présentent pas de danger excessif, malgré les défis techniques et les inquiétudes persistantes sur leur fonctionnement interne.
-Le marché mondial du caoutchouc naturel atteint des niveaux records en octobre 2026. En octobre 2026, le cours du caoutchouc naturel a atteint des sommets pluriannuels, porté par une offre mondiale sous forte tension.
 
 ## 3:15 · Le mot de la fin
 
