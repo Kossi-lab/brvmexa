@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-14T13:15:48.292Z",
+ "updatedAt": "2026-12-14T13:30:35.747Z",
  "items": [
+  {
+   "id": "sika-66344",
+   "title": "BGFIBank exporte son école de management en RDC",
+   "summary": "BGFIBank étend ses activités de formation au-delà du Gabon avec l'ouverture à Kinshasa du premier campus interna...",
+   "url": "https://www.sikafinance.com/marches/bgfibank-exporte-son-ecole-de-management-en-rdc_66344",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T13:23:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66339",
    "title": "Sénégal : Les grandes lignes de la nouvelle réforme fiscale",
@@ -4317,22 +4331,6 @@
     "CBIBF"
    ],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "gn-qmzevy",
-   "title": "BRVM : Coris Bank Bénin met 20 % de son capital en vente à 4 700 FCFA l’action",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXBVNHhNY2tDdzRJUVhlSHVKMjFtcUp6NXZUSHdqbFkxQ0JiMFFVWWF6VFJWTDB6V2NBa3N5OVZDNTl6ZTdjWXhzT2lHTzB5ZkhqRm5rTXVjNm9XUkZIbG51NjlJT1BPZTRlRE9fUlVzbGFpcHBUQ1RGVmxzQ0cxMVJR?oc=5",
-   "image": null,
-   "source": "BENIN WEB TV",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-24T16:57:11.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
    "tries": 1
   }
  ]

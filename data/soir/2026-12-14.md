@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 14 décembre 2026
 
-> Script généré automatiquement le 2026-12-14 à 13:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (568 mots).
+> Script généré automatiquement le 2026-12-14 à 13:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (578 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 14 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
+Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
 Servair Abidjan signe la meilleure performance du jour.
 Et à la une : Solibra : une dynamique commerciale forte face au défi de la rentabilité.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en hausse de 0,07 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,03 %, et le BRVM Prestige en hausse de 0,4 %.
-Sur l’ensemble de la séance, 15 actions ont progressé, 20 ont reculé et 13 sont restées stables.
-Côté activité, environ 533 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,9 %, tandis que les Industriels ferme la marche, en baisse de 2,9 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 484 points, en hausse de 0,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,04 %, et le BRVM Prestige en hausse de 0,6 %.
+Sur l’ensemble de la séance, 11 actions ont progressé, 25 ont reculé et 12 sont restées stables.
+Côté activité, environ 580 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 1,5 %, tandis que les Industriels ferme la marche, en baisse de 2,9 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Servair Abidjan gagne 4,9 % à 2 700 francs CFA.
-Suivent Orange Côte d’Ivoire, en hausse de 2,9 %, et SAFCA CI, en hausse de 2,7 %.
+Dans le haut du tableau, Servair Abidjan gagne 5,2 % à 2 710 francs CFA.
+Suivent SAPH CI, en hausse de 4,7 %, et Orange Côte d’Ivoire, en hausse de 3,1 %.
 En bas du tableau, Vivo Energy CI cède 6,8 %, Onatel Burkina Faso 6,7 % et BOA Côte d’Ivoire 5,8 %.
-La valeur la plus échangée du jour est Sonatel, avec 31 374 titres, à 3 930 francs CFA, en hausse de 0,8 %.
+La valeur la plus échangée du jour est Sonatel, avec 34 228 titres, à 3 925 francs CFA, en hausse de 0,6 %.
 À noter aussi : BOA Côte d’Ivoire, très échangée, recule de 5,8 %.
 
 ## 2:00 · L’actualité du jour
@@ -38,8 +38,8 @@ Le brasseur ivoirien Solibra a dévoilé ses résultats financiers ce 14 décemb
 Cette performance témoigne de la capacité de l'entreprise à accroître ses volumes de ventes sur le marché. Cette croissance des revenus confirme l'attractivité des produits de la société auprès des consommateurs ivoiriens.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+BGFIBank déploie son école de management à Kinshasa pour renforcer le capital humain. Le groupe BGFIBank inaugure à Kinshasa le premier campus international de sa BGFI Business School, marquant une étape clé de son expansion régionale et de sa stratégie de formation.
 Sénégal : ce qu'il faut retenir de la réforme du Code général des impôts. Validé en Conseil des ministres le 10 décembre 2026, le nouveau projet de Code général des impôts sénégalais vise à élargir l'assiette fiscale tout en favorisant l'emploi des jeunes et l'investissement.
-Intelligence artificielle : Dario Amodei défend la sécurité des modèles d'Anthropic. Le PDG d'Anthropic, Dario Amodei, assure que ses systèmes d'IA ne présentent pas de danger excessif, malgré les défis techniques et les inquiétudes persistantes sur leur fonctionnement interne.
 
 ## 3:15 · Le mot de la fin
 

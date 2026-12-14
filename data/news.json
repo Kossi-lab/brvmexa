@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T13:15:48.294Z",
+ "updatedAt": "2026-12-14T13:30:35.749Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66344",
+   "title": "BGFIBank déploie son école de management à Kinshasa pour renforcer le capital humain",
+   "summary": "Le groupe BGFIBank inaugure à Kinshasa le premier campus international de sa BGFI Business School, marquant une étape clé de son expansion régionale et de sa stratégie de formation.",
+   "body": [
+    "Le président-directeur général du groupe, Henri-Claude Oyima, a officialisé le 10 décembre 2026 l'ouverture d'un campus de la BGFI Business School (BBS) à Kinshasa, dans le quartier Binza-Pigeon. Cet établissement, le premier hors du Gabon depuis sa création en 2008, proposera dès janvier 2027 des formations en présentiel en Banque-Assurance, accessibles via un concours d'entrée dont les candidatures sont attendues jusqu'au 17 décembre 2026.",
+    "Cette initiative s'aligne sur les objectifs du plan stratégique « BGFI 2030 », visant à soutenir la croissance de la filiale congolaise. En 2025, BGFIBank RDC a affiché une santé financière solide avec un résultat net en hausse de 96,8 % à 28,4 milliards CDF et un total de bilan atteignant 1 360 milliards CDF. Parallèlement à ses activités bancaires et de financement du secteur minier, la banque ambitionne désormais de former entre 800 et 1 000 jeunes par an sur son nouveau site kinois."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66344",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T13:23:00Z",
+   "writtenAt": "2026-12-14T13:30:35.746Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/bgfibank-exporte-son-ecole-de-management-en-rdc_66344",
+    "title": "BGFIBank exporte son école de management en RDC"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66339",
@@ -3758,32 +3782,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TU9WZUExelpvaEV5MlVDV0Y5blVQalVYRmVkWXFWUVVvS3RZUXctR1dObXR5di1GeFoyc2lTN0dmNTgzbEpYVGtWdVpod0FrS0Jfc0hCcmZGTmhYakpnNEZWM3Nrdw?oc=5",
     "title": "Air Liquide Côte d'Ivoire (SIVC) — BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1fn8wkf",
-   "title": "Actualité de la société Setao Côte d'Ivoire sur le marché boursier régional",
-   "summary": "La société Setao Côte d'Ivoire, cotée à la BRVM sous le mnémonique STAC, fait l'objet d'un suivi boursier en ce début de mois de décembre 2026.",
-   "body": [
-    "La valeur Setao Côte d'Ivoire, identifiée par le code STAC, est actuellement suivie par les analystes de la Bourse régionale des valeurs mobilières. Cette entreprise demeure une composante du marché financier de l'UEMOA.",
-    "Les investisseurs et observateurs du marché peuvent consulter les données relatives à ce titre pour suivre son évolution au sein de la cote officielle de la BRVM, conformément aux informations publiées ce 4 décembre 2026."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1fn8wkf",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-04T00:58:12.000Z",
-   "writtenAt": "2026-12-04T14:15:57.768Z",
-   "symbols": [
-    "STAC"
-   ],
-   "origin": {
-    "name": "Dabafinance",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
-    "title": "Setao Côte d'Ivoire (STAC) — BRVM"
    },
    "rewritten": true
   }
