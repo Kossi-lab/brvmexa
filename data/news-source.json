@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-14T11:45:35.739Z",
+ "updatedAt": "2026-12-14T12:00:52.203Z",
  "items": [
+  {
+   "id": "sika-66337",
+   "title": "IA : Pour le PDG d’Anthropic, aucun de ses modèles n’est ‘’trop dangereux’’ pour être commercialisé",
+   "summary": "Tout juste désigné personnalité de l'année 2026 par le magazine américain Time, Dario Amodei, directeur général d'Anthr...",
+   "url": "https://www.sikafinance.com/marches/ia-pour-le-pdg-danthropic-aucun-de-ses-modeles-nest-trop-dangereux-pour-etre-commercialise_66337",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T11:55:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66335",
    "title": "Congo : TotalEnergies cède à Perenco sa participation de 65 % dans deux champs pétroliers",
@@ -13,7 +27,7 @@
    "publishedAt": "2026-12-14T11:37:00Z",
    "symbols": [],
    "status": "new",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "sika-66333",
@@ -24,6 +38,20 @@
    "source": "Sika Finance",
    "category": "Marchés",
    "premium": true,
+   "publishedAt": "2026-12-14T11:26:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66336",
+   "title": "Sénégal : Creusement prononcé du solde de la balance commerciale de 284 milliards FCFA en octobre 2026",
+   "summary": "Au mois d'octobre 2026, les exportations du Sénégal s'établissent à 444,6 milliards de FCFA contre 566,0 milliards de F...",
+   "url": "https://www.sikafinance.com/marches/senegal-creusement-prononce-du-solde-de-la-balance-commerciale-de-284-milliards-fcfa-en-octobre-2026_66336",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
    "publishedAt": "2026-12-14T11:26:00Z",
    "symbols": [],
    "status": "done",
@@ -4307,34 +4335,6 @@
    "publishedAt": "2026-11-24T16:53:00Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65919",
-   "title": "Rrising African Content : De l’ambition du contenu local aux contrats, aux financements et aux résultats",
-   "summary": "Lancée à Abidjan à l'occasion du SIREXE 2026, Rising African Content (RAC) entend transformer la préférence africaine en...",
-   "url": "https://www.sikafinance.com/marches/rrising-african-content-de-lambition-du-contenu-local-aux-contrats-aux-financements-et-aux-resultats_65919",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-24T16:47:00Z",
-   "symbols": [],
-   "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "sika-65917",
-   "title": "Pays en développement : Le déficit de financement des PME atteint 4 000 milliards USD, soit 11% du PIB",
-   "summary": "Les petites entreprises pourraient être l'un des principaux réservoirs d'emplois des économies émergentes au cours de l...",
-   "url": "https://www.sikafinance.com/marches/pays-en-developpement-le-deficit-de-financement-des-pme-atteint-4-000-milliards-usd-soit-11-du-pib_65917",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-24T16:08:00Z",
-   "symbols": [],
-   "status": "skip",
    "tries": 1
   }
  ]
