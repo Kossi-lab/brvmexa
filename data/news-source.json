@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-14T18:30:31.881Z",
+ "updatedAt": "2026-12-14T18:45:28.407Z",
  "items": [
+  {
+   "id": "gn-eggoqc",
+   "title": "BRVM : pourquoi le régulateur enquête sur les placements éclair de Coris Bank",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUHFGX1hwc0x2ZjFpTWRhd2lhN2k4SmQ1VzdLTEFHSVpWZ3BXWTlsSGlRMWdXWTEtYnhyd0Z1dVJLYUF4ekZkZkI4ZUJnWkY0NDRDQVBPY2lRdlQzRkw1b3hGbkNfc3VSSEMtVEJ4SFQwYmwwOGN4b25VZllzWkpneVRsLVlVdHViQUx2UzBSRkRYU2M3QndVaVNuVElSaWZ4VEJxdEZRc1BpTTNmbEQxNUd3bkQ5SE1hd20xLVp1YWtCVVdZX3ZJa2hUX0U1aVk?oc=5",
+   "image": null,
+   "source": "Jeune Afrique",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-14T17:27:31.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66355",
    "title": "Arnold Yao, Chef de Département chez GNA Côte d’Ivoire/Cyber-risques : ‘’L'élément n°1 à vérifier dans son contrat d'assurance’’",
@@ -4309,20 +4325,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-25T08:47:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65928",
-   "title": "SIREXE 2026 / Électricité : Ferdinand Tra expose les solutions avancées de cyberprotection d'Orange Cloud & Cyber Solutions",
-   "summary": "Face à la digitalisation accélérée du réseau national d'électricité, Orange Cloud & Cyber Solutions (OCCS) accompag...",
-   "url": "https://www.sikafinance.com/marches/sirexe-2026-electricite-ferdinand-tra-expose-les-solutions-avancees-de-cyberprotection-d-orange-cloud-cyber-solutions_65928",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T08:32:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

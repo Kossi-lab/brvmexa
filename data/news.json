@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T18:30:31.884Z",
+ "updatedAt": "2026-12-14T18:45:28.410Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-eggoqc",
+   "title": "Le régulateur de la BRVM ouvre une enquête sur les activités de Coris Bank",
+   "summary": "L'autorité de régulation du marché financier régional a lancé des investigations concernant les opérations de placement rapide effectuées par l'établissement bancaire Coris Bank.",
+   "body": [
+    "Le régulateur de la BRVM s'intéresse de près aux pratiques de Coris Bank. Une enquête a été officiellement ouverte ce 14 décembre 2026 pour examiner les conditions de réalisation de ses placements dits « éclair ».",
+    "Cette procédure vise à faire la lumière sur ces transactions spécifiques menées par l'institution bancaire. Le marché financier régional reste attentif aux conclusions que livrera l'autorité de contrôle à l'issue de ses investigations."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-eggoqc",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-14T17:27:31.000Z",
+   "writtenAt": "2026-12-14T18:45:28.406Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "origin": {
+    "name": "Jeune Afrique",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUHFGX1hwc0x2ZjFpTWRhd2lhN2k4SmQ1VzdLTEFHSVpWZ3BXWTlsSGlRMWdXWTEtYnhyd0Z1dVJLYUF4ekZkZkI4ZUJnWkY0NDRDQVBPY2lRdlQzRkw1b3hGbkNfc3VSSEMtVEJ4SFQwYmwwOGN4b25VZllzWkpneVRsLVlVdHViQUx2UzBSRkRYU2M3QndVaVNuVElSaWZ4VEJxdEZRc1BpTTNmbEQxNUd3bkQ5SE1hd20xLVp1YWtCVVdZX3ZJa2hUX0U1aVk?oc=5",
+    "title": "BRVM : pourquoi le régulateur enquête sur les placements éclair de Coris Bank"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66355",
@@ -3765,30 +3791,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-labonnement-a-claude-ai-danthropic-taxe-a-18_66138",
     "title": "Côte d’Ivoire : L’abonnement à Claude AI d’Anthropic taxé à 18%"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66137",
-   "title": "Sénégal : le prix du kilogramme d'arachide maintenu à 305 FCFA pour la campagne 2026-2027",
-   "summary": "La campagne de commercialisation de l'arachide a débuté au Sénégal le 3 décembre 2026, avec un prix au producteur fixé à 305 FCFA le kilogramme et un encadrement strict des opérations.",
-   "body": [
-    "Lancée officiellement le 3 décembre 2026, la nouvelle saison de collecte de l'arachide au Sénégal se poursuivra jusqu'au 15 avril 2027. Un arrêté ministériel a reconduit le prix plancher de 305 FCFA par kilogramme, un tarif auquel s'ajouteront les frais de collecte définis par le Comité national interprofessionnel de l'arachide (Cnia). Toute transaction effectuée en dessous de ce seuil est interdite et expose les contrevenants à des sanctions légales.",
-    "Le dispositif mis en place impose une traçabilité rigoureuse, incluant l'obligation de criblage des graines et l'utilisation de lettres de voiture pour tout transport. Les collecteurs devront opérer exclusivement dans des points agréés, identifiés par un numéro unique, et transmettre des rapports hebdomadaires sur leurs activités. Par ailleurs, les exportations sont réservées aux opérateurs autorisés, sous réserve de contrôles de conformité et du respect des procédures de rapatriement des devises."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66137",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T11:18:00Z",
-   "writtenAt": "2026-12-04T11:30:23.703Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/senegal-le-kilogramme-darachide-fixe-a-305-fcfa-pour-la-campagne-de-commercialisation-2026-2027_66137",
-    "title": "Sénégal : Le kilogramme d’arachide fixé à 305 FCFA pour la campagne de commercialisation 2026-2027"
    },
    "rewritten": true
   }

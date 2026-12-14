@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 14 décembre 2026
 
-> Script généré automatiquement le 2026-12-14 à 18:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (557 mots).
+> Script généré automatiquement le 2026-12-14 à 18:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (554 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Le brasseur ivoirien Solibra a dévoilé ses résultats financiers ce 14 décemb
 Cette performance témoigne de la capacité de l'entreprise à accroître ses volumes de ventes sur le marché. Cette croissance des revenus confirme l'attractivité des produits de la société auprès des consommateurs ivoiriens.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Le régulateur de la BRVM ouvre une enquête sur les activités de Coris Bank. L'autorité de régulation du marché financier régional a lancé des investigations concernant les opérations de placement rapide effectuées par l'établissement bancaire Coris Bank.
 Assurance cyber : comment bien protéger son entreprise contre les risques numériques. Arnold Yao, expert chez GNA Côte d'Ivoire, met en garde les entreprises sur les limites des contrats d'hébergement et l'importance cruciale de vérifier les garanties liées aux pertes d'exploitation.
-Cybersécurité : le Nigeria renforce ses systèmes après une fuite de données. Le gouvernement nigérian a annoncé avoir repoussé des millions de cyberattaques en 2026, suite à la révélation de vulnérabilités dans ses systèmes de gestion des passeports et visas.
 
 ## 3:15 · Le mot de la fin
 
