@@ -1,6 +1,6 @@
 # BRVMexa Soir — lundi 14 décembre 2026
 
-> Script généré automatiquement le 2026-12-14 à 16:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-14 à 17:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (556 mots).
 
 ## 0:00 · Générique
@@ -37,8 +37,8 @@ Le brasseur ivoirien Solibra a dévoilé ses résultats financiers ce 14 décemb
 Cette performance témoigne de la capacité de l'entreprise à accroître ses volumes de ventes sur le marché. Cette croissance des revenus confirme l'attractivité des produits de la société auprès des consommateurs ivoiriens.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Cybersécurité : le Nigeria renforce ses systèmes après une fuite de données. Le gouvernement nigérian a annoncé avoir repoussé des millions de cyberattaques en 2026, suite à la révélation de vulnérabilités dans ses systèmes de gestion des passeports et visas.
 Bloomfield confirme la notation financière de la Loterie nationale du Bénin. L'agence Bloomfield maintient les notes « A+ » et « A1- » de la Loterie nationale du Bénin, saluant la solidité de sa trésorerie et son faible niveau d'endettement.
-Dangote Petroleum Refinery étend son actionnariat à la Bourse du Botswana. Après une introduction historique au Nigeria, le groupe Dangote poursuit son expansion financière en levant 10 millions de dollars sur le marché boursier botswanais via des certificats de dépôt.
 
 ## 3:15 · Le mot de la fin
 

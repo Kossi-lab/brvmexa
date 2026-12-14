@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-14T16:45:22.492Z",
+ "updatedAt": "2026-12-14T17:00:41.745Z",
  "items": [
+  {
+   "id": "sika-66354",
+   "title": "Le Nigeria affirme avoir bloqué 72 millions de tentatives de cyberattaques après une fuite de données",
+   "summary": "Olubunmi Tunji-Ojo, ministre nigérian de l'Intérieur Le ministre nigérian de l'Intérieur, Olubunmi Tunji-Ojo, a déc...",
+   "url": "https://www.sikafinance.com/marches/le-nigeria-affirme-avoir-bloque-72-millions-de-tentatives-de-cyberattaques-apres-une-fuite-de-donnees_66354",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T16:47:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66351",
    "title": "Bloomfield maintient les notes ‘’A+’’ et ‘’A1−‘’ de la Loterie nationale du Bénin, portée par une trésorerie solide",
@@ -186,6 +200,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-14T09:46:47.000Z",
+   "symbols": [
+    "ONTBF"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "sika-66327",
@@ -642,22 +672,6 @@
    ],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-11T08:00:00.000Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "gn-1q0qbcn",
@@ -4313,22 +4327,6 @@
     "CBIBF"
    ],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "gn-oxc567",
-   "title": "BRVM : Coris Bank Bénin ouvre son capital pour 19,19 milliards FCFA",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oSkZkTUo4dXE0SDNrSmNHcHJIVnNxZXRTSVJmLTFkS1ZrMUdVbGxlQ1ZBTzhmZnJrU1V1VHZuVlVvRXJhYmxjM2xKMlp4TU9NLVlFZFo3aGdBZmY2ZFk3dlFfd29pMnR2OHg4amRB?oc=5",
-   "image": null,
-   "source": "Bénin Web TV",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-24T18:02:47.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
    "tries": 1
   }
  ]
