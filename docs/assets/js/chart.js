@@ -171,7 +171,7 @@
       '<div class="cx-bar">' +
         '<div class="cx-seg" role="group" aria-label="Période">' + PERIODS.map(function (p) { return '<button type="button" data-period="' + p[0] + '">' + p[0] + '</button>'; }).join('') + '</div>' +
         '<div class="cx-seg" role="group" aria-label="Type de graphique">' +
-          '<button type="button" data-type="area" title="Aire">Aire</button><button type="button" data-type="line" title="Ligne">Ligne</button><button type="button" data-type="candle" title="Chandeliers japonais : ouverture, plus haut, plus bas, clôture">Bougies</button></div>' +
+          '<button type="button" data-type="area" title="Aire">Aire</button><button type="button" data-type="line" title="Ligne">Ligne</button><button type="button" data-type="candle" title="Chandeliers japonais : ouverture, plus haut, plus bas, clôture">Bougies</button><button type="button" data-type="ha" title="Heikin Ashi : chandeliers lissés qui font ressortir la tendance">Heikin Ashi</button></div>' +
         '<details class="cx-menu"><summary>Indicateurs</summary><div class="cx-pop">' +
           IND.map(function (x) { return '<label><input type="checkbox" data-ind="' + x[0] + '"' + (x[2] ? ' checked' : '') + '> ' + esc(x[1]) + '</label>'; }).join('') + '</div></details>' +
         '<label class="cx-cmp"><span class="screen-reader-text">Comparer avec</span><select data-compare><option value="">Comparer…</option>' +
@@ -260,12 +260,29 @@
       if (!b.traded) { row.color = C.flat; row.borderColor = C.flat; row.wickColor = C.flat; }
       return row;
     }));
+    // Heikin Ashi (« barre moyenne ») : chandeliers lissés, calculés à partir des vraies séances.
+    //   clôture HA = (O + H + B + C) / 4 ; ouverture HA = moyenne de l'ouverture et de la clôture HA précédentes
+    //   (1re séance : (O + C) / 2) ; plus haut HA = max(H, ouv. HA, clôt. HA) ; plus bas HA = min(B, ouv. HA, clôt. HA).
+    // Une séance sans échange compte avec O = H = B = C = cours de référence. Bougie verte si clôt. HA ≥ ouv. HA.
+    // Le cours affiché sur l'échelle reste le vrai dernier cours (la clôture HA est une moyenne, pas un prix traité).
+    var ha = [];
+    bars.forEach(function (b, i) {
+      var c = (b.open + b.high + b.low + b.close) / 4;
+      var o = i ? (ha[i - 1].open + ha[i - 1].close) / 2 : (b.open + b.close) / 2;
+      ha.push({ open: o, close: c, high: Math.max(b.high, o, c), low: Math.min(b.low, o, c), traded: b.traded });
+    });
+    S.ha = chart.addCandlestickSeries({
+      upColor: C.up, downColor: C.down, borderVisible: true, borderUpColor: C.up, borderDownColor: C.down,
+      wickVisible: true, wickUpColor: C.up, wickDownColor: C.down, lastValueVisible: false, priceLineVisible: false, visible: false
+    });
+    S.ha.setData(pts.map(function (p, i) { var h = ha[i]; return { time: p.d, open: h.open, high: h.high, low: h.low, close: h.close }; }));
+    if (pts.length) S.ha.createPriceLine({ price: pts[pts.length - 1].c, color: pts.length > 1 && pts[pts.length - 1].c < pts[pts.length - 2].c ? C.down : C.up, lineWidth: 1, lineStyle: 2, axisLabelVisible: true, title: '' });
     S.vol = chart.addHistogramSeries({ priceScaleId: 'vol', priceFormat: { type: 'volume' }, lastValueVisible: false, priceLineVisible: false });
     chart.priceScale('vol').applyOptions({ scaleMargins: { top: 0.82, bottom: 0 } });
     // Volume : coloré selon la variation du jour (aire, ligne) ou selon la bougie (chandeliers), comme sur TradingView
     var volData = function (candle) {
       return pts.map(function (p, i) {
-        var dn = candle ? bars[i].close < bars[i].open : (i && p.c < pts[i - 1].c);
+        var dn = candle === 'ha' ? ha[i].close < ha[i].open : candle ? bars[i].close < bars[i].open : (i && p.c < pts[i - 1].c);
         return { time: p.d, value: p.v || 0, color: dn ? 'rgba(240,82,107,.38)' : 'rgba(22,196,127,.38)' };
       });
     };
@@ -358,13 +375,20 @@
         return j % 2 ? acc : acc + '<span title="' + { O: 'Ouverture', H: 'Plus haut', B: 'Plus bas', C: 'Clôture' }[v] + '"><small>' + v + '</small><b class="num ' + cls + '">' + price(a[j + 1]) + '</b></span>';
       }, '');
     }
+    // Légende Heikin Ashi : valeurs lissées + vrai cours de clôture de la séance
+    function haLeg(k) {
+      var h = ha[k], cls = h.close >= h.open ? 'up' : 'down';
+      return ['O', h.open, 'H', h.high, 'B', h.low, 'C', h.close].reduce(function (acc, v, j, a) {
+        return j % 2 ? acc : acc + '<span title="Heikin Ashi · ' + { O: 'ouverture', H: 'plus haut', B: 'plus bas', C: 'clôture' }[v] + ' lissé(e)"><small>HA ' + v + '</small><b class="num ' + cls + '">' + price(a[j + 1]) + '</b></span>';
+      }, '') + '<span title="Vrai cours de clôture de la séance"><small>Cours</small><b class="num">' + price(pts[k].c) + '</b></span>' + (h.traded ? '' : '<span><small>Sans échange</small></span>');
+    }
     function legend(i) {
       var k = i == null ? pts.length - 1 : i, p = pts[k], prev = k ? pts[k - 1].c : null;
       var ch = prev ? (p.c / prev - 1) * 100 : null, vc = visibleChange();
       var item = function (l, v, cls) { return '<span><small>' + l + '</small><b class="num ' + (cls || '') + '">' + v + '</b></span>'; };
       var ma = function (key, label, color) { return on[key] && data[key][k] != null ? '<span><small style="color:' + color + '">' + label + '</small><b class="num">' + price(data[key][k]) + '</b></span>' : ''; };
       legendEl.innerHTML = '<span class="cx-name">' + esc(opts.name) + ' <em>' + esc(opts.sym) + '</em></span>' +
-        item('Séance', dateFr(p.d)) + (type === 'candle' ? ohlc(k) : item('Ouv.', price(p.o)) + item('Clôt.', price(p.c))) +
+        item('Séance', dateFr(p.d)) + (type === 'candle' ? ohlc(k) : type === 'ha' ? haLeg(k) : item('Ouv.', price(p.o)) + item('Clôt.', price(p.c))) +
         item('Var.', (ch != null && prev ? (p.c - prev > 0 ? '+' : '') + price(p.c - prev) + ' (' + pct(ch) + ')' : pct(ch)), ch > 0 ? 'up' : ch < 0 ? 'down' : '') +
         item('Volume', tidy(nf0.format(p.v || 0))) +
         item('Sur la période', pct(vc), vc > 0 ? 'up' : vc < 0 ? 'down' : '') +
@@ -416,8 +440,8 @@
 
     // Affichage
     function applyType() {
-      ['area', 'line', 'candle'].forEach(function (k) { S[k].applyOptions({ visible: k === type }); });
-      S.vol.setData(volData(type === 'candle'));
+      ['area', 'line', 'candle', 'ha'].forEach(function (k) { S[k].applyOptions({ visible: k === type }); });
+      S.vol.setData(volData(type === 'ha' ? 'ha' : type === 'candle'));
       legend();
       if (typeof draw !== 'undefined' && draw) draw.redraw();
       root.querySelectorAll('[data-type]').forEach(function (b) { b.classList.toggle('is-on', b.getAttribute('data-type') === type); });
