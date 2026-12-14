@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T16:15:28.955Z",
+ "updatedAt": "2026-12-14T16:30:35.584Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -58,6 +58,38 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/bloomfield-maintient-les-notes-a-et-a1%E2%88%92-de-la-loterie-nationale-du-benin-portee-par-une-tresorerie-solide_66351",
     "title": "Bloomfield maintient les notes ‘’A+’’ et ‘’A1−‘’ de la Loterie nationale du Bénin, portée par une trésorerie solide"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66352",
+   "title": "La BRVM entame la semaine en hausse malgré une activité dominée par Sonatel",
+   "summary": "La Bourse régionale clôture la séance du 14 décembre 2026 en territoire positif, portée par les indices principaux, bien que la majorité des titres cotés aient enregistré un repli.",
+   "body": [
+    "La séance du 14 décembre 2026 s'est soldée par une progression des indices boursiers, le BRVM-Composite s'appréciant de 0,17 % à 483,90 points. Cette tendance haussière est également observée sur le BRVM-30 (+0,34 %) et le BRVM-Prestige (+0,70 %). Toutefois, cette dynamique reste sélective, puisque 26 valeurs ont terminé en baisse contre seulement 13 en hausse sur les 39 titres ayant fait l'objet de transactions.",
+    "Au niveau des performances individuelles, Servair Abidjan CI mène la marche avec une hausse de 4,85 %, suivie par Orange Côte d'Ivoire et SAPH. À l'inverse, Vivo Energy, BICICI et Bernabé ont subi les corrections les plus marquées. Le volume total des échanges s'est élevé à 1,95 milliard de FCFA, dont une large part, soit 1,4 milliard de FCFA, a été générée par le titre Sonatel Sénégal."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66352",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T15:55:00Z",
+   "writtenAt": "2026-12-14T16:30:35.582Z",
+   "symbols": [
+    "ABJC",
+    "BICC",
+    "BNBC",
+    "ORAC",
+    "SHEC",
+    "SNTS",
+    "SPHC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-la-semaine-demarre-dans-le-vert-sonatel-concentre-1-4-milliard-fcfa-des-echanges_66352",
+    "title": "BRVM : La semaine démarre dans le vert, Sonatel concentre 1,4 milliard FCFA des échanges"
    },
    "rewritten": true
   },
@@ -3757,31 +3789,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/un-jury-d-exception-a-la-recherche-des-futurs-leaders-africains_66135",
     "title": "Un jury d'exception à la recherche des futurs leaders africains"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66132",
-   "title": "Côte d’Ivoire : 60 milliards FCFA de l’AFD pour les transports et le climat",
-   "summary": "La Côte d'Ivoire et l'Agence française de développement ont signé deux accords de prêt totalisant 60 milliards FCFA pour moderniser les transports à Bouaké et renforcer la surveillance météorologique nationale.",
-   "body": [
-    "Le 3 décembre dernier à Abidjan, le ministre ivoirien de l'Économie, Adama Coulibaly, et le directeur général de l'AFD, Christophe Lecourtier, ont officialisé un financement de 90 millions d'euros. Cette enveloppe, équivalant à près de 60 milliards FCFA, soutient deux initiatives stratégiques : le projet de mobilité urbaine de Bouaké (MAMBO) et le programme de vigilance climatique (VIGICLIMM 2).",
-    "Le projet MAMBO, doté de 26,2 milliards FCFA, vise à restructurer les déplacements dans la deuxième ville ivoirienne, notamment via l'implantation de la SOTRA et l'amélioration des infrastructures routières. Parallèlement, 32,8 milliards FCFA sont alloués à VIGICLIMM 2 pour perfectionner les systèmes d'alerte météorologique, protéger les zones portuaires et renforcer les capacités nationales de prévention des risques climatiques.",
-    "Ces nouveaux engagements portent le total des prêts souverains de l'AFD en Côte d'Ivoire à environ 1 375 milliards FCFA. Ce partenariat s'inscrit dans la continuité des interventions de l'institution française, qui demeure le principal bailleur bilatéral du pays, en cohérence avec les objectifs du Plan national de développement."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66132",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T09:06:00Z",
-   "writtenAt": "2026-12-04T09:15:22.350Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-pres-de-60-milliards-fcfa-de-lafd-pour-la-mobilite-urbaine-et-la-prevision-des-risques-climatiques_66132",
-    "title": "Côte d’Ivoire : Près de 60 milliards FCFA de l’AFD pour la mobilité urbaine et la prévision des risques climatiques"
    },
    "rewritten": true
   }

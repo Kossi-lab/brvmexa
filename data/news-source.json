@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T16:15:28.953Z",
+ "updatedAt": "2026-12-14T16:30:35.582Z",
  "items": [
   {
    "id": "sika-66351",
@@ -13,6 +13,22 @@
    "publishedAt": "2026-12-14T16:09:00Z",
    "symbols": [
     "LNBB"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66352",
+   "title": "BRVM : La semaine démarre dans le vert, Sonatel concentre 1,4 milliard FCFA des échanges",
+   "summary": "La BRVM amorce la nouvelle semaine par un retour mesuré en territoire positif, après une dernière séance de cotation ma...",
+   "url": "https://www.sikafinance.com/marches/brvm-la-semaine-demarre-dans-le-vert-sonatel-concentre-1-4-milliard-fcfa-des-echanges_66352",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T15:55:00Z",
+   "symbols": [
+    "SNTS"
    ],
    "status": "done",
    "tries": 1
@@ -4312,20 +4328,6 @@
    "symbols": [
     "CBIBF"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65922",
-   "title": "Ghana : Tullow Oil conclut un accord avec l’État pour régler un litige fiscal de 387 millions USD",
-   "summary": "Tullow Oil tourne une page importante de son bras de fer fiscal avec les autorités ghanéennes. En effet, le groupe pétr...",
-   "url": "https://www.sikafinance.com/marches/ghana-tullow-oil-conclut-un-accord-avec-letat-pour-regler-un-litige-fiscal-de-387-millions-usd_65922",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-24T17:22:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
