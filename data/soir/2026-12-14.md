@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 14 décembre 2026
 
-> Script généré automatiquement le 2026-12-14 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (543 mots).
+> Script généré automatiquement le 2026-12-14 à 11:02 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (542 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Solibra : une dynamique commerciale forte face au défi de la ren
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,8 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,9 %, et le BRVM Prestige en hausse de 1,1 %.
-Sur l’ensemble de la séance, 16 actions ont progressé, 16 ont reculé et 16 sont restées stables.
-Côté activité, environ 210 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 2,2 %, tandis que les Industriels ferme la marche, en baisse de 2,4 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 488 points, en hausse de 1,0 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,2 %, et le BRVM Prestige en hausse de 1,5 %.
+Sur l’ensemble de la séance, 19 actions ont progressé, 15 ont reculé et 14 sont restées stables.
+Côté activité, environ 224 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 2,9 %, tandis que les Industriels ferme la marche, en baisse de 2,4 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Orange Côte d’Ivoire gagne 4,2 % à 19 995 francs CFA.
-Suivent SETAO CI, en hausse de 3,9 %, et CFAO Motors CI, en hausse de 2,0 %.
+Suivent SAPH CI, en hausse de 4,1 %, et SETAO CI, en hausse de 3,9 %.
 En bas du tableau, Tractafric Motors CI cède 6,2 %, Africa Global Logistics CI 5,0 % et BICI Côte d’Ivoire 3,7 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 1 744 titres, à 37 365 francs CFA, en baisse de 0,01 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 1 768 titres, à 37 360 francs CFA, en baisse de 0,03 %.
 
 ## 2:00 · L’actualité du jour
 
