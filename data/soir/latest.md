@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 14 décembre 2026
 
-> Script généré automatiquement le 2026-12-14 à 09:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (549 mots).
+> Script généré automatiquement le 2026-12-14 à 09:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (415 mots).
 
 ## 0:00 · Générique
 
@@ -11,24 +11,16 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 14 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
-Servair Abidjan signe la meilleure performance du jour.
 Et à la une : Solibra : une dynamique commerciale forte face au défi de la rentabilité.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en baisse de 0,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,3 %, et le BRVM Prestige en baisse de 0,5 %.
-Sur l’ensemble de la séance, 15 actions ont progressé, 19 ont reculé et 14 sont restées stables.
-Côté activité, environ 2,1 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 1,2 %, tandis que les Services publics ferme la marche, en baisse de 3,6 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, stable.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
+Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
 
 ## 1:15 · Le palmarès
-
-Dans le haut du tableau, Servair Abidjan gagne 7,3 % à 2 575 francs CFA.
-Suivent Palm CI, en hausse de 3,8 %, et BICI Côte d’Ivoire, en hausse de 3,8 %.
-En bas du tableau, SODECI cède 7,5 %, SAFCA CI 3,0 % et Orange Côte d’Ivoire 2,6 %.
-La valeur la plus échangée du jour est Sonatel, avec 112 402 titres, à 3 900 francs CFA, en baisse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 
