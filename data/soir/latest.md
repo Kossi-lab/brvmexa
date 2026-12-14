@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 14 décembre 2026
 
-> Script généré automatiquement le 2026-12-14 à 14:46 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (565 mots).
+> Script généré automatiquement le 2026-12-14 à 15:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (564 mots).
 
 ## 0:00 · Générique
 
@@ -11,23 +11,23 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 14 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
-SODECI signe la meilleure performance du jour.
+Servair Abidjan signe la meilleure performance du jour.
 Et à la une : Solibra : une dynamique commerciale forte face au défi de la rentabilité.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 484 points, en hausse de 0,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,03 %, et le BRVM Prestige en hausse de 0,4 %.
-Sur l’ensemble de la séance, 12 actions ont progressé, 27 ont reculé et 9 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 484 points, en hausse de 0,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en hausse de 0,7 %.
+Sur l’ensemble de la séance, 13 actions ont progressé, 26 ont reculé et 9 sont restées stables.
 Côté activité, environ 2,0 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,0 %, tandis que les Industriels ferme la marche, en baisse de 3,2 %.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 1,8 %, tandis que l’Énergie ferme la marche, en baisse de 2,3 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, SODECI gagne 7,4 % à 11 130 francs CFA.
-Suivent Servair Abidjan, en hausse de 4,9 %, et Orange Côte d’Ivoire, en hausse de 3,7 %.
-En bas du tableau, Vivo Energy CI cède 6,8 %, BOA Niger 6,1 % et Africa Global Logistics CI 5,2 %.
+Dans le haut du tableau, Servair Abidjan gagne 4,9 % à 2 700 francs CFA.
+Suivent Orange Côte d’Ivoire, en hausse de 3,7 %, et SAPH CI, en hausse de 2,0 %.
+En bas du tableau, Vivo Energy CI cède 6,8 %, BICI Côte d’Ivoire 6,2 % et Bernabé CI 5,3 %.
 La valeur la plus échangée du jour est Sonatel, avec 357 562 titres, à 3 925 francs CFA, en hausse de 0,6 %.
 
 ## 2:00 · L’actualité du jour
