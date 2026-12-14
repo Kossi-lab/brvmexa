@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T17:30:35.066Z",
+ "updatedAt": "2026-12-14T17:45:28.513Z",
  "items": [
   {
    "id": "sika-66355",
@@ -63,9 +63,9 @@
   },
   {
    "id": "sika-66349",
-   "title": "Après Lagos, Dangote débarque à la bourse du Botswana avec une opération de 10 millions USD",
+   "title": "Après Lagos, Dangote fait son entrée à la bourse du Botswana grâce à des certificats de dépôt",
    "summary": "L'homme le plus riche d'Afrique, Aliko Dangote, poursuit sa stratégie de démocratisation de l'actionnariat de son empir...",
-   "url": "https://www.sikafinance.com/marches/apres-lagos-dangote-debarque-a-la-bourse-du-botswana-avec-une-operation-de-10-millions-usd_66349",
+   "url": "https://www.sikafinance.com/marches/apres-lagos-dangote-fait-son-entree-a-la-bourse-du-botswana-grace-a-des-certificats-de-depot_66349",
    "image": null,
    "source": "Sika Finance",
    "category": "Marchés",
@@ -214,22 +214,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-14T09:46:47.000Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "sika-66327",
@@ -686,6 +670,22 @@
    ],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-11T08:00:00.000Z",
+   "symbols": [
+    "ONTBF"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-1q0qbcn",
