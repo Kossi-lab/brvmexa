@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-14T14:15:23.344Z",
+ "updatedAt": "2026-12-14T14:30:30.227Z",
  "items": [
+  {
+   "id": "sika-66347",
+   "title": "Niger : Le FMI approuve un nouveau financement de 120 milliards FCFA sur 38 mois",
+   "summary": "Le Niger bénéficie d'un nouvel appui financier du Fonds monétaire international (FMI). Le conseil d'administration de l...",
+   "url": "https://www.sikafinance.com/marches/niger-le-fmi-approuve-un-nouveau-financement-de-120-milliards-fcfa-sur-38-mois_66347",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T14:05:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66344",
    "title": "BGFI Business School ouvre un campus à Kinshasa",
@@ -4315,22 +4329,6 @@
     "CBIBF"
    ],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-bce020",
-   "title": "Bourse régionale des valeurs mobilières : Coris Bank International Côte d’Ivoire ouvre son capital",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2dnV1X2NrZ203N2k5YldOdy02SFJrSUNfWU1Iblk4aWdGVG1peW8tYlo1SFE2WjYwaUJxeHRPbkliRHdydkJVaFRlRW9mN3dhbDFN?oc=5",
-   "image": null,
-   "source": "leFaso.net - L'actualité au Burkina Faso",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-24T17:01:15.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "skip",
    "tries": 1
   }
  ]

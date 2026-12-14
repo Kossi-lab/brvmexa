@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T14:15:23.346Z",
+ "updatedAt": "2026-12-14T14:30:30.228Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66347",
+   "title": "Le Niger obtient un financement de 120 milliards FCFA du FMI pour ses réformes économiques",
+   "summary": "Le FMI a validé un programme de 38 mois en faveur du Niger, doté d'une enveloppe de 119,8 milliards FCFA pour soutenir la stabilité macroéconomique et les réformes structurelles du pays.",
+   "body": [
+    "Le conseil d'administration du Fonds monétaire international a entériné, le 8 décembre, un accord au titre de la facilité élargie de crédit. Ce soutien financier, équivalent à 119,8 milliards FCFA, s'étendra sur une durée de 38 mois. Un premier versement de 3 millions de dollars est programmé sans délai pour accompagner le programme de développement national.",
+    "Ce dispositif succède au programme clôturé le 4 décembre 2026. L'objectif est de consolider la stabilité macroéconomique tout en modernisant l'administration fiscale par le numérique. Le programme met également l'accent sur une gestion prudente de la dette publique, le renforcement du système bancaire et la restructuration du secteur de la microfinance.",
+    "En parallèle, le FMI insiste sur l'amélioration de la gouvernance et la lutte contre la corruption. Malgré certains risques, l'institution anticipe une croissance soutenue du PIB, stimulée par les investissements dans les industries extractives, le développement de l'agriculture irriguée et l'essor de l'investissement privé."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66347",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-14T14:05:00Z",
+   "writtenAt": "2026-12-14T14:30:30.226Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/niger-le-fmi-approuve-un-nouveau-financement-de-120-milliards-fcfa-sur-38-mois_66347",
+    "title": "Niger : Le FMI approuve un nouveau financement de 120 milliards FCFA sur 38 mois"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66344",
@@ -3756,32 +3781,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/niger-la-fin-du-programme-du-fmi-ouvre-une-nouvelle-sequence-financiere_66131",
     "title": "Niger : La fin du programme du FMI ouvre une nouvelle séquence financière"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1apynbn",
-   "title": "Actualité de la société Air Liquide Côte d'Ivoire sur le marché financier",
-   "summary": "La société Air Liquide Côte d'Ivoire fait l'objet d'une mise à jour d'informations sur la Bourse régionale des valeurs mobilières en ce 4 décembre 2026.",
-   "body": [
-    "La place boursière régionale a publié ce 4 décembre 2026 des données concernant la valeur Air Liquide Côte d'Ivoire, cotée sous le mnémonique SIVC.",
-    "Ces informations viennent enrichir le suivi des activités de l'entreprise au sein du compartiment actions de la BRVM pour la séance du jour."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1apynbn",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-04T08:00:00.000Z",
-   "writtenAt": "2026-12-06T04:30:20.263Z",
-   "symbols": [
-    "SIVC"
-   ],
-   "origin": {
-    "name": "Dabafinance",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TU9WZUExelpvaEV5MlVDV0Y5blVQalVYRmVkWXFWUVVvS3RZUXctR1dObXR5di1GeFoyc2lTN0dmNTgzbEpYVGtWdVpod0FrS0Jfc0hCcmZGTmhYakpnNEZWM3Nrdw?oc=5",
-    "title": "Air Liquide Côte d'Ivoire (SIVC) — BRVM"
    },
    "rewritten": true
   }

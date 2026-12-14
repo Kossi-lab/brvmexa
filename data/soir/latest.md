@@ -1,6 +1,6 @@
 # BRVMexa Soir — lundi 14 décembre 2026
 
-> Script généré automatiquement le 2026-12-14 à 14:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-14 à 14:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (565 mots).
 
 ## 0:00 · Générique
@@ -11,22 +11,22 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 14 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
-Servair Abidjan signe la meilleure performance du jour.
+SODECI signe la meilleure performance du jour.
 Et à la une : Solibra : une dynamique commerciale forte face au défi de la rentabilité.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en hausse de 0,06 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,01 %, et le BRVM Prestige en hausse de 0,3 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,02 %, et le BRVM Prestige en hausse de 0,3 %.
 Sur l’ensemble de la séance, 11 actions ont progressé, 27 ont reculé et 10 sont restées stables.
 Côté activité, environ 1,9 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 1,8 %, tandis que les Industriels ferme la marche, en baisse de 3,2 %.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,0 %, tandis que les Industriels ferme la marche, en baisse de 3,2 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Servair Abidjan gagne 4,9 % à 2 700 francs CFA.
-Suivent Orange Côte d’Ivoire, en hausse de 3,7 %, et SMB CI, en hausse de 2,6 %.
+Dans le haut du tableau, SODECI gagne 7,4 % à 11 130 francs CFA.
+Suivent Servair Abidjan, en hausse de 4,9 %, et Orange Côte d’Ivoire, en hausse de 3,7 %.
 En bas du tableau, Vivo Energy CI cède 6,8 %, BOA Niger 6,1 % et Africa Global Logistics CI 5,2 %.
 La valeur la plus échangée du jour est Sonatel, avec 352 199 titres, à 3 925 francs CFA, en hausse de 0,6 %.
 
@@ -37,8 +37,8 @@ Le brasseur ivoirien Solibra a dévoilé ses résultats financiers ce 14 décemb
 Cette performance témoigne de la capacité de l'entreprise à accroître ses volumes de ventes sur le marché. Cette croissance des revenus confirme l'attractivité des produits de la société auprès des consommateurs ivoiriens.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Le Niger obtient un financement de 120 milliards FCFA du FMI pour ses réformes économiques. Le FMI a validé un programme de 38 mois en faveur du Niger, doté d'une enveloppe de 119,8 milliards FCFA pour soutenir la stabilité macroéconomique et les réformes structurelles du pays.
 BGFIBank déploie son école de management à Kinshasa pour renforcer le capital humain. Le groupe BGFIBank inaugure à Kinshasa le premier campus international de sa BGFI Business School, marquant une étape clé de son expansion régionale et de sa stratégie de formation.
-Sénégal : ce qu'il faut retenir de la réforme du Code général des impôts. Validé en Conseil des ministres le 10 décembre 2026, le nouveau projet de Code général des impôts sénégalais vise à élargir l'assiette fiscale tout en favorisant l'emploi des jeunes et l'investissement.
 
 ## 3:15 · Le mot de la fin
 
