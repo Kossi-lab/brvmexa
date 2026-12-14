@@ -1,50 +1,50 @@
 {
- "updatedAt": "2026-12-14T13:15:16.711Z",
+ "updatedAt": "2026-12-14T13:18:18.178Z",
  "sessionDate": "2026-12-14",
- "sessionTime": "13:01",
+ "sessionTime": "13:15",
  "source": "brvm.org",
- "transactionsValue": 532710534,
- "capitalisationActions": 18976789553230,
+ "transactionsValue": 579606849,
+ "capitalisationActions": 18961572347065,
  "capitalisationBonds": 13351739662143,
- "advancing": 15,
- "declining": 20,
- "unchanged": 13,
- "totalVolume": 292855,
+ "advancing": 11,
+ "declining": 25,
+ "unchanged": 12,
+ "totalVolume": 304123,
  "gainers": [
   {
    "symbol": "ABJC",
    "shortName": "Servair Abidjan",
-   "close": 2700,
-   "change": 4.85,
-   "volume": 505
-  },
-  {
-   "symbol": "ORAC",
-   "shortName": "Orange Côte d’Ivoire",
-   "close": 19750,
-   "change": 2.89,
-   "volume": 484
-  },
-  {
-   "symbol": "SAFC",
-   "shortName": "SAFCA CI",
-   "close": 3190,
-   "change": 2.74,
-   "volume": 1314
-  },
-  {
-   "symbol": "CIEC",
-   "shortName": "CIE Côte d’Ivoire",
-   "close": 4595,
-   "change": 2.11,
-   "volume": 2116
+   "close": 2710,
+   "change": 5.24,
+   "volume": 565
   },
   {
    "symbol": "SPHC",
    "shortName": "SAPH CI",
-   "close": 7550,
-   "change": 2.03,
-   "volume": 279
+   "close": 7745,
+   "change": 4.66,
+   "volume": 387
+  },
+  {
+   "symbol": "ORAC",
+   "shortName": "Orange Côte d’Ivoire",
+   "close": 19795,
+   "change": 3.13,
+   "volume": 763
+  },
+  {
+   "symbol": "SMBC",
+   "shortName": "SMB CI",
+   "close": 18000,
+   "change": 2.56,
+   "volume": 276
+  },
+  {
+   "symbol": "CBIBF",
+   "shortName": "Coris Bank International",
+   "close": 29500,
+   "change": 1.72,
+   "volume": 631
   }
  ],
  "losers": [
@@ -74,7 +74,7 @@
    "shortName": "Africa Global Logistics CI",
    "close": 2300,
    "change": -5.15,
-   "volume": 3357
+   "volume": 3372
   },
   {
    "symbol": "SLBC",
@@ -88,16 +88,16 @@
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3930,
-   "change": 0.77,
-   "volume": 31374
+   "close": 3925,
+   "change": 0.64,
+   "volume": 34228
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
    "close": 37150,
    "change": -0.59,
-   "volume": 2196
+   "volume": 2270
   },
   {
    "symbol": "BOAC",
@@ -111,14 +111,14 @@
    "shortName": "TotalEnergies Marketing Sénégal",
    "close": 3500,
    "change": 0,
-   "volume": 9274
+   "volume": 9324
   },
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
    "close": 8100,
    "change": 1.38,
-   "volume": 3852
+   "volume": 3855
   }
  ]
 }
