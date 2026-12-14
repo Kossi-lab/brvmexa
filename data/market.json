@@ -1,16 +1,23 @@
 {
- "updatedAt": "2026-12-14T14:15:15.192Z",
+ "updatedAt": "2026-12-14T14:18:18.866Z",
  "sessionDate": "2026-12-14",
- "sessionTime": "14:01",
+ "sessionTime": "14:15",
  "source": "brvm.org",
- "transactionsValue": 1896519132,
- "capitalisationActions": 18954933543305,
+ "transactionsValue": 1896749232,
+ "capitalisationActions": 18954555028105,
  "capitalisationBonds": 13354181567943,
  "advancing": 11,
  "declining": 27,
  "unchanged": 10,
- "totalVolume": 686304,
+ "totalVolume": 686325,
  "gainers": [
+  {
+   "symbol": "SDCC",
+   "shortName": "SODECI",
+   "close": 11130,
+   "change": 7.43,
+   "volume": 369
+  },
   {
    "symbol": "ABJC",
    "shortName": "Servair Abidjan",
@@ -38,13 +45,6 @@
    "close": 7550,
    "change": 2.03,
    "volume": 485
-  },
-  {
-   "symbol": "NSBC",
-   "shortName": "NSIA Banque CI",
-   "close": 16850,
-   "change": 1.51,
-   "volume": 457
   }
  ],
  "losers": [
