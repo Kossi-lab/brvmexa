@@ -2562,6 +2562,9 @@ html[data-theme="light"] {
 html[data-theme="light"] a:hover { color: #0E9F67; }
 html[data-theme="light"] .eyebrow, html[data-theme="light"] .text-accent { color: #0E9F67; }
 html[data-theme="light"] ::selection { background: rgba(22, 196, 127, .25); }
+/* Visite guidée d'Alice : texte bien lisible sur fond clair */
+html[data-theme="light"] .gt-text { color: #1E2329; }
+html[data-theme="light"] .gt-link, html[data-theme="light"] .gt-count, html[data-theme="light"] .gt-off, html[data-theme="light"] .gt-note { color: #474D57; }
 
 /* Couleurs fixes de la feuille, transposées pour le thème clair */
 html[data-theme="light"] .site-header { background: rgba(255, 255, 255, 0.78); }
@@ -2570,10 +2573,12 @@ html[data-theme="light"] .float-card { background: rgba(255, 255, 255, 0.92); }
 html[data-theme="light"] table.stocks tbody tr:hover { background: rgba(15, 23, 42, 0.02); }
 html[data-theme="light"] .split-visual img { filter: drop-shadow(0 30px 70px rgba(15, 23, 42, 0.11)); }
 html[data-theme="light"] .gallery img { filter: drop-shadow(0 22px 50px rgba(15, 23, 42, 0.11)); }
-html[data-theme="light"] .cta { background: linear-gradient(135deg, #0F3D2B 0%, #F0F4FA 55%, #FFFFFF 100%); }
-html[data-theme="light"] .post-card .thumb--empty { background: linear-gradient(135deg, #0F3D2B, #FFFFFF); }
+html[data-theme="light"] .cta { background: linear-gradient(135deg, #E3F6EC 0%, #F0F4FA 55%, #FFFFFF 100%); }
+html[data-theme="light"] .cta p { color: var(--sec); }
+html[data-theme="light"] .post-card .thumb--empty { background: linear-gradient(135deg, #E3F6EC, #FFFFFF); }
 html[data-theme="light"] .hx-chip { background: rgba(255, 255, 255, 0.88); border: 1px solid rgba(15, 23, 42, 0.08); box-shadow: 0 20px 40px -12px rgba(15, 23, 42, 0.132); }
-html[data-theme="light"] .final-cta { background: radial-gradient(120% 120% at 100% 0%, #13573B 0%, #E8F6EF 38%, #F5F7FA 75%); }
+html[data-theme="light"] .final-cta { background: radial-gradient(120% 120% at 100% 0%, #CDEFDD 0%, #E8F6EF 38%, #F5F7FA 75%); }
+html[data-theme="light"] .final-cta p { color: var(--sec); }
 html[data-theme="light"] .cx-x:hover, html[data-theme="light"] .cx-x:focus-visible { color: var(--text); }
 html[data-theme="light"] .cx-custom span { color: var(--text); text-shadow: 0 1px 2px rgba(15, 23, 42, 0.132); }
 html[data-theme="light"] .cx-colors button { border: 2px solid rgba(15, 23, 42, 0.12); }
@@ -2582,14 +2587,14 @@ html[data-theme="light"] .cx-posbox-t { color: #0E9F67; }
 html[data-theme="light"] .cx-text-edit { background: rgba(255, 255, 255, 0.95); }
 html[data-theme="light"] .cx-hint { background: rgba(255, 255, 255, 0.92); }
 html[data-theme="light"] .nx-reader { background: rgba(255, 255, 255, 0.78); }
-html[data-theme="light"] .nx-dialog { background: var(--bg-2, #E3E8F0); color: var(--text, var(--text)); box-shadow: 0 24px 60px rgba(15, 23, 42, 0.11); }
+html[data-theme="light"] .nx-dialog { background: var(--bg-2, #E3E8F0); border: 1px solid var(--border, #E3E8EF); color: var(--text, var(--text)); box-shadow: 0 24px 60px rgba(15, 23, 42, 0.11); }
 html[data-theme="light"] .nx-close { color: var(--sec, var(--sec)); }
 html[data-theme="light"] .nx-close:hover, html[data-theme="light"] .nx-close:focus-visible { background: rgba(15, 23, 42, 0.08); color: var(--text, var(--text)); }
 html[data-theme="light"] .nx-cat { color: #0E9F67; }
-html[data-theme="light"] .nx-meta { color: var(--sec, var(--sec)); }
+html[data-theme="light"] .nx-meta { border-bottom: 1px solid var(--border, #E3E8EF); color: var(--sec, var(--sec)); }
 html[data-theme="light"] .nx-author { color: var(--text, var(--text)); }
 html[data-theme="light"] .nx-lead { color: var(--text, var(--text)); }
-html[data-theme="light"] .nx-src { color: var(--sec, var(--sec)); }
+html[data-theme="light"] .nx-src { border-top: 1px solid var(--border, #E3E8EF); color: var(--sec, var(--sec)); }
 html[data-theme="light"] .nx-src a { color: var(--sec, var(--sec)); }
 html[data-theme="light"] .hdr-member.is-premium { color: #B7791F; }
 html[data-theme="light"] .pw-ico { color: #0E9F67; }
@@ -2668,6 +2673,7 @@ html[data-theme="light"] .v2-p-art { background: radial-gradient(90% 90% at 50% 
 html[data-theme="light"] .v2-p-cover { box-shadow: 0 18px 30px rgba(15, 23, 42, 0.121); }
 html[data-theme="light"] .v2-p-score { background: rgba(255, 255, 255, 0.75); }
 html[data-theme="light"] .v2-p-score b { color: var(--text); }
+html[data-theme="light"] .v2-p-score small { color: var(--sec); }
 html[data-theme="light"] .v2-mag-cover img { box-shadow: 0 22px 40px rgba(15, 23, 42, 0.11); }
 html[data-theme="light"] .v2-book { background: radial-gradient(70% 90% at 0% 50%, rgba(242, 179, 61, .16), transparent 60%), radial-gradient(60% 80% at 100% 0%, rgba(27, 58, 122, .5), transparent 70%), #EBEFF6; }
 html[data-theme="light"] .v2-book-art img { box-shadow: 0 34px 60px rgba(15, 23, 42, 0.154), 0 0 0 1px rgba(15, 23, 42, 0.08); }
@@ -2689,6 +2695,7 @@ html[data-theme="light"] .gt-shade { background: rgba(15, 23, 42, 0.054); }
 html[data-theme="light"] .gt-mask i { background: rgba(15, 23, 42, 0.061); }
 html[data-theme="light"] .gt-pop { background: linear-gradient(180deg, #E0E5EE, var(--surface)); box-shadow: 0 30px 70px rgba(15, 23, 42, 0.132), 0 0 0 1px rgba(15, 23, 42, 0.03) inset; }
 html[data-theme="light"] .gt-alice { background: radial-gradient(circle at 35% 30%, #22324d, #E4E9F1); }
+html[data-theme="light"] .gt-text { color: var(--sec); }
 html[data-theme="light"] .al-launch { background: linear-gradient(135deg, #DDE4EE, #E5EAF2); box-shadow: 0 14px 34px rgba(15, 23, 42, 0.099), 0 0 0 0 rgba(22, 196, 127, .4); }
 html[data-theme="light"] .al-face { background: radial-gradient(circle at 35% 30%, #24365a, #E3E8F1); }
 html[data-theme="light"] .al-dot { border: 2px solid #E5EAF2; }
@@ -2705,7 +2712,7 @@ html[data-theme="light"] .mb-dev svg { background: #E7EBF4; }
 html[data-theme="light"] .mb-vid-f { background: #ECF0F7; }
 html[data-theme="light"] .sh-btn { color: var(--text); background: rgba(15, 23, 42, 0.056); border: 1px solid rgba(15, 23, 42, 0.14); box-shadow: 0 6px 18px rgba(15, 23, 42, 0.077); }
 html[data-theme="light"] .sh-back { background: rgba(15, 23, 42, 0.059); }
-html[data-theme="light"] .sh { background: linear-gradient(180deg, #FFFFFF, #F5F7FA); box-shadow: 0 40px 90px rgba(15, 23, 42, 0.132), inset 0 1px 0 rgba(15, 23, 42, 0.06); }
+html[data-theme="light"] .sh { background: linear-gradient(180deg, #FFFFFF, #F5F7FA); border: 1px solid #DCE2EA; box-shadow: 0 40px 90px rgba(15, 23, 42, 0.132), inset 0 1px 0 rgba(15, 23, 42, 0.06); }
 html[data-theme="light"] .sh-x { background: rgba(15, 23, 42, 0.06); }
 html[data-theme="light"] .sh-x:hover, html[data-theme="light"] .sh-x:focus-visible { background: rgba(15, 23, 42, 0.12); }
 html[data-theme="light"] .sh-card { background: rgba(15, 23, 42, 0.035); }
@@ -2723,10 +2730,11 @@ html[data-theme="light"] .ar-sharebtn:hover, html[data-theme="light"] .ar-shareb
 html[data-theme="light"] .ar-body { color: var(--text); }
 html[data-theme="light"] .ar-end .ar-sharebig, html[data-theme="light"] .ar-end .ar-sharebig span { color: var(--text); }
 html[data-theme="light"] .ar-end .ar-sharebig:hover { color: var(--text); }
+html[data-theme="light"] .as-sk span { background: linear-gradient(90deg, var(--surface-2), #E3E8EF, var(--surface-2)); }
 html[data-theme="light"] .as-prem { background: radial-gradient(120% 80% at 100% 0, rgba(242, 179, 61, .20), transparent 60%), linear-gradient(160deg, #FFF6E0, #FFFFFF 60%); }
 html[data-theme="light"] .as-prem::after { background: linear-gradient(90deg, transparent, rgba(15, 23, 42, 0.08), transparent); }
 html[data-theme="light"] .as-mag-cover, html[data-theme="light"] .as-book-cover { box-shadow: 0 12px 26px rgba(15, 23, 42, 0.099); }
-html[data-theme="light"] .ck { background: #FFFFFF; box-shadow: 0 20px 50px rgba(15, 23, 42, 0.11); }
+html[data-theme="light"] .ck { background: #FFFFFF; border: 1px solid #DCE2EA; box-shadow: 0 20px 50px rgba(15, 23, 42, 0.11); }
 html[data-theme="light"] .so-react { background: linear-gradient(160deg, rgba(22, 196, 127, .09), rgba(15, 23, 42, 0.02) 55%); }
 html[data-theme="light"] .so-emo { background: rgba(15, 23, 42, 0.05); }
 html[data-theme="light"] .so-name input { background: #FFFFFF; }
