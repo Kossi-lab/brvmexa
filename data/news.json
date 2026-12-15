@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T16:15:26.243Z",
+ "updatedAt": "2026-12-15T16:30:36.670Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,35 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66376",
+   "title": "BRVM : Vivo Energy et SODECI en tête d'une séance aux performances disparates",
+   "summary": "La Bourse régionale affiche une légère progression globale malgré une balance des variations défavorable. Le marché se distingue par une activité boursière plus équilibrée entre les différentes valeurs.",
+   "body": [
+    "La séance du 15 décembre 2026 a été marquée par une progression du BRVM-Composite de 0,28 %, atteignant 485,24 points. Cette tendance haussière cache toutefois une réalité contrastée : le BRVM-30 est resté stable à 235,11 points, tandis que le BRVM-Prestige a reculé de 0,18 % pour s'établir à 181,40 points. Au total, 24 titres ont clôturé en baisse, contre 17 en hausse.",
+    "Vivo Energy et SODECI ont dominé les échanges avec des gains respectifs de 7,30 % et 7,29 %. À l'inverse, SAFCA a enregistré la plus forte baisse de la journée, perdant 7,13 %. Par ailleurs, le volume des transactions s'est élevé à 985,32 millions FCFA, avec une répartition plus diversifiée des échanges que lors de la séance précédente, Sonatel Sénégal captant 19,41 % du montant total."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66376",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-15T16:13:00Z",
+   "writtenAt": "2026-12-15T16:30:36.666Z",
+   "symbols": [
+    "SAFC",
+    "SDCC",
+    "SHEC",
+    "SNTS"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-vivo-energy-et-sodeci-signent-les-meilleures-performances-d-une-seance-contrastee_66376",
+    "title": "BRVM : Vivo Energy et SODECI signent les meilleures performances d'une séance contrastée"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66374",
@@ -3753,30 +3782,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/avec-un-idh-de-0-590-la-cote-divoire-signe-sa-meilleure-performance-historique-depuis-1990_66157",
     "title": "Avec un IDH de 0,590, la Côte d’Ivoire signe sa meilleure performance historique depuis 1990"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66156",
-   "title": "La fintech Daya lève 2,4 millions USD pour fluidifier les paiements Afrique-Asie",
-   "summary": "La startup nigériane Daya a bouclé un financement de 2,4 millions USD afin de simplifier les règlements internationaux entre l'Afrique et l'Asie grâce aux stablecoins.",
-   "body": [
-    "Actuellement, les entreprises nigérianes font face à des délais pouvant atteindre 10 jours ouvrés et des frais de transaction oscillant entre 5 et 10 % lors de leurs paiements vers l'étranger. Pour pallier ces inefficacités du système bancaire traditionnel, Daya propose une solution basée sur les stablecoins adossés au dollar, permettant de réduire les coûts et d'accélérer les transferts sans que l'utilisateur n'ait à gérer la complexité technique des cryptomonnaies.",
-    "Ce tour de table a été piloté par Hivemind Capital, avec la participation de Lattice Fund, Alliance DAO, Globelink Investment et Aptos Foundation. Bien que ce marché soit en pleine croissance, comme en témoignent les volumes rapportés par des acteurs tels que Juicyway et Conduit, le modèle de Daya reste dépendant de l'évolution du cadre réglementaire nigérian concernant les actifs numériques."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66156",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T18:06:00Z",
-   "writtenAt": "2026-12-04T18:16:13.268Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/paiements-afrique-asie-une-fintech-nigeriane-leve-2-4-millions-usd-pour-reduire-les-delais-et-les-frais_66156",
-    "title": "Paiements Afrique-Asie : Une fintech nigériane lève 2,4 millions USD pour réduire les délais et les frais"
    },
    "rewritten": true
   }

@@ -1,6 +1,23 @@
 {
- "updatedAt": "2026-12-15T16:15:26.241Z",
+ "updatedAt": "2026-12-15T16:30:36.667Z",
  "items": [
+  {
+   "id": "sika-66376",
+   "title": "BRVM : Vivo Energy et SODECI signent les meilleures performances d'une séance contrastée",
+   "summary": "La BRVM poursuit son avancée, mais la séance se distingue surtout par une évolution moins concentrée de l'activité bour...",
+   "url": "https://www.sikafinance.com/marches/brvm-vivo-energy-et-sodeci-signent-les-meilleures-performances-d-une-seance-contrastee_66376",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-15T16:13:00Z",
+   "symbols": [
+    "SDCC",
+    "SHEC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66374",
    "title": "Burkina Faso : La FAO veut renforcer son appui à la transformation du secteur agroalimentaire",
@@ -4312,22 +4329,6 @@
    ],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-b1jt4m",
-   "title": "BRVM : Coris Bank Bénin ouvre 20 % de son capital, l’action à 4 700 FCFA",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUdEYkoxelFvTTJXS0MzWlNIaE9URW1CbFBnb2RCMWhQdHRvUFh6bjJTeE9TSlNZd2hBZi1SX2dpR19YNjBZMkNCeTZSRTNCcDNNX0pfSmpDeEhIS1BUbXJTb3RsbjBFbWNNRlhtRHBOa2FYdWo0RkQwQWRmVktzMElnYzh2RTltSjIyMjFfdEg0ZWl6?oc=5",
-   "image": null,
-   "source": "BENIN WEB TV",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-25T12:31:34.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
