@@ -1,36 +1,29 @@
 {
- "updatedAt": "2026-12-15T11:45:16.198Z",
+ "updatedAt": "2026-12-15T11:46:28.520Z",
  "sessionDate": "2026-12-15",
  "sessionTime": "11:30",
  "source": "brvm.org",
- "transactionsValue": 1646465524,
- "capitalisationActions": 19153405454280,
+ "transactionsValue": 1707272733,
+ "capitalisationActions": 19015956156558,
  "capitalisationBonds": 13519423112686,
- "advancing": 18,
+ "advancing": 15,
  "declining": 22,
- "unchanged": 8,
- "totalVolume": 246813,
+ "unchanged": 11,
+ "totalVolume": 306073,
  "gainers": [
   {
    "symbol": "SDCC",
    "shortName": "SODECI",
    "close": 11285,
    "change": 7.48,
-   "volume": 90
+   "volume": 92
   },
   {
    "symbol": "SHEC",
    "shortName": "Vivo Energy CI",
    "close": 1985,
    "change": 7.3,
-   "volume": 500
-  },
-  {
-   "symbol": "ORAC",
-   "shortName": "Orange Côte d’Ivoire",
-   "close": 21000,
-   "change": 5.55,
-   "volume": 4247
+   "volume": 507
   },
   {
    "symbol": "UNLC",
@@ -45,6 +38,13 @@
    "close": 2800,
    "change": 3.7,
    "volume": 864
+  },
+  {
+   "symbol": "BOABF",
+   "shortName": "BOA Burkina Faso",
+   "close": 7800,
+   "change": 2.56,
+   "volume": 507
   }
  ],
  "losers": [
@@ -53,7 +53,7 @@
    "shortName": "Oragroup Togo",
    "close": 2550,
    "change": -7.44,
-   "volume": 2411
+   "volume": 3578
   },
   {
    "symbol": "NEIC",
@@ -63,25 +63,25 @@
    "volume": 619
   },
   {
-   "symbol": "UNXC",
-   "shortName": "Uniwax CI",
-   "close": 1675,
-   "change": -6.94,
-   "volume": 2226
-  },
-  {
    "symbol": "STAC",
    "shortName": "SETAO CI",
    "close": 2030,
    "change": -6.88,
-   "volume": 587
+   "volume": 592
   },
   {
-   "symbol": "BOAN",
-   "shortName": "BOA Niger",
-   "close": 4205,
-   "change": -6.45,
-   "volume": 8428
+   "symbol": "SOGC",
+   "shortName": "SOGB CI",
+   "close": 7455,
+   "change": -4.18,
+   "volume": 256
+  },
+  {
+   "symbol": "SDSC",
+   "shortName": "Africa Global Logistics CI",
+   "close": 2300,
+   "change": -4.17,
+   "volume": 1112
   }
  ],
  "mostActive": [
@@ -90,21 +90,21 @@
    "shortName": "Société Générale CI",
    "close": 37000,
    "change": -0.4,
-   "volume": 2909
-  },
-  {
-   "symbol": "ORAC",
-   "shortName": "Orange Côte d’Ivoire",
-   "close": 21000,
-   "change": 5.55,
-   "volume": 4247
+   "volume": 3053
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3900,
-   "change": -0.64,
-   "volume": 21458
+   "close": 3950,
+   "change": 0.64,
+   "volume": 24856
+  },
+  {
+   "symbol": "ORAC",
+   "shortName": "Orange Côte d’Ivoire",
+   "close": 20000,
+   "change": 0.53,
+   "volume": 4249
   },
   {
    "symbol": "ECOC",
@@ -116,9 +116,9 @@
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
-   "close": 8100,
-   "change": 0,
-   "volume": 4662
+   "close": 8090,
+   "change": -0.12,
+   "volume": 4725
   }
  ]
 }
