@@ -638,7 +638,16 @@ table.fx-hist td { font-size: .9rem; }
 .cx-main { height: 420px; position: relative; }
 .cx-sub { height: 120px; position: relative; border-top: 1px solid var(--border); }
 .cx-sub[hidden] { display: none; }
-.cx-sub-lbl { position: absolute; z-index: 3; top: 6px; left: 12px; font-size: .72rem; font-weight: 700; color: var(--muted); pointer-events: none; }
+.cx-sub-lbl { position: absolute; z-index: 4; top: 5px; left: 8px; display: inline-flex; align-items: center; gap: 6px; font-size: .72rem; font-weight: 700; color: var(--muted); pointer-events: none; }
+.cx-sub-lbl b { color: var(--text); font-weight: 700; font-variant-numeric: tabular-nums; }
+.cx-sub-lbl em { font-style: normal; margin-right: 4px; } .cx-sub-lbl .up { color: var(--accent); } .cx-sub-lbl .down { color: var(--down); }
+/* Croix pour retirer un indicateur (comme sur Sikafinance) */
+.cx-x { pointer-events: auto; display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; padding: 0; border: 1px solid var(--border); border-radius: 5px; background: var(--surface); color: var(--muted); cursor: pointer; flex: none; transition: color .15s, background .15s, border-color .15s; }
+.cx-x svg { width: 10px; height: 10px; }
+.cx-x:hover, .cx-x:focus-visible { color: #fff; background: var(--down); border-color: var(--down); outline: none; }
+.cx-ovl { position: absolute; z-index: 5; top: 6px; left: 8px; display: flex; flex-wrap: wrap; gap: 6px; max-width: calc(100% - 90px); pointer-events: none; }
+.cx-chip { pointer-events: auto; display: inline-flex; align-items: center; gap: 6px; padding: 2px 8px 2px 3px; border-radius: 7px; background: color-mix(in srgb, var(--surface) 88%, transparent); border: 1px solid var(--border); font-size: .72rem; font-weight: 700; color: var(--sec); }
+.cx-chip i { width: 10px; height: 3px; border-radius: 2px; }
 .cx-foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px 14px; padding: 10px 14px; border-top: 1px solid var(--border); color: var(--muted); font-size: .74rem; }
 @media (max-width: 760px) {
   .cx-bar { padding: 10px; gap: 6px; }
@@ -717,7 +726,10 @@ html.dv-open { overflow: hidden; }
 
 /* ─── Outils de dessin (barre latérale type TradingView) ─── */
 .cx-body { display: flex; align-items: stretch; }
-.cx-panes { flex: 1; min-width: 0; }
+.cx-panes { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.cx-panes > .cx-main { flex: 1 1 auto; min-height: 420px; height: auto; }
+.cx-panes > .cx-sub { flex: none; }
+@media (max-width: 760px) { .cx-panes > .cx-main { min-height: 300px; } }
 .cx-side { flex: none; width: 44px; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 0; background: var(--surface); border-right: 1px solid var(--border); overflow-y: auto; scrollbar-width: none; }
 .cx-side::-webkit-scrollbar { display: none; }
 .cx-side button { all: unset; cursor: pointer; width: 34px; height: 32px; flex: none; display: grid; place-items: center; border-radius: 8px; color: var(--sec); position: relative; }
@@ -2556,6 +2568,7 @@ html[data-theme="light"] .cta { background: linear-gradient(135deg, #0F3D2B 0%, 
 html[data-theme="light"] .post-card .thumb--empty { background: linear-gradient(135deg, #0F3D2B, #FFFFFF); }
 html[data-theme="light"] .hx-chip { background: rgba(255, 255, 255, 0.88); border: 1px solid rgba(15, 23, 42, 0.08); box-shadow: 0 20px 40px -12px rgba(15, 23, 42, 0.132); }
 html[data-theme="light"] .final-cta { background: radial-gradient(120% 120% at 100% 0%, #13573B 0%, #E8F6EF 38%, #F5F7FA 75%); }
+html[data-theme="light"] .cx-x:hover, html[data-theme="light"] .cx-x:focus-visible { color: var(--text); }
 html[data-theme="light"] .cx-custom span { color: var(--text); text-shadow: 0 1px 2px rgba(15, 23, 42, 0.132); }
 html[data-theme="light"] .cx-colors button { border: 2px solid rgba(15, 23, 42, 0.12); }
 html[data-theme="light"] .cx-posbox { background: rgba(255, 255, 255, 0.97); box-shadow: 0 10px 28px rgba(15, 23, 42, 0.099); }

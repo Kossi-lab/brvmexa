@@ -150,9 +150,11 @@
   };
   var PERIODS = [['1M', 31], ['3M', 92], ['6M', 183], ['1A', 365], ['3A', 1096], ['5A', 1827], ['Max', 0]];
   var IND = [
-    ['vol', 'Volume', true], ['ma20', 'MM 20', false], ['ma50', 'MM 50', true], ['ma200', 'MM 200', true],
-    ['bb', 'Bollinger', false], ['sr', 'Supports / résistances', true], ['hl', 'Plus haut / bas 52 sem.', false],
-    ['rsi', 'RSI 14', true], ['macd', 'MACD', false]
+    // Par défaut, seul le volume est affiché ; le visiteur ajoute les autres indicateurs depuis le menu « Indicateurs »
+    // et les retire avec la petite croix (comme sur Sikafinance).
+    ['vol', 'Volume', true], ['ma20', 'MM 20', false], ['ma50', 'MM 50', false], ['ma200', 'MM 200', false],
+    ['bb', 'Bollinger', false], ['sr', 'Supports / résistances', false], ['hl', 'Plus haut / bas 52 sem.', false],
+    ['rsi', 'RSI 14', false], ['macd', 'MACD', false]
   ];
 
   function mount(root, opts) {
@@ -200,8 +202,8 @@
         '<div class="cx-panes">' +
           '<div class="cx-hint" data-hint hidden></div>' +
           '<div class="cx-main" data-main></div>' +
-          '<div class="cx-sub" data-rsi><span class="cx-sub-lbl">RSI 14</span></div>' +
-          '<div class="cx-sub" data-macd><span class="cx-sub-lbl">MACD 12 · 26 · 9</span></div>' +
+          '<div class="cx-sub" data-rsi><span class="cx-sub-lbl"><button type="button" class="cx-x" data-close="rsi" title="Retirer le RSI" aria-label="Retirer le RSI"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3 3 9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>RSI 14 <b data-rsi-v></b></span></div>' +
+          '<div class="cx-sub" data-macd><span class="cx-sub-lbl"><button type="button" class="cx-x" data-close="macd" title="Retirer le MACD" aria-label="Retirer le MACD"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3 3 9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>MACD 12 · 26 · 9 <b data-macd-v></b></span></div>' +
         '</div>' +
       '</div>' +
       '<div class="cx-pal" data-pal hidden role="dialog" aria-label="Couleur et épaisseur"><p>Couleur</p><div class="cx-colors">' +
@@ -406,6 +408,10 @@
       var ch = prev ? (p.c / prev - 1) * 100 : null, vc = visibleChange();
       var item = function (l, v, cls) { return '<span><small>' + l + '</small><b class="num ' + (cls || '') + '">' + v + '</b></span>'; };
       var ma = function (key, label, color) { return on[key] && data[key][k] != null ? '<span><small style="color:' + color + '">' + label + '</small><b class="num">' + price(data[key][k]) + '</b></span>' : ''; };
+      var rv = root.querySelector('[data-rsi-v]'), mv = root.querySelector('[data-macd-v]');
+      if (rv) rv.textContent = data.rsi[k] != null ? tidy(nf0.format(data.rsi[k])) : '';
+      if (mv) { var ml0 = data.macd.line[k], ms0 = data.macd.signal[k], mh0 = data.macd.hist[k], f2 = function (v) { return v == null ? '–' : tidy(nf2.format(v)); };
+        mv.innerHTML = ml0 == null ? '' : '<em style="color:' + C.blue + '">' + f2(ml0) + '</em> <em style="color:' + C.gold + '">' + f2(ms0) + '</em> <em class="' + (mh0 >= 0 ? 'up' : 'down') + '">' + f2(mh0) + '</em>'; }
       legendEl.innerHTML = '<span class="cx-name">' + esc(opts.name) + ' <em>' + esc(opts.sym) + '</em></span>' +
         item('Séance', dateFr(p.d)) + (type === 'candle' ? ohlc(k) : type === 'ha' ? haLeg(k) : item('Ouv.', price(p.o)) + item('Clôt.', price(p.c))) +
         item('Var.', (ch != null && prev ? (p.c - prev > 0 ? '+' : '') + price(p.c - prev) + ' (' + pct(ch) + ')' : pct(ch)), ch > 0 ? 'up' : ch < 0 ? 'down' : '') +
@@ -466,7 +472,17 @@
       root.querySelectorAll('[data-type]').forEach(function (b) { b.classList.toggle('is-on', b.getAttribute('data-type') === type); });
       drawLevels();
     }
+    // Indicateurs actifs sur le graphique principal : une étiquette avec une croix pour chacun
+    var ovl = document.createElement('div'); ovl.className = 'cx-ovl'; mainEl.appendChild(ovl);
+    var OVL_COL = { vol: C.flat, ma20: C.cyan, ma50: C.gold, ma200: C.violet, bb: C.blue, sr: C.up, hl: C.flat };
+    function paintOvl() {
+      ovl.innerHTML = IND.filter(function (x) { return on[x[0]] && x[0] !== 'rsi' && x[0] !== 'macd'; }).map(function (x) {
+        return '<span class="cx-chip"><button type="button" class="cx-x" data-close="' + x[0] + '" title="Retirer : ' + esc(x[1]) + '" aria-label="Retirer : ' + esc(x[1]) + '"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3 3 9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button><i style="background:' + OVL_COL[x[0]] + '"></i>' + esc(x[1]) + '</span>';
+      }).join('');
+    }
     function applyInd() {
+      paintOvl();
+      root.querySelectorAll('[data-ind]').forEach(function (cb) { cb.checked = !!on[cb.getAttribute('data-ind')]; });
       S.vol.applyOptions({ visible: on.vol });
       S.ma20.applyOptions({ visible: on.ma20 }); S.ma50.applyOptions({ visible: on.ma50 }); S.ma200.applyOptions({ visible: on.ma200 });
       [S.bbU, S.bbL, S.bbM].forEach(function (s) { s.applyOptions({ visible: on.bb }); });
@@ -524,6 +540,12 @@
           } catch (er) {}
         } else if (a === 'ai' && opts.onAnalyse) opts.onAnalyse();
       }
+    });
+    root.addEventListener('click', function (e) {
+      var x = e.target.closest('[data-close]');
+      if (!x || !root.contains(x)) return;
+      e.preventDefault(); e.stopPropagation();
+      on[x.getAttribute('data-close')] = false; applyInd();
     });
     root.querySelectorAll('[data-ind]').forEach(function (cb) {
       cb.addEventListener('change', function () { on[cb.getAttribute('data-ind')] = cb.checked; applyInd(); });
