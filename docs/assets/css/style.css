@@ -649,6 +649,8 @@ table.fx-hist td { font-size: .9rem; }
 .cx-chip { pointer-events: auto; display: inline-flex; align-items: center; gap: 6px; padding: 2px 8px 2px 3px; border-radius: 7px; background: color-mix(in srgb, var(--surface) 88%, transparent); border: 1px solid var(--border); font-size: .72rem; font-weight: 700; color: var(--sec); }
 .cx-chip i { width: 10px; height: 3px; border-radius: 2px; }
 .cx-chip small { font-weight: 600; color: var(--muted); font-size: .68rem; }
+.cx-chip { white-space: nowrap; }
+@media (max-width: 760px) { .cx-chip small, .cx-chip .cx-vpx { display: none; } .cx-chip { font-size: .68rem; } }
 .cx-chip b { font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; }
 .cx-chip b em { font-style: normal; color: var(--gold); }
 html[data-theme="light"] .cx-chip b em { color: #B7791F; }

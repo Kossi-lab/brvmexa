@@ -386,7 +386,7 @@
       if (key !== vpCache.key) {
         vpCache = { key: key, prof: vprofile(pts, i0, i1, 24, 0.7) };
         var el = root.querySelector('[data-vp-v]'), pr = vpCache.prof;
-        if (el) el.innerHTML = pr ? 'POC <em>' + price(pr.pocPrice) + '</em> · VAH ' + price(pr.vah) + ' · VAL ' + price(pr.val) : '';
+        if (el) el.innerHTML = pr ? 'POC <em>' + price(pr.pocPrice) + '</em><span class="cx-vpx"> · VAH ' + price(pr.vah) + ' · VAL ' + price(pr.val) + '</span>' : '';
       }
       return vpCache.prof;
     };
