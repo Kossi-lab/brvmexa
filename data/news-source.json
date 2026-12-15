@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T03:45:24.132Z",
+ "updatedAt": "2026-12-15T04:00:27.276Z",
  "items": [
   {
    "id": "gn-1l1lfcl",
@@ -13,6 +13,22 @@
    "publishedAt": "2026-12-15T00:28:54.000Z",
    "symbols": [],
    "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "gn-wlw5cj",
+   "title": "Coris Bank International (CBIBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-15T00:08:40.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "done",
    "tries": 1
   },
   {
@@ -244,22 +260,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-14T09:46:47.000Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "sika-66327",
@@ -716,6 +716,22 @@
    ],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-11T08:00:00.000Z",
+   "symbols": [
+    "ONTBF"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-1q0qbcn",
@@ -4311,20 +4327,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-25T09:19:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65931",
-   "title": "Nigeria : Malgré le recul de l’inflation, la Banque centrale maintient son taux directeur à 23 %",
-   "summary": "Alors que l'inflation nigériane poursuit son ralentissement depuis cinq mois, la Banque centrale du Nigeria (CBN) chois...",
-   "url": "https://www.sikafinance.com/marches/nigeria-malgre-le-recul-de-linflation-la-banque-centrale-maintient-son-taux-directeur-a-23-_65931",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T09:15:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

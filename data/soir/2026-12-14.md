@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 14 décembre 2026
 
-> Script généré automatiquement le 2026-12-15 à 03:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (554 mots).
+> Script généré automatiquement le 2026-12-15 à 04:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (544 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Le brasseur ivoirien Solibra a dévoilé ses résultats financiers ce 14 décemb
 Cette performance témoigne de la capacité de l'entreprise à accroître ses volumes de ventes sur le marché. Cette croissance des revenus confirme l'attractivité des produits de la société auprès des consommateurs ivoiriens.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Actualité de l'action Coris Bank International sur le marché de la BRVM. La rédaction fait le point sur la situation boursière de l'institution financière Coris Bank International au 15 décembre 2026.
 Le régulateur de la BRVM ouvre une enquête sur les activités de Coris Bank. L'autorité de régulation du marché financier régional a lancé des investigations concernant les opérations de placement rapide effectuées par l'établissement bancaire Coris Bank.
-Assurance cyber : comment bien protéger son entreprise contre les risques numériques. Arnold Yao, expert chez GNA Côte d'Ivoire, met en garde les entreprises sur les limites des contrats d'hébergement et l'importance cruciale de vérifier les garanties liées aux pertes d'exploitation.
 
 ## 3:15 · Le mot de la fin
 
