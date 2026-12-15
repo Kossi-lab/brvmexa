@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T07:30:28.352Z",
+ "updatedAt": "2026-12-15T07:45:22.760Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66357",
+   "title": "Analyse de la valorisation boursière sur la BRVM en cette fin d'année 2026",
+   "summary": "Alors que la BRVM enregistre une progression de 40 % depuis le début de l'année 2026, le décalage avec la croissance des bénéfices des entreprises cotées interroge les observateurs.",
+   "body": [
+    "Depuis janvier 2026, le marché financier régional a connu une dynamique haussière marquée, affichant une performance proche de 40 %. Cette progression rapide des cours soulève des questions sur le niveau de valorisation actuel des titres.",
+    "Toutefois, cette ascension boursière ne semble pas être totalement corrélée à la performance opérationnelle des sociétés. En effet, la progression des bénéfices réalisés par les entreprises cotées ne suit pas le même rythme que celui de la capitalisation boursière sur la même période."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66357",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-15T07:16:00Z",
+   "writtenAt": "2026-12-15T07:45:22.757Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/la-brvm-est-elle-devenue-trop-chere-_66357",
+    "title": "La BRVM est-elle devenue trop chère ?"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-wlw5cj",
@@ -3767,32 +3791,6 @@
     "name": "Burkina24.com",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTXVxNEJLczUySDliY2ViZVFtLUxIQ010cFRoc0pOTEdWMkNtTmZUR3VOX0RHSjdfT3JPWEg3Qmw0V2YzZ1k5VTdkYUhaaWVPTDNWcjZORjJ3QUlkMDRHSmxZT2VaTHVMcHlFdlU3TC1PSUhISmxiRWlXSGVxeTRXMmxXWmJ2aWVRWk1YUmFWWDlINDFVdlhya2RwWUtPNXk1NmllVDVhZ3pzd3hvb1FXSmxsUWR5Zw?oc=5",
     "title": "Marché financier régional : Coris Bank International CI attire 27 641 investisseurs"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66140",
-   "title": "Succès record pour l'introduction en bourse de Coris Bank International Côte d'Ivoire",
-   "summary": "L'offre publique de vente de Coris Bank International Côte d'Ivoire a suscité un engouement massif, atteignant 149,1 milliards FCFA de souscriptions pour une clôture anticipée en seulement 2h30.",
-   "body": [
-    "L'opération, lancée le 30 novembre, a attiré 27 641 investisseurs, dépassant largement les attentes initiales. Avec 19,38 millions de titres demandés pour une offre de 8,16 millions d'actions, le taux de couverture a atteint 237,64 %. Cette forte demande a permis de mobiliser 149,1 milliards FCFA, alors que l'offre de départ était fixée à 62,74 milliards FCFA.",
-    "Le prix des actions était différencié, s'établissant à 7 720 FCFA pour le grand public et à 6 175 FCFA pour les employés du groupe. Grâce à un dispositif numérique efficace coordonné par Coris Bourse, l'opération a pu être finalisée prématurément. Les titres seront prochainement admis au compartiment Prestige de la BRVM, sous le code ISIN CI0000010740, après la validation finale de l'AMF-UMOA."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66140",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T12:53:00Z",
-   "writtenAt": "2026-12-04T13:00:33.859Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/coris-international-bank-cote-divoire-149-milliards-fcfa-mobilises-aupres-de-27-641-investisseurs-lors-de-lopv_66140",
-    "title": "Coris International Bank Côte d’Ivoire : 149 milliards FCFA mobilisés auprès de 27 641 investisseurs lors de l’OPV"
    },
    "rewritten": true
   }

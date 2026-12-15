@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-15T07:30:28.342Z",
+ "updatedAt": "2026-12-15T07:45:22.757Z",
  "items": [
+  {
+   "id": "sika-66357",
+   "title": "La BRVM est-elle devenue trop chère ?",
+   "summary": "La BRVM affiche une hausse de près de 40 % depuis janvier 2026. Les bénéfices des sociétés cotées, eux, n'ont progressé...",
+   "url": "https://www.sikafinance.com/marches/la-brvm-est-elle-devenue-trop-chere-_66357",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-15T07:16:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1l1lfcl",
    "title": "La création de patrimoine ne doit pas être le privilège de quelques-uns",
@@ -4313,20 +4327,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-25T10:17:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65932",
-   "title": "Rising African Content : De l’ambition du contenu local aux contrats, aux financements et aux résultats",
-   "summary": "Lancée à Abidjan à l'occasion du SIREXE 2026, Rising African Content (RAC) entend transformer la préférence africaine en...",
-   "url": "https://www.sikafinance.com/marches/rising-african-content-de-lambition-du-contenu-local-aux-contrats-aux-financements-et-aux-resultats_65932",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T09:19:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
