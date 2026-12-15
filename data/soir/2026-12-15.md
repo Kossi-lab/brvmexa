@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 15 décembre 2026
 
-> Script généré automatiquement le 2026-12-15 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (576 mots).
+> Script généré automatiquement le 2026-12-15 à 11:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (572 mots).
 
 ## 0:00 · Générique
 
@@ -18,17 +18,17 @@ Et à la une : Loterie Nationale du Bénin : Bloomfield confirme la solidité fi
 
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 0,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,4 %, et le BRVM Prestige en baisse de 0,09 %.
-Sur l’ensemble de la séance, 15 actions ont progressé, 18 ont reculé et 15 sont restées stables.
-Côté activité, environ 402 millions de francs CFA ont été échangés aujourd’hui.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,4 %, et le BRVM Prestige en hausse de 0,2 %.
+Sur l’ensemble de la séance, 18 actions ont progressé, 18 ont reculé et 12 sont restées stables.
+Côté activité, environ 1,5 milliards de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour les Services publics, en hausse de 7,0 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 2,6 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, SODECI gagne 7,5 % à 11 285 francs CFA.
-Suivent Vivo Energy CI, en hausse de 7,3 %, et CIE Côte d’Ivoire, en hausse de 6,8 %.
-En bas du tableau, SETAO CI cède 6,9 %, BOA Niger 5,5 % et CFAO Motors CI 4,4 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 2 812 titres, à 36 600 francs CFA, en baisse de 1,5 %.
+Suivent Vivo Energy CI, en hausse de 7,0 %, et CIE Côte d’Ivoire, en hausse de 6,8 %.
+En bas du tableau, Oragroup Togo cède 7,4 %, BOA Niger 6,3 % et TotalEnergies Marketing CI 5,0 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 2 837 titres, à 37 150 francs CFA, stable.
 
 ## 2:00 · L’actualité du jour
 
