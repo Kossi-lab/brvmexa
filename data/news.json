@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T08:30:37.458Z",
+ "updatedAt": "2026-12-15T08:45:30.858Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66360",
+   "title": "Sénégal : le président Bassirou Diomaye Faye valide la loi de finances 2027 par décret",
+   "summary": "Le président sénégalais a officialisé la mise en vigueur du budget 2027 par décret, faisant suite au rejet des projets budgétaires par l'Assemblée nationale en novembre dernier.",
+   "body": [
+    "Le chef de l'État sénégalais, Bassirou Diomaye Faye, a signé le 14 décembre 2026 le décret n° 2026-2809 rendant exécutoire la loi de finances pour l'année 2027. Cette décision intervient après que les députés, suivant les directives du parti Pastef, ont refusé d'adopter les budgets ministériels le mois précédent, pointant du doigt des incohérences et la suppression de certains programmes sociaux.",
+    "Ce blocage parlementaire, motivé par des critiques sur la sincérité budgétaire, visait à protéger les investissements publics dans des secteurs clés comme la santé, l'éducation et l'industrie. Le gouvernement se trouve par ailleurs dans une période charnière, marquée par des discussions en cours avec le Fonds monétaire international pour un nouveau partenariat et des négociations avec les créanciers étrangers concernant le traitement de la dette nationale."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66360",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-15T08:25:00Z",
+   "writtenAt": "2026-12-15T08:45:30.855Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/senegal-bassirou-diomaye-faye-prend-un-decret-de-mise-en-vigueur-de-la-loi-de-finances-2027_66360",
+    "title": "Sénégal : Bassirou Diomaye Faye prend un décret de mise en vigueur de la loi de finances 2027"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66359",
@@ -3765,30 +3789,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/umoa-les-etablissements-financiers-ont-18-mois-des-janvier-2027-pour-creer-une-fonction-cybersecurite-et-nommer-un-rssi_66149",
     "title": "UMOA : Les établissements financiers ont 18 mois, dès janvier 2027, pour créer une fonction cybersécurité et nommer un RSSI"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66148",
-   "title": "Le nouveau pôle commercial de Gesco à Yopougon opérationnel en février 2027",
-   "summary": "Le chantier du marché de Gesco, financé à hauteur de 27 milliards FCFA par l'AFD, atteint 96% de réalisation. Ce projet stratégique vise à moderniser la distribution alimentaire à Abidjan dès février 2027.",
-   "body": [
-    "Le projet du marché de Gesco, situé à Yopougon, entre dans sa phase finale avec un taux d'avancement de 96% au 30 novembre 2026. Financé par l'Agence française de développement (AFD) via un prêt souverain de 27 milliards FCFA, cet équipement vise à restructurer le commerce de gros et de détail dans l'Ouest d'Abidjan en évitant aux transporteurs de traverser les zones urbaines denses.",
-    "L'infrastructure s'étend sur 7 hectares et pourra accueillir 3 000 commerçants. Le site comprendra des espaces spécialisés, des chambres froides, une zone commerciale pour des services bancaires, ainsi que des équipements sociaux comme une crèche et un pavillon dédié à l'alphabétisation des femmes. La mise en service officielle est prévue pour février 2027, sous une gestion annoncée comme professionnelle."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66148",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T15:09:00Z",
-   "writtenAt": "2026-12-04T15:15:27.997Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/marche-de-gesco-avec-27-milliards-fcfa-dinvestissement-yopougon-attend-louverture-de-son-nouveau-pole-commercial-en-fevrier-2027_66148",
-    "title": "Marché de Gesco : Avec 27 milliards FCFA d’investissement, Yopougon attend l’ouverture de son nouveau pôle commercial en février 2027"
    },
    "rewritten": true
   }

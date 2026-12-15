@@ -1,6 +1,6 @@
 # BRVMexa Soir — lundi 14 décembre 2026
 
-> Script généré automatiquement le 2026-12-15 à 08:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-15 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (559 mots).
 
 ## 0:00 · Générique
@@ -37,8 +37,8 @@ Le brasseur ivoirien Solibra a dévoilé ses résultats financiers ce 14 décemb
 Cette performance témoigne de la capacité de l'entreprise à accroître ses volumes de ventes sur le marché. Cette croissance des revenus confirme l'attractivité des produits de la société auprès des consommateurs ivoiriens.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Sénégal : le président Bassirou Diomaye Faye valide la loi de finances 2027 par décret. Le président sénégalais a officialisé la mise en vigueur du budget 2027 par décret, faisant suite au rejet des projets budgétaires par l'Assemblée nationale en novembre dernier.
 Le Ghana déploie un système de QR codes pour lutter contre la contrefaçon. L'Autorité ghanéenne des normes a inauguré le Programme national d'évaluation de la conformité numérique, une solution technologique permettant aux consommateurs de vérifier l'authenticité des produits via leur smartphone.
-Analyse de la valorisation boursière sur la BRVM en cette fin d'année 2026. Alors que la BRVM enregistre une progression de 40 % depuis le début de l'année 2026, le décalage avec la croissance des bénéfices des entreprises cotées interroge les observateurs.
 
 ## 3:15 · Le mot de la fin
 
