@@ -1,50 +1,50 @@
 {
- "updatedAt": "2026-12-15T10:30:19.356Z",
+ "updatedAt": "2026-12-15T10:30:41.108Z",
  "sessionDate": "2026-12-15",
  "sessionTime": "10:15",
  "source": "brvm.org",
  "transactionsValue": 401998078,
  "capitalisationActions": 19063611116755,
  "capitalisationBonds": 13519423112686,
- "advancing": 16,
- "declining": 13,
- "unchanged": 19,
- "totalVolume": 66445,
+ "advancing": 15,
+ "declining": 18,
+ "unchanged": 15,
+ "totalVolume": 126517,
  "gainers": [
   {
    "symbol": "SDCC",
    "shortName": "SODECI",
    "close": 11285,
    "change": 7.48,
-   "volume": 33
-  },
-  {
-   "symbol": "CIEC",
-   "shortName": "CIE Côte d’Ivoire",
-   "close": 4835,
-   "change": 7.44,
-   "volume": 5079
+   "volume": 59
   },
   {
    "symbol": "SHEC",
    "shortName": "Vivo Energy CI",
    "close": 1985,
    "change": 7.3,
-   "volume": 353
+   "volume": 402
   },
   {
-   "symbol": "BNBC",
-   "shortName": "Bernabé CI",
-   "close": 1900,
-   "change": 6.74,
-   "volume": 35
+   "symbol": "CIEC",
+   "shortName": "CIE Côte d’Ivoire",
+   "close": 4805,
+   "change": 6.78,
+   "volume": 5310
   },
   {
-   "symbol": "BICC",
-   "shortName": "BICI Côte d’Ivoire",
-   "close": 29995,
-   "change": 6.55,
-   "volume": 18
+   "symbol": "CBIBF",
+   "shortName": "Coris Bank International",
+   "close": 29900,
+   "change": 3.1,
+   "volume": 22
+  },
+  {
+   "symbol": "BOABF",
+   "shortName": "BOA Burkina Faso",
+   "close": 7800,
+   "change": 2.56,
+   "volume": 98
   }
  ],
  "losers": [
@@ -56,69 +56,69 @@
    "volume": 12
   },
   {
-   "symbol": "ORGT",
-   "shortName": "Oragroup Togo",
-   "close": 2600,
-   "change": -5.63,
-   "volume": 162
+   "symbol": "BOAN",
+   "shortName": "BOA Niger",
+   "close": 4250,
+   "change": -5.45,
+   "volume": 573
   },
   {
    "symbol": "CFAC",
    "shortName": "CFAO Motors CI",
    "close": 1190,
    "change": -4.42,
-   "volume": 26
+   "volume": 266
   },
   {
-   "symbol": "UNXC",
-   "shortName": "Uniwax CI",
-   "close": 1755,
-   "change": -2.5,
-   "volume": 280
+   "symbol": "ORGT",
+   "shortName": "Oragroup Togo",
+   "close": 2650,
+   "change": -3.81,
+   "volume": 446
   },
   {
-   "symbol": "SPHC",
-   "shortName": "SAPH CI",
-   "close": 7400,
-   "change": -1.99,
-   "volume": 256
+   "symbol": "ONTBF",
+   "shortName": "Onatel Burkina Faso",
+   "close": 2705,
+   "change": -3.39,
+   "volume": 444
   }
  ],
  "mostActive": [
+  {
+   "symbol": "SGBC",
+   "shortName": "Société Générale CI",
+   "close": 36600,
+   "change": -1.48,
+   "volume": 2812
+  },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
    "close": 3950,
    "change": 0.64,
-   "volume": 12473
+   "volume": 13501
   },
   {
    "symbol": "ORAC",
    "shortName": "Orange Côte d’Ivoire",
    "close": 20000,
    "change": 0.53,
-   "volume": 2098
+   "volume": 2207
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
-   "close": 14000,
-   "change": 0.36,
-   "volume": 2780
+   "close": 13955,
+   "change": 0.04,
+   "volume": 2784
   },
   {
    "symbol": "BOAS",
    "shortName": "BOA Sénégal",
-   "close": 7900,
-   "change": -1.13,
-   "volume": 3520
-  },
-  {
-   "symbol": "CIEC",
-   "shortName": "CIE Côte d’Ivoire",
-   "close": 4835,
-   "change": 7.44,
-   "volume": 5079
+   "close": 7945,
+   "change": -0.56,
+   "volume": 3622
   }
  ]
 }
