@@ -1,124 +1,16 @@
 {
- "updatedAt": "2026-12-15T09:00:31.429Z",
- "sessionDate": "2026-12-14",
- "sessionTime": "22:45",
+ "updatedAt": "2026-12-15T09:03:36.306Z",
+ "sessionDate": "2026-12-15",
+ "sessionTime": "09:01",
  "source": "brvm.org",
- "transactionsValue": 2048243738,
+ "transactionsValue": 0,
  "capitalisationActions": 18976328060558,
- "capitalisationBonds": 13354181567943,
- "advancing": 13,
- "declining": 26,
- "unchanged": 9,
- "totalVolume": 716237,
- "gainers": [
-  {
-   "symbol": "ABJC",
-   "shortName": "Servair Abidjan",
-   "close": 2700,
-   "change": 4.85,
-   "volume": 1145
-  },
-  {
-   "symbol": "ORAC",
-   "shortName": "Orange Côte d’Ivoire",
-   "close": 19895,
-   "change": 3.65,
-   "volume": 875
-  },
-  {
-   "symbol": "SPHC",
-   "shortName": "SAPH CI",
-   "close": 7550,
-   "change": 2.03,
-   "volume": 535
-  },
-  {
-   "symbol": "BBGC",
-   "shortName": "Bridge Bank Group CI",
-   "close": 8100,
-   "change": 1.38,
-   "volume": 5083
-  },
-  {
-   "symbol": "SDCC",
-   "shortName": "SODECI",
-   "close": 10500,
-   "change": 1.35,
-   "volume": 381
-  }
- ],
- "losers": [
-  {
-   "symbol": "SHEC",
-   "shortName": "Vivo Energy CI",
-   "close": 1850,
-   "change": -6.8,
-   "volume": 3522
-  },
-  {
-   "symbol": "BICC",
-   "shortName": "BICI Côte d’Ivoire",
-   "close": 28150,
-   "change": -6.15,
-   "volume": 607
-  },
-  {
-   "symbol": "BNBC",
-   "shortName": "Bernabé CI",
-   "close": 1780,
-   "change": -5.32,
-   "volume": 247
-  },
-  {
-   "symbol": "FTSC",
-   "shortName": "Filtisac CI",
-   "close": 1505,
-   "change": -4.75,
-   "volume": 1047
-  },
-  {
-   "symbol": "ONTBF",
-   "shortName": "Onatel Burkina Faso",
-   "close": 2800,
-   "change": -3.28,
-   "volume": 887
-  }
- ],
- "mostActive": [
-  {
-   "symbol": "SNTS",
-   "shortName": "Sonatel",
-   "close": 3925,
-   "change": 0.64,
-   "volume": 357562
-  },
-  {
-   "symbol": "SGBC",
-   "shortName": "Société Générale CI",
-   "close": 37150,
-   "change": -0.59,
-   "volume": 2856
-  },
-  {
-   "symbol": "BOAC",
-   "shortName": "BOA Côte d’Ivoire",
-   "close": 11695,
-   "change": 0.17,
-   "volume": 4591
-  },
-  {
-   "symbol": "BBGC",
-   "shortName": "Bridge Bank Group CI",
-   "close": 8100,
-   "change": 1.38,
-   "volume": 5083
-  },
-  {
-   "symbol": "TTLS",
-   "shortName": "TotalEnergies Marketing Sénégal",
-   "close": 3495,
-   "change": -0.14,
-   "volume": 9564
-  }
- ]
+ "capitalisationBonds": 13519470393406,
+ "advancing": 0,
+ "declining": 0,
+ "unchanged": 48,
+ "totalVolume": 0,
+ "gainers": [],
+ "losers": [],
+ "mostActive": []
 }
