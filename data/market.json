@@ -1,36 +1,36 @@
 {
- "updatedAt": "2026-12-15T11:30:18.418Z",
+ "updatedAt": "2026-12-15T11:36:58.048Z",
  "sessionDate": "2026-12-15",
- "sessionTime": "11:15",
+ "sessionTime": "11:30",
  "source": "brvm.org",
- "transactionsValue": 1601310804,
- "capitalisationActions": 19221371361500,
+ "transactionsValue": 1646465524,
+ "capitalisationActions": 19153405454280,
  "capitalisationBonds": 13519423112686,
- "advancing": 17,
+ "advancing": 18,
  "declining": 22,
- "unchanged": 9,
- "totalVolume": 189842,
+ "unchanged": 8,
+ "totalVolume": 246813,
  "gainers": [
   {
    "symbol": "SDCC",
    "shortName": "SODECI",
    "close": 11285,
    "change": 7.48,
-   "volume": 75
+   "volume": 90
   },
   {
    "symbol": "SHEC",
    "shortName": "Vivo Energy CI",
    "close": 1985,
    "change": 7.3,
-   "volume": 495
+   "volume": 500
   },
   {
    "symbol": "ORAC",
    "shortName": "Orange Côte d’Ivoire",
    "close": 21000,
    "change": 5.55,
-   "volume": 3670
+   "volume": 4247
   },
   {
    "symbol": "UNLC",
@@ -42,9 +42,9 @@
   {
    "symbol": "ABJC",
    "shortName": "Servair Abidjan",
-   "close": 2795,
-   "change": 3.52,
-   "volume": 854
+   "close": 2800,
+   "change": 3.7,
+   "volume": 864
   }
  ],
  "losers": [
@@ -53,7 +53,7 @@
    "shortName": "Oragroup Togo",
    "close": 2550,
    "change": -7.44,
-   "volume": 2395
+   "volume": 2411
   },
   {
    "symbol": "NEIC",
@@ -74,7 +74,7 @@
    "shortName": "SETAO CI",
    "close": 2030,
    "change": -6.88,
-   "volume": 397
+   "volume": 587
   },
   {
    "symbol": "BOAN",
@@ -88,23 +88,23 @@
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 37140,
-   "change": -0.03,
-   "volume": 2874
+   "close": 37000,
+   "change": -0.4,
+   "volume": 2909
   },
   {
    "symbol": "ORAC",
    "shortName": "Orange Côte d’Ivoire",
    "close": 21000,
    "change": 5.55,
-   "volume": 3670
+   "volume": 4247
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3950,
-   "change": 0.64,
-   "volume": 17704
+   "close": 3900,
+   "change": -0.64,
+   "volume": 21458
   },
   {
    "symbol": "ECOC",
@@ -114,11 +114,11 @@
    "volume": 2831
   },
   {
-   "symbol": "BOAN",
-   "shortName": "BOA Niger",
-   "close": 4205,
-   "change": -6.45,
-   "volume": 8428
+   "symbol": "BBGC",
+   "shortName": "Bridge Bank Group CI",
+   "close": 8100,
+   "change": 0,
+   "volume": 4662
   }
  ]
 }
