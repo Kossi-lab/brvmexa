@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T14:15:31.270Z",
+ "updatedAt": "2026-12-15T14:30:25.504Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66374",
+   "title": "Le Burkina Faso et la FAO s'allient pour moderniser le secteur agroalimentaire",
+   "summary": "Le ministre burkinabè de l'Économie et le directeur général de la FAO ont discuté, le 14 décembre, d'un renforcement de leur coopération pour transformer l'agriculture nationale.",
+   "body": [
+    "Le 14 décembre dernier, le ministre de l'Économie et des Finances, Aboubakar Nacanabo, a reçu le directeur général de la FAO, QU Dongyu, à Ouagadougou. Cette première visite officielle du responsable onusien a permis d'aborder les modalités d'un partenariat accru pour soutenir la modernisation des systèmes alimentaires et le développement durable au Burkina Faso.",
+    "Au cours de ses échanges, QU Dongyu a souligné les efforts du pays en matière agropastorale, citant notamment les projets d'insémination artificielle bovine. Il a également rappelé le rôle précurseur du Burkina Faso dans l'élaboration de l'initiative mondiale « Main dans la main », un programme conçu pour stimuler les investissements agricoles et dynamiser les zones rurales à travers une approche fondée sur les données."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66374",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-15T14:09:00Z",
+   "writtenAt": "2026-12-15T14:30:25.501Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/burkina-faso-la-fao-veut-renforcer-son-appui-a-la-transformation-du-secteur-agroalimentaire_66374",
+    "title": "Burkina Faso : La FAO veut renforcer son appui à la transformation du secteur agroalimentaire"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66372",
@@ -3753,30 +3777,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/paiements-afrique-asie-une-fintech-nigeriane-leve-2-4-millions-usd-pour-reduire-les-delais-et-les-frais_66156",
     "title": "Paiements Afrique-Asie : Une fintech nigériane lève 2,4 millions USD pour réduire les délais et les frais"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66155",
-   "title": "Robotique : La Chine domine le marché mondial des licornes en 2026",
-   "summary": "La Chine s'impose comme le leader incontesté de la robotique avec 22 nouvelles licornes créées en 2026, devançant largement les États-Unis dans ce secteur technologique en pleine effervescence.",
-   "body": [
-    "Le secteur de la robotique a enregistré l'émergence de 36 nouvelles licornes à travers le monde en 2026, totalisant une valorisation de 71,85 milliards USD. Avec 22 entreprises atteignant ce statut, la Chine concentre plus de 60 % des nouvelles licornes robotiques mondiales, contre seulement 8 entités pour les États-Unis. La valeur cumulée des pépites chinoises s'élève à 45,7 milliards USD, soit plus du triple de celle des entreprises américaines.",
-    "Parmi les acteurs majeurs, XPENG Robotics se distingue avec une valorisation de 6,3 milliards USD après une levée de 900 millions USD en août. De son côté, le fabricant AgiBot a atteint une valorisation de 9 milliards USD. Si l'Europe et le reste de l'Asie participent également à cette dynamique, l'avantage chinois repose sur une maîtrise historique de la chaîne d'approvisionnement industrielle, permettant une production à grande échelle de robots destinés tant aux usines qu'au grand public."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66155",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T17:59:00Z",
-   "writtenAt": "2026-12-04T18:16:27.842Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/robotique-la-chine-creuse-son-avance-avec-22-nouvelles-licornes-en-2026_66155",
-    "title": "Robotique : La Chine creuse son avance avec 22 nouvelles licornes en 2026"
    },
    "rewritten": true
   }

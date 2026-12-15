@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 15 décembre 2026
 
-> Script généré automatiquement le 2026-12-15 à 14:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (582 mots).
+> Script généré automatiquement le 2026-12-15 à 14:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (586 mots).
 
 ## 0:00 · Générique
 
@@ -17,8 +17,8 @@ Et à la une : Loterie Nationale du Bénin : Bloomfield confirme la solidité fi
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en hausse de 0,2 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 0,5 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige en hausse de 0,2 %.
 Sur l’ensemble de la séance, 19 actions ont progressé, 24 ont reculé et 5 sont restées stables.
 Côté activité, environ 2,0 milliards de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,7 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 2,0 %.
@@ -28,7 +28,7 @@ Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1
 Dans le haut du tableau, Vivo Energy CI gagne 7,3 % à 1 985 francs CFA.
 Suivent SODECI, en hausse de 7,3 %, et BICI Côte d’Ivoire, en hausse de 6,6 %.
 En bas du tableau, SAFCA CI cède 7,3 %, Oragroup Togo 7,1 % et SETAO CI 6,9 %.
-La valeur la plus échangée du jour est Sonatel, avec 47 636 titres, à 3 850 francs CFA, en baisse de 1,9 %.
+La valeur la plus échangée du jour est Sonatel, avec 47 713 titres, à 3 845 francs CFA, en baisse de 2,0 %.
 À noter aussi : Orange Côte d’Ivoire, très échangée, progresse de 5,6 %.
 
 ## 2:00 · L’actualité du jour
@@ -38,8 +38,8 @@ L'agence Bloomfield Investment Corporation a renouvelé les notes « A+ » et «
 Ces notes, qui témoignent d'une qualité de crédit élevée, confirment la capacité de l'opérateur à honorer ses engagements financiers. À long terme, le « A+ » indique des facteurs de protection solides, tandis que le « A1- » à court terme souligne une liquidité suffisante pour faire face aux échéances immédiates.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Le Burkina Faso et la FAO s'allient pour moderniser le secteur agroalimentaire. Le ministre burkinabè de l'Économie et le directeur général de la FAO ont discuté, le 14 décembre, d'un renforcement de leur coopération pour transformer l'agriculture nationale.
 Dynamisme du marché de l'emploi numérique en Côte d'Ivoire pour l'année 2025. Le secteur du numérique en Côte d'Ivoire a connu une croissance soutenue en 2025, marquée par une structuration accrue des recrutements dans plusieurs domaines clés.
-Côte d’Ivoire : Turaco Gold accroît les ressources aurifères du projet Afema. Le projet Afema en Côte d'Ivoire voit ses ressources estimées grimper à 168 tonnes d'or, portées par des campagnes de forage fructueuses.
 
 ## 3:15 · Le mot de la fin
 

@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-15T14:15:31.268Z",
+ "updatedAt": "2026-12-15T14:30:25.502Z",
  "items": [
+  {
+   "id": "sika-66374",
+   "title": "Burkina Faso : La FAO veut renforcer son appui à la transformation du secteur agroalimentaire",
+   "summary": "Le Burkina Faso et l'Organisation des Nations unies pour l'alimentation et l'agriculture (FAO) envisagent de renforcer ...",
+   "url": "https://www.sikafinance.com/marches/burkina-faso-la-fao-veut-renforcer-son-appui-a-la-transformation-du-secteur-agroalimentaire_66374",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-15T14:09:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66372",
    "title": "Emploi numérique en Côte d'Ivoire : Les entreprises qui ont le plus recruté en 2025",
@@ -4314,20 +4328,6 @@
    ],
    "status": "new",
    "tries": 0
-  },
-  {
-   "id": "gn-1l30lgk",
-   "title": "Tunisie : Hausse de 4,2% du revenu global des sociétés cotées à la Bourse de Tunis à fin septembre 2026",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQendTV2Y3Nks4UHJPVmNjcl9UN2VUOWRpRUJjeFlEa3JLb09rX25BSjdGRmo5Yzd1ZHJyc2VRaEkxczVGSGVfYzRlUWUwcVlIN0pjcUNBb1JabDROc2tHZXdJdnAzTWVnWWJNaVZ3UEFYb09rdWRqMUVLa2p1VlhYLTFwaFJwTlBRS0djV3NWRDRyTVdpY210RW1sV1pXMHlYRkJFMU1vODFPU0trTVdEaU5pUEtlR3JSbGVORjRsVW4yVjZCcjNwVlNvYllmOFlUQ2diVVcxQjhfQQ?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-25T12:02:19.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
   }
  ]
 }
