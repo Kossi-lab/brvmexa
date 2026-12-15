@@ -1,29 +1,29 @@
 {
- "updatedAt": "2026-12-15T13:15:29.228Z",
+ "updatedAt": "2026-12-15T13:15:58.474Z",
  "sessionDate": "2026-12-15",
  "sessionTime": "13:01",
  "source": "brvm.org",
- "transactionsValue": 1859615127,
- "capitalisationActions": 19064218787473,
+ "transactionsValue": 1884795282,
+ "capitalisationActions": 19082627440275,
  "capitalisationBonds": 13519053511266,
  "advancing": 13,
  "declining": 24,
  "unchanged": 11,
- "totalVolume": 366947,
+ "totalVolume": 371797,
  "gainers": [
   {
    "symbol": "SHEC",
    "shortName": "Vivo Energy CI",
-   "close": 1980,
-   "change": 7.03,
-   "volume": 596
+   "close": 1985,
+   "change": 7.3,
+   "volume": 629
   },
   {
    "symbol": "UNLC",
    "shortName": "Unilever CI",
    "close": 45000,
    "change": 4.65,
-   "volume": 22
+   "volume": 27
   },
   {
    "symbol": "ABJC",
@@ -40,20 +40,20 @@
    "volume": 4433
   },
   {
-   "symbol": "SPHC",
-   "shortName": "SAPH CI",
-   "close": 7710,
-   "change": 2.12,
-   "volume": 402
+   "symbol": "ETIT",
+   "shortName": "Ecobank Transnational (ETI)",
+   "close": 50,
+   "change": 2.04,
+   "volume": 249754
   }
  ],
  "losers": [
   {
    "symbol": "NTLC",
    "shortName": "Nestlé CI",
-   "close": 11150,
-   "change": -7.47,
-   "volume": 4470
+   "close": 11160,
+   "change": -7.39,
+   "volume": 4700
   },
   {
    "symbol": "ORGT",
@@ -74,7 +74,7 @@
    "shortName": "SETAO CI",
    "close": 2030,
    "change": -6.88,
-   "volume": 911
+   "volume": 1066
   },
   {
    "symbol": "CFAC",
@@ -86,18 +86,18 @@
  ],
  "mostActive": [
   {
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 3945,
+   "change": 0.51,
+   "volume": 31891
+  },
+  {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
    "close": 37140,
    "change": -0.03,
-   "volume": 3222
-  },
-  {
-   "symbol": "SNTS",
-   "shortName": "Sonatel",
-   "close": 3950,
-   "change": 0.64,
-   "volume": 30012
+   "volume": 3334
   },
   {
    "symbol": "ORAC",
@@ -109,16 +109,16 @@
   {
    "symbol": "NTLC",
    "shortName": "Nestlé CI",
-   "close": 11150,
-   "change": -7.47,
-   "volume": 4470
+   "close": 11160,
+   "change": -7.39,
+   "volume": 4700
   },
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
    "close": 8100,
    "change": 0,
-   "volume": 5179
+   "volume": 5184
   }
  ]
 }
