@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 15 décembre 2026
 
-> Script généré automatiquement le 2026-12-15 à 11:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (583 mots).
+> Script généré automatiquement le 2026-12-15 à 11:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (582 mots).
 
 ## 0:00 · Générique
 
@@ -17,9 +17,9 @@ Et à la une : Loterie Nationale du Bénin : Bloomfield confirme la solidité fi
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 490 points, en hausse de 1,3 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,2 %, et le BRVM Prestige en hausse de 1,3 %.
-Sur l’ensemble de la séance, 17 actions ont progressé, 22 ont reculé et 9 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 489 points, en hausse de 1,0 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,9 %, et le BRVM Prestige en hausse de 1,0 %.
+Sur l’ensemble de la séance, 18 actions ont progressé, 22 ont reculé et 8 sont restées stables.
 Côté activité, environ 1,6 milliards de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 2,6 %, tandis que les Industriels ferme la marche, en baisse de 3,2 %.
 
@@ -28,7 +28,7 @@ Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 2,6 %, ta
 Dans le haut du tableau, SODECI gagne 7,5 % à 11 285 francs CFA.
 Suivent Vivo Energy CI, en hausse de 7,3 %, et Orange Côte d’Ivoire, en hausse de 5,6 %.
 En bas du tableau, Oragroup Togo cède 7,4 %, NEI-CEDA CI 7,3 % et Uniwax CI 6,9 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 2 874 titres, à 37 140 francs CFA, en baisse de 0,03 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 2 909 titres, à 37 000 francs CFA, en baisse de 0,4 %.
 À noter aussi : Orange Côte d’Ivoire, très échangée, progresse de 5,6 %.
 
 ## 2:00 · L’actualité du jour
@@ -38,8 +38,8 @@ L'agence Bloomfield Investment Corporation a renouvelé les notes « A+ » et «
 Ces notes, qui témoignent d'une qualité de crédit élevée, confirment la capacité de l'opérateur à honorer ses engagements financiers. À long terme, le « A+ » indique des facteurs de protection solides, tandis que le « A1- » à court terme souligne une liquidité suffisante pour faire face aux échéances immédiates.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Côte d’Ivoire : Turaco Gold accroît les ressources aurifères du projet Afema. Le projet Afema en Côte d'Ivoire voit ses ressources estimées grimper à 168 tonnes d'or, portées par des campagnes de forage fructueuses.
 Santé : dix nouveaux pays s'engagent dans des réformes structurelles pour la couverture universelle. Dix nations, dont la Côte d'Ivoire et le Cameroun, ont formalisé des pactes nationaux pour renforcer leurs systèmes de santé lors d'un forum international à Tokyo.
-Sénégal et Mauritanie : cap sur une intégration économique renforcée. Les Premiers ministres sénégalais et mauritanien ont réuni leurs secteurs privés à Dakar pour dynamiser la coopération bilatérale et bâtir une zone de prospérité partagée.
 
 ## 3:15 · Le mot de la fin
 

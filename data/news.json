@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T11:30:26.716Z",
+ "updatedAt": "2026-12-15T11:45:29.568Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66368",
+   "title": "Côte d’Ivoire : Turaco Gold accroît les ressources aurifères du projet Afema",
+   "summary": "Le projet Afema en Côte d'Ivoire voit ses ressources estimées grimper à 168 tonnes d'or, portées par des campagnes de forage fructueuses. Une étude de faisabilité est prévue pour le deuxième trimestre 2027.",
+   "body": [
+    "La société minière Turaco Gold a annoncé, ce 15 décembre 2026, une révision à la hausse des ressources aurifères du projet Afema, situé dans le sud-est de la Côte d'Ivoire. Grâce à de récents forages, les estimations atteignent désormais 5,39 millions d'onces, soit environ 168 tonnes d'or, marquant une progression de près de 16 % par rapport aux données de juin dernier. Cette mise à jour repose sur l'analyse de 134 millions de tonnes de roche, affichant une teneur moyenne de 1,3 gramme d'or par tonne.",
+    "Cette dynamique est portée par le gisement de « Woulo Woulo », qui contribue pour plus de la moitié à cette augmentation, ainsi que par les sites d'« Asupiri », « Begnopan » et « Affienou ». Si les ressources globales ont plus que doublé depuis août 2024, Turaco Gold précise que ces chiffres diffèrent des réserves minières, lesquelles sont estimées à 1,9 million d'onces. La compagnie, qui dispose d'une trésorerie de 46 milliards FCFA, prépare désormais une étude de faisabilité définitive attendue pour le deuxième trimestre 2027 afin de définir les modalités d'exploitation industrielle du site."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66368",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-15T11:29:00Z",
+   "writtenAt": "2026-12-15T11:45:29.565Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-turaco-gold-releve-les-estimations-du-projet-dafema-a-pres-de-168-tonnes-dor_66368",
+    "title": "Côte d’Ivoire : Turaco Gold relève les estimations du projet d’Afema à près de 168 tonnes d’or"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66366",
@@ -3755,38 +3779,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/nsia-banque-cote-d-ivoire-accompagne-les-pme-dans-la-securisation-de-leurs-operations-de-commerce-international_66154",
     "title": "NSIA Banque Côte d'Ivoire accompagne les PME dans la sécurisation de leurs opérations de commerce international"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66153",
-   "title": "La BRVM signe un cinquième gain consécutif et ERIUM CI rebondit",
-   "summary": "La Bourse régionale clôture la semaine en hausse, portée par un marché acheteur et une progression générale de ses indices.",
-   "body": [
-    "Pour la cinquième séance d'affilée, le marché boursier régional termine dans le vert lors de cette dernière journée de la semaine. Les acheteurs dominent la cote avec 23 actions en hausse face à 16 replis, permettant aux trois principaux indicateurs de progresser ensemble : le BRVM-Composite monte de 0,60 % à 488,53 points, le BRVM-30 progresse de 0,49 % à 237,07 points et le BRVM-Prestige s'accroît de 0,70 % à 182,95 points.",
-    "Du côté des variations individuelles, ERIUM CI mène les hausses en s'adjugeant 7,19 % à 1 490 FCFA, suivie par Bank of Africa BF (+4,00 % à 7 800 FCFA) et Nestlé Côte d'Ivoire (+3,82 % à 12 500 FCFA). À l'inverse, Sicable CI enregistre la baisse la plus marquée de la journée avec un recul de 6,15 % à 2 520 FCFA, devançant NEI-CEDA CI (-5,88 %) et SETAO CI (-4,35 %).",
-    "La valeur totale des échanges s'établit à 1,14 milliard de FCFA. L'action Sonatel Sénégal a joué un rôle prépondérant en soutenant la capitalisation boursière à hauteur de 20 milliards de FCFA et en captant 353,31 millions de FCFA de transactions, soit près de 31 % du volume global de la séance."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66153",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T16:26:00Z",
-   "writtenAt": "2026-12-04T16:45:31.555Z",
-   "symbols": [
-    "CABC",
-    "NEIC",
-    "NTLC",
-    "SIVC",
-    "SNTS",
-    "STAC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-5eme-seance-consecutive-dans-le-vert-erium-ci-rebondit_66153",
-    "title": "BRVM : 5ème séance consécutive dans le vert, ERIUM CI rebondit"
    },
    "rewritten": true
   }

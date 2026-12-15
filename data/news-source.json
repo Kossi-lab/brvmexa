@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-15T11:30:26.714Z",
+ "updatedAt": "2026-12-15T11:45:29.566Z",
  "items": [
+  {
+   "id": "sika-66368",
+   "title": "Côte d’Ivoire : Turaco Gold relève les estimations du projet d’Afema à près de 168 tonnes d’or",
+   "summary": "Les derniers forages ont ajouté 740 000 onces aux ressources estimées du projet aurifère, soit une hausse de près de 16...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-turaco-gold-releve-les-estimations-du-projet-dafema-a-pres-de-168-tonnes-dor_66368",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-15T11:29:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66366",
    "title": "Système de santé : Dix nouveaux pays, dont la Côte d’Ivoire et le Cameroun, s’engagent dans des réformes structurelles",
@@ -4314,20 +4328,6 @@
    "symbols": [
     "SGBC"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1y6mh3h",
-   "title": "UMOA : la Côte d’Ivoire lève 110 milliards de FCFA et conforte son statut de signature souveraine de référence",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUkhZVU1kbG43VlF1amRLRzRfR2V3Vm1xbjJ4ZkhQNjZCSENoWXJURjI4RFY0TTFhbnYxZUx5Sk41WDlOeFp6T0N0c1RpWEpTQndWTE1RbWF3MVhpZmZuWnNuT0tRVE1nY2lMS05kVlZJZ1lGWHRTMzdHZk1jNzU4TThUYlRBcVRHajlvWXJfb01sSF90WE5TSWlnX1N5cVZFUjNPYTVCc1NiVDRNaWptV2RHYUl3OHZqZzlOblI4ODVGTjRpT3B0QlNSQ25zT1hwdzJNdHJZTmw5MWlYWlN1c0xENzM?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-25T11:55:22.000Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
