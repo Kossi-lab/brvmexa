@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T08:45:30.855Z",
+ "updatedAt": "2026-12-15T09:00:37.456Z",
  "items": [
   {
    "id": "sika-66360",
@@ -39,6 +39,20 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-12-15T07:16:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-zdiujo",
+   "title": "L’ECO à l’horizon 2030 : vers une recomposition de l’architecture monétaire et financière de l’Afrique de l’Ouest",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONUdfSjlIMVhDczBZbTR5WFRWbW03dF9kT3M2N3V0ZHVnUzRneENjWnMwSDJHRGdTODBPOGkzU25vbGdmaDV2cUFUcGNXRUQ3X0VWRF9TSEVDTkpjUkJndmpOTm14WFNmbEtSUTZreGRmYjBwSWJQMFpFS05IdEtZMVotQzVEcndVVW5BRGFObnNRU1IzRnM1aEYwbmY3dUtyS0RycWFIQnN5RS1FdVAxTXRKSDlYcVRIa0RtLVE1SnhQRlNGM25kUHdlMnd5ZUFZMXBTb0RwdVVjcDdNb09DZGVROA?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-15T03:20:36.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4313,20 +4327,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-25T11:12:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65936",
-   "title": "Côte d’Ivoire : La BERD déploie une offre intégrée pour faciliter le financement et la croissance des PME",
-   "summary": "L'accès au financement reste l'un des principaux freins au développement des petites et moyennes entreprises (PME) en C...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-la-berd-deploie-une-offre-integree-pour-faciliter-le-financement-et-la-croissance-des-pme_65936",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T10:22:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 14 décembre 2026
 
-> Script généré automatiquement le 2026-12-15 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (559 mots).
+> Script généré automatiquement le 2026-12-15 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (477 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 14 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
 Servair Abidjan signe la meilleure performance du jour.
-Et à la une : Solibra : une dynamique commerciale forte face au défi de la rentabilité.
+Et dans l’actualité : Sénégal : le président Bassirou Diomaye Faye valide la loi de finances 2027 par décret.
 
 ## 0:30 · La séance
 
@@ -32,11 +32,7 @@ La valeur la plus échangée du jour est Sonatel, avec 357 562 titres, à 3 925 
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : Solibra : une dynamique commerciale forte face au défi de la rentabilité.
-Le brasseur ivoirien Solibra a dévoilé ses résultats financiers ce 14 décembre 2026. Si l'activité commerciale progresse, la rentabilité de l'entreprise subit une pression notable.
-Cette performance témoigne de la capacité de l'entreprise à accroître ses volumes de ventes sur le marché. Cette croissance des revenus confirme l'attractivité des produits de la société auprès des consommateurs ivoiriens.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
 Sénégal : le président Bassirou Diomaye Faye valide la loi de finances 2027 par décret. Le président sénégalais a officialisé la mise en vigueur du budget 2027 par décret, faisant suite au rejet des projets budgétaires par l'Assemblée nationale en novembre dernier.
 Le Ghana déploie un système de QR codes pour lutter contre la contrefaçon. L'Autorité ghanéenne des normes a inauguré le Programme national d'évaluation de la conformité numérique, une solution technologique permettant aux consommateurs de vérifier l'authenticité des produits via leur smartphone.
 

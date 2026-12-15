@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T08:45:30.858Z",
+ "updatedAt": "2026-12-15T09:00:37.458Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -104,6 +104,30 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/la-brvm-est-elle-devenue-trop-chere-_66357",
     "title": "La BRVM est-elle devenue trop chère ?"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-zdiujo",
+   "title": "L'échéance 2030 se précise pour le déploiement de la monnaie unique ECO",
+   "summary": "La mise en place de l'ECO, prévue pour 2030, marque une étape décisive dans la transformation du paysage financier et monétaire de l'Afrique de l'Ouest.",
+   "body": [
+    "Le projet de création de l'ECO, dont l'horizon est fixé à 2030, s'inscrit dans une dynamique de refonte profonde des structures monétaires au sein de la zone ouest-africaine.",
+    "Cette transition, annoncée pour la fin de la décennie, vise à restéructurer l'architecture financière régionale, marquant ainsi une évolution majeure pour les économies concernées."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-zdiujo",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-15T03:20:36.000Z",
+   "writtenAt": "2026-12-15T09:00:37.456Z",
+   "symbols": [],
+   "origin": {
+    "name": "Financial Afrik",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONUdfSjlIMVhDczBZbTR5WFRWbW03dF9kT3M2N3V0ZHVnUzRneENjWnMwSDJHRGdTODBPOGkzU25vbGdmaDV2cUFUcGNXRUQ3X0VWRF9TSEVDTkpjUkJndmpOTm14WFNmbEtSUTZreGRmYjBwSWJQMFpFS05IdEtZMVotQzVEcndVVW5BRGFObnNRU1IzRnM1aEYwbmY3dUtyS0RycWFIQnN5RS1FdVAxTXRKSDlYcVRIa0RtLVE1SnhQRlNGM25kUHdlMnd5ZUFZMXBTb0RwdVVjcDdNb09DZGVROA?oc=5",
+    "title": "L’ECO à l’horizon 2030 : vers une recomposition de l’architecture monétaire et financière de l’Afrique de l’Ouest"
    },
    "rewritten": true
   },
@@ -3765,30 +3789,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/sirexe-2026-nous-ne-faisons-pas-de-prets-mais-nous-investissons-en-equity-franck-diagou-directeur-general-de-nsia-asset-management_66151",
     "title": "SIREXE 2026 : ‘’Nous ne faisons pas de prêts, mais nous investissons en equity’’, Franck DIAGOU, Directeur Général de NSIA Asset Management"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66149",
-   "title": "Cybersécurité : la Commission bancaire de l'UMOA impose de nouvelles normes aux institutions",
-   "summary": "À compter de janvier 2027, les établissements financiers de l'UMOA devront se doter d'une fonction cybersécurité dédiée et nommer un responsable de la sécurité des systèmes d'information (RSSI) sous 18 mois.",
-   "body": [
-    "La Commission bancaire de l'UMOA a adopté le 1er décembre 2026 une circulaire renforçant la protection numérique des banques, établissements de crédit et de paiement, ainsi que des holdings financières. Ce texte, applicable dès le 1er janvier 2027, exige la création d'une fonction cybersécurité indépendante de la direction informatique, dotée de ressources humaines et budgétaires propres. Chaque entité devra nommer un RSSI rattaché directement à la direction générale, avec une supervision finale assurée par le conseil d'administration.",
-    "Les institutions disposent d'un délai de 18 mois pour se conformer à ces nouvelles obligations. Elles devront notamment soumettre un plan de mise en conformité sous six mois et instaurer des protocoles stricts en cas d'incident, incluant des délais de notification rapides aux autorités. Le dispositif impose également des tests d'intrusion annuels, une sécurisation accrue des API et un encadrement rigoureux du recours aux prestataires externes et au cloud, face à une cybercriminalité en forte progression sur le continent africain."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66149",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T15:22:00Z",
-   "writtenAt": "2026-12-04T15:31:09.898Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/umoa-les-etablissements-financiers-ont-18-mois-des-janvier-2027-pour-creer-une-fonction-cybersecurite-et-nommer-un-rssi_66149",
-    "title": "UMOA : Les établissements financiers ont 18 mois, dès janvier 2027, pour créer une fonction cybersécurité et nommer un RSSI"
    },
    "rewritten": true
   }
