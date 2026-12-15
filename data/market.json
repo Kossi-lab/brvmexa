@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T12:18:58.259Z",
+ "updatedAt": "2026-12-15T12:30:28.165Z",
  "sessionDate": "2026-12-15",
  "sessionTime": "12:15",
  "source": "brvm.org",
@@ -9,7 +9,7 @@
  "advancing": 16,
  "declining": 24,
  "unchanged": 8,
- "totalVolume": 331492,
+ "totalVolume": 331493,
  "gainers": [
   {
    "symbol": "SDCC",
@@ -42,9 +42,9 @@
   {
    "symbol": "ABJC",
    "shortName": "Servair Abidjan",
-   "close": 2800,
-   "change": 3.7,
-   "volume": 870
+   "close": 2795,
+   "change": 3.52,
+   "volume": 871
   }
  ],
  "losers": [
