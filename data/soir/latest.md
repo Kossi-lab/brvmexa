@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 15 décembre 2026
 
-> Script généré automatiquement le 2026-12-15 à 14:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (586 mots).
+> Script généré automatiquement le 2026-12-15 à 15:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (567 mots).
 
 ## 0:00 · Générique
 
@@ -10,26 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 15 décembre 2026.
-Au programme ce soir : une BRVM en hausse.
+Au programme ce soir : une BRVM quasiment stable.
 Vivo Energy CI signe la meilleure performance du jour.
 Et à la une : Loterie Nationale du Bénin : Bloomfield confirme la solidité financière de l'opérateur.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 0,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige en hausse de 0,2 %.
-Sur l’ensemble de la séance, 19 actions ont progressé, 24 ont reculé et 5 sont restées stables.
-Côté activité, environ 2,0 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,7 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 2,0 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 485 points, en hausse de 0,3 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige en baisse de 0,2 %.
+Sur l’ensemble de la séance, 17 actions ont progressé, 24 ont reculé et 7 sont restées stables.
+Côté activité, environ 2,1 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 1,9 %, tandis que les Industriels ferme la marche, en baisse de 0,1 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Vivo Energy CI gagne 7,3 % à 1 985 francs CFA.
-Suivent SODECI, en hausse de 7,3 %, et BICI Côte d’Ivoire, en hausse de 6,6 %.
-En bas du tableau, SAFCA CI cède 7,3 %, Oragroup Togo 7,1 % et SETAO CI 6,9 %.
-La valeur la plus échangée du jour est Sonatel, avec 47 713 titres, à 3 845 francs CFA, en baisse de 2,0 %.
-À noter aussi : Orange Côte d’Ivoire, très échangée, progresse de 5,6 %.
+Suivent SODECI, en hausse de 7,3 %, et BICI Côte d’Ivoire, en hausse de 6,5 %.
+En bas du tableau, SAFCA CI cède 7,1 %, Onatel Burkina Faso 4,3 % et Erium CI 3,2 %.
+La valeur la plus échangée du jour est Sonatel, avec 48 826 titres, à 3 850 francs CFA, en baisse de 1,9 %.
 
 ## 2:00 · L’actualité du jour
 
