@@ -213,13 +213,30 @@
 
     var $ = function (s) { return root.querySelector(s); };
     var mainEl = $('[data-main]'), rsiEl = $('[data-rsi]'), macdEl = $('[data-macd]');
+    // Couleurs du graphique selon le thème du site (sombre par défaut, clair au choix du visiteur)
+    var isLight = function () { return document.documentElement.getAttribute('data-theme') === 'light'; };
+    var TH = function () {
+      return isLight()
+        ? { bg: '#FFFFFF', grid: 'rgba(30,35,41,.06)', text: '#707A8A', border: '#E6EAF0', cross: 'rgba(30,35,41,.35)', label: '#1E2329' }
+        : { bg: C.bg, grid: C.grid, text: C.text, border: C.border, cross: 'rgba(243,246,251,.35)', label: '#182133' };
+    };
+    var themeOpts = function () {
+      var t = TH();
+      return {
+        layout: { background: { type: 'solid', color: t.bg }, textColor: t.text },
+        grid: { vertLines: { color: t.grid }, horzLines: { color: t.grid } },
+        rightPriceScale: { borderColor: t.border }, timeScale: { borderColor: t.border },
+        crosshair: { vertLine: { color: t.cross, labelBackgroundColor: t.label }, horzLine: { color: t.cross, labelBackgroundColor: t.label } }
+      };
+    };
+    var th0 = TH();
     var base = {
       autoSize: true,
-      layout: { background: { type: 'solid', color: C.bg }, textColor: C.text, fontFamily: 'Inter, system-ui, sans-serif', fontSize: 11, attributionLogo: false },
-      grid: { vertLines: { color: C.grid }, horzLines: { color: C.grid } },
-      rightPriceScale: { borderColor: C.border },
-      timeScale: { borderColor: C.border, rightOffset: 4, minBarSpacing: 0.5 },
-      crosshair: { mode: 0, vertLine: { color: 'rgba(243,246,251,.35)', labelBackgroundColor: '#182133' }, horzLine: { color: 'rgba(243,246,251,.35)', labelBackgroundColor: '#182133' } },
+      layout: { background: { type: 'solid', color: th0.bg }, textColor: th0.text, fontFamily: 'Inter, system-ui, sans-serif', fontSize: 11, attributionLogo: false },
+      grid: { vertLines: { color: th0.grid }, horzLines: { color: th0.grid } },
+      rightPriceScale: { borderColor: th0.border },
+      timeScale: { borderColor: th0.border, rightOffset: 4, minBarSpacing: 0.5 },
+      crosshair: { mode: 0, vertLine: { color: th0.cross, labelBackgroundColor: th0.label }, horzLine: { color: th0.cross, labelBackgroundColor: th0.label } },
       localization: { locale: 'fr-FR', priceFormatter: price, dateFormat: 'dd/MM/yyyy' },
       handleScale: { axisPressedMouseMove: true }, handleScroll: { vertTouchDrag: false }
     };
@@ -306,6 +323,8 @@
     // Synchronisation des trois graphiques
     var syncing = false;
     var charts = [chart, rsiChart, macdChart];
+    var onTheme = function () { var o = themeOpts(); charts.forEach(function (c) { try { c.applyOptions(o); } catch (e) {} }); try { drawLevels(); } catch (e) {} if (typeof draw !== 'undefined' && draw) draw.redraw(); };
+    window.addEventListener('bx:theme', onTheme);
     charts.forEach(function (c) {
       c.timeScale().subscribeVisibleLogicalRangeChange(function (r) {
         if (syncing || !r) return;
@@ -334,8 +353,8 @@
       }
       if (on.hl) {
         var y = year52();
-        addLine('hl', y.hi, C.white, 'Plus haut 52 s.', 1);
-        addLine('hl', y.lo, C.white, 'Plus bas 52 s.', 1);
+        addLine('hl', y.hi, isLight() ? '#474D57' : C.white, 'Plus haut 52 s.', 1);
+        addLine('hl', y.lo, isLight() ? '#474D57' : C.white, 'Plus bas 52 s.', 1);
       }
       if (aiLevels) aiLevels.forEach(function (l) { addLine('ai', l.p, l.color, l.title, 0); });
     }
@@ -520,7 +539,7 @@
       data: data,
       /** Affiche les niveaux proposés par l'analyste (entrée, stop, objectif) */
       setAnalystLevels: function (lv) { aiLevels = lv; drawLevels(); },
-      destroy: function () { if (draw) draw.destroy(); charts.forEach(function (c) { try { c.remove(); } catch (e) {} }); }
+      destroy: function () { window.removeEventListener('bx:theme', onTheme); if (draw) draw.destroy(); charts.forEach(function (c) { try { c.remove(); } catch (e) {} }); }
     };
   }
 

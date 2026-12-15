@@ -34,6 +34,33 @@ if (window.top !== window.self) { try { window.top.location.replace(window.locat
   }
 
 
+  // Thème clair / sombre (comme sur Binance) : la lune = thème sombre (par défaut), le soleil = thème clair.
+  var themeBtns = document.querySelectorAll('[data-bx-theme]');
+  var metaTheme = document.querySelector('meta[name="theme-color"]');
+  var syncTheme = function () {
+    var light = document.documentElement.getAttribute('data-theme') === 'light';
+    themeBtns.forEach(function (b) {
+      b.setAttribute('aria-label', light ? 'Passer au thème sombre' : 'Passer au thème clair');
+      b.setAttribute('aria-pressed', light ? 'true' : 'false');
+    });
+    if (metaTheme) metaTheme.setAttribute('content', light ? '#FFFFFF' : '#0A0F1A');
+    return light;
+  };
+  syncTheme();
+  themeBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var light = document.documentElement.getAttribute('data-theme') !== 'light';
+      document.documentElement.classList.add('theme-anim');
+      if (light) document.documentElement.setAttribute('data-theme', 'light'); else document.documentElement.removeAttribute('data-theme');
+      try { localStorage.setItem('bx-theme', light ? 'light' : 'dark'); } catch (e) {}
+      syncTheme();
+      b.classList.remove('is-spin'); void b.offsetWidth; b.classList.add('is-spin');
+      setTimeout(function () { document.documentElement.classList.remove('theme-anim'); }, 450);
+      try { window.dispatchEvent(new CustomEvent('bx:theme', { detail: { light: light } })); } catch (e) {}
+    });
+  });
+
+
   // Visite guidée de l'accueil : le téléphone de droite affiche l'écran du chapitre lu
   var steps = document.querySelectorAll('[data-tour-step]');
   if (steps.length) {

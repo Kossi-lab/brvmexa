@@ -55,7 +55,7 @@
     ctx.font = '800 ' + Math.round(sz * 0.62) + 'px Inter, system-ui, sans-serif';
     ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
     var tx = x + sz + 7, ty = y + sz / 2 + 0.5;
-    ctx.fillStyle = '#F3F6FB'; ctx.fillText('BRVM', tx, ty);
+    ctx.fillStyle = document.documentElement.getAttribute('data-theme') === 'light' ? '#1E2329' : '#F3F6FB'; ctx.fillText('BRVM', tx, ty);
     ctx.fillStyle = '#16C47F'; ctx.fillText('exa', tx + ctx.measureText('BRVM').width, ty);
     ctx.restore();
   }
