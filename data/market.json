@@ -1,23 +1,16 @@
 {
- "updatedAt": "2026-12-15T12:30:30.197Z",
+ "updatedAt": "2026-12-15T12:33:28.671Z",
  "sessionDate": "2026-12-15",
  "sessionTime": "12:15",
  "source": "brvm.org",
- "transactionsValue": 1789940584,
- "capitalisationActions": 18979599533330,
+ "transactionsValue": 1817236144,
+ "capitalisationActions": 18976417861630,
  "capitalisationBonds": 13519053511266,
- "advancing": 16,
- "declining": 24,
- "unchanged": 8,
- "totalVolume": 331493,
+ "advancing": 15,
+ "declining": 23,
+ "unchanged": 10,
+ "totalVolume": 342790,
  "gainers": [
-  {
-   "symbol": "SDCC",
-   "shortName": "SODECI",
-   "close": 11285,
-   "change": 7.48,
-   "volume": 95
-  },
   {
    "symbol": "SHEC",
    "shortName": "Vivo Energy CI",
@@ -45,6 +38,13 @@
    "close": 2795,
    "change": 3.52,
    "volume": 871
+  },
+  {
+   "symbol": "SPHC",
+   "shortName": "SAPH CI",
+   "close": 7710,
+   "change": 2.12,
+   "volume": 401
   }
  ],
  "losers": [
@@ -53,14 +53,14 @@
    "shortName": "Nestlé CI",
    "close": 11150,
    "change": -7.47,
-   "volume": 3112
+   "volume": 3481
   },
   {
    "symbol": "ORGT",
    "shortName": "Oragroup Togo",
    "close": 2550,
    "change": -7.44,
-   "volume": 4955
+   "volume": 5797
   },
   {
    "symbol": "NEIC",
@@ -74,7 +74,7 @@
    "shortName": "SETAO CI",
    "close": 2030,
    "change": -6.88,
-   "volume": 695
+   "volume": 795
   },
   {
    "symbol": "CFAC",
@@ -90,14 +90,14 @@
    "shortName": "Société Générale CI",
    "close": 37140,
    "change": -0.03,
-   "volume": 3067
+   "volume": 3069
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3920,
-   "change": -0.13,
-   "volume": 27668
+   "close": 3925,
+   "change": 0,
+   "volume": 28420
   },
   {
    "symbol": "ORAC",
@@ -107,18 +107,18 @@
    "volume": 4266
   },
   {
+   "symbol": "BBGC",
+   "shortName": "Bridge Bank Group CI",
+   "close": 8100,
+   "change": 0,
+   "volume": 5125
+  },
+  {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 14000,
    "change": 0.36,
-   "volume": 2853
-  },
-  {
-   "symbol": "BOAN",
-   "shortName": "BOA Niger",
-   "close": 4400,
-   "change": -2.11,
-   "volume": 8781
+   "volume": 2863
   }
  ]
 }
