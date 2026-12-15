@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-15T13:00:37.177Z",
+ "updatedAt": "2026-12-15T13:15:40.827Z",
  "items": [
+  {
+   "id": "sika-66372",
+   "title": "Emploi numérique en Côte d'Ivoire : Les secteurs qui ont le plus recruté en 2025",
+   "summary": "Le marché de l'emploi numérique en Côte d'Ivoire poursuit sa structuration à un rythme soutenu, porté par des dyna...",
+   "url": "https://www.sikafinance.com/marches/emploi-numerique-en-cote-d-ivoire-les-secteurs-qui-ont-le-plus-recrute-en-2025_66372",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-15T13:11:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66368",
    "title": "Côte d’Ivoire : Turaco Gold relève les estimations du projet d’Afema à près de 168 tonnes d’or",
@@ -96,22 +110,6 @@
    "premium": false,
    "publishedAt": "2026-12-15T03:20:36.000Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-pfcddy",
-   "title": "Bridge Bank Group (BBGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-15T00:39:00.000Z",
-   "symbols": [
-    "BBGC"
-   ],
    "status": "done",
    "tries": 1
   },
@@ -828,6 +826,22 @@
    "premium": false,
    "publishedAt": "2026-12-11T09:57:00Z",
    "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-pfcddy",
+   "title": "Bridge Bank Group (BBGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-11T08:00:00.000Z",
+   "symbols": [
+    "BBGC"
+   ],
    "status": "done",
    "tries": 1
   },
@@ -4312,22 +4326,6 @@
    "premium": false,
    "publishedAt": "2026-11-25T12:02:19.000Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65941",
-   "title": "Société Générale Côte d’Ivoire lance son club expérience client",
-   "summary": "Le vendredi 20 novembre 2026, Société Générale Côte d'Ivoire (SGCI) a officiellement lancé son Club Expérience Cl...",
-   "url": "https://www.sikafinance.com/marches/societe-generale-cote-divoire-lance-son-club-experience-client_65941",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T12:00:00Z",
-   "symbols": [
-    "SGBC"
-   ],
    "status": "done",
    "tries": 1
   }

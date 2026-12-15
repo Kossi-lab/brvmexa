@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T13:00:37.178Z",
+ "updatedAt": "2026-12-15T13:15:40.829Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66372",
+   "title": "Dynamisme du marché de l'emploi numérique en Côte d'Ivoire pour l'année 2025",
+   "summary": "Le secteur du numérique en Côte d'Ivoire a connu une croissance soutenue en 2025, marquée par une structuration accrue des recrutements dans plusieurs domaines clés.",
+   "body": [
+    "L'année 2025 a confirmé la vitalité du marché du travail dans le domaine technologique ivoirien. Cette évolution témoigne d'une structuration progressive et rapide des besoins en compétences numériques au sein de l'économie nationale.",
+    "Ce développement s'appuie sur des dynamiques sectorielles fortes qui ont favorisé l'embauche tout au long de l'exercice. Ces tendances reflètent l'intégration croissante des outils digitaux dans les activités économiques du pays."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66372",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-15T13:11:00Z",
+   "writtenAt": "2026-12-15T13:15:40.826Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/emploi-numerique-en-cote-d-ivoire-les-secteurs-qui-ont-le-plus-recrute-en-2025_66372",
+    "title": "Emploi numérique en Côte d'Ivoire : Les secteurs qui ont le plus recruté en 2025"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66368",
@@ -3753,32 +3777,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/robotique-la-chine-creuse-son-avance-avec-22-nouvelles-licornes-en-2026_66155",
     "title": "Robotique : La Chine creuse son avance avec 22 nouvelles licornes en 2026"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66154",
-   "title": "NSIA Banque Côte d'Ivoire renforce son offre Trade Finance pour les PME ivoiriennes",
-   "summary": "Face à l'essor des échanges internationaux, NSIA Banque Côte d'Ivoire déploie des solutions de financement et de sécurisation adaptées aux besoins des PME locales.",
-   "body": [
-    "Pour accompagner la croissance des PME ivoiriennes à l'international, NSIA Banque Côte d'Ivoire propose désormais des outils de Trade Finance tels que le crédit documentaire et la remise documentaire. Ces dispositifs visent à sécuriser les transactions commerciales et à limiter les risques financiers liés aux importations et exportations.",
-    "La banque propose également un Programme Cautions Marchés permettant de financer jusqu'à 300 millions de FCFA par dossier pour couvrir les cautions de soumission, de bonne exécution et de retenue de garantie. Cette stratégie s'inscrit dans la volonté de l'établissement, désormais sous l'égide de NSIA Holding Financière, de soutenir activement le tissu économique national."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66154",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T16:37:00Z",
-   "writtenAt": "2026-12-04T17:00:52.966Z",
-   "symbols": [
-    "NSBC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/nsia-banque-cote-d-ivoire-accompagne-les-pme-dans-la-securisation-de-leurs-operations-de-commerce-international_66154",
-    "title": "NSIA Banque Côte d'Ivoire accompagne les PME dans la sécurisation de leurs opérations de commerce international"
    },
    "rewritten": true
   }
