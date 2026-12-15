@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T08:15:30.586Z",
+ "updatedAt": "2026-12-15T08:30:37.458Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66359",
+   "title": "Le Ghana déploie un système de QR codes pour lutter contre la contrefaçon",
+   "summary": "L'Autorité ghanéenne des normes a inauguré le Programme national d'évaluation de la conformité numérique, une solution technologique permettant aux consommateurs de vérifier l'authenticité des produits via leur smartphone.",
+   "body": [
+    "Ce dispositif, baptisé NDCAP, repose sur l'apposition d'étiquettes sérialisées sur les articles certifiés. En scannant ces QR codes, les acheteurs accèdent instantanément à des informations clés telles que l'identité du fabricant, la conformité du produit et sa date de péremption. Le système rejette automatiquement les codes falsifiés ou les produits non enregistrés, offrant ainsi un outil de contrôle accessible gratuitement à tous les citoyens.",
+    "L'initiative s'appuie sur le Ghana Standards Authority Act de 2022 pour pallier les limites des inspections physiques traditionnelles. Alors que la contrefaçon, qui représenterait au moins 10 % du commerce en Afrique, pèse lourdement sur la rentabilité et l'emploi au sein des entreprises locales, ce programme vise à protéger les revenus des fabricants légitimes face à des produits souvent vendus 10 à 30 % moins cher."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66359",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-15T08:16:00Z",
+   "writtenAt": "2026-12-15T08:30:37.455Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/ghana-des-qr-codes-pour-traquer-les-produits-de-la-contrefacon_66359",
+    "title": "Ghana : Des QR codes pour traquer les produits de la contrefaçon"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66357",
@@ -3765,32 +3789,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/marche-de-gesco-avec-27-milliards-fcfa-dinvestissement-yopougon-attend-louverture-de-son-nouveau-pole-commercial-en-fevrier-2027_66148",
     "title": "Marché de Gesco : Avec 27 milliards FCFA d’investissement, Yopougon attend l’ouverture de son nouveau pôle commercial en février 2027"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-hiog97",
-   "title": "Coris Bank International CI : un engouement marqué auprès de 27 641 investisseurs",
-   "summary": "La filiale ivoirienne de Coris Bank International a suscité un vif intérêt sur le marché financier régional, mobilisant un total de 27 641 investisseurs.",
-   "body": [
-    "Le marché financier régional enregistre une performance notable concernant Coris Bank International Côte d'Ivoire. En date du 4 décembre 2026, l'établissement bancaire a réussi à fédérer une base importante d'acteurs financiers.",
-    "Cette mobilisation s'est traduite par la participation de 27 641 investisseurs, témoignant de l'attractivité de la valeur au sein de la Bourse régionale des valeurs mobilières."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-hiog97",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-04T14:46:21.000Z",
-   "writtenAt": "2026-12-04T15:00:34.056Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Burkina24.com",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTXVxNEJLczUySDliY2ViZVFtLUxIQ010cFRoc0pOTEdWMkNtTmZUR3VOX0RHSjdfT3JPWEg3Qmw0V2YzZ1k5VTdkYUhaaWVPTDNWcjZORjJ3QUlkMDRHSmxZT2VaTHVMcHlFdlU3TC1PSUhISmxiRWlXSGVxeTRXMmxXWmJ2aWVRWk1YUmFWWDlINDFVdlhya2RwWUtPNXk1NmllVDVhZ3pzd3hvb1FXSmxsUWR5Zw?oc=5",
-    "title": "Marché financier régional : Coris Bank International CI attire 27 641 investisseurs"
    },
    "rewritten": true
   }

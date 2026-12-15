@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-15T08:15:30.578Z",
+ "updatedAt": "2026-12-15T08:30:37.456Z",
  "items": [
+  {
+   "id": "sika-66359",
+   "title": "Ghana : Des QR codes pour traquer les produits de la contrefaçon",
+   "summary": "L'Autorité ghanéenne des normes (GSA) a lancé le Programme national d'évaluation de la conformité numérique (NDCAP), me...",
+   "url": "https://www.sikafinance.com/marches/ghana-des-qr-codes-pour-traquer-les-produits-de-la-contrefacon_66359",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-15T08:16:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66357",
    "title": "La BRVM est-elle devenue trop chère ?",
@@ -4313,20 +4327,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-25T10:21:10.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65935",
-   "title": "RDC : Près d’un milliard USD pour financer la transformation du cuivre, du cobalt et de l’étain",
-   "summary": "La République démocratique du Congo (RDC) entend attirer davantage de capitaux vers les activités industrielles liées à...",
-   "url": "https://www.sikafinance.com/marches/rdc-pres-dun-milliard-usd-pour-financer-la-transformation-du-cuivre-du-cobalt-et-de-letain_65935",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T10:17:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
