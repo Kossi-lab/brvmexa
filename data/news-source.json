@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-15T16:30:36.667Z",
+ "updatedAt": "2026-12-15T16:45:30.310Z",
  "items": [
+  {
+   "id": "sika-66377",
+   "title": "Côte d’Ivoire/Income Accelerator Program : Le pari de Nestlé pour mieux vivre du cacao",
+   "summary": "Entretien des plantations, épargne collective, activités complémentaires et scolarisation : Nestlé accompagne les famil...",
+   "url": "https://www.sikafinance.com/marches/cote-divoireincome-accelerator-program-le-pari-de-nestle-pour-mieux-vivre-du-cacao_66377",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-15T16:28:00Z",
+   "symbols": [
+    "NTLC"
+   ],
+   "status": "new",
+   "tries": 1
+  },
   {
    "id": "sika-66376",
    "title": "BRVM : Vivo Energy et SODECI signent les meilleures performances d'une séance contrastée",
@@ -4312,22 +4328,6 @@
    "publishedAt": "2026-11-25T13:11:00Z",
    "symbols": [],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "sika-65943",
-   "title": "Afrique : Trois administrateurs quittent le conseil d’administration du groupe bancaire Ecobank",
-   "summary": "Ecobank Transnational Incorporated (ETI), la société mère du groupe bancaire panafricain Ecobank, annonce le départ de ...",
-   "url": "https://www.sikafinance.com/marches/afrique-trois-administrateurs-quittent-le-conseil-dadministration-du-groupe-bancaire-ecobank_65943",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T12:53:00Z",
-   "symbols": [
-    "ETIT"
-   ],
-   "status": "done",
    "tries": 1
   }
  ]
