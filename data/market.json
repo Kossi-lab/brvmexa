@@ -1,36 +1,29 @@
 {
- "updatedAt": "2026-12-15T11:00:22.783Z",
+ "updatedAt": "2026-12-15T11:03:41.892Z",
  "sessionDate": "2026-12-15",
  "sessionTime": "10:45",
  "source": "brvm.org",
- "transactionsValue": 1510460570,
- "capitalisationActions": 19076912627205,
+ "transactionsValue": 1541346780,
+ "capitalisationActions": 19051754261400,
  "capitalisationBonds": 13519423112686,
- "advancing": 18,
- "declining": 18,
- "unchanged": 12,
- "totalVolume": 155021,
+ "advancing": 15,
+ "declining": 24,
+ "unchanged": 9,
+ "totalVolume": 172589,
  "gainers": [
   {
    "symbol": "SDCC",
    "shortName": "SODECI",
    "close": 11285,
    "change": 7.48,
-   "volume": 63
+   "volume": 75
   },
   {
    "symbol": "SHEC",
    "shortName": "Vivo Energy CI",
-   "close": 1980,
-   "change": 7.03,
-   "volume": 442
-  },
-  {
-   "symbol": "CIEC",
-   "shortName": "CIE Côte d’Ivoire",
-   "close": 4805,
-   "change": 6.78,
-   "volume": 5349
+   "close": 1985,
+   "change": 7.3,
+   "volume": 495
   },
   {
    "symbol": "UNLC",
@@ -38,6 +31,13 @@
    "close": 44990,
    "change": 4.63,
    "volume": 17
+  },
+  {
+   "symbol": "SPHC",
+   "shortName": "SAPH CI",
+   "close": 7750,
+   "change": 2.65,
+   "volume": 399
   },
   {
    "symbol": "BOABF",
@@ -53,58 +53,58 @@
    "shortName": "Oragroup Togo",
    "close": 2550,
    "change": -7.44,
-   "volume": 1516
+   "volume": 2391
   },
   {
-   "symbol": "BOAN",
-   "shortName": "BOA Niger",
-   "close": 4210,
-   "change": -6.34,
-   "volume": 6011
+   "symbol": "NEIC",
+   "shortName": "NEI-CEDA CI",
+   "close": 1470,
+   "change": -7.26,
+   "volume": 619
+  },
+  {
+   "symbol": "UNXC",
+   "shortName": "Uniwax CI",
+   "close": 1675,
+   "change": -6.94,
+   "volume": 2226
+  },
+  {
+   "symbol": "STAC",
+   "shortName": "SETAO CI",
+   "close": 2030,
+   "change": -6.88,
+   "volume": 57
   },
   {
    "symbol": "TTLC",
    "shortName": "TotalEnergies Marketing CI",
-   "close": 2660,
-   "change": -5,
-   "volume": 4379
-  },
-  {
-   "symbol": "CFAC",
-   "shortName": "CFAO Motors CI",
-   "close": 1190,
-   "change": -4.42,
-   "volume": 273
-  },
-  {
-   "symbol": "SOGC",
-   "shortName": "SOGB CI",
-   "close": 7450,
-   "change": -4.24,
-   "volume": 27
+   "close": 2675,
+   "change": -4.46,
+   "volume": 4499
   }
  ],
  "mostActive": [
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 37150,
-   "change": 0,
-   "volume": 2837
+   "close": 37140,
+   "change": -0.03,
+   "volume": 2874
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3955,
-   "change": 0.76,
-   "volume": 14275
+   "close": 3950,
+   "change": 0.64,
+   "volume": 14524
   },
   {
    "symbol": "ORAC",
    "shortName": "Orange Côte d’Ivoire",
    "close": 20000,
    "change": 0.53,
-   "volume": 2211
+   "volume": 2222
   },
   {
    "symbol": "ECOC",
