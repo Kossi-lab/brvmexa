@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-15T11:00:32.100Z",
+ "updatedAt": "2026-12-15T11:15:31.055Z",
  "items": [
+  {
+   "id": "sika-66366",
+   "title": "Système de santé : Dix nouveaux pays, dont la Côte d’Ivoire et le Cameroun, s’engagent dans des réformes structurelles",
+   "summary": "L'accès aux soins de santé s'impose comme un défi budgétaire autant que social pour les économies en développement. Alo...",
+   "url": "https://www.sikafinance.com/marches/systeme-de-sante-dix-nouveaux-pays-dont-la-cote-divoire-et-le-cameroun-sengagent-dans-des-reformes-structurelles_66366",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-15T11:04:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66363",
    "title": "Le Sénégal et la Mauritanie organisent une Commission mixte bilatérale pour booster la Coopération",
@@ -68,6 +82,22 @@
    "premium": false,
    "publishedAt": "2026-12-15T03:20:36.000Z",
    "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-pfcddy",
+   "title": "Bridge Bank Group (BBGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-15T00:39:00.000Z",
+   "symbols": [
+    "BBGC"
+   ],
    "status": "done",
    "tries": 1
   },
@@ -784,22 +814,6 @@
    "premium": false,
    "publishedAt": "2026-12-11T09:57:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-pfcddy",
-   "title": "Bridge Bank Group (BBGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-11T08:00:00.000Z",
-   "symbols": [
-    "BBGC"
-   ],
    "status": "done",
    "tries": 1
   },
@@ -4313,20 +4327,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-25T11:55:22.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65940",
-   "title": "RDC : 965 millions USD annoncés pour dynamiser le secteur minier",
-   "summary": "La République démocratique du Congo (RDC) s'apprête à mobiliser une enveloppe de 965 millions de dollars, soit environ ...",
-   "url": "https://www.sikafinance.com/marches/rdc-965-millions-usd-annonces-pour-dynamiser-le-secteur-minier_65940",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T11:25:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T11:00:32.108Z",
+ "updatedAt": "2026-12-15T11:15:31.060Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66366",
+   "title": "Santé : dix nouveaux pays s'engagent dans des réformes structurelles pour la couverture universelle",
+   "summary": "Dix nations, dont la Côte d'Ivoire et le Cameroun, ont formalisé des pactes nationaux pour renforcer leurs systèmes de santé lors d'un forum international à Tokyo.",
+   "body": [
+    "Le 12 décembre 2026, lors du deuxième Forum de haut niveau sur la couverture sanitaire universelle à Tokyo, dix pays ont officialisé leur adhésion à des pactes nationaux de santé. Cette initiative, portée par le Japon, la Banque mondiale et l'OMS, porte désormais à 26 le nombre total d'États engagés dans des réformes visant à améliorer l'accès aux soins tout en optimisant les coûts. Parmi les nouveaux signataires figurent notamment la Côte d'Ivoire, le Cameroun, le Sénégal, la Tunisie, le Kenya et le Ghana.",
+    "Ces engagements interviennent dans un contexte de baisse des financements extérieurs, qui ont reculé en 2025 de 17% dans les pays à faible revenu et de 26% dans les économies à revenu intermédiaire inférieur. Face à cette contraction budgétaire, les pays adoptent des stratégies ciblées : le Sénégal prévoit de porter la part de son budget alloué à la santé à 15% d'ici 2029, tandis que le Cameroun privilégie la mise en place d'un système national d'assurance qualité pour ses établissements sanitaires."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66366",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-15T11:04:00Z",
+   "writtenAt": "2026-12-15T11:15:31.054Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/systeme-de-sante-dix-nouveaux-pays-dont-la-cote-divoire-et-le-cameroun-sengagent-dans-des-reformes-structurelles_66366",
+    "title": "Système de santé : Dix nouveaux pays, dont la Côte d’Ivoire et le Cameroun, s’engagent dans des réformes structurelles"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66363",
@@ -3763,30 +3787,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-5eme-seance-consecutive-dans-le-vert-erium-ci-rebondit_66153",
     "title": "BRVM : 5ème séance consécutive dans le vert, ERIUM CI rebondit"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66152",
-   "title": "La French-African Foundation lance l'appel à candidatures pour son programme Young Leaders 2027",
-   "summary": "La French-African Foundation recrute 30 nouveaux profils pour son édition 2027. Les candidats ont jusqu'au 16 décembre 2026 pour postuler à ce programme favorisant les échanges entre l'Afrique et la France.",
-   "body": [
-    "Le programme Young Leaders est ouvert aux décideurs âgés de 28 à 40 ans, qu'ils soient entrepreneurs, dirigeants, chercheurs ou acteurs de la société civile. Les candidats sélectionnés, issus de tout le continent africain et de France, bénéficieront de deux semaines d'immersion intensive, partagées entre le continent africain et Paris, afin de renforcer les réseaux et les partenariats stratégiques.",
-    "Le processus de sélection sera mené par un jury de haut niveau entre janvier et mi-février 2027. Ce dispositif, soutenu par des partenaires économiques et institutionnels tels que Danone, Orange, TotalEnergies et le ministère français de l'Europe et des Affaires étrangères, compte déjà plus de 300 membres au sein de son réseau."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66152",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T16:17:00Z",
-   "writtenAt": "2026-12-04T16:30:32.310Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/young-leaders-2027-la-french-african-foundation-a-la-recherche-de-30-nouveaux-talents_66152",
-    "title": "Young Leaders 2027 : La French-African Foundation à la recherche de 30 nouveaux talents"
    },
    "rewritten": true
   }
