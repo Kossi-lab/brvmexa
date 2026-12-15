@@ -14,8 +14,10 @@ User-agent: ClaudeBot
 User-agent: Claude-SearchBot
 User-agent: Google-Extended
 Allow: /
+Disallow: /cdn-cgi/
 
 User-agent: *
 Allow: /
+Disallow: /cdn-cgi/
 
 Sitemap: https://www.brvmexa.com/sitemap.xml

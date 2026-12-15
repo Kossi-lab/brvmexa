@@ -108,7 +108,7 @@
       if (!state.user) {
         box.innerHTML = '<div class="so-gate"><span class="so-gate-ico">' + LOCK + '</span>' +
           '<div><b>Rejoignez la discussion</b><span>Connectez-vous pour réagir et commenter. C’est gratuit et prend 30 secondes.</span></div>' +
-          '<a class="btn btn--primary" href="' + esc(window.BxMember.url(back)) + '">Se connecter</a></div>';
+          '<a class="btn btn--primary" rel="nofollow" href="' + esc(window.BxMember.url(back)) + '">Se connecter</a></div>';
         return;
       }
       var meta = state.user.user_metadata || {};
@@ -165,7 +165,7 @@
       var b = ev.target.closest('[data-emo]');
       if (b) {
         if (!state.user) {
-          hint('<a href="' + esc(window.BxMember.url(back)) + '">Connectez-vous</a> pour réagir à cet article.');
+          hint('<a rel="nofollow" href="' + esc(window.BxMember.url(back)) + '">Connectez-vous</a> pour réagir à cet article.');
           return;
         }
         if (state.busy) return;
