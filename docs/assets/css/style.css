@@ -648,6 +648,10 @@ table.fx-hist td { font-size: .9rem; }
 .cx-ovl { position: absolute; z-index: 5; top: 6px; left: 8px; display: flex; flex-wrap: wrap; gap: 6px; max-width: calc(100% - 90px); pointer-events: none; }
 .cx-chip { pointer-events: auto; display: inline-flex; align-items: center; gap: 6px; padding: 2px 8px 2px 3px; border-radius: 7px; background: color-mix(in srgb, var(--surface) 88%, transparent); border: 1px solid var(--border); font-size: .72rem; font-weight: 700; color: var(--sec); }
 .cx-chip i { width: 10px; height: 3px; border-radius: 2px; }
+.cx-chip small { font-weight: 600; color: var(--muted); font-size: .68rem; }
+.cx-chip b { font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; }
+.cx-chip b em { font-style: normal; color: var(--gold); }
+html[data-theme="light"] .cx-chip b em { color: #B7791F; }
 .cx-foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px 14px; padding: 10px 14px; border-top: 1px solid var(--border); color: var(--muted); font-size: .74rem; }
 @media (max-width: 760px) {
   .cx-bar { padding: 10px; gap: 6px; }

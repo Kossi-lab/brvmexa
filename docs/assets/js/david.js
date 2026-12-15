@@ -43,8 +43,21 @@
       var a0 = cd.ma50[k - 1], b0 = cd.ma200[k - 1], a1 = cd.ma50[k], b1 = cd.ma200[k];
       if (a0 != null && b0 != null && a1 != null && b1 != null) { if (a0 <= b0 && a1 > b1) crossUp = true; if (a0 >= b0 && a1 < b1) crossDown = true; }
     }
+    // ── Volumes : profil de volume sur un an, tendance des volumes, pression acheteuse / vendeuse ──
+    var VP = window.BxChart && window.BxChart.vprofile ? window.BxChart.vprofile(pts, n - 250, n - 1, 24, 0.7) : null;
+    var avgV = function (k0, k1) { var s = 0, m = 0; for (var q = Math.max(0, n - k1); q < n - k0; q++) { s += pts[q].v || 0; m++; } return m ? s / m : 0; };
+    var v20 = avgV(0, 20), v120 = avgV(0, 120), vRatio = v120 > 0 ? v20 / v120 : null;
+    var upV = 0, dnV = 0;
+    for (var q = Math.max(1, n - 63); q < n; q++) {
+      var pq = pts[q], upq = pq.o > 0 && pq.c !== pq.o ? pq.c > pq.o : pq.c >= pts[q - 1].c;
+      if (upq) upV += pq.v || 0; else dnV += pq.v || 0;
+    }
+    var buyShare = upV + dnV > 0 ? upV / (upV + dnV) : null;
+    // Séance la plus active des 3 derniers mois (bloc éventuel)
+    var topQ = null; for (var q2 = Math.max(0, n - 63); q2 < n; q2++) if (!topQ || (pts[q2].v || 0) > (topQ.v || 0)) topQ = pts[q2];
+    var vpos = VP ? (px > VP.vah ? 'above' : px < VP.val ? 'below' : 'inside') : null;
     var t = {
-      price: px, date: lastD, ma50: ma50, ma200: ma200, slope200: ma200 && ma200Old ? ma200 / ma200Old - 1 : null,
+      price: px, date: lastD, vp: VP, vpos: vpos, v20: v20, v120: v120, vRatio: vRatio, buyShare: buyShare, topQ: topQ, avgVal: traded, ma50: ma50, ma200: ma200, slope200: ma200 && ma200Old ? ma200 / ma200Old - 1 : null,
       p1m: perfBack(21), p3m: perfBack(63), p6m: perfBack(126), p1y: oneYear.length > 200 ? px / y[0] - 1 : null,
       hi52: hi52, lo52: lo52, fromHi: px / hi52 - 1, fromLo: px / lo52 - 1, vol: vol, dd: dd,
       rsi: rsi, macdUp: hNow != null ? hNow > 0 : null, macdTurn: hNow != null && hPrev != null ? (hNow > 0 && hPrev <= 0 ? 'up' : hNow < 0 && hPrev >= 0 ? 'down' : null) : null,
@@ -64,6 +77,10 @@
     if (t.macdUp != null) mo += t.macdUp ? 10 : -10;
     if (t.macdTurn === 'up') mo += 6; if (t.macdTurn === 'down') mo -= 6;
     if (t.p3m != null) mo += t.p3m > 0.1 ? 6 : t.p3m < -0.1 ? -6 : 0;
+    // Volumes : un cours accepté au-dessus de la zone de valeur et une pression acheteuse dominante renforcent la tendance
+    if (vpos === 'above') tr += 5; else if (vpos === 'below') tr -= 5;
+    if (buyShare != null) mo += buyShare > 0.6 ? 5 : buyShare < 0.4 ? -5 : 0;
+    if (vRatio != null && t.p1m != null) { if (vRatio > 1.3 && t.p1m > 0.03) mo += 3; if (vRatio > 1.3 && t.p1m < -0.03) mo -= 3; }
     var risk = 0;
     if (vol > 0.45) risk -= 10; else if (vol > 0.3) risk -= 4;
     if (t.fromHi > -0.03 && rsi > 70) risk -= 5;
@@ -174,6 +191,37 @@
     if (t.sup.length || t.res.length) tech.push((t.sup.length ? 'Support principal vers ' + F(t.sup[0].p) : 'Pas de support proche identifié') + (t.res.length ? ', résistance vers ' + F(t.res[0].p) + '.' : ', aucune résistance proche : le titre évolue près de ses sommets.'));
     tech.push('Volatilité annuelle de ' + P(t.vol) + ' (' + (t.vol > 0.35 ? 'élevée' : t.vol > 0.2 ? 'moyenne' : 'faible') + '), baisse maximale sur un an de ' + P(t.dd) + '. Liquidité ' + t.liq + ' : environ ' + F(t.traded) + ' échangés par séance.');
     if (t.liq === 'faible') cons.push('Titre peu échangé : acheter ou revendre peut prendre du temps');
+    // Analyse des volumes
+    var volu = [], VP = t.vp, I = function (v) { return tidy(nf0.format(Math.round(v))); };
+    if (VP) {
+      volu.push('Profil de volume sur un an (' + VP.sessions + ' séances, 24 rangées) : le prix le plus échangé (POC, « Point of Control ») est ' + F(VP.pocPrice) + '. 70 % des titres ont changé de mains entre ' + F(VP.val) + ' (VAL) et ' + F(VP.vah) + ' (VAH) : c’est la zone de valeur, le prix que le marché a jugé « juste » cette année.');
+      volu.push(t.vpos === 'above' ? 'Le cours (' + F(px) + ') est au-dessus de la zone de valeur : les acheteurs acceptent des prix plus élevés, signe de force. La borne haute ' + F(VP.vah) + ' devrait servir de support en cas de repli.'
+        : t.vpos === 'below' ? 'Le cours (' + F(px) + ') est sous la zone de valeur : le marché refuse les prix moyens de l’année, signe de faiblesse. La borne basse ' + F(VP.val) + ' devrait freiner un rebond.'
+        : Math.abs(px / VP.pocPrice - 1) <= 0.06
+          ? 'Le cours (' + F(px) + ') est au cœur de la zone de valeur, tout près du POC : le marché est en équilibre et le POC agit comme un aimant. Une sortie de la zone (au-dessus de ' + F(VP.vah) + ' ou sous ' + F(VP.val) + ') donnera la prochaine direction.'
+          : 'Le cours (' + F(px) + ') est dans la partie ' + (px > VP.pocPrice ? 'haute' : 'basse') + ' de la zone de valeur, ' + P(px / VP.pocPrice - 1, true) + ' par rapport au POC : ' + (px > VP.pocPrice ? 'le titre se traite au-dessus de son prix d’équilibre de l’année. Franchir la borne haute (' + F(VP.vah) + ') confirmerait la force des acheteurs ; en cas de repli, le POC (' + F(VP.pocPrice) + ') reste le grand support de l’année.' : 'le titre se traite sous son prix d’équilibre ; le POC (' + F(VP.pocPrice) + ') constitue la première résistance à franchir.'));
+      if (t.vpos === 'above') pros.push('Cours au-dessus de la zone de valeur de l’année (VAH ' + F(VP.vah) + ')');
+      if (t.vpos === 'below') cons.push('Cours sous la zone de valeur de l’année (VAL ' + F(VP.val) + ')');
+    }
+    if (t.buyShare != null) {
+      var bs = Math.round(t.buyShare * 100);
+      volu.push('Sur 3 mois, ' + bs + ' % des titres ont été échangés lors de séances de hausse et ' + (100 - bs) + ' % lors de séances de baisse : ' + (bs >= 60 ? 'les acheteurs dominent (accumulation).' : bs <= 40 ? 'les vendeurs dominent (distribution).' : 'acheteurs et vendeurs s’équilibrent.'));
+      if (bs >= 60) pros.push('Volumes acheteurs dominants sur 3 mois (' + bs + ' %)');
+      if (bs <= 40) cons.push('Volumes vendeurs dominants sur 3 mois (' + (100 - bs) + ' %)');
+    }
+    if (t.vRatio != null && t.v120 > 0) {
+      var vr = t.vRatio, mv = t.p1m;
+      volu.push('Volume moyen des 20 dernières séances : ' + I(t.v20) + ' titres, soit ' + (vr >= 1 ? '+' : '−') + tidy(nf0.format(Math.abs(vr - 1) * 100)) + ' % par rapport à la moyenne des 6 derniers mois (' + I(t.v120) + '). ' +
+        (vr > 1.3 ? (mv > 0.03 ? 'La hausse du mois se fait avec des volumes en forte progression : le mouvement est confirmé.' : mv < -0.03 ? 'La baisse du mois s’accompagne de volumes en forte hausse : la pression vendeuse est réelle.' : 'L’intérêt pour le titre augmente nettement : un mouvement se prépare.')
+          : vr < 0.7 ? (mv > 0.03 ? 'La hausse du mois se fait sur des volumes faibles : elle manque de conviction.' : mv < -0.03 ? 'La baisse se fait sur des volumes faibles : les vendeurs s’essoufflent.' : 'Le titre est délaissé : peu d’intérêt en ce moment.')
+          : 'Les volumes sont dans la normale du titre.'));
+      if (vr > 1.3 && mv > 0.03) pros.push('Hausse confirmée par les volumes');
+      if (vr > 1.3 && mv < -0.03) cons.push('Baisse accompagnée de volumes en forte hausse');
+      if (vr < 0.7 && mv > 0.03) cons.push('Hausse sur des volumes faibles : peu de conviction');
+    }
+    if (t.topQ && t.v120 > 0 && t.topQ.v > t.v120 * 4) volu.push('Séance la plus active des 3 derniers mois : le ' + frDate(t.topQ.d) + ', avec ' + I(t.topQ.v) + ' titres échangés à ' + F(t.topQ.c) + ' (' + tidy(nf0.format(t.topQ.v / t.v120)) + ' fois le volume moyen) : probablement un ou plusieurs blocs d’investisseurs institutionnels. Ce niveau de prix compte pour la suite.');
+    var FB = function (v) { return v >= 1e9 ? tidy(nf1.format(v / 1e9)).replace(',0', '') + ' milliard' + (v >= 2e9 ? 's' : '') + ' de F' : v >= 1e6 ? tidy(nf1.format(v / 1e6)).replace(',0', '') + ' millions de F' : F(v); };
+    volu.push('Liquidité ' + t.liq + ' : environ ' + FB(t.avgVal) + ' échangés en moyenne par séance sur 3 mois' + (t.idle > 0.05 ? ', avec ' + tidy(nf0.format(t.idle * 100)) + ' % de séances sans aucun échange.' : '.') + (t.liq === 'faible' ? ' Passez des ordres à cours limité et fractionnez-les.' : ''));
     if (t.vol > 0.35) cons.push('Volatilité élevée (' + P(t.vol) + ' par an)');
 
     var yr = fx.year;
@@ -200,7 +248,7 @@
     if (fu.upside > 0.15) pros.push('Décote de ' + P(fu.upside) + ' par rapport à sa juste valeur indicative');
     if (fu.upside < -0.15) cons.push('Cours supérieur de ' + P(-fu.upside) + ' à sa juste valeur indicative');
     if (yr && yr < 2025) cons.push('Comptes ' + yr + ' : les résultats récents ne sont pas encore publiés');
-    return { tech: tech, fund: fund, pros: pros.slice(0, 5), cons: cons.slice(0, 5) };
+    return { tech: tech, fund: fund, volu: volu, pros: pros.slice(0, 6), cons: cons.slice(0, 6) };
   }
 
   function gauge(score, tone) {
@@ -214,14 +262,14 @@
   // ───────── 5. Questions de l'investisseur ─────────
   var QUESTIONS = [
     ['why', 'Pourquoi ce verdict ?'], ['when', 'Quand acheter ?'], ['risk', 'Quels sont les risques ?'], ['size', 'Combien investir ?'],
-    ['div', 'Et le dividende ?'], ['divdate', 'Quand est le prochain dividende ?'], ['value', 'Quel est le juste prix ?'], ['sector', 'Face à son secteur ?'], ['sell', 'J’en ai déjà : je vends ?']
+    ['volume', 'Que disent les volumes ?'], ['div', 'Et le dividende ?'], ['divdate', 'Quand est le prochain dividende ?'], ['value', 'Quel est le juste prix ?'], ['sector', 'Face à son secteur ?'], ['sell', 'J’en ai déjà : je vends ?']
   ];
   var KEYWORDS = {
     why: /pourquoi|verdict|avis|conseil|achet|faut.il|bon investissement|int[ée]ressant/i, when: /quand|moment|entr(ée|er)|timing|niveau|prix d.achat/i,
     risk: /risqu|danger|stop|perte|baiss/i, size: /combien|montant|budget|part|portefeuille|somme/i,
     divdate: /(prochain|quand|date|jour|moment).{0,30}(divid|coupon|versement|paiement|d[ée]tach)|d[ée]tach|date de (paiement|versement)/i,
     div: /divid|rendement|coupon|revenu/i, value: /juste|valeur|cher|prix|objectif|cible|potentiel/i,
-    sector: /secteur|concurr|compar|autres/i, sell: /vend|sortir|garder|conserver|déjà/i, tech: /techni|tendance|rsi|macd|moyenne|graph/i
+    volume: /volume|liquid|[ée]chang|profil|poc|zone de valeur|acheteur|vendeur/i, sector: /secteur|concurr|compar|autres/i, sell: /vend|sortir|garder|conserver|déjà/i, tech: /techni|tendance|rsi|macd|moyenne|graph/i
   };
   function answer(kind, A) {
     var t = A.t, fu = A.fu, fx = A.fx, d = A.d, p = A.p, b = A.b;
@@ -279,6 +327,8 @@
         return d.score >= 50
           ? 'Si vous détenez déjà l’action, mon avis est de <b>conserver</b>' + (d.score >= 62 ? ', voire de renforcer progressivement' : '') + '. Envisagez d’alléger seulement si le cours clôture sous ' + F(p.stop) + ' ou si le prochain exercice montre une chute nette des bénéfices.'
           : 'Si vous détenez déjà l’action, je recommande la <b>vigilance</b> : n’en rachetez pas pour l’instant, et envisagez d’alléger si le cours clôture sous ' + F(p.stop) + '. Revoyez votre position après la publication des prochains résultats.';
+      case 'volume':
+        return b.volu.length ? b.volu.slice(0, 4).map(esc).join(' ') + (t.vp ? ' Activez l’indicateur « Profil de volume » sur le graphique pour voir ces zones.' : '') : 'Je n’ai pas assez de séances pour analyser les volumes de ce titre.';
       case 'tech':
         return b.tech.slice(0, 4).map(esc).join(' ');
       default:
@@ -286,7 +336,7 @@
     }
   }
   /** Une question peut en contenir plusieurs (« quand acheter et combien investir ? ») */
-  var ORDER = ['divdate', 'when', 'size', 'risk', 'div', 'value', 'sector', 'sell', 'tech', 'why'];
+  var ORDER = ['divdate', 'when', 'size', 'risk', 'volume', 'div', 'value', 'sector', 'sell', 'tech', 'why'];
   function intents(text) {
     var found = ORDER.filter(function (k) { return KEYWORDS[k].test(text); });
     if (found.indexOf('divdate') >= 0) found = found.filter(function (k) { return k !== 'when'; }); // « quand » porte alors sur le dividende
@@ -301,7 +351,8 @@
     if (ctx.onLevels) ctx.onLevels(p.watch
       ? [{ p: p.reprise, color: '#F2B33D', title: 'Seuil de reprise' }].concat(t.sup[0] ? [{ p: t.sup[0].p, color: '#F0526B', title: 'Support à tenir' }] : [])
       : [{ p: p.entryLo, color: '#4C9BFF', title: 'Zone d’achat' }, { p: p.stop, color: '#F0526B', title: 'Stop indicatif' }]
-        .concat(p.targets.map(function (v, i) { return { p: v, color: '#16C47F', title: 'Objectif ' + (i + 1) }; })));
+        .concat(p.targets.map(function (v, i) { return { p: v, color: '#16C47F', title: 'Objectif ' + (i + 1) }; }))
+      .concat(t.vp ? [{ p: t.vp.pocPrice, color: '#B07CFF', title: 'POC 1 an' }] : []));
 
     if (panel) panel.remove();
     panel = document.createElement('div');
@@ -356,6 +407,7 @@
       var list = function (title, arr, cls) { return arr.length ? '<div class="dv-list ' + cls + '"><h4>' + title + '</h4><ul>' + arr.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>' : ''; };
       msg('<div class="dv-pc">' + list('Points forts', b.pros, 'pro') + list('Points de vigilance', b.cons, 'con') + '</div>');
       msg('<h4>Analyse technique</h4><ul>' + b.tech.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>');
+      if (b.volu.length) msg('<h4>Analyse des volumes</h4><ul>' + b.volu.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>');
       msg('<h4>Analyse fondamentale</h4><ul>' + b.fund.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>');
       if (p.watch) msg('<h4>Mon plan d’action</h4><p>Je ne recommande pas d’acheter pour le moment. Je reconsidérerai le dossier si le cours clôture durablement au-dessus de <b>' + F(p.reprise) + '</b>' +
         (ctx.fx.loss ? ' et si la société renoue avec les bénéfices' : '') + (t.sup[0] ? ', tandis qu’une cassure du support à ' + F(t.sup[0].p) + ' affaiblirait encore le titre.' : '.') +

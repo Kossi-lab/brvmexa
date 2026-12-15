@@ -84,6 +84,55 @@
       return !(Math.abs(p.c / a - 1) > 0.4 && Math.abs(p.c / b - 1) > 0.4 && Math.abs(a / b - 1) < 0.1);
     });
   }
+
+  /** Profil de volume (comme le « Visible Range Volume Profile » de TradingView).
+   *  Sur les séances i0 → i1 : la plage de prix [plus bas, plus haut] est découpée en `rows` rangées égales.
+   *  Le volume de chaque séance est réparti sur les rangées couvertes par sa bougie (du plus bas au plus haut),
+   *  au prorata du chevauchement ; une séance sans amplitude va entièrement dans la rangée de sa clôture.
+   *  Volume acheteur (vert) = séances qui clôturent au-dessus de l'ouverture (à défaut, de la clôture précédente),
+   *  volume vendeur (rouge) = les autres. POC (Point of Control) = rangée au plus fort volume. Zone de valeur (VA) :
+   *  on part du POC et on ajoute à chaque pas la rangée voisine (au-dessus ou en dessous) la plus chargée, jusqu'à
+   *  réunir `va` (70 %) du volume ; VAH / VAL = bornes haute et basse de cette zone. */
+  function vprofile(pts, i0, i1, rows, va) {
+    rows = rows || 24; va = va || 0.7;
+    i0 = Math.max(0, i0); i1 = Math.min(pts.length - 1, i1);
+    if (i1 < i0) return null;
+    var bars = [], lo = Infinity, hi = -Infinity;
+    for (var i = i0; i <= i1; i++) {
+      var p = pts[i], o = p.o > 0 ? p.o : p.c;
+      var bh = Math.max(o, p.c, p.h > 0 ? p.h : 0), bl = Math.min(o, p.c, p.l > 0 ? p.l : Infinity);
+      lo = Math.min(lo, bl); hi = Math.max(hi, bh);
+      var prev = i > 0 ? pts[i - 1].c : p.c;
+      var up = p.o > 0 && p.c !== p.o ? p.c > p.o : p.c >= prev;
+      if (p.v > 0) bars.push([bl, bh, p.c, p.v, up]);
+    }
+    if (!isFinite(lo) || !bars.length) return null;
+    if (hi - lo < 1e-9) { hi = lo * 1.005; lo = lo * 0.995; }
+    var step = (hi - lo) / rows, U = new Array(rows).fill(0), D = new Array(rows).fill(0);
+    var rowOf = function (x) { return Math.max(0, Math.min(rows - 1, Math.floor((x - lo) / step))); };
+    bars.forEach(function (b) {
+      var arr = b[4] ? U : D, span = b[1] - b[0];
+      if (span < step * 1e-6) { arr[rowOf(b[2])] += b[3]; return; }
+      for (var r = rowOf(b[0]), r1 = rowOf(b[1]); r <= r1; r++) {
+        var ov = Math.min(b[1], lo + (r + 1) * step) - Math.max(b[0], lo + r * step);
+        if (ov > 0) arr[r] += b[3] * ov / span;
+      }
+    });
+    var T = U.map(function (u, r) { return u + D[r]; }), total = T.reduce(function (a, b) { return a + b; }, 0);
+    if (!(total > 0)) return null;
+    var poc = 0, mid = (rows - 1) / 2;
+    T.forEach(function (v, r) { if (v > T[poc] || (v === T[poc] && Math.abs(r - mid) < Math.abs(poc - mid))) poc = r; });
+    var a = poc, b = poc, sum = T[poc], target = total * va;
+    while (sum < target && (a > 0 || b < rows - 1)) {
+      var vUp = b < rows - 1 ? T[b + 1] : -1, vDn = a > 0 ? T[a - 1] : -1;
+      if (vUp >= vDn) { b++; sum += T[b]; } else { a--; sum += T[a]; }
+    }
+    return {
+      lo: lo, hi: hi, step: step, rows: rows, up: U, down: D, tot: T, total: total, max: Math.max.apply(null, T),
+      upTot: U.reduce(function (x, y) { return x + y; }, 0), downTot: D.reduce(function (x, y) { return x + y; }, 0),
+      poc: poc, pocPrice: lo + (poc + 0.5) * step, vaLo: a, vaHi: b, val: lo + a * step, vah: lo + (b + 1) * step, va: va, sessions: i1 - i0 + 1
+    };
+  }
   function compute(hist) {
     var pts = clean(hist);
     var c = pts.map(function (p) { return p.c; });
@@ -152,7 +201,7 @@
   var IND = [
     // Par défaut, seul le volume est affiché ; le visiteur ajoute les autres indicateurs depuis le menu « Indicateurs »
     // et les retire avec la petite croix (comme sur Sikafinance).
-    ['vol', 'Volume', true], ['ma20', 'MM 20', false], ['ma50', 'MM 50', false], ['ma200', 'MM 200', false],
+    ['vol', 'Volume', true], ['vp', 'Profil de volume (plage visible)', false], ['ma20', 'MM 20', false], ['ma50', 'MM 50', false], ['ma200', 'MM 200', false],
     ['bb', 'Bollinger', false], ['sr', 'Supports / résistances', false], ['hl', 'Plus haut / bas 52 sem.', false],
     ['rsi', 'RSI 14', false], ['macd', 'MACD', false]
   ];
@@ -327,6 +376,64 @@
     var charts = [chart, rsiChart, macdChart];
     var onTheme = function () { var o = themeOpts(); charts.forEach(function (c) { try { c.applyOptions(o); } catch (e) {} }); try { drawLevels(); } catch (e) {} if (typeof draw !== 'undefined' && draw) draw.redraw(); };
     window.addEventListener('bx:theme', onTheme);
+
+    // ── Profil de volume (plage visible) : dessiné dans le graphique, recalculé à chaque zoom / défilement ──
+    var vpCache = { key: '', prof: null };
+    var vpNow = function () {
+      var r = chart.timeScale().getVisibleLogicalRange();
+      if (!r) return null;
+      var i0 = Math.max(0, Math.ceil(r.from)), i1 = Math.min(pts.length - 1, Math.floor(r.to)), key = i0 + ':' + i1;
+      if (key !== vpCache.key) {
+        vpCache = { key: key, prof: vprofile(pts, i0, i1, 24, 0.7) };
+        var el = root.querySelector('[data-vp-v]'), pr = vpCache.prof;
+        if (el) el.innerHTML = pr ? 'POC <em>' + price(pr.pocPrice) + '</em> · VAH ' + price(pr.vah) + ' · VAL ' + price(pr.val) : '';
+      }
+      return vpCache.prof;
+    };
+    var VPPrim = function (key) { this.key = key; };
+    VPPrim.prototype.attached = function (prm) { this.series = prm.series; this.req = prm.requestUpdate; };
+    VPPrim.prototype.detached = function () {};
+    VPPrim.prototype.updateAllViews = function () {};
+    VPPrim.prototype.paneViews = function () {
+      var self = this;
+      return [{ zOrder: function () { return 'bottom'; }, renderer: function () { return { draw: function (target) {
+        if (!on.vp || type !== self.key) return;
+        var pr = vpNow(); if (!pr) return;
+        var ser = self.series, light = isLight();
+        target.useBitmapCoordinateSpace(function (sc) {
+          var ctx = sc.context, hr = sc.horizontalPixelRatio, vr = sc.verticalPixelRatio, W = sc.bitmapSize.width;
+          var maxW = W * 0.3, x0 = 0;
+          var Y = function (pv) { var y = ser.priceToCoordinate(pv); return y == null ? null : y * vr; };
+          for (var r = 0; r < pr.rows; r++) {
+            if (!pr.tot[r]) continue;
+            var yTop = Y(pr.lo + (r + 1) * pr.step), yBot = Y(pr.lo + r * pr.step);
+            if (yTop == null || yBot == null) continue;
+            var h = Math.max(1, Math.abs(yBot - yTop) - Math.max(1, vr)), y = Math.min(yTop, yBot) + Math.max(1, vr) / 2;
+            var inVA = r >= pr.vaLo && r <= pr.vaHi, isPoc = r === pr.poc;
+            var aU = isPoc ? 0.75 : inVA ? 0.5 : 0.22, aD = isPoc ? 0.7 : inVA ? 0.45 : 0.2;
+            var wU = pr.up[r] / pr.max * maxW, wD = pr.down[r] / pr.max * maxW;
+            ctx.fillStyle = 'rgba(22,196,127,' + aU + ')'; ctx.fillRect(x0, y, wU, h);
+            ctx.fillStyle = 'rgba(240,82,107,' + aD + ')'; ctx.fillRect(x0 + wU, y, wD, h);
+          }
+          var lbl = function (txt, yy, col) {
+            ctx.font = '700 ' + Math.round(10 * vr) + 'px Inter, system-ui, sans-serif'; ctx.textBaseline = 'middle';
+            var tw = ctx.measureText(txt).width + 8 * hr, xx = maxW + 6 * hr;
+            ctx.fillStyle = col; ctx.fillRect(xx, yy - 7 * vr, tw, 14 * vr);
+            ctx.fillStyle = light ? '#FFFFFF' : '#0A0F1A'; ctx.fillText(txt, xx + 4 * hr, yy + 0.5 * vr);
+          };
+          var yP = Y(pr.pocPrice), yH = Y(pr.vah), yL = Y(pr.val);
+          ctx.setLineDash([4 * hr, 4 * hr]); ctx.lineWidth = Math.max(1, hr);
+          ctx.strokeStyle = light ? 'rgba(71,77,87,.55)' : 'rgba(163,174,194,.55)';
+          [yH, yL].forEach(function (yy) { if (yy == null) return; ctx.beginPath(); ctx.moveTo(x0, Math.round(yy) + 0.5); ctx.lineTo(maxW, Math.round(yy) + 0.5); ctx.stroke(); });
+          ctx.setLineDash([]);
+          if (yP != null) { ctx.strokeStyle = C.gold; ctx.lineWidth = Math.max(1, 1.6 * hr); ctx.beginPath(); ctx.moveTo(x0, Math.round(yP) + 0.5); ctx.lineTo(W, Math.round(yP) + 0.5); ctx.stroke(); lbl('POC', yP, C.gold); }
+          if (yH != null) lbl('VAH', yH, light ? '#707A8A' : '#6B778C');
+          if (yL != null) lbl('VAL', yL, light ? '#707A8A' : '#6B778C');
+        });
+      } }; } }];
+    };
+    ['area', 'line', 'candle', 'ha'].forEach(function (k) { try { S[k].attachPrimitive(new VPPrim(k)); } catch (e) {} });
+    chart.timeScale().subscribeVisibleLogicalRangeChange(function () { if (on.vp) vpNow(); });
     charts.forEach(function (c) {
       c.timeScale().subscribeVisibleLogicalRangeChange(function (r) {
         if (syncing || !r) return;
@@ -474,9 +581,10 @@
     }
     // Indicateurs actifs sur le graphique principal : une étiquette avec une croix pour chacun
     var ovl = document.createElement('div'); ovl.className = 'cx-ovl'; mainEl.appendChild(ovl);
-    var OVL_COL = { vol: C.flat, ma20: C.cyan, ma50: C.gold, ma200: C.violet, bb: C.blue, sr: C.up, hl: C.flat };
+    var OVL_COL = { vol: C.flat, vp: C.gold, ma20: C.cyan, ma50: C.gold, ma200: C.violet, bb: C.blue, sr: C.up, hl: C.flat };
     function paintOvl() {
       ovl.innerHTML = IND.filter(function (x) { return on[x[0]] && x[0] !== 'rsi' && x[0] !== 'macd'; }).map(function (x) {
+        if (x[0] === 'vp') return '<span class="cx-chip cx-chip--vp"><button type="button" class="cx-x" data-close="vp" title="Retirer le profil de volume" aria-label="Retirer le profil de volume"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3 3 9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button><i style="background:' + C.gold + '"></i>Profil de volume <small>24 rangées · VA 70 %</small><b data-vp-v></b></span>';
         return '<span class="cx-chip"><button type="button" class="cx-x" data-close="' + x[0] + '" title="Retirer : ' + esc(x[1]) + '" aria-label="Retirer : ' + esc(x[1]) + '"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3 3 9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button><i style="background:' + OVL_COL[x[0]] + '"></i>' + esc(x[1]) + '</span>';
       }).join('');
     }
@@ -484,6 +592,7 @@
       paintOvl();
       root.querySelectorAll('[data-ind]').forEach(function (cb) { cb.checked = !!on[cb.getAttribute('data-ind')]; });
       S.vol.applyOptions({ visible: on.vol });
+      vpCache.key = ''; if (S[type]) S[type].applyOptions({});
       S.ma20.applyOptions({ visible: on.ma20 }); S.ma50.applyOptions({ visible: on.ma50 }); S.ma200.applyOptions({ visible: on.ma200 });
       [S.bbU, S.bbL, S.bbM].forEach(function (s) { s.applyOptions({ visible: on.bb }); });
       rsiEl.hidden = !on.rsi; macdEl.hidden = !on.macd;
@@ -565,5 +674,5 @@
     };
   }
 
-  window.BxChart = { mount: mount, compute: compute, clean: clean };
+  window.BxChart = { mount: mount, compute: compute, clean: clean, vprofile: vprofile };
 })();
