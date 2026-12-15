@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-15T12:45:28.194Z",
+ "updatedAt": "2026-12-15T12:45:58.915Z",
  "sessionDate": "2026-12-15",
  "sessionTime": "12:30",
  "source": "brvm.org",
- "transactionsValue": 1817236144,
- "capitalisationActions": 18976417861630,
+ "transactionsValue": 1833805872,
+ "capitalisationActions": 18940648172268,
  "capitalisationBonds": 13519053511266,
- "advancing": 15,
+ "advancing": 12,
  "declining": 23,
- "unchanged": 10,
- "totalVolume": 342790,
+ "unchanged": 13,
+ "totalVolume": 361632,
  "gainers": [
   {
    "symbol": "SHEC",
    "shortName": "Vivo Energy CI",
-   "close": 1985,
-   "change": 7.3,
-   "volume": 566
+   "close": 1980,
+   "change": 7.03,
+   "volume": 586
   },
   {
    "symbol": "UNLC",
@@ -24,13 +24,6 @@
    "close": 45000,
    "change": 4.65,
    "volume": 22
-  },
-  {
-   "symbol": "SAFC",
-   "shortName": "SAFCA CI",
-   "close": 3150,
-   "change": 4.48,
-   "volume": 1983
   },
   {
    "symbol": "ABJC",
@@ -45,6 +38,13 @@
    "close": 7710,
    "change": 2.12,
    "volume": 401
+  },
+  {
+   "symbol": "STBC",
+   "shortName": "SITAB CI",
+   "close": 20495,
+   "change": 1.97,
+   "volume": 211
   }
  ],
  "losers": [
@@ -53,7 +53,7 @@
    "shortName": "Nestlé CI",
    "close": 11150,
    "change": -7.47,
-   "volume": 3481
+   "volume": 3592
   },
   {
    "symbol": "ORGT",
@@ -74,14 +74,14 @@
    "shortName": "SETAO CI",
    "close": 2030,
    "change": -6.88,
-   "volume": 795
+   "volume": 911
   },
   {
-   "symbol": "CFAC",
-   "shortName": "CFAO Motors CI",
-   "close": 1190,
-   "change": -4.42,
-   "volume": 1002
+   "symbol": "SOGC",
+   "shortName": "SOGB CI",
+   "close": 7455,
+   "change": -4.18,
+   "volume": 256
   }
  ],
  "mostActive": [
@@ -90,21 +90,21 @@
    "shortName": "Société Générale CI",
    "close": 37140,
    "change": -0.03,
-   "volume": 3069
+   "volume": 3091
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
    "close": 3925,
    "change": 0,
-   "volume": 28420
+   "volume": 28808
   },
   {
    "symbol": "ORAC",
    "shortName": "Orange Côte d’Ivoire",
-   "close": 20000,
-   "change": 0.53,
-   "volume": 4266
+   "close": 19895,
+   "change": 0,
+   "volume": 4416
   },
   {
    "symbol": "BBGC",
@@ -118,7 +118,7 @@
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 14000,
    "change": 0.36,
-   "volume": 2863
+   "volume": 2893
   }
  ]
 }

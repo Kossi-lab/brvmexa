@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T12:45:28.194Z",
+ "updatedAt": "2026-12-15T12:45:58.915Z",
  "sessionDate": "2026-12-15",
  "sessionTime": "12:30",
  "source": "brvm.org",
@@ -9,8 +9,8 @@
    "name": "BRVM 30",
    "group": "main",
    "prevClose": 235.11,
-   "close": 235.2,
-   "change": 0.04,
+   "close": 234.95,
+   "change": -0.07,
    "ytd": 1.97
   },
   {
@@ -18,8 +18,8 @@
    "name": "BRVM Composite",
    "group": "main",
    "prevClose": 483.9,
-   "close": 483.91,
-   "change": 0,
+   "close": 483.46,
+   "change": -0.09,
    "ytd": 1.7
   },
   {
@@ -27,8 +27,8 @@
    "name": "BRVM Prestige",
    "group": "main",
    "prevClose": 181.73,
-   "close": 181.2,
-   "change": -0.29,
+   "close": 181.05,
+   "change": -0.37,
    "ytd": 1.47
   },
   {
@@ -36,8 +36,8 @@
    "name": "BRVM Principal",
    "group": "main",
    "prevClose": 332.26,
-   "close": 332.82,
-   "change": 0.17,
+   "close": 332.64,
+   "change": 0.11,
    "ytd": 0.78
   },
   {
@@ -54,8 +54,8 @@
    "name": "BRVM Consommation Discrétionnaire",
    "group": "main",
    "prevClose": 160.41,
-   "close": 156.28,
-   "change": -2.57,
+   "close": 156.62,
+   "change": -2.36,
    "ytd": -0.87
   },
   {
@@ -63,8 +63,8 @@
    "name": "BRVM Énergie",
    "group": "main",
    "prevClose": 153.38,
-   "close": 155.67,
-   "change": 1.49,
+   "close": 155.58,
+   "change": 1.43,
    "ytd": -0.11
   },
   {
@@ -81,8 +81,8 @@
    "name": "BRVM Services Financiers",
    "group": "main",
    "prevClose": 215.48,
-   "close": 215.32,
-   "change": -0.07,
+   "close": 215.26,
+   "change": -0.1,
    "ytd": 0.56
   },
   {
@@ -99,8 +99,8 @@
    "name": "BRVM Télécommunications",
    "group": "main",
    "prevClose": 136.98,
-   "close": 137.28,
-   "change": 0.22,
+   "close": 136.98,
+   "change": 0,
    "ytd": 3.44
   },
   {
@@ -108,8 +108,8 @@
    "name": "BRVM Composite Total Return",
    "group": "total_return",
    "prevClose": 195.01,
-   "close": 195.01,
-   "change": 0,
+   "close": 194.83,
+   "change": -0.09,
    "ytd": 1.7
   }
  ]
