@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-15T14:15:26.459Z",
+ "updatedAt": "2026-12-15T14:19:00.089Z",
  "sessionDate": "2026-12-15",
  "sessionTime": "14:01",
  "source": "brvm.org",
- "transactionsValue": 2022221166,
- "capitalisationActions": 19079374524460,
+ "transactionsValue": 2022517231,
+ "capitalisationActions": 19074374524460,
  "capitalisationBonds": 13519053511266,
  "advancing": 19,
  "declining": 24,
  "unchanged": 5,
- "totalVolume": 420218,
+ "totalVolume": 420295,
  "gainers": [
   {
    "symbol": "SHEC",
@@ -88,9 +88,9 @@
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3850,
-   "change": -1.91,
-   "volume": 47636
+   "close": 3845,
+   "change": -2.04,
+   "volume": 47713
   },
   {
    "symbol": "SGBC",
