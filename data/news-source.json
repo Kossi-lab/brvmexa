@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-15T20:15:37.835Z",
+ "updatedAt": "2026-12-15T20:30:42.574Z",
  "items": [
+  {
+   "id": "gn-1s5300q",
+   "title": "Bourse de Casablanca : LabelVie Groupe débute sa cotation avec un cap à 4,6 milliards de dollars",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOR1F2SUNzWGx2NkRiZy01bE1mQmlKMnd5Vm1YRHVpcDJGSFA4LXFSSzJtTGpnYVVvWWk0UmxpZ05makVNLTl5OWExWDc3cTZHSGdjd29NRGpvRnVpdktqMXh2R1BLR25vLVhRZ0dtYjN2bFVXejQyOXpEU2gtMmhQVVV2Z1V0N0s0SmxVZnNnZFNBcGJRaktXQmdUWG1zVWVMMHNEQnp6ZDNycDVMQnZ4UXNhR29QbkNOTEdkQW9yMXlPV1RUR3ZXalBSRll4aTI4TGc?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-15T20:21:13.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66377",
    "title": "Côte d’Ivoire/Income Accelerator Program : Le pari de Nestlé pour mieux vivre du cacao",
@@ -4314,20 +4328,6 @@
    "publishedAt": "2026-11-25T13:18:00Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65946",
-   "title": "Les fonds de pension africains pèsent 455 milliards USD",
-   "summary": "L'Afrique pourrait trouver une partie des financements nécessaires à son développement dans une ressource qu'elle mobil...",
-   "url": "https://www.sikafinance.com/marches/les-fonds-de-pension-africains-pesent-455-milliards-usd_65946",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-25T13:11:00Z",
-   "symbols": [],
-   "status": "skip",
    "tries": 1
   }
  ]
