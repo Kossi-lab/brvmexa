@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 15 décembre 2026
 
-> Script généré automatiquement le 2026-12-15 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (591 mots).
+> Script généré automatiquement le 2026-12-15 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (595 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,26 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 15 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de hausses que de baisses.
-Ecobank Transnational (ETI) signe la meilleure performance du jour.
+Au programme ce soir : une BRVM quasiment stable.
+SODECI signe la meilleure performance du jour.
 Et à la une : Loterie Nationale du Bénin : Bloomfield confirme la solidité financière de l'opérateur.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 484 points, en hausse de 0,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,09 %, et le BRVM Prestige en hausse de 0,2 %.
-Sur l’ensemble de la séance, 10 actions ont progressé, 6 ont reculé et 32 sont restées stables.
-Côté activité, environ 136 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Industriels, en hausse de 0,3 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 0,2 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 485 points, en hausse de 0,3 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,05 %, et le BRVM Prestige en baisse de 0,1 %.
+Sur l’ensemble de la séance, 17 actions ont progressé, 17 ont reculé et 14 sont restées stables.
+Côté activité, environ 203 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 7,5 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 2,8 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Ecobank Transnational (ETI) gagne 2,0 % à 50 francs CFA.
-Suivent NSIA Banque CI, en hausse de 2,0 %, et Nestlé CI, en hausse de 1,2 %.
-En bas du tableau, SAPH CI cède 2,0 %, BOA Côte d’Ivoire 0,8 % et BOA Sénégal 0,6 %.
-La valeur la plus échangée du jour est Orange Côte d’Ivoire, avec 2 097 titres, à 19 995 francs CFA, en hausse de 0,5 %.
+Dans le haut du tableau, SODECI gagne 7,5 % à 11 285 francs CFA.
+Suivent CIE Côte d’Ivoire, en hausse de 7,4 %, et Vivo Energy CI, en hausse de 7,3 %.
+En bas du tableau, NEI-CEDA CI cède 7,3 %, SETAO CI 6,9 % et CFAO Motors CI 4,4 %.
+La valeur la plus échangée du jour est Orange Côte d’Ivoire, avec 2 098 titres, à 20 000 francs CFA, en hausse de 0,5 %.
+À noter aussi : CIE Côte d’Ivoire, très échangée, progresse de 7,4 %.
 
 ## 2:00 · L’actualité du jour
 
