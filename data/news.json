@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T10:15:27.418Z",
+ "updatedAt": "2026-12-15T10:30:30.214Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -34,6 +34,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66363",
+   "title": "Sénégal et Mauritanie : cap sur une intégration économique renforcée",
+   "summary": "Les Premiers ministres sénégalais et mauritanien ont réuni leurs secteurs privés à Dakar pour dynamiser la coopération bilatérale et bâtir une zone de prospérité partagée.",
+   "body": [
+    "Les 14 et 15 décembre 2026, Dakar a accueilli la 14e session de la Grande Commission mixte de coopération bilatérale entre le Sénégal et la Mauritanie. Présidés par les deux chefs de gouvernement, ces travaux ont réuni 24 représentants du secteur privé, à parité entre les deux nations, afin d'identifier des leviers de croissance communs dans des secteurs clés tels que l'énergie, les mines, l'agriculture et le tourisme.",
+    "Le Premier ministre sénégalais, Ahmadou Mouhamadou Al Aminou Lo, a insisté sur la nécessité de simplifier les procédures frontalières et de renforcer le tissu industriel via des partenariats privés. De son côté, le chef du gouvernement mauritanien, El Moctar Ould Jaay, a souligné l'importance d'améliorer le climat des affaires et de réduire les coûts de production pour favoriser l'intégration économique.",
+    "Cette dynamique de coopération s'appuie notamment sur le projet gazier Grand Tortue Ahmeyim. Ce partenariat stratégique, impliquant bp, Kosmos Energy, PETROSEN et SMH, affiche une capacité de production de 2,4 millions de tonnes de GNL par an pour sa première phase, marquant une étape majeure dans l'exploitation des ressources énergétiques partagées par les deux pays."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66363",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-15T10:04:00Z",
+   "writtenAt": "2026-12-15T10:30:30.210Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/le-senegal-et-la-mauritanie-organisent-une-commission-mixte-bilaterale-pour-booster-la-cooperation_66363",
+    "title": "Le Sénégal et la Mauritanie organisent une Commission mixte bilatérale pour booster la Coopération"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66360",
@@ -3762,33 +3787,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/young-leaders-2027-la-french-african-foundation-a-la-recherche-de-30-nouveaux-talents_66152",
     "title": "Young Leaders 2027 : La French-African Foundation à la recherche de 30 nouveaux talents"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66151",
-   "title": "Financement minier : NSIA Asset Management mise sur l'equity et les marchés de capitaux",
-   "summary": "Lors du SIREXE 2026, Franck Olivier Diagou a détaillé comment les sociétés de gestion d'actifs peuvent diversifier les sources de financement du secteur extractif en Afrique de l'Ouest.",
-   "body": [
-    "À l'occasion du SIREXE 2026 à Abidjan, le directeur général de NSIA Asset Management, Franck Olivier Diagou, a souligné que le financement de l'industrie extractive ne doit pas reposer uniquement sur le crédit bancaire. Il préconise une approche complémentaire où les sociétés de gestion interviennent par la prise de participation au capital, renforçant ainsi les fonds propres des entreprises minières pour faciliter leur accès ultérieur aux prêts bancaires.",
-    "Parmi les solutions évoquées, la création d'un fonds dédié aux opérateurs miniers et à leurs sous-traitants est envisagée, sous réserve d'une adhésion suffisante des acteurs du secteur. Par ailleurs, M. Diagou suggère une gestion optimisée des liquidités minières via des fonds monétaires, obligataires ou actions, afin d'éviter les manques à gagner sur les capitaux temporairement inutilisés.",
-    "Enfin, le nantissement de parts de fonds communs de placement est présenté comme un levier stratégique. Cette méthode permettrait aux entreprises d'utiliser leurs placements comme garantie auprès d'établissements bancaires, comme NSIA Banque, pour obtenir des crédits sans liquider leurs actifs, illustrant ainsi la synergie possible entre les marchés financiers et le secteur bancaire."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66151",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T16:02:00Z",
-   "writtenAt": "2026-12-04T16:15:24.595Z",
-   "symbols": [
-    "NSBC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/sirexe-2026-nous-ne-faisons-pas-de-prets-mais-nous-investissons-en-equity-franck-diagou-directeur-general-de-nsia-asset-management_66151",
-    "title": "SIREXE 2026 : ‘’Nous ne faisons pas de prêts, mais nous investissons en equity’’, Franck DIAGOU, Directeur Général de NSIA Asset Management"
    },
    "rewritten": true
   }

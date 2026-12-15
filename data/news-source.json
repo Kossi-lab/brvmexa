@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-15T10:15:27.416Z",
+ "updatedAt": "2026-12-15T10:30:30.210Z",
  "items": [
+  {
+   "id": "sika-66363",
+   "title": "Le Sénégal et la Mauritanie organisent une Commission mixte bilatérale pour booster la Coopération",
+   "summary": "Le Sénégal et le Mauritanie organisent à Dakar les 14 et 15 décembre 2026, la 14e session de la Grande Commission mixte...",
+   "url": "https://www.sikafinance.com/marches/le-senegal-et-la-mauritanie-organisent-une-commission-mixte-bilaterale-pour-booster-la-cooperation_66363",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-15T10:04:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66360",
    "title": "Sénégal : Bassirou Diomaye Faye prend un décret de mise en vigueur de la loi de finances 2027",
@@ -332,22 +346,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-14T09:46:47.000Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "sika-66327",
@@ -788,6 +786,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-11T08:00:00.000Z",
+   "symbols": [
+    "ONTBF"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-1q0qbcn",
@@ -4313,20 +4327,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-25T11:25:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65938",
-   "title": "Fintech : First Circle Capital boucle 26 millions USD pour propulser 24 pépites africaines en phase de démarrage",
-   "summary": "First Circle Capital, fonds panafricain dédié aux startups fintech à fort potentiel, annonce la clôture d'une env...",
-   "url": "https://www.sikafinance.com/marches/fintech-first-circle-capital-boucle-26-millions-usd-pour-propulser-24-pepites-africaines-en-phase-de-demarrage_65938",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T11:12:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
