@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T13:30:30.092Z",
+ "updatedAt": "2026-12-15T13:45:23.428Z",
  "items": [
   {
    "id": "sika-66372",
@@ -110,6 +110,22 @@
    "premium": false,
    "publishedAt": "2026-12-15T03:20:36.000Z",
    "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-pfcddy",
+   "title": "Bridge Bank Group (BBGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-15T00:39:00.000Z",
+   "symbols": [
+    "BBGC"
+   ],
    "status": "done",
    "tries": 1
   },
@@ -826,22 +842,6 @@
    "premium": false,
    "publishedAt": "2026-12-11T09:57:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-pfcddy",
-   "title": "Bridge Bank Group (BBGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-11T08:00:00.000Z",
-   "symbols": [
-    "BBGC"
-   ],
    "status": "done",
    "tries": 1
   },
@@ -3237,12 +3237,12 @@
    "tries": 1
   },
   {
-   "id": "gn-11qcu2d",
-   "title": "BRVM : AFINHAB inaugure une double cotation historique avec la Bourse de Luxembourg",
+   "id": "gn-xziv2a",
+   "title": "AFINHAB réussit la double cotation de son 2e Social Bond à la BRVM et à la Bourse de Luxembourg",
    "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYlN6NlE1WGVnYjRiOHFWcFFYZHVjVWZUX2x6eHRpZ0lfZFN2anc4ODRxRHI0LWxTV1lvYkFabmcwSlJlRnl4QkhDLWxlQlVqNVhqMzhoc0ZSWFU3ZWdDa3lBZlBzSDg5SjVqZURHdlRzQUNNTDZNQ094OGloS0lJZDhueU5sYS1KTnF5UjVrelNuUXV0dnFGUUxrM3NKR1JLYTB4cURRSUY2cFNvVmpwWmpYb1hCRzU0dGgzUmdKbml2UQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX1pYUmxEQWFQT3N2cXBlQWF1SG9rZVZqS2JjeGtPN05SczFrMGpvTkxCWHRZQWJjR0tuR09icDVtWXNHeHVCTExXaFhPem80MWM2Mi1qWXozZ3F4c0taUDVqR2tSYmdnSmdqbzdxV0ZJZGtxalZLYTlEbXF6SzBKREZuNXRzOHlWT3Vla2lNZUJ3bmFTeTR4dmtDSXgtcTAwc19FMHhIT0VyX2ZIRnFpM0xIWlFoMmxuSXg5SXB6UnRTNkx6TTJ5amlncnZ4dzRnUDJfZVlzVDRXSUE5TW1wNUdaQ3dkckxmWEhv?oc=5",
    "image": null,
-   "source": "Financial Afrik",
+   "source": "AGENCE ECOFIN",
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-01T08:00:00.000Z",
@@ -3251,12 +3251,12 @@
    "tries": 1
   },
   {
-   "id": "gn-xziv2a",
-   "title": "AFINHAB réussit la double cotation de son 2e Social Bond à la BRVM et à la Bourse de Luxembourg",
+   "id": "gn-11qcu2d",
+   "title": "BRVM : AFINHAB inaugure une double cotation historique avec la Bourse de Luxembourg",
    "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX1pYUmxEQWFQT3N2cXBlQWF1SG9rZVZqS2JjeGtPN05SczFrMGpvTkxCWHRZQWJjR0tuR09icDVtWXNHeHVCTExXaFhPem80MWM2Mi1qWXozZ3F4c0taUDVqR2tSYmdnSmdqbzdxV0ZJZGtxalZLYTlEbXF6SzBKREZuNXRzOHlWT3Vla2lNZUJ3bmFTeTR4dmtDSXgtcTAwc19FMHhIT0VyX2ZIRnFpM0xIWlFoMmxuSXg5SXB6UnRTNkx6TTJ5amlncnZ4dzRnUDJfZVlzVDRXSUE5TW1wNUdaQ3dkckxmWEhv?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYlN6NlE1WGVnYjRiOHFWcFFYZHVjVWZUX2x6eHRpZ0lfZFN2anc4ODRxRHI0LWxTV1lvYkFabmcwSlJlRnl4QkhDLWxlQlVqNVhqMzhoc0ZSWFU3ZWdDa3lBZlBzSDg5SjVqZURHdlRzQUNNTDZNQ094OGloS0lJZDhueU5sYS1KTnF5UjVrelNuUXV0dnFGUUxrM3NKR1JLYTB4cURRSUY2cFNvVmpwWmpYb1hCRzU0dGgzUmdKbml2UQ?oc=5",
    "image": null,
-   "source": "AGENCE ECOFIN",
+   "source": "Financial Afrik",
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-01T08:00:00.000Z",
