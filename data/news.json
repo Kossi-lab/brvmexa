@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T02:30:26.622Z",
+ "updatedAt": "2026-12-15T02:45:27.767Z",
  "items": [
   {
    "id": "pin-app-google-play",
@@ -1634,6 +1634,30 @@
    "origin": {
     "name": "leFaso.net - L'actualité au Burkina Faso",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSbk9iVG1RcTZhOGdUaU9aM3NsNVAyMENNY1lOOGdpZzYxM3ptZmxpTzVMaDJmbnFGb0FvcVdxd21QMUhNTEN2WXJDdXVoRnIyWkEw?oc=5",
+    "title": "UEMOA : La Bourse régionale lance BRVM Academy, une plateforme dédiée à l’éducation financière et aux métiers des marchés de capitaux"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-q2ksb3",
+   "title": "La BRVM inaugure BRVM Academy pour renforcer l'éducation financière dans l'UEMOA",
+   "summary": "La Bourse régionale des valeurs mobilières lance une plateforme numérique dédiée à la formation aux métiers des marchés financiers et à la culture boursière.",
+   "body": [
+    "Dans le but de promouvoir les compétences liées aux marchés de capitaux, la Bourse régionale des valeurs mobilières (BRVM) a officiellement ouvert l'accès à BRVM Academy. Ce nouvel outil numérique vise à accompagner les acteurs de l'espace UEMOA dans leur apprentissage des rouages boursiers.",
+    "Cette initiative pédagogique propose des contenus spécialisés pour approfondir les connaissances sur le fonctionnement de la Bourse. Elle s'adresse aussi bien aux personnes souhaitant se former aux métiers du secteur qu'aux investisseurs désireux d'améliorer leur compréhension financière."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-q2ksb3",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T20:03:00.000Z",
+   "writtenAt": "2026-12-15T02:45:27.765Z",
+   "symbols": [],
+   "origin": {
+    "name": "leFaso.net - L'actualité au Burkina Faso",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFhUNFJXcnBkcFJ0VzBEVkMzTjhyNEdmTUVabmQtMkpzSkU0T3ctS3RQQjJkbi1SQmhNNmhUZGt5TGFzdjMxSFJKakIxbmVvNGJ5QnlfbzdrVGZGM0p5QzZnbXM3Sm00aFUxX0s3T3I4Ul84VWV3eVc3S0s5T2Z1RV9PZGFKMmpwTDNJVmsxTmFhYmc?oc=5",
     "title": "UEMOA : La Bourse régionale lance BRVM Academy, une plateforme dédiée à l’éducation financière et aux métiers des marchés de capitaux"
    },
    "rewritten": true
@@ -3767,30 +3791,6 @@
     "name": "Sika Finance",
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMkZGdU5SZHJDSmN5a212QjFKX3ZBd1c5d3NyVHB2WXJ4WmJ1TTVSQ1FzM3BOM1RDNkxCQnZwN29rZThSVTlTaVFVejNhMk8yd2dfQTlBX0NQNnFLelI0QnFBR1ZDYmZ6VXZsUlU5b3FNbU9vQ2ZsSjR4OVpQckpvWk0waDdxZ2tqbEwxX1diMmd3NFZUMjI1VVhubDZHTzRuY3B3cmhUbFJYbkwtS1Z4OGJxTzh5MldobDNZVzhQbUlGRm8wT3Mza0VFSHU1R0NBQ1JycHVZeThsamlSZDNsMWs5WUZLbmc?oc=5",
     "title": "Coris International Bank Côte d’Ivoire : 149 milliards FCFA mobilisés auprès de 27 641 investisseurs lors de l’OPV"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66138",
-   "title": "Côte d'Ivoire : L'abonnement aux services de Claude AI désormais soumis à une taxe de 18%",
-   "summary": "Depuis le 4 décembre 2026, les utilisateurs ivoiriens de l'outil d'intelligence artificielle Claude AI subissent une augmentation de leur facture liée à l'application d'une taxe sur la valeur ajoutée.",
-   "body": [
-    "Les résidents en Côte d'Ivoire, qu'ils soient des particuliers ou des professionnels, observent une répercussion tarifaire immédiate sur leur abonnement à la plateforme d'intelligence artificielle Claude AI, développée par Anthropic.",
-    "Cette hausse de prix, effective depuis le 4 décembre 2026, s'explique par l'instauration d'une taxe de 18 % appliquée directement sur le coût des services numériques fournis par l'entreprise."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66138",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T11:47:00Z",
-   "writtenAt": "2026-12-04T12:00:24.635Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-labonnement-a-claude-ai-danthropic-taxe-a-18_66138",
-    "title": "Côte d’Ivoire : L’abonnement à Claude AI d’Anthropic taxé à 18%"
    },
    "rewritten": true
   }
