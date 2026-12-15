@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 15 décembre 2026
 
-> Script généré automatiquement le 2026-12-15 à 12:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (570 mots).
+> Script généré automatiquement le 2026-12-15 à 12:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (575 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 15 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
-SODECI signe la meilleure performance du jour.
+Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
+Vivo Energy CI signe la meilleure performance du jour.
 Et à la une : Loterie Nationale du Bénin : Bloomfield confirme la solidité financière de l'opérateur.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 484 points, en hausse de 0,02 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 484 points, stable.
 Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,04 %, et le BRVM Prestige en baisse de 0,3 %.
-Sur l’ensemble de la séance, 16 actions ont progressé, 24 ont reculé et 8 sont restées stables.
+Sur l’ensemble de la séance, 15 actions ont progressé, 23 ont reculé et 10 sont restées stables.
 Côté activité, environ 1,8 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,7 %, tandis que les Industriels ferme la marche, en baisse de 3,2 %.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 1,5 %, tandis que les Industriels ferme la marche, en baisse de 3,3 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, SODECI gagne 7,5 % à 11 285 francs CFA.
-Suivent Vivo Energy CI, en hausse de 7,3 %, et Unilever CI, en hausse de 4,7 %.
+Dans le haut du tableau, Vivo Energy CI gagne 7,3 % à 1 985 francs CFA.
+Suivent Unilever CI, en hausse de 4,7 %, et SAFCA CI, en hausse de 4,5 %.
 En bas du tableau, Nestlé CI cède 7,5 %, Oragroup Togo 7,4 % et NEI-CEDA CI 7,3 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 3 067 titres, à 37 140 francs CFA, en baisse de 0,03 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 3 069 titres, à 37 140 francs CFA, en baisse de 0,03 %.
 
 ## 2:00 · L’actualité du jour
 
