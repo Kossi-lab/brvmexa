@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 15 décembre 2026
 
-> Script généré automatiquement le 2026-12-15 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (587 mots).
+> Script généré automatiquement le 2026-12-15 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (576 mots).
 
 ## 0:00 · Générique
 
@@ -17,19 +17,18 @@ Et à la une : Loterie Nationale du Bénin : Bloomfield confirme la solidité fi
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,6 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,4 %, et le BRVM Prestige en hausse de 0,2 %.
-Sur l’ensemble de la séance, 16 actions ont progressé, 13 ont reculé et 19 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 0,5 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,4 %, et le BRVM Prestige en baisse de 0,09 %.
+Sur l’ensemble de la séance, 15 actions ont progressé, 18 ont reculé et 15 sont restées stables.
 Côté activité, environ 402 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 7,5 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 2,7 %.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 7,0 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 2,6 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, SODECI gagne 7,5 % à 11 285 francs CFA.
-Suivent CIE Côte d’Ivoire, en hausse de 7,4 %, et Vivo Energy CI, en hausse de 7,3 %.
-En bas du tableau, SETAO CI cède 6,9 %, Oragroup Togo 5,6 % et CFAO Motors CI 4,4 %.
-La valeur la plus échangée du jour est Sonatel, avec 12 473 titres, à 3 950 francs CFA, en hausse de 0,6 %.
-À noter aussi : CIE Côte d’Ivoire, très échangée, progresse de 7,4 %.
+Suivent Vivo Energy CI, en hausse de 7,3 %, et CIE Côte d’Ivoire, en hausse de 6,8 %.
+En bas du tableau, SETAO CI cède 6,9 %, BOA Niger 5,5 % et CFAO Motors CI 4,4 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 2 812 titres, à 36 600 francs CFA, en baisse de 1,5 %.
 
 ## 2:00 · L’actualité du jour
 
