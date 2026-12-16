@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-16T11:45:15.322Z",
+ "updatedAt": "2026-12-16T11:48:48.069Z",
  "sessionDate": "2026-12-16",
- "sessionTime": "11:30",
+ "sessionTime": "11:45",
  "source": "brvm.org",
- "transactionsValue": 285292500,
- "capitalisationActions": 18957269587995,
+ "transactionsValue": 377350533,
+ "capitalisationActions": 19050629352613,
  "capitalisationBonds": 13515373969246,
- "advancing": 11,
- "declining": 23,
- "unchanged": 14,
- "totalVolume": 129469,
+ "advancing": 13,
+ "declining": 24,
+ "unchanged": 11,
+ "totalVolume": 147068,
  "gainers": [
   {
    "symbol": "BNBC",
@@ -21,23 +21,23 @@
   {
    "symbol": "CIEC",
    "shortName": "CIE Côte d’Ivoire",
-   "close": 4685,
-   "change": 4.58,
-   "volume": 1682
+   "close": 4670,
+   "change": 4.24,
+   "volume": 1686
   },
   {
-   "symbol": "TTLC",
-   "shortName": "TotalEnergies Marketing CI",
-   "close": 2875,
-   "change": 3.05,
-   "volume": 281
+   "symbol": "ORAC",
+   "shortName": "Orange Côte d’Ivoire",
+   "close": 21100,
+   "change": 2.93,
+   "volume": 1336
   },
   {
    "symbol": "STBC",
    "shortName": "SITAB CI",
    "close": 20490,
    "change": 1.86,
-   "volume": 41
+   "volume": 42
   },
   {
    "symbol": "SLBC",
@@ -51,30 +51,16 @@
   {
    "symbol": "BOAN",
    "shortName": "BOA Niger",
-   "close": 4205,
-   "change": -5.51,
-   "volume": 2056
-  },
-  {
-   "symbol": "NEIC",
-   "shortName": "NEI-CEDA CI",
-   "close": 1500,
-   "change": -5.36,
-   "volume": 623
-  },
-  {
-   "symbol": "ONTBF",
-   "shortName": "Onatel Burkina Faso",
-   "close": 2550,
-   "change": -4.85,
-   "volume": 1510
+   "close": 4200,
+   "change": -5.62,
+   "volume": 2221
   },
   {
    "symbol": "SDSC",
    "shortName": "Africa Global Logistics CI",
    "close": 2310,
    "change": -3.55,
-   "volume": 162
+   "volume": 187
   },
   {
    "symbol": "SIVC",
@@ -82,43 +68,57 @@
    "close": 1450,
    "change": -3.33,
    "volume": 286
+  },
+  {
+   "symbol": "SAFC",
+   "shortName": "SAFCA CI",
+   "close": 2710,
+   "change": -3.21,
+   "volume": 8028
+  },
+  {
+   "symbol": "SGBC",
+   "shortName": "Société Générale CI",
+   "close": 36000,
+   "change": -3.1,
+   "volume": 1777
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3820,
-   "change": -0.78,
-   "volume": 27912
+   "close": 3880,
+   "change": 0.78,
+   "volume": 28367
+  },
+  {
+   "symbol": "SGBC",
+   "shortName": "Société Générale CI",
+   "close": 36000,
+   "change": -3.1,
+   "volume": 1777
+  },
+  {
+   "symbol": "ORAC",
+   "shortName": "Orange Côte d’Ivoire",
+   "close": 21100,
+   "change": 2.93,
+   "volume": 1336
   },
   {
    "symbol": "BOAC",
    "shortName": "BOA Côte d’Ivoire",
-   "close": 11500,
-   "change": 0,
-   "volume": 2269
+   "close": 11450,
+   "change": -0.43,
+   "volume": 2306
   },
   {
    "symbol": "SAFC",
    "shortName": "SAFCA CI",
-   "close": 2790,
-   "change": -0.36,
-   "volume": 6446
-  },
-  {
-   "symbol": "ECOC",
-   "shortName": "Ecobank Côte d’Ivoire",
-   "close": 13950,
-   "change": -0.36,
-   "volume": 1269
-  },
-  {
-   "symbol": "SPHC",
-   "shortName": "SAPH CI",
-   "close": 7300,
-   "change": -2.67,
-   "volume": 1503
+   "close": 2710,
+   "change": -3.21,
+   "volume": 8028
   }
  ]
 }
