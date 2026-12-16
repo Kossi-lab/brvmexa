@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-16T14:15:19.879Z",
+ "updatedAt": "2026-12-16T14:18:21.384Z",
  "sessionDate": "2026-12-16",
- "sessionTime": "14:01",
+ "sessionTime": "14:15",
  "source": "brvm.org",
- "transactionsValue": 941162707,
- "capitalisationActions": 18885700450345,
+ "transactionsValue": 948353307,
+ "capitalisationActions": 18967171099945,
  "capitalisationBonds": 13515373969246,
- "advancing": 10,
+ "advancing": 12,
  "declining": 23,
- "unchanged": 15,
- "totalVolume": 352916,
+ "unchanged": 13,
+ "totalVolume": 355233,
  "gainers": [
   {
    "symbol": "ABJC",
@@ -33,28 +33,21 @@
    "volume": 1624
   },
   {
+   "symbol": "STAC",
+   "shortName": "SETAO CI",
+   "close": 2230,
+   "change": 3.72,
+   "volume": 353
+  },
+  {
    "symbol": "SPHC",
    "shortName": "SAPH CI",
    "close": 7690,
    "change": 2.53,
    "volume": 1879
-  },
-  {
-   "symbol": "STBC",
-   "shortName": "SITAB CI",
-   "close": 20490,
-   "change": 1.86,
-   "volume": 47
   }
  ],
  "losers": [
-  {
-   "symbol": "STAC",
-   "shortName": "SETAO CI",
-   "close": 1990,
-   "change": -7.44,
-   "volume": 253
-  },
   {
    "symbol": "SIVC",
    "shortName": "Erium CI",
@@ -82,6 +75,13 @@
    "close": 4300,
    "change": -4.02,
    "volume": 6172
+  },
+  {
+   "symbol": "SDSC",
+   "shortName": "Africa Global Logistics CI",
+   "close": 2300,
+   "change": -3.97,
+   "volume": 4187
   }
  ],
  "mostActive": [
@@ -97,7 +97,7 @@
    "shortName": "Société Générale CI",
    "close": 37000,
    "change": -0.4,
-   "volume": 3041
+   "volume": 3052
   },
   {
    "symbol": "SIBC",
