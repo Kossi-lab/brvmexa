@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 16 décembre 2026
 
-> Script généré automatiquement le 2026-12-16 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (591 mots).
+> Script généré automatiquement le 2026-12-16 à 11:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (598 mots).
 
 ## 0:00 · Générique
 
@@ -11,24 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 16 décembre 2026.
 Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
-Solibra CI signe la meilleure performance du jour.
+Bernabé CI signe la meilleure performance du jour.
 Et à la une : BRVM : Essoufflement du rebond boursier et performance notable de FILTISAC.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en baisse de 0,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,5 %, et le BRVM Prestige en baisse de 0,2 %.
-Sur l’ensemble de la séance, 9 actions ont progressé, 17 ont reculé et 22 sont restées stables.
-Côté activité, environ 142 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,3 %, tandis que les Services publics ferme la marche, en baisse de 1,7 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 482 points, en baisse de 0,7 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,7 %, et le BRVM Prestige en baisse de 0,6 %.
+Sur l’ensemble de la séance, 10 actions ont progressé, 20 ont reculé et 18 sont restées stables.
+Côté activité, environ 221 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,2 %, tandis que les Industriels ferme la marche, en baisse de 2,1 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Solibra CI gagne 1,1 % à 39 445 francs CFA.
-Suivent BOA Mali, en hausse de 0,9 %, et Bridge Bank Group CI, en hausse de 0,6 %.
-En bas du tableau, BOA Côte d’Ivoire cède 6,0 %, Onatel Burkina Faso 4,9 % et Erium CI 3,3 %.
-La valeur la plus échangée du jour est Sonatel, avec 9 248 titres, à 3 850 francs CFA, stable.
+Dans le haut du tableau, Bernabé CI gagne 5,3 % à 1 895 francs CFA.
+Suivent Solibra CI, en hausse de 1,1 %, et Bridge Bank Group CI, en hausse de 0,6 %.
+En bas du tableau, BOA Côte d’Ivoire cède 6,0 %, Onatel Burkina Faso 4,9 % et Africa Global Logistics CI 3,6 %.
+La valeur la plus échangée du jour est Sonatel, avec 24 098 titres, à 3 800 francs CFA, en baisse de 1,3 %.
 À noter aussi : BOA Côte d’Ivoire, très échangée, recule de 6,0 %.
 
 ## 2:00 · L’actualité du jour
@@ -39,7 +39,7 @@ Le BRVM-Composite, qui reflète la tendance globale du marché, s'établit déso
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
 Afrique subsaharienne : le rôle clé de la discipline budgétaire face à l'inflation. Selon une étude du FMI, la maîtrise de l'inflation en Afrique subsaharienne dépend étroitement de la coordination entre les politiques monétaires des banques centrales et la rigueur budgétaire des États.
-Le Nigeria cède 51% de deux raffineries à un consortium chinois pour relancer sa production. Face à l'échec de réhabilitations coûteuses, le Nigeria s'allie au groupe chinois Sanjiang–New Future pour moderniser ses raffineries de Warri et de Port Harcourt.
+Nigeria : La hausse des prix ralentit à 13,92 % en novembre 2026. Le taux d'inflation annuel au Nigeria poursuit sa décrue en novembre 2026, bien que les prix des produits alimentaires continuent de peser sur le pouvoir d'achat des ménages.
 
 ## 3:15 · Le mot de la fin
 

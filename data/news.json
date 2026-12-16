@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T10:45:27.366Z",
+ "updatedAt": "2026-12-16T11:00:43.357Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -58,6 +58,30 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/afrique-subsaharienne-la-discipline-budgetaire-un-levier-decisif-pour-lefficacite-de-la-politique-monetaire_66390",
     "title": "Afrique subsaharienne : La discipline budgétaire, un levier décisif pour l’efficacité de la politique monétaire"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66391",
+   "title": "Nigeria : La hausse des prix ralentit à 13,92 % en novembre 2026",
+   "summary": "Le taux d'inflation annuel au Nigeria poursuit sa décrue en novembre 2026, bien que les prix des produits alimentaires continuent de peser sur le pouvoir d'achat des ménages.",
+   "body": [
+    "D'après les chiffres communiqués le 15 décembre par le Bureau national de la statistique, l'inflation annuelle nigériane s'est établie à 13,92 % en novembre 2026. Ce résultat marque une baisse par rapport aux 14,06 % enregistrés en octobre et aux 17,33 % constatés un an auparavant. Cette tendance à la décélération est soutenue par le recul de l'inflation sous-jacente, tombée à 11,49 %, ainsi que par une progression modérée des prix des services et des produits importés.",
+    "Malgré ce repli global, le coût de l'alimentation reste une préoccupation majeure avec une inflation sectorielle de 17,94 % sur un an, contre 14,21 % en novembre 2025. Des produits de consommation courante comme le riz, le poisson, le bœuf et les fruits ont alimenté cette hausse. Par ailleurs, les indicateurs mensuels montrent un regain de tension : l'inflation globale est passée de 0,43 % en octobre à 1,10 % en novembre, sous l'effet conjugué de la hausse des prix alimentaires et de l'énergie."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66391",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T10:34:00Z",
+   "writtenAt": "2026-12-16T11:00:43.306Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/nigeria-linflation-ralentit-a-14-en-novembre-malgre-la-persistance-des-tensions-alimentaires_66391",
+    "title": "Nigeria : L’inflation ralentit à 14 % en novembre malgré la persistance des tensions alimentaires"
    },
    "rewritten": true
   },
@@ -3755,32 +3779,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-le-foncier-et-le-cadastre-retires-a-la-direction-generale-des-impots-et-domaines-sur-fond-de-contestations_66169",
     "title": "Sénégal : Le foncier et le cadastre retirés à la Direction générale des impôts et domaines sur fond de contestations"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66168",
-   "title": "Le Bénin s'associe à l'Algérie pour construire une centrale électrique de 40 MW",
-   "summary": "Le Bénin a conclu un accord avec le groupe algérien Sonelgaz pour bâtir une centrale de 40 MW à Maria-Gléta d'ici la fin du mois de mars 2027.",
-   "body": [
-    "Afin de répondre à une demande énergétique en hausse et de soutenir la croissance économique, le Bénin s'apprête à faire édifier une infrastructure de 40 mégawatts à Maria-Gléta, à proximité de Cotonou. Ce projet réunit la Société béninoise de production d'électricité (SBPE) et le groupe public algérien Sonelgaz International. Formalisé le 4 décembre 2026 par le ministre béninois de l'Énergie, Édouard Dahomé, et son confrère algérien Mourad Adjal, cet accord fixe la livraison du chantier avant le terme du mois de mars 2027.",
-    "Pour garantir le respect du calendrier, Alger a prévu de mobiliser des spécialistes et d'acheminer du matériel sur place. Lors d'une réunion tenue le 6 décembre, le ministre algérien a officialisé l'envoi imminent d'experts techniques afin de préparer la mise en place des équipements. Cette coopération vise également à contourner les difficultés d'approvisionnement en matériel de production électrique auxquelles le Bénin fait face.",
-    "L'entente conclue dépasse le cadre strictement énergétique. Elle prévoit la création sur le sol béninois d'une unité industrielle d'assemblage et de fabrication d'équipements électriques, en particulier des compteurs, permettant à terme d'approvisionner les marchés voisins. Un volet de formation est aussi prévu : des techniciens locaux seront envoyés dans les centres spécialisés de Sonelgaz pour acquérir le savoir-faire nécessaire à la maintenance des installations.",
-    "Cette initiative soutient les ambitions d'expansion de Sonelgaz en Afrique de l'Ouest. Le groupe d'État algérien a déjà concrétisé une installation de 40 MW à Gorou Banda, au Niger, inaugurée en juin 2026, et déploie un projet similaire à San-Pédro, dans le sud-ouest de la Côte d'Ivoire."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66168",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T09:07:00Z",
-   "writtenAt": "2026-12-07T09:48:05.730Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/electricite-le-benin-confie-a-lalgerie-la-construction-dune-centrale-de-40-mw_66168",
-    "title": "Électricité : Le Bénin confie à l’Algérie la construction d’une centrale de 40 MW"
    },
    "rewritten": true
   }

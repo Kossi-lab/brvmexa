@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-16T10:45:27.364Z",
+ "updatedAt": "2026-12-16T11:00:43.306Z",
  "items": [
+  {
+   "id": "sika-66392",
+   "title": "SOLIBRA CI : Le dynamisme commercial ne profite pas pleinement aux résultats à fin septembre",
+   "summary": "La progression de l'activité constitue un signal favorable pour une entreprise, mais sa capacité à transformer cette cr...",
+   "url": "https://www.sikafinance.com/marches/solibra-ci-le-dynamisme-commercial-ne-profite-pas-pleinement-aux-resultats-a-fin-septembre_66392",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T10:50:00Z",
+   "symbols": [
+    "SLBC"
+   ],
+   "status": "new",
+   "tries": 1
+  },
   {
    "id": "sika-66390",
    "title": "Afrique subsaharienne : La discipline budgétaire, un levier décisif pour l’efficacité de la politique monétaire",
@@ -11,6 +27,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-16T10:36:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66391",
+   "title": "Nigeria : L’inflation ralentit à 14 % en novembre malgré la persistance des tensions alimentaires",
+   "summary": "L'inflation poursuit son repli au Nigeria. En novembre 2026, le taux d'inflation annuel s'est établi à 13,92 %, contre ...",
+   "url": "https://www.sikafinance.com/marches/nigeria-linflation-ralentit-a-14-en-novembre-malgre-la-persistance-des-tensions-alimentaires_66391",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T10:34:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -97,22 +127,6 @@
    "publishedAt": "2026-12-16T02:11:10.000Z",
    "symbols": [
     "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-pfcddy",
-   "title": "Bridge Bank Group (BBGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-16T00:28:54.000Z",
-   "symbols": [
-    "BBGC"
    ],
    "status": "done",
    "tries": 1
@@ -303,6 +317,22 @@
    "premium": false,
    "publishedAt": "2026-12-15T03:20:36.000Z",
    "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-pfcddy",
+   "title": "Bridge Bank Group (BBGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-15T00:39:00.000Z",
+   "symbols": [
+    "BBGC"
+   ],
    "status": "done",
    "tries": 1
   },
@@ -1280,10 +1310,10 @@
    "tries": 1
   },
   {
-   "id": "gn-q2ksb3",
+   "id": "gn-dmtuff",
    "title": "UEMOA : La Bourse régionale lance BRVM Academy, une plateforme dédiée à l’éducation financière et aux métiers des marchés de capitaux",
    "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFhUNFJXcnBkcFJ0VzBEVkMzTjhyNEdmTUVabmQtMkpzSkU0T3ctS3RQQjJkbi1SQmhNNmhUZGt5TGFzdjMxSFJKakIxbmVvNGJ5QnlfbzdrVGZGM0p5QzZnbXM3Sm00aFUxX0s3T3I4Ul84VWV3eVc3S0s5T2Z1RV9PZGFKMmpwTDNJVmsxTmFhYmc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSbk9iVG1RcTZhOGdUaU9aM3NsNVAyMENNY1lOOGdpZzYxM3ptZmxpTzVMaDJmbnFGb0FvcVdxd21QMUhNTEN2WXJDdXVoRnIyWkEw?oc=5",
    "image": null,
    "source": "leFaso.net - L'actualité au Burkina Faso",
    "category": "Presse",
@@ -4300,34 +4330,6 @@
     "CBIBF"
    ],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65958",
-   "title": "Côte d’Ivoire : L’alerte de la BAD sur les besoins énergétiques des datacenters à l’horizon 2040",
-   "summary": "Face à l'essor fulgurant des infrastructures de stockage de données en Côte d'Ivoire, la Banque africaine de déve...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-lalerte-de-la-bad-sur-les-besoins-energetiques-des-datacenters-a-lhorizon-2040_65958",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T18:51:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65957",
-   "title": "Afrique : L’OCDE et l’UA préconisent 93 milliards USD d’emprunts productifs pour réduire le poids de la dette",
-   "summary": "Et si l'Afrique devait emprunter davantage pour sortir progressivement du piège de la dette ? C'est la thèse défendue p...",
-   "url": "https://www.sikafinance.com/marches/afrique-locde-et-lua-preconisent-93-milliards-usd-demprunts-productifs-pour-reduire-le-poids-de-la-dette_65957",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-25T17:42:00Z",
-   "symbols": [],
-   "status": "skip",
    "tries": 1
   }
  ]
