@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T18:15:25.392Z",
+ "updatedAt": "2026-12-16T18:30:27.823Z",
  "items": [
   {
    "id": "sika-66415",
@@ -332,6 +332,22 @@
    "tries": 1
   },
   {
+   "id": "gn-pfcddy",
+   "title": "Bridge Bank Group (BBGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-16T00:28:54.000Z",
+   "symbols": [
+    "BBGC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "gn-wlw5cj",
    "title": "Coris Bank International (CBIBF) — BRVM",
    "summary": null,
@@ -517,22 +533,6 @@
    "premium": false,
    "publishedAt": "2026-12-15T03:20:36.000Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-pfcddy",
-   "title": "Bridge Bank Group (BBGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-15T00:39:00.000Z",
-   "symbols": [
-    "BBGC"
-   ],
    "status": "done",
    "tries": 1
   },
@@ -1494,10 +1494,10 @@
    "tries": 1
   },
   {
-   "id": "gn-dmtuff",
+   "id": "gn-q2ksb3",
    "title": "UEMOA : La Bourse régionale lance BRVM Academy, une plateforme dédiée à l’éducation financière et aux métiers des marchés de capitaux",
    "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSbk9iVG1RcTZhOGdUaU9aM3NsNVAyMENNY1lOOGdpZzYxM3ptZmxpTzVMaDJmbnFGb0FvcVdxd21QMUhNTEN2WXJDdXVoRnIyWkEw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFhUNFJXcnBkcFJ0VzBEVkMzTjhyNEdmTUVabmQtMkpzSkU0T3ctS3RQQjJkbi1SQmhNNmhUZGt5TGFzdjMxSFJKakIxbmVvNGJ5QnlfbzdrVGZGM0p5QzZnbXM3Sm00aFUxX0s3T3I4Ul84VWV3eVc3S0s5T2Z1RV9PZGFKMmpwTDNJVmsxTmFhYmc?oc=5",
    "image": null,
    "source": "leFaso.net - L'actualité au Burkina Faso",
    "category": "Presse",
