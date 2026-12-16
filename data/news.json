@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T09:45:31.481Z",
+ "updatedAt": "2026-12-16T10:00:38.876Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66388",
+   "title": "Le Nigeria cède 51% de deux raffineries à un consortium chinois pour relancer sa production",
+   "summary": "Face à l'échec de réhabilitations coûteuses, le Nigeria s'allie au groupe chinois Sanjiang–New Future pour moderniser ses raffineries de Warri et de Port Harcourt.",
+   "body": [
+    "La Nigerian National Petroleum Company Limited (NNPC) a officialisé le 15 décembre la cession de 51% des parts de ses raffineries de Warri et de Port Harcourt au consortium Sanjiang–New Future. Cet accord, signé le 4 décembre à Jiaxing, met fin à une décennie d'investissements publics infructueux ayant englouti plus de 25 milliards de dollars sans succès opérationnel durable. La NNPC conserve désormais une participation minoritaire de 49% dans ces deux infrastructures.",
+    "Le partenaire chinois prendra en charge le financement, l'expertise technique et la gestion opérationnelle des sites. Les travaux de réhabilitation doivent débuter au premier trimestre 2027, avec une mobilisation sur site prévue dès février. Ce projet vise à rendre les installations conformes aux normes environnementales Afri-6 et à exploiter une capacité totale de 335 000 barils par jour pour réduire la dépendance du pays aux importations.",
+    "Au-delà du raffinage, la collaboration prévoit une diversification industrielle avec la construction d'une usine de méthanol d'une capacité annuelle de 2,4 millions de tonnes, dont la mise en service est visée pour 2030. Si le calendrier de déploiement est fixé, le montant total des investissements que le consortium chinois compte injecter dans ces actifs stratégiques n'a pas été rendu public par la compagnie pétrolière nationale."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66388",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T09:48:00Z",
+   "writtenAt": "2026-12-16T10:00:38.874Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/nigeria-apres-25-milliards-usd-engloutis-dans-des-rehabilitations-infructueuses-la-nnpc-cede-51-de-deux-raffineries-a-un-groupe-chinois_66388",
+    "title": "Nigeria : Après 25 milliards USD engloutis dans des réhabilitations infructueuses, la NNPC cède 51% de deux raffineries à un groupe chinois"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66386",
@@ -3757,30 +3782,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORzdlTUZrWmtHUWdBQ0lSaTY3YWFKVzNqTDBqaGZjQW1rX0xhMGVuMTU1UG9SQ1RNTE4xT0FzSHY5SkFKdEpVWVFFeVY4NzdLMy1RclNZSnlaaUVsS0MzemVZdzJKVG1XcFhrTGVsLS1ZcXMyQTVtTGV2SEdFdkRRbmRmWm95UDZPckh1VmxnMzFyTlhUYXlzZURjNmNYQU9NSGY2cmVIMmExb3ZFaGs3RGl5TU1femdEZmNkc0NWLUg0QVgycDdMN05OTmxuU1lGa2kzOEkzOHpjN3hxWjRYV0xDVU9Cak1HbXJhWkJB?oc=5",
     "title": "L'introduction en bourse de Coris Bank Bénin s'est clôturée en moins de deux heures, établissant un nouveau record à la BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66163",
-   "title": "UEMOA : La plateforme PI-SPI traite plus de 13 milliards FCFA par jour",
-   "summary": "Un mois après le lancement de la plateforme d'interopérabilité PI-SPI, la BCEAO dresse un bilan positif marqué par une forte adoption et des volumes de transactions quotidiens significatifs.",
-   "body": [
-    "Depuis l'entrée en vigueur de l'Avis n°19 le 2 novembre 2026, la plateforme d'interopérabilité des systèmes de paiement instantané (PI-SPI) connaît une montée en puissance au sein de l'UEMOA. Au 2 décembre 2026, l'infrastructure fédère 175 acteurs financiers, incluant banques et établissements de microfinance, au service de 65 millions de citoyens. Le volume quotidien atteint environ 250 000 opérations, pour une valeur totale dépassant les 13 milliards FCFA.",
-    "La BCEAO souligne l'impact positif du seuil de gratuité fixé à 8 000 FCFA, qui représente près de 60 % du volume des transactions. Par ailleurs, l'intégration des administrations publiques se poursuit, avec le Trésor public du Burkina Faso rejoignant celui de la Côte d'Ivoire. Pour garantir la qualité de service, la Banque centrale a mis en place un dispositif de suivi des réclamations, alors que les plafonds de solde ont été portés à 4 millions FCFA pour les clients finaux."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66163",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-06T13:37:00Z",
-   "writtenAt": "2026-12-06T13:45:19.251Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/pi-spi-plus-de-13-milliards-fcfa-transferes-par-jour-selon-la-bceao_66163",
-    "title": "PI-SPI : Plus de 13 milliards FCFA transférés par jour selon la BCEAO"
    },
    "rewritten": true
   }
