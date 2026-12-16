@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-16T11:15:36.300Z",
+ "updatedAt": "2026-12-16T11:30:30.907Z",
  "items": [
+  {
+   "id": "sika-66394",
+   "title": "Le Bénin s'allie à IFC pour mettre en place un Fonds de développement industriel destiné à mobiliser les capitaux privés",
+   "summary": "Le Bénin entend accélérer sa transformation industrielle en s'appuyant davantage sur les financements privés. Dans cett...",
+   "url": "https://www.sikafinance.com/marches/le-benin-s-allie-a-ifc-pour-mettre-en-place-un-fonds-de-developpement-industriel-destine-a-mobiliser-les-capitaux-prives_66394",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T11:16:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66393",
    "title": "Libéria : Rejetée en novembre, la concession biométrique controversée de 52 millions USD finalement ratifiée avec l’autrichien OeSD",
@@ -141,6 +155,22 @@
    "publishedAt": "2026-12-16T02:11:10.000Z",
    "symbols": [
     "CBIBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-pfcddy",
+   "title": "Bridge Bank Group (BBGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-16T00:28:54.000Z",
+   "symbols": [
+    "BBGC"
    ],
    "status": "done",
    "tries": 1
@@ -331,22 +361,6 @@
    "premium": false,
    "publishedAt": "2026-12-15T03:20:36.000Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-pfcddy",
-   "title": "Bridge Bank Group (BBGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-15T00:39:00.000Z",
-   "symbols": [
-    "BBGC"
-   ],
    "status": "done",
    "tries": 1
   },
@@ -1324,10 +1338,10 @@
    "tries": 1
   },
   {
-   "id": "gn-dmtuff",
+   "id": "gn-q2ksb3",
    "title": "UEMOA : La Bourse régionale lance BRVM Academy, une plateforme dédiée à l’éducation financière et aux métiers des marchés de capitaux",
    "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSbk9iVG1RcTZhOGdUaU9aM3NsNVAyMENNY1lOOGdpZzYxM3ptZmxpTzVMaDJmbnFGb0FvcVdxd21QMUhNTEN2WXJDdXVoRnIyWkEw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFhUNFJXcnBkcFJ0VzBEVkMzTjhyNEdmTUVabmQtMkpzSkU0T3ctS3RQQjJkbi1SQmhNNmhUZGt5TGFzdjMxSFJKakIxbmVvNGJ5QnlfbzdrVGZGM0p5QzZnbXM3Sm00aFUxX0s3T3I4Ul84VWV3eVc3S0s5T2Z1RV9PZGFKMmpwTDNJVmsxTmFhYmc?oc=5",
    "image": null,
    "source": "leFaso.net - L'actualité au Burkina Faso",
    "category": "Presse",
@@ -4312,20 +4326,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-26T08:16:04.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65978",
-   "title": "L'Ivoirien Yacouba Diarra prend la tête de l’organisation patronale du secteur minier ouest africain",
-   "summary": "Élu à la présidence de l'organisation fédérant les chambres des mines de la CEDEAO, le Dr Yacouba Diarra e...",
-   "url": "https://www.sikafinance.com/marches/l-ivoirien-yacouba-diarra-prend-la-tete-de-lorganisation-patronale-du-secteur-minier-ouest-africain_65978",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-26T08:01:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

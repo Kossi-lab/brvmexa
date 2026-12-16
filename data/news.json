@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T11:15:36.302Z",
+ "updatedAt": "2026-12-16T11:30:30.908Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66394",
+   "title": "Le Bénin s'associe à l'IFC pour lancer un fonds dédié au développement industriel",
+   "summary": "Le gouvernement béninois et la Société financière internationale ont signé un accord pour créer le Fonds de Développement Industriel du Bénin, visant à attirer les capitaux privés vers le secteur productif national.",
+   "body": [
+    "Le 16 décembre, le Bénin a officialisé un partenariat stratégique avec la Société financière internationale (IFC), branche du groupe de la Banque mondiale, pour concevoir et piloter le Fonds de Développement Industriel du Bénin (FDI-Bénin). Cet outil financier a pour mission de capter des investissements privés afin de renforcer les capacités industrielles du pays, stimuler la création d'emplois et accroître la valeur ajoutée locale.",
+    "La mise en œuvre de ce fonds repose sur quatre piliers : l'appui technique à la gouvernance, le ciblage des secteurs prioritaires, l'élaboration de mécanismes de financement innovants — incluant garanties et cofinancements — et l'intensification du dialogue avec les investisseurs. Pour les autorités béninoises, cette initiative est une étape clé pour transformer l'économie nationale et consolider le statut du pays comme plateforme industrielle régionale.",
+    "La signature de ce protocole d'accord a réuni les ministres béninois Olushegun Adjadi Bakari et Hugues Oscar Lokossou, ainsi que Nathalie Kouassi Akon, directrice de division pour l'IFC en Afrique de l'Ouest et dans le Golfe de Guinée. L'objectif commun est de bâtir un écosystème industriel robuste, capable de générer une croissance durable et de favoriser l'essor des chaînes de valeur locales."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66394",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T11:16:00Z",
+   "writtenAt": "2026-12-16T11:30:30.906Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/le-benin-s-allie-a-ifc-pour-mettre-en-place-un-fonds-de-developpement-industriel-destine-a-mobiliser-les-capitaux-prives_66394",
+    "title": "Le Bénin s'allie à IFC pour mettre en place un Fonds de développement industriel destiné à mobiliser les capitaux privés"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66393",
@@ -3753,32 +3778,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/coris-bank-benin-pulverise-les-delais-de-souscription-son-opv-bouclee-en-seulement-77-minutes_66172",
     "title": "Coris Bank Bénin pulvérise les délais de souscription, son OPV bouclée en seulement 77 minutes"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1xq4q4g",
-   "title": "Coris Bank Bénin lance son introduction en bourse sur la place financière régionale",
-   "summary": "Les investisseurs peuvent désormais souscrire à l'offre publique de vente (OPV) de Coris Bank Bénin sur le marché boursier de l'UEMOA.",
-   "body": [
-    "Le marché financier régional vient de franchir une nouvelle étape avec le lancement officiel des souscriptions pour l'introduction en bourse de Coris Bank Bénin. Cette opération d'envergure permet aux épargnants et aux institutionnels de se positionner sur le capital de l'établissement bancaire.",
-    "Cette démarche sur le parquet de la BRVM offre une opportunité de diversification pour les portefeuilles d'investissement dans l'espace UEMOA, marquant une étape clé dans le développement de la banque au sein de la région."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1xq4q4g",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-07T10:32:51.000Z",
-   "writtenAt": "2026-12-07T10:45:26.700Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Financial Afrik",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWh3Y3ZVZDlUbThUUDVib1FRNVpGTTFHNDJUeVB5RjZxUjloWkVzRHNDbGtqLTlZTVNGUU1IdnFhbzZpVUpYcllHLVhDUXBXLW9lQ1Q2RHRfMUJfV0kwRVpvZzV5RVBoZGFfR0RzZmNkUWxnbjRqNjhLNjRsZVZrSGtRakJUdEd3N0FQQklUc1M0YUdtNjRLa3ZDbVJxY0VTeDMwX21uVFdzcEdvUTNwYg?oc=5",
-    "title": "Coris Bank Bénin vers la BRVM : les souscriptions à l’OPV sont ouvertes"
    },
    "rewritten": true
   }
