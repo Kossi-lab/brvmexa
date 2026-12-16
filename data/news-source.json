@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T14:00:26.179Z",
+ "updatedAt": "2026-12-16T14:15:35.248Z",
  "items": [
   {
    "id": "sika-66400",
@@ -104,6 +104,20 @@
    "tries": 1
   },
   {
+   "id": "gn-22px9t",
+   "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
+   "image": null,
+   "source": "L'economiste du faso",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-16T09:59:13.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "sika-66388",
    "title": "Nigeria : Après 25 milliards USD engloutis dans des réhabilitations infructueuses, la NNPC cède 51% de deux raffineries à un groupe chinois",
    "summary": "Le Nigeria change radicalement de stratégie pour remettre à flot son industrie nationale de raffinage pétrolier. Après ...",
@@ -185,22 +199,6 @@
    "publishedAt": "2026-12-16T02:11:10.000Z",
    "symbols": [
     "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-pfcddy",
-   "title": "Bridge Bank Group (BBGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-16T00:28:54.000Z",
-   "symbols": [
-    "BBGC"
    ],
    "status": "done",
    "tries": 1
@@ -391,6 +389,22 @@
    "premium": false,
    "publishedAt": "2026-12-15T03:20:36.000Z",
    "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-pfcddy",
+   "title": "Bridge Bank Group (BBGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-15T00:39:00.000Z",
+   "symbols": [
+    "BBGC"
+   ],
    "status": "done",
    "tries": 1
   },
@@ -4312,20 +4326,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-26T08:52:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65964",
-   "title": "BRVM : La croissance des bénéfices plafonne à 3 % au premier semestre 2026",
-   "summary": "À fin juin 2026, les sociétés cotées à la BRVM affichent une croissance globale positive, mais étroite. Le chiff...",
-   "url": "https://www.sikafinance.com/marches/brvm-la-croissance-des-benefices-plafonne-a-3-au-premier-semestre-2026_65964",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-26T08:40:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

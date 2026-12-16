@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T14:00:26.180Z",
+ "updatedAt": "2026-12-16T14:15:35.249Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -183,6 +183,30 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/nigeria-linflation-ralentit-a-14-en-novembre-malgre-la-persistance-des-tensions-alimentaires_66391",
     "title": "Nigeria : L’inflation ralentit à 14 % en novembre malgré la persistance des tensions alimentaires"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-22px9t",
+   "title": "La BRVM célèbre trois décennies d'engagement pour le développement économique régional",
+   "summary": "La Bourse régionale des valeurs mobilières marque son trentième anniversaire, consolidant son rôle central dans le financement et la croissance des économies au sein de l'espace ouest-africain.",
+   "body": [
+    "Depuis son lancement, la place boursière régionale a franchi le cap des trente ans d'existence. Cette période a été consacrée à la structuration et au dynamisme des marchés financiers au sein de l'Union économique et monétaire ouest-africaine.",
+    "En atteignant cette étape symbolique ce 16 décembre 2026, l'institution réaffirme sa mission historique : accompagner le progrès économique des pays membres par la mobilisation de l'épargne et le soutien aux investissements."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-22px9t",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-16T09:59:13.000Z",
+   "writtenAt": "2026-12-16T14:15:35.247Z",
+   "symbols": [],
+   "origin": {
+    "name": "L'economiste du faso",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
+    "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère"
    },
    "rewritten": true
   },
@@ -3753,30 +3777,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/fitch-confirme-la-note-bb-de-la-cote-divoire-avec-une-perspective-stable_66174",
     "title": "Fitch confirme la note ‘’BB’’ de la Côte d’Ivoire, avec une perspective stable"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66176",
-   "title": "Burkina Faso : les recettes publiques dépassent les objectifs de 100 milliards FCFA",
-   "summary": "Le Burkina Faso affiche une performance budgétaire solide en 2026, marquée par un excédent de recettes et une réduction significative des arriérés de paiement de l'État.",
-   "body": [
-    "À la date du 7 décembre 2026, le Burkina Faso a surpassé ses prévisions de collecte de ressources publiques de près de 100 milliards FCFA. Cette dynamique positive, confirmée par le ministre de l'Économie et des Finances, Aboubakar Nacanabo, s'accompagne d'une hausse des revenus de l'Agence de gestion des péages, qui affiche un surplus de 3 milliards FCFA. Parallèlement, l'État a nettement amélioré sa gestion des dépenses, les impayés envers les prestataires étant tombés sous la barre des 100 milliards FCFA, contre 400 milliards il y a deux ans.",
-    "Cette amélioration de la trésorerie et le respect des engagements financiers ont permis de renforcer la crédibilité du pays, comme en témoigne le relèvement de sa note souveraine par l'agence Standard & Poor's, passée de CCC+ à B-. Pour clore l'exercice 2026, les autorités entendent maintenir cette rigueur tout en se concentrant sur des chantiers stratégiques, notamment l'adoption de la loi de finances 2027 et la finalisation de l'Étude nationale prospective Burkina 2060."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66176",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T10:45:00Z",
-   "writtenAt": "2026-12-07T11:30:42.435Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/burkina-faso-les-recettes-publiques-depassent-les-previsions-de-pres-de-100-milliards-fcfa_66176",
-    "title": "Burkina Faso : Les recettes publiques dépassent les prévisions de près de 100 milliards FCFA"
    },
    "rewritten": true
   }
