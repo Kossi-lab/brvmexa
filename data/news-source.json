@@ -1,6 +1,34 @@
 {
- "updatedAt": "2026-12-16T17:00:38.348Z",
+ "updatedAt": "2026-12-16T17:16:11.175Z",
  "items": [
+  {
+   "id": "sika-66411",
+   "title": "Burkina Faso : 40 experts locaux et de la diaspora mobilisés pour concevoir un modèle d’IA indépendant",
+   "summary": "Quarante spécialistes nationaux et de la diaspora, répartis dans 9 pays, sont mobilisés pour concevoir le futur modèle ...",
+   "url": "https://www.sikafinance.com/marches/burkina-faso-40-experts-locaux-et-de-la-diaspora-mobilises-pour-concevoir-un-modele-dia-independant_66411",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T17:03:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66412",
+   "title": "Côte d’Ivoire : L’américain GFB se positionne sur le projet de seconde raffinerie",
+   "summary": "GFB Consulting a signé avec la SIR, la Société ivoirienne de raffinage, un protocole d'accord non exclusif pour l...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-lamericain-gfb-se-positionne-sur-le-projet-de-seconde-raffinerie_66412",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T16:45:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66409",
    "title": "BRVM : Tractafric Motors CI résiste à la baisse généralisée du marché",
@@ -4296,36 +4324,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-26T15:28:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-w99dds",
-   "title": "BRVM : NSIA Banque CI à contre-courant d'un marché sous pression",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTU5wc01ubGV5dFM4WFFfNkZUaEM1c0pGV2htXzFJWERQaWR2RHRPSkFRX0pwMV90allENnJ5R0pZV2lOc0tlLWlfY2l0akJKaF9SSURkaVlsNjVseHR2U3Etb0pBNkUtS0JlYlF2dlNBdEEycXJ2VXhVXzhCMEIzalJtSTlmUVREc01XRWoxcUZhQllwY29xOWV2UkR4MGtjb3kxbVc2MA?oc=5",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-26T15:16:29.000Z",
-   "symbols": [
-    "NSBC"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65975",
-   "title": "Nigeria : La raffinerie Dangote fera son entrée à la Bourse de Lagos le 1er décembre",
-   "summary": "La raffinerie de pétrole Dangote s'apprête à ouvrir son capital aux investisseurs du marché financier nigérian. Les act...",
-   "url": "https://www.sikafinance.com/marches/nigeria-la-raffinerie-dangote-fera-son-entree-a-la-bourse-de-lagos-le-1er-decembre_65975",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-26T12:30:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
