@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 16 décembre 2026
 
-> Script généré automatiquement le 2026-12-16 à 15:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (574 mots).
+> Script généré automatiquement le 2026-12-16 à 16:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (578 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Après une dynamique positive, le marché financier régional marque un temps d'
 Le BRVM-Composite, qui reflète la tendance globale du marché, s'établit désormais à 483,08 points, accusant un repli de 1,12 %. Le BRVM-30, qui regroupe les trente valeurs les plus actives, suit une trajectoire similaire avec une baisse de 1,16 %, s'affichant à 234,31 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Afreximbank facilite le paiement des importations de carburant en monnaies locales. Afreximbank déploie un nouveau mécanisme permettant aux pays africains de régler leurs achats de pétrole en monnaies nationales, visant à réduire la pression sur les réserves de change.
 Le groupe L'Archer investit dans Ring Africa pour soutenir les start-ups en phase d'amorçage. Le groupe financier L'Archer a officialisé son entrée au capital de Ring Africa, le fonds de capital-risque piloté par Élisabeth Moreno, afin de stimuler l'innovation en Afrique centrale.
-Nigeria : Relance du projet gazier d'Olokola pour un investissement de 12 milliards USD. La NNPC et Renaissance Africa Energy s'associent pour réactiver le projet GNL d'Olokola, visant une décision finale d'investissement pour fin 2028.
 
 ## 3:15 · Le mot de la fin
 

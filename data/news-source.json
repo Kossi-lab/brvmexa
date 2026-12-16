@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-16T15:45:27.199Z",
+ "updatedAt": "2026-12-16T16:00:31.085Z",
  "items": [
+  {
+   "id": "sika-66406",
+   "title": "Afrique : Afreximbank lance un mécanisme pour payer les importations de carburant en monnaies locales",
+   "summary": "Les pays africains pourraient désormais régler leurs importations de carburant en monnaies locales plutôt qu'en d...",
+   "url": "https://www.sikafinance.com/marches/afrique-afreximbank-lance-un-mecanisme-pour-payer-les-importations-de-carburant-en-monnaies-locales_66406",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T15:51:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66405",
    "title": "Le groupe L'Archer investit dans Ring Africa pour financer les start-ups dès l'amorçage",
@@ -4313,20 +4327,6 @@
    "symbols": [
     "SGBC"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65971",
-   "title": "Côte d’Ivoire : Le gouvernement approuve le contrat de déploiement de dix centres de livraison médicale par drones",
-   "summary": "Le déploiement du réseau national de distribution de produits médicaux par drones franchit une nouvelle étape en C&ocir...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-le-gouvernement-approuve-le-contrat-de-deploiement-de-dix-centres-de-livraison-medicale-par-drones_65971",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-26T10:41:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
