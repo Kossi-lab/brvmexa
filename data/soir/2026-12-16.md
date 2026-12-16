@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 16 décembre 2026
 
-> Script généré automatiquement le 2026-12-16 à 12:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (588 mots).
+> Script généré automatiquement le 2026-12-16 à 12:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (585 mots).
 
 ## 0:00 · Générique
 
@@ -18,17 +18,17 @@ Et à la une : BRVM : Essoufflement du rebond boursier et performance notable de
 
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 0,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,1 %, et le BRVM Prestige en hausse de 0,1 %.
-Sur l’ensemble de la séance, 13 actions ont progressé, 24 ont reculé et 11 sont restées stables.
-Côté activité, environ 377 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 3,1 %, tandis que les Industriels ferme la marche, en baisse de 2,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,1 %, et le BRVM Prestige en hausse de 0,2 %.
+Sur l’ensemble de la séance, 15 actions ont progressé, 23 ont reculé et 10 sont restées stables.
+Côté activité, environ 478 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 1,7 %, tandis que les Services publics ferme la marche, en baisse de 1,5 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Bernabé CI gagne 5,3 % à 1 895 francs CFA.
-Suivent CIE Côte d’Ivoire, en hausse de 4,2 %, et Orange Côte d’Ivoire, en hausse de 2,9 %.
-En bas du tableau, BOA Niger cède 5,6 %, Africa Global Logistics CI 3,6 % et Erium CI 3,3 %.
-La valeur la plus échangée du jour est Sonatel, avec 28 367 titres, à 3 880 francs CFA, en hausse de 0,8 %.
+Suivent Orange Côte d’Ivoire, en hausse de 2,9 %, et SITAB CI, en hausse de 1,9 %.
+En bas du tableau, Erium CI cède 6,7 %, BOA Niger 5,4 % et SAFCA CI 3,2 %.
+La valeur la plus échangée du jour est Sonatel, avec 29 168 titres, à 3 880 francs CFA, en hausse de 0,8 %.
 
 ## 2:00 · L’actualité du jour
 
