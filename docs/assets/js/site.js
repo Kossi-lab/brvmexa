@@ -110,7 +110,13 @@ if (window.top !== window.self) { try { window.top.location.replace(window.locat
   var me = document.currentScript;
   var src = ((me && me.src) || '/assets/js/site.js').replace(/site\.js(\?.*)?$/, 'vendor/sentry.min.js');
   var attente = [];
-  var garde = function (e) { attente.push((e && (e.error || e.reason)) || e); };
+  /* « Script error. » sans détail = script d'un autre site (navigateur, publicité, extension) :
+     le navigateur masque tout, ce n'est pas une erreur de BRVMexa. On ne garde que les vraies erreurs. */
+  var garde = function (e) {
+    var err = e && (e.error || e.reason);
+    if (!err) return;
+    attente.push(err);
+  };
   window.addEventListener('error', garde);
   window.addEventListener('unhandledrejection', garde);
   var propre = function (u) { return typeof u === 'string' ? u.split(/[?#]/)[0] : u; };
@@ -127,11 +133,11 @@ if (window.top !== window.self) { try { window.top.location.replace(window.locat
         tracesSampleRate: 0,
         sendDefaultPii: false,
         maxBreadcrumbs: 30,
-        ignoreErrors: ['ResizeObserver loop', 'Non-Error promise rejection', 'NetworkError', 'Failed to fetch', 'Load failed', 'AbortError', 'The operation was aborted'],
+        ignoreErrors: [/^Script error\.?$/, 'ResizeObserver loop', 'Non-Error promise rejection', 'NetworkError', 'Failed to fetch', 'Load failed', 'AbortError', 'The operation was aborted'],
         denyUrls: [/extensions?\//i, /^(chrome|moz|safari)-?extension:/i, /googletagmanager/i, /gtag/i],
         beforeSend: function (ev) {
           if (ev.request) { ev.request.url = propre(ev.request.url); delete ev.request.query_string; delete ev.request.cookies; }
-          if (ev.user) delete ev.user.ip_address;
+          ev.user = { ip_address: null };
           return ev;
         },
         beforeBreadcrumb: function (b) {
