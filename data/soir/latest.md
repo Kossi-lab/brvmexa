@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 15 décembre 2026
 
-> Script généré automatiquement le 2026-12-16 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (562 mots).
+> Script généré automatiquement le 2026-12-16 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (446 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 15 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
 Vivo Energy CI signe la meilleure performance du jour.
-Et à la une : Loterie Nationale du Bénin : Bloomfield confirme la solidité financière de l'opérateur.
+Et dans l’actualité : La Côte d'Ivoire lève 110 milliards FCFA sur le marché financier de l'UMOA.
 
 ## 0:30 · La séance
 
@@ -32,11 +32,7 @@ La valeur la plus échangée du jour est Sonatel, avec 48 826 titres, à 3 850 f
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : Loterie Nationale du Bénin : Bloomfield confirme la solidité financière de l'opérateur.
-L'agence Bloomfield Investment Corporation a renouvelé les notes « A+ » et « A1- » de la Loterie Nationale du Bénin. Cette évaluation souligne la robustesse de la trésorerie et la maîtrise de l'endettement de la société cotée.
-Ces notes, qui témoignent d'une qualité de crédit élevée, confirment la capacité de l'opérateur à honorer ses engagements financiers. À long terme, le « A+ » indique des facteurs de protection solides, tandis que le « A1- » à court terme souligne une liquidité suffisante pour faire face aux échéances immédiates.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
 La Côte d'Ivoire lève 110 milliards FCFA sur le marché financier de l'UMOA. L'État ivoirien a réussi une opération de levée de fonds significative sur le marché financier régional ce 16 décembre 2026.
 Le classement 2025 des plus gros contributeurs fiscaux en Côte d'Ivoire. Les secteurs minier et agro-industriel dominent le classement des entreprises ayant versé les contributions fiscales les plus élevées en Côte d'Ivoire au titre de l'année 2025.
 
