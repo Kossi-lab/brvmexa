@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 16 décembre 2026
 
-> Script généré automatiquement le 2026-12-16 à 17:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (577 mots).
+> Script généré automatiquement le 2026-12-16 à 18:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (569 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Après une dynamique positive, le marché financier régional marque un temps d'
 Le BRVM-Composite, qui reflète la tendance globale du marché, s'établit désormais à 483,08 points, accusant un repli de 1,12 %. Le BRVM-30, qui regroupe les trente valeurs les plus actives, suit une trajectoire similaire avec une baisse de 1,16 %, s'affichant à 234,31 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Côte d'Ivoire : Le CEPICI laisse place à une nouvelle structure pour les investissements. Le gouvernement ivoirien a acté la dissolution du CEPICI au profit d'un nouvel établissement public doté d'une autonomie accrue pour dynamiser l'investissement privé.
 Le Burkina Faso lance le développement d'un modèle d'intelligence artificielle souverain. Le ministère de la Transition digitale a mobilisé 40 experts pour concevoir une intelligence artificielle adaptée aux besoins et aux langues du Burkina Faso.
-La SIR et l'américain GFB Consulting étudient le projet de raffinerie à San Pedro. La Société ivoirienne de raffinage a conclu un protocole d'accord non exclusif avec GFB Consulting pour explorer la construction d'une nouvelle raffinerie à San Pedro, estimée à 7 milliards de dollars.
 
 ## 3:15 · Le mot de la fin
 

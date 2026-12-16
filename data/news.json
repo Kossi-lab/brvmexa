@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T17:45:26.844Z",
+ "updatedAt": "2026-12-16T18:00:44.901Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66413",
+   "title": "Côte d'Ivoire : Le CEPICI laisse place à une nouvelle structure pour les investissements",
+   "summary": "Le gouvernement ivoirien a acté la dissolution du CEPICI au profit d'un nouvel établissement public doté d'une autonomie accrue pour dynamiser l'investissement privé.",
+   "body": [
+    "Lors du Conseil des ministres du 16 décembre 2026, l'exécutif ivoirien a officialisé la suppression du Centre de promotion des investissements en Côte d'Ivoire (CEPICI). Cette entité, qui agissait comme guichet unique depuis 2012, est remplacée par un nouvel établissement public de type particulier. Ce dernier reprend l'intégralité des missions, du patrimoine et des activités de son prédécesseur, tout en bénéficiant de capacités de gestion et d'une autonomie financière renforcées.",
+    "Cette réforme vise à optimiser l'accompagnement des opérateurs économiques dans leurs démarches, de la création d'entreprises à l'obtention d'agréments au Code des investissements. Ce changement institutionnel s'inscrit dans le cadre du Plan national de développement 2026-2030, qui table sur une contribution du secteur privé à hauteur de 80 615 milliards de FCFA, soit 70,2 % des investissements globaux prévus pour la période."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66413",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T17:35:00Z",
+   "writtenAt": "2026-12-16T18:00:44.898Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-le-cepici-dissous-et-remplace-par-un-nouvel-etablissement-public-aux-pouvoirs-renforces_66413",
+    "title": "Côte d’Ivoire : Le CEPICI dissous et remplacé par un nouvel établissement public aux pouvoirs renforcés"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66411",
@@ -3750,31 +3774,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/electricite-le-ghana-reduit-de-56-ses-livraisons-a-la-cote-divoire-et-suspend-ses-exportations-vers-3-pays-voisins_66187",
     "title": "Électricité : Le Ghana réduit de 56% ses livraisons à la Côte d’Ivoire et suspend ses exportations vers 3 pays voisins"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66186",
-   "title": "UEMOA : les réserves de change s'envolent à 48 milliards de dollars",
-   "summary": "Portées par les exportations de matières premières, les réserves de change de la BCEAO ont bondi de 41 % en neuf mois pour atteindre 48 milliards de dollars à fin septembre 2026.",
-   "body": [
-    "Les avoirs extérieurs de l'UEMOA, gérés par la BCEAO, ont connu une progression notable entre décembre 2025 et septembre 2026. D'après une analyse de Fitch Ratings, ces réserves communes sont passées de 34 milliards à environ 48 milliards de dollars, affichant une hausse de l'ordre de 41 %. Cette dynamique fait suite à une année 2025 marquée par un doublement de ces mêmes avoirs.",
-    "Cette accumulation de devises s'explique principalement par la performance des exportations régionales de matières premières. La hausse des valeurs pour l'or, les produits pétroliers, le cacao, ainsi que le renchérissement des cours du gaz naturel et du pétrole brut, ont favorisé les entrées de devises, consolidant ainsi la position extérieure des huit États membres en dépit d'un léger fléchissement observé au troisième trimestre.",
-    "Exprimé en mois d'achats extérieurs, ce matelas financier permet de couvrir approximativement huit mois d'importations, surpassant largement le seuil de trois mois préconisé par le Fonds monétaire international pour les nations en développement. Bien que vulnérable aux fluctuations des cours mondiaux, ce niveau de réserve offre un important coussin de sécurité pour stabiliser la monnaie et faire face aux chocs extérieurs."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66186",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T15:20:00Z",
-   "writtenAt": "2026-12-07T15:15:28.484Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/bceao-les-reserves-de-change-atteignent-48-milliards-de-dollars-en-septembre-2026-en-hausse-de-41-en-neuf-mois_66186",
-    "title": "BCEAO : Les réserves de change atteignent 48 milliards de dollars en septembre 2026, en hausse de 41 % en neuf mois"
    },
    "rewritten": true
   }
