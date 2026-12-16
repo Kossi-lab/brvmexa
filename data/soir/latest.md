@@ -1,6 +1,6 @@
 # BRVMexa Soir — mercredi 16 décembre 2026
 
-> Script généré automatiquement le 2026-12-16 à 11:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-16 à 11:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (587 mots).
 
 ## 0:00 · Générique
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 16 décembre 2026.
-Au programme ce soir : une BRVM en hausse, avec nettement plus de baisses que de hausses.
+Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
 Bernabé CI signe la meilleure performance du jour.
 Et à la une : BRVM : Essoufflement du rebond boursier et performance notable de FILTISAC.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,4 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,5 %, et le BRVM Prestige en hausse de 0,4 %.
-Sur l’ensemble de la séance, 11 actions ont progressé, 18 ont reculé et 19 sont restées stables.
-Côté activité, environ 260 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 3,4 %, tandis que les Industriels ferme la marche, en baisse de 2,0 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en baisse de 0,4 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,4 %, et le BRVM Prestige en baisse de 0,6 %.
+Sur l’ensemble de la séance, 11 actions ont progressé, 23 ont reculé et 14 sont restées stables.
+Côté activité, environ 285 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 3,4 %, tandis que les Industriels ferme la marche, en baisse de 2,1 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Bernabé CI gagne 5,3 % à 1 895 francs CFA.
-Suivent CIE Côte d’Ivoire, en hausse de 4,6 %, et Orange Côte d’Ivoire, en hausse de 2,2 %.
-En bas du tableau, BOA Niger cède 5,6 %, Onatel Burkina Faso 4,9 % et SAPH CI 4,0 %.
-La valeur la plus échangée du jour est Sonatel, avec 25 460 titres, à 3 895 francs CFA, en hausse de 1,2 %.
+Suivent CIE Côte d’Ivoire, en hausse de 4,6 %, et TotalEnergies Marketing CI, en hausse de 3,1 %.
+En bas du tableau, BOA Niger cède 5,5 %, NEI-CEDA CI 5,4 % et Onatel Burkina Faso 4,9 %.
+La valeur la plus échangée du jour est Sonatel, avec 27 912 titres, à 3 820 francs CFA, en baisse de 0,8 %.
 
 ## 2:00 · L’actualité du jour
 
