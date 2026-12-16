@@ -1,5 +1,7 @@
 {
- "lastRun": "2026-12-16T12:15:32.313Z",
- "ok": true,
- "errors": []
+ "lastRun": "2026-12-16T12:32:16.994Z",
+ "ok": false,
+ "errors": [
+  "Cours : https://www.brvm.org/fr/cours-actions/0 : fetch failed"
+ ]
 }
