@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-16T12:45:17.278Z",
+ "updatedAt": "2026-12-16T12:48:47.565Z",
  "sessionDate": "2026-12-16",
  "sessionTime": "12:01",
  "source": "brvm.org",
- "transactionsValue": 477924438,
- "capitalisationActions": 19047612409113,
+ "transactionsValue": 773755921,
+ "capitalisationActions": 18955729154163,
  "capitalisationBonds": 13515373969246,
- "advancing": 11,
- "declining": 23,
- "unchanged": 14,
- "totalVolume": 239463,
+ "advancing": 10,
+ "declining": 25,
+ "unchanged": 13,
+ "totalVolume": 240750,
  "gainers": [
   {
    "symbol": "ABJC",
@@ -49,6 +49,13 @@
  ],
  "losers": [
   {
+   "symbol": "TTLC",
+   "shortName": "TotalEnergies Marketing CI",
+   "close": 2600,
+   "change": -6.81,
+   "volume": 1746
+  },
+  {
    "symbol": "SIVC",
    "shortName": "Erium CI",
    "close": 1400,
@@ -74,14 +81,7 @@
    "shortName": "Africa Global Logistics CI",
    "close": 2300,
    "change": -3.97,
-   "volume": 1449
-  },
-  {
-   "symbol": "SLBC",
-   "shortName": "Solibra CI",
-   "close": 37500,
-   "change": -3.85,
-   "volume": 121
+   "volume": 1459
   }
  ],
  "mostActive": [
@@ -104,7 +104,7 @@
    "shortName": "Société Ivoirienne de Banque",
    "close": 7350,
    "change": -0.68,
-   "volume": 11833
+   "volume": 11841
   },
   {
    "symbol": "BOAC",
