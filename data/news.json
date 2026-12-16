@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T10:15:25.179Z",
+ "updatedAt": "2026-12-16T10:30:31.763Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -58,6 +58,30 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/nigeria-apres-25-milliards-usd-engloutis-dans-des-rehabilitations-infructueuses-la-nnpc-cede-51-de-deux-raffineries-a-un-groupe-chinois_66388",
     "title": "Nigeria : Après 25 milliards USD engloutis dans des réhabilitations infructueuses, la NNPC cède 51% de deux raffineries à un groupe chinois"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-2a35ee",
+   "title": "Le Togo introduit deux nouveaux emprunts obligataires à la BRVM ce 22 décembre",
+   "summary": "Le marché financier régional s'apprête à accueillir deux nouveaux titres de créance émis par l'État togolais, totalisant une valeur de 56 milliards FCFA.",
+   "body": [
+    "La Bourse régionale des valeurs mobilières (BRVM) va procéder, le 22 décembre prochain, à la première cotation de deux emprunts obligataires émis par le Trésor public du Togo. Cette opération porte sur un montant global de 56 milliards FCFA.",
+    "Cette nouvelle inscription au tableau de la cote témoigne de la poursuite des activités de financement de l'État togolais sur le marché financier de l'UEMOA. Les investisseurs pourront suivre l'évolution de ces titres dès leur introduction officielle à la fin du mois."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-2a35ee",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-16T09:22:00.000Z",
+   "writtenAt": "2026-12-16T10:30:31.760Z",
+   "symbols": [],
+   "origin": {
+    "name": "Togo First",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQjFzUTJqX1BTYXdiODVPQ2pCc1V6NU1BSTVFQ0toRlRxTkxXdkk5QW1La3JBdU5NZG91UWdZRlB6alBDeUtvc09SV0xXT3ROc1hJYmNKWUdiNFIxOWtFaVUtR3BpNTJTQlltRGxKenM3aEg2VmJGTGhLMFhzSkwxMGNqTHhPSEdmR2tSUmxtUTVBMWRTRGVrUy1RMkJkS1ZKWmU2ZEc4cHZTSGNhVi1qcTNvQWQyZWtsNlFYU0ZmeDd5M0NwX3ZDWTM0MXhYVmpuRUlqaWVMYw?oc=5",
+    "title": "Deux emprunts togolais de 56 milliards FCFA seront cotés à la BRVM le 22 décembre"
    },
    "rewritten": true
   },
@@ -3756,32 +3780,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/sika-commodities-weekly-49-le-petrole-rebondit-sous-tension-a-ormuz-le-coton-accelere_66165",
     "title": "SIKA COMMODITIES WEEKLY 49 : Le pétrole rebondit sous tension à Ormuz, le coton accélère"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1ltcelr",
-   "title": "Coris Bank Bénin signe une introduction en bourse historique à la BRVM",
-   "summary": "L'opération d'introduction en bourse de Coris Bank Bénin a été bouclée en moins de deux heures, marquant un record de rapidité sur le marché financier régional.",
-   "body": [
-    "La séance de cotation de Coris Bank Bénin a connu un succès fulgurant ce 7 décembre 2026. Les titres de l'établissement bancaire ont été intégralement souscrits en un temps record de moins de deux heures.",
-    "Cette performance inédite à la Bourse régionale des valeurs mobilières (BRVM) témoigne d'un vif intérêt des investisseurs pour cette opération, établissant ainsi une nouvelle référence en matière de rapidité pour les introductions sur le marché."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1ltcelr",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-07T02:16:00.000Z",
-   "writtenAt": "2026-12-08T11:45:23.942Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Dabafinance",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORzdlTUZrWmtHUWdBQ0lSaTY3YWFKVzNqTDBqaGZjQW1rX0xhMGVuMTU1UG9SQ1RNTE4xT0FzSHY5SkFKdEpVWVFFeVY4NzdLMy1RclNZSnlaaUVsS0MzemVZdzJKVG1XcFhrTGVsLS1ZcXMyQTVtTGV2SEdFdkRRbmRmWm95UDZPckh1VmxnMzFyTlhUYXlzZURjNmNYQU9NSGY2cmVIMmExb3ZFaGs3RGl5TU1femdEZmNkc0NWLUg0QVgycDdMN05OTmxuU1lGa2kzOEkzOHpjN3hxWjRYV0xDVU9Cak1HbXJhWkJB?oc=5",
-    "title": "L'introduction en bourse de Coris Bank Bénin s'est clôturée en moins de deux heures, établissant un nouveau record à la BRVM"
    },
    "rewritten": true
   }

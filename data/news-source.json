@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T10:15:25.177Z",
+ "updatedAt": "2026-12-16T10:30:31.760Z",
  "items": [
   {
    "id": "sika-66388",
@@ -11,6 +11,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-16T09:48:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-2a35ee",
+   "title": "Deux emprunts togolais de 56 milliards FCFA seront cotés à la BRVM le 22 décembre",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQjFzUTJqX1BTYXdiODVPQ2pCc1V6NU1BSTVFQ0toRlRxTkxXdkk5QW1La3JBdU5NZG91UWdZRlB6alBDeUtvc09SV0xXT3ROc1hJYmNKWUdiNFIxOWtFaVUtR3BpNTJTQlltRGxKenM3aEg2VmJGTGhLMFhzSkwxMGNqTHhPSEdmR2tSUmxtUTVBMWRTRGVrUy1RMkJkS1ZKWmU2ZEc4cHZTSGNhVi1qcTNvQWQyZWtsNlFYU0ZmeDd5M0NwX3ZDWTM0MXhYVmpuRUlqaWVMYw?oc=5",
+   "image": null,
+   "source": "Togo First",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-16T09:22:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4312,20 +4326,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-25T16:41:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-rij7j5",
-   "title": "​ Marché financier de l'UEMOA : Plus de 20 000 milliards de capitalisation à la BRVM et 11 858 milliards levés sur UMOA",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQckc1NWdCNnVVWTRZLWVZYzE5MzJSRGk1SlZmOFhrNERkSnBGeXhYaVZTNjhZMkxKYk5yQmdFTFQ5QzJjODMyQ1JZRi11UElfc2M2WGxmakZLcHA3ZThfZGVBb0tOaldPLWZEdlFtNjdLd0hFOUR1U1NCOVJ3bGdYdWtnR0JNeEFTX3RTY2ZwYURUWmg3RTRZeTFKQTRfX2dBcGcyWU0xdG8zVVRFR1M3SnJzel92bTcyNWlkbmZPNThoNmo0MW5zc0doekNvOVpIcEVJQ241MmdVT0EtLTZzMFFyVEMtQ0h0SG9vOTVTYTFmZ3hURUgzSg?oc=5",
-   "image": null,
-   "source": "Pressafrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-25T16:16:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
