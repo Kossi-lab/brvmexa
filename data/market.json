@@ -1,29 +1,22 @@
 {
- "updatedAt": "2026-12-16T12:00:22.332Z",
+ "updatedAt": "2026-12-16T12:03:18.427Z",
  "sessionDate": "2026-12-16",
- "sessionTime": "11:45",
+ "sessionTime": "12:01",
  "source": "brvm.org",
  "transactionsValue": 377350533,
  "capitalisationActions": 19050629352613,
  "capitalisationBonds": 13515373969246,
- "advancing": 13,
- "declining": 24,
- "unchanged": 11,
- "totalVolume": 147068,
+ "advancing": 15,
+ "declining": 23,
+ "unchanged": 10,
+ "totalVolume": 156234,
  "gainers": [
   {
    "symbol": "BNBC",
    "shortName": "Bernabé CI",
    "close": 1895,
    "change": 5.28,
-   "volume": 59
-  },
-  {
-   "symbol": "CIEC",
-   "shortName": "CIE Côte d’Ivoire",
-   "close": 4670,
-   "change": 4.24,
-   "volume": 1686
+   "volume": 111
   },
   {
    "symbol": "ORAC",
@@ -45,29 +38,29 @@
    "close": 39445,
    "change": 1.14,
    "volume": 7
+  },
+  {
+   "symbol": "ONTBF",
+   "shortName": "Onatel Burkina Faso",
+   "close": 2710,
+   "change": 1.12,
+   "volume": 1514
   }
  ],
  "losers": [
   {
-   "symbol": "BOAN",
-   "shortName": "BOA Niger",
-   "close": 4200,
-   "change": -5.62,
-   "volume": 2221
-  },
-  {
-   "symbol": "SDSC",
-   "shortName": "Africa Global Logistics CI",
-   "close": 2310,
-   "change": -3.55,
-   "volume": 187
-  },
-  {
    "symbol": "SIVC",
    "shortName": "Erium CI",
-   "close": 1450,
-   "change": -3.33,
-   "volume": 286
+   "close": 1400,
+   "change": -6.67,
+   "volume": 506
+  },
+  {
+   "symbol": "BOAN",
+   "shortName": "BOA Niger",
+   "close": 4210,
+   "change": -5.39,
+   "volume": 2721
   },
   {
    "symbol": "SAFC",
@@ -81,7 +74,14 @@
    "shortName": "Société Générale CI",
    "close": 36000,
    "change": -3.1,
-   "volume": 1777
+   "volume": 2706
+  },
+  {
+   "symbol": "UNXC",
+   "shortName": "Uniwax CI",
+   "close": 1750,
+   "change": -2.78,
+   "volume": 527
   }
  ],
  "mostActive": [
@@ -90,14 +90,14 @@
    "shortName": "Sonatel",
    "close": 3880,
    "change": 0.78,
-   "volume": 28367
+   "volume": 29168
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
    "close": 36000,
    "change": -3.1,
-   "volume": 1777
+   "volume": 2706
   },
   {
    "symbol": "ORAC",
@@ -109,9 +109,9 @@
   {
    "symbol": "BOAC",
    "shortName": "BOA Côte d’Ivoire",
-   "close": 11450,
-   "change": -0.43,
-   "volume": 2306
+   "close": 11400,
+   "change": -0.87,
+   "volume": 2321
   },
   {
    "symbol": "SAFC",
