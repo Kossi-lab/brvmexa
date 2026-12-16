@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-16T08:15:25.876Z",
+ "updatedAt": "2026-12-16T08:30:32.615Z",
  "items": [
+  {
+   "id": "sika-66383",
+   "title": "Côte d’Ivoire : Quelles sont ces 10 entreprises qui ont payé le plus d’impôts et taxes en 2025",
+   "summary": "En Côte d'Ivoire, les secteurs de l'agro-industrie et les mines occupent une place prépondérante parmi les entrep...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-quelles-sont-ces-10-entreprises-qui-ont-paye-le-plus-dimpots-et-taxes-en-2025_66383",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-16T08:13:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-zsgiko",
    "title": "Coris Bank : Succès populaire ou accaparement ? (Clôture « précipitée » d’une vente publique d’actions)",
@@ -4314,20 +4328,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-25T14:39:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65950",
-   "title": "UEMOA : La BOAD et la BERD envisagent un mécanisme de financement réciproque de 400 millions d’euros pour dynamiser les investissements",
-   "summary": "La Banque ouest-africaine de développement (BOAD) et la Banque européenne pour la reconstruction et le développement (B...",
-   "url": "https://www.sikafinance.com/marches/uemoa-la-boad-et-la-berd-envisagent-un-mecanisme-de-financement-reciproque-de-400-millions-deuros-pour-dynamiser-les-investissements_65950",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T14:27:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
