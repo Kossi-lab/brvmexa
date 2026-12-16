@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-16T02:15:25.543Z",
+ "updatedAt": "2026-12-16T02:30:32.070Z",
  "items": [
+  {
+   "id": "gn-zsgiko",
+   "title": "Coris Bank : Succès populaire ou accaparement ? (Clôture « précipitée » d’une vente publique d’actions)",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZG11eFVIc3ZablRtNWU3bG5RRFpzdTdIV3dDZkVqUHlkZDhTMU9zN0NDZlJBTnphb0t2NFdBcEhLRzV5dVNrak0xS3pScHRvalFubHhFb3lSYkhjdzBoVThnRjNWTWN2WTRJVVk5dWNMTXAtNzZmQXhaRmk4VV94eVhfMXgwYktRZVF3Z01kY3p4NmVUcnZINGxJaHBjeC10RUxNOHR6NjVNRldBRERKTVdxa1hFNVBKa0V0VlM5VlBSSFBY?oc=5",
+   "image": null,
+   "source": "Matin Libre",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-16T02:11:10.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-wlw5cj",
    "title": "Coris Bank International (CBIBF) — BRVM",
@@ -4312,20 +4328,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-25T14:27:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65948",
-   "title": "La Côte d’Ivoire s’impose comme le 2e investisseur africain en France",
-   "summary": "La Côte d'Ivoire n'est plus seulement une destination attractive pour les investisseurs étrangers. Mieux, elle re...",
-   "url": "https://www.sikafinance.com/marches/la-cote-divoire-simpose-comme-le-2e-investisseur-africain-en-france_65948",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-25T13:18:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

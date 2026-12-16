@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T02:15:25.545Z",
+ "updatedAt": "2026-12-16T02:30:32.073Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-zsgiko",
+   "title": "Clôture anticipée de l'offre publique d'actions de Coris Bank",
+   "summary": "La vente publique d'actions de Coris Bank a pris fin de manière précipitée, soulevant des interrogations sur les conditions de cette opération financière.",
+   "body": [
+    "L'opération de vente publique d'actions de Coris Bank, clôturée le 16 décembre 2026, a suscité des débats au sein de la communauté financière. La rapidité avec laquelle cette phase a été interrompue interroge les observateurs du marché.",
+    "Cette fin prématurée de la souscription fait naître des questionnements sur la nature réelle de ce succès. Les investisseurs cherchent désormais à comprendre si cette clôture rapide traduit une forte demande populaire ou une concentration des titres entre quelques mains."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-zsgiko",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-16T02:11:10.000Z",
+   "writtenAt": "2026-12-16T02:30:32.070Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "origin": {
+    "name": "Matin Libre",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZG11eFVIc3ZablRtNWU3bG5RRFpzdTdIV3dDZkVqUHlkZDhTMU9zN0NDZlJBTnphb0t2NFdBcEhLRzV5dVNrak0xS3pScHRvalFubHhFb3lSYkhjdzBoVThnRjNWTWN2WTRJVVk5dWNMTXAtNzZmQXhaRmk4VV94eVhfMXgwYktRZVF3Z01kY3p4NmVUcnZINGxJaHBjeC10RUxNOHR6NjVNRldBRERKTVdxa1hFNVBKa0V0VlM5VlBSSFBY?oc=5",
+    "title": "Coris Bank : Succès populaire ou accaparement ? (Clôture « précipitée » d’une vente publique d’actions)"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1s5300q",
@@ -3759,30 +3785,6 @@
     "name": "Financial Afrik",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0F0MFU5ajZta0liclctVFZwM3FuYkZ4aF9sTWwtc3RpaFB1V0xSRklyWDBDbUZXaEpnc1gwUkVnb3hsVkdMWHVyU2NvMzd4Y0dYVng0dWN0d1VPSmFKdy1uN20tVHdOTklCQ2RKMjYyLVYtejdsc3VwcG5ISTJndWZVZlRFRmI1YjVPOFdGTGRfRFFXUGxESGo0MGt5MERFM0FOdA?oc=5",
     "title": "Le Sénégal lève 80 milliards de FCFA sur le marché de l’UMOA"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1os8mbb",
-   "title": "La SA2IF sensibilise les médias burkinabè à la culture boursière",
-   "summary": "La Société Africaine d'Intermédiation Financière (SA2IF) au Burkina Faso engage les journalistes pour mieux faire connaître le fonctionnement du marché boursier auprès du grand public.",
-   "body": [
-    "Dans une démarche visant à favoriser l'inclusion financière, la SA2IF a entrepris une initiative de formation destinée aux professionnels des médias. L'objectif est de vulgariser les mécanismes de l'investissement en Bourse au sein de la population burkinabè.",
-    "Cette collaboration avec la presse locale, annoncée le 4 décembre 2026, souligne la volonté de l'intermédiaire financier de démocratiser l'accès aux instruments boursiers. En s'appuyant sur les journalistes, la société espère améliorer la compréhension des enjeux liés aux marchés financiers régionaux."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1os8mbb",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-04T21:07:47.000Z",
-   "writtenAt": "2026-12-04T21:15:24.990Z",
-   "symbols": [],
-   "origin": {
-    "name": "Burkina24.com",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQk5iWl91RDNFTW9vSUxVNXp5ZWp6YkdGQ1dvTTJUenhLQnh4LXczWXB0N29OMGFna29TNi1JeExrVGVaZ0hTU05pQUEtU0NqM3ZlOEUwTU5xNmRKSTBxQnpCM3dSWkg0UGRTRWp1ZFQwQ3lWWlFjU25jNmRSWDl5ZXMwcUdvc3ROemxNMFA1SHFMR1B4UFRMcUI3ZkczUjVGVkpucE03bGZBOGFBTTZNS0JmUEdKejhPZnlRbTNhdWttTVE?oc=5",
-    "title": "Burkina Faso : La SA2IF mise sur les journalistes pour démocratiser l’investissement en Bourse"
    },
    "rewritten": true
   }

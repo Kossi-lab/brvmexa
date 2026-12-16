@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 15 décembre 2026
 
-> Script généré automatiquement le 2026-12-16 à 02:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (562 mots).
+> Script généré automatiquement le 2026-12-16 à 02:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (556 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ L'agence Bloomfield Investment Corporation a renouvelé les notes « A+ » et «
 Ces notes, qui témoignent d'une qualité de crédit élevée, confirment la capacité de l'opérateur à honorer ses engagements financiers. À long terme, le « A+ » indique des facteurs de protection solides, tandis que le « A1- » à court terme souligne une liquidité suffisante pour faire face aux échéances immédiates.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Clôture anticipée de l'offre publique d'actions de Coris Bank. La vente publique d'actions de Coris Bank a pris fin de manière précipitée, soulevant des interrogations sur les conditions de cette opération financière.
 LabelVie Groupe fait son entrée officielle à la Bourse de Casablanca. Le groupe LabelVie a officiellement intégré la place boursière de Casablanca, affichant une capitalisation boursière initiale de 4,6 milliards de dollars.
-Le Burkina Faso et la FAO s'allient pour moderniser le secteur agroalimentaire. Le ministre burkinabè de l'Économie et le directeur général de la FAO ont discuté, le 14 décembre, d'un renforcement de leur coopération pour transformer l'agriculture nationale.
 
 ## 3:15 · Le mot de la fin
 
