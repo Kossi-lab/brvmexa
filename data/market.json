@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-16T10:15:18.659Z",
+ "updatedAt": "2026-12-16T10:16:11.160Z",
  "sessionDate": "2026-12-16",
  "sessionTime": "10:01",
  "source": "brvm.org",
- "transactionsValue": 75615181,
- "capitalisationActions": 19106461189603,
+ "transactionsValue": 89357567,
+ "capitalisationActions": 19073062061103,
  "capitalisationBonds": 13515373969246,
- "advancing": 10,
- "declining": 11,
- "unchanged": 27,
- "totalVolume": 50387,
+ "advancing": 9,
+ "declining": 13,
+ "unchanged": 26,
+ "totalVolume": 71936,
  "gainers": [
   {
    "symbol": "CIEC",
    "shortName": "CIE Côte d’Ivoire",
-   "close": 4805,
-   "change": 7.25,
-   "volume": 274
+   "close": 4800,
+   "change": 7.14,
+   "volume": 420
   },
   {
    "symbol": "ONTBF",
@@ -30,7 +30,7 @@
    "shortName": "Orange Côte d’Ivoire",
    "close": 21000,
    "change": 2.44,
-   "volume": 72
+   "volume": 226
   },
   {
    "symbol": "SDCC",
@@ -56,41 +56,41 @@
    "volume": 236
   },
   {
-   "symbol": "SDSC",
-   "shortName": "Africa Global Logistics CI",
-   "close": 2305,
-   "change": -3.76,
-   "volume": 97
-  },
-  {
    "symbol": "SIVC",
    "shortName": "Erium CI",
    "close": 1450,
    "change": -3.33,
-   "volume": 243
+   "volume": 253
+  },
+  {
+   "symbol": "CBIBF",
+   "shortName": "Coris Bank International",
+   "close": 28500,
+   "change": -2.4,
+   "volume": 28
   },
   {
    "symbol": "ETIT",
    "shortName": "Ecobank Transnational (ETI)",
    "close": 49,
    "change": -2,
-   "volume": 37232
+   "volume": 56796
   },
   {
-   "symbol": "LNBB",
-   "shortName": "Loterie Nationale du Bénin",
-   "close": 3655,
-   "change": -1.22,
-   "volume": 470
+   "symbol": "BOAC",
+   "shortName": "BOA Côte d’Ivoire",
+   "close": 11300,
+   "change": -1.74,
+   "volume": 87
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3850,
-   "change": 0,
-   "volume": 6818
+   "close": 3845,
+   "change": -0.13,
+   "volume": 7683
   },
   {
    "symbol": "ECOC",
@@ -100,6 +100,13 @@
    "volume": 1176
   },
   {
+   "symbol": "ORAC",
+   "shortName": "Orange Côte d’Ivoire",
+   "close": 21000,
+   "change": 2.44,
+   "volume": 226
+  },
+  {
    "symbol": "SMBC",
    "shortName": "SMB CI",
    "close": 17025,
@@ -107,18 +114,11 @@
    "volume": 236
   },
   {
-   "symbol": "BBGC",
-   "shortName": "Bridge Bank Group CI",
-   "close": 8050,
+   "symbol": "SIBC",
+   "shortName": "Société Ivoirienne de Banque",
+   "close": 7400,
    "change": 0,
-   "volume": 287
-  },
-  {
-   "symbol": "BOAM",
-   "shortName": "BOA Mali",
-   "close": 5545,
-   "change": 0.82,
-   "volume": 373
+   "volume": 416
   }
  ]
 }
