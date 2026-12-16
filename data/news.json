@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T09:30:26.434Z",
+ "updatedAt": "2026-12-16T09:45:31.481Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66386",
+   "title": "Le Sénégal et la Mauritanie renforcent leur coopération avec 15 nouveaux accords",
+   "summary": "Réunis à Dakar les 14 et 15 décembre 2026, le Sénégal et la Mauritanie ont signé quinze accords bilatéraux visant à dynamiser leurs échanges économiques et leur coopération sectorielle.",
+   "body": [
+    "À l'issue d'un comité mixte tenu à Dakar les 14 et 15 décembre 2026, les gouvernements sénégalais et mauritanien ont officialisé quinze partenariats. Ces accords couvrent des secteurs variés, allant de l'enseignement et de la formation professionnelle à l'environnement, en passant par le contrôle de la qualité des aliments et le tourisme.",
+    "Sur le plan économique, les deux nations ambitionnent de stimuler les investissements et de lever les obstacles au commerce. Les secteurs de l'énergie, des mines et des hydrocarbures occupent une place centrale, avec une attention particulière portée au projet gazier Grand Tortue Ahmeyim (GTA), aux énergies renouvelables et à l'hydrogène vert. Enfin, les deux pays ont réitéré l'importance stratégique d'infrastructures comme le pont de Rosso pour favoriser l'intégration sous-régionale."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66386",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T09:13:00Z",
+   "writtenAt": "2026-12-16T09:45:31.478Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/le-senegal-et-la-mauritanie-signent-15-accords-de-partenariat-couvrant-divers-secteurs_66386",
+    "title": "Le Sénégal et la Mauritanie signent 15 accords de partenariat couvrant divers secteurs"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-2il26p",
@@ -3757,32 +3781,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/pi-spi-plus-de-13-milliards-fcfa-transferes-par-jour-selon-la-bceao_66163",
     "title": "PI-SPI : Plus de 13 milliards FCFA transférés par jour selon la BCEAO"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-foxs5q",
-   "title": "La dynamique de la BRVM soutenue par Sonatel face au repli de la NGX",
-   "summary": "La séance boursière du 5 décembre 2026 est marquée par une performance contrastée, avec une BRVM portée par Sonatel tandis que la NGX subit l'influence de Dangote Refinery.",
-   "body": [
-    "En ce vendredi 5 décembre 2026, les indices boursiers régionaux affichent des trajectoires divergentes. Sur la BRVM, l'action Sonatel joue un rôle moteur, permettant de soutenir la tendance globale du marché ouest-africain.",
-    "À l'inverse, la place boursière nigériane (NGX) traverse une période de pression. Cette tendance baissière est principalement attribuée au poids de Dangote Refinery, dont les mouvements influencent significativement la performance de l'indice."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-foxs5q",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-05T11:05:23.000Z",
-   "writtenAt": "2026-12-05T11:15:27.545Z",
-   "symbols": [
-    "SNTS"
-   ],
-   "origin": {
-    "name": "Africtelegraph",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXhwZHNHZ3lvblpUTjhTeDhSbEpBTks0LVMtVHQ5U1VfWVB0RG05MmlsOTN3TXZ6a1luU0dRcHViWnBLcFltZTB2MTNZQ0QtSFhkM0lxeDg4eFY1ZGxucWtobU5pQ0FRc2ZwVEVIOXYzejhhLTRBcGd0Y2t2ek9KeG1fYzVjN0N2RV8xMmNHTjI?oc=5",
-    "title": "Sonatel porte la BRVM, Dangote Refinery pèse sur la NGX"
    },
    "rewritten": true
   }

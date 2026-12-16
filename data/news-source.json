@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-16T09:30:26.432Z",
+ "updatedAt": "2026-12-16T09:45:31.478Z",
  "items": [
+  {
+   "id": "sika-66386",
+   "title": "Le Sénégal et la Mauritanie signent 15 accords de partenariat couvrant divers secteurs",
+   "summary": "Le Sénégal et la Mauritanie ont tenu à Dakar, ont tenu les 14 et 15 décembre 2026, à Dakar, un comité mixte pour redyna...",
+   "url": "https://www.sikafinance.com/marches/le-senegal-et-la-mauritanie-signent-15-accords-de-partenariat-couvrant-divers-secteurs_66386",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T09:13:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-2il26p",
    "title": "La Côte d’Ivoire mobilise 110 milliards FCFA au niveau du marché financier de l’UMOA",
@@ -4315,20 +4329,6 @@
    "symbols": [
     "BOAN"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65954",
-   "title": "Togo : Le FMI envisage un accord de 22 mois au titre de la facilité pour la résilience et la durabilité",
-   "summary": "Le Fonds monétaire international (FMI) et les autorités togolaises discutent de la possibilité de conclure un accord de...",
-   "url": "https://www.sikafinance.com/marches/togo-le-fmi-envisage-un-accord-de-22-mois-au-titre-de-la-facilite-pour-la-resilience-et-la-durabilite_65954",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T15:31:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
