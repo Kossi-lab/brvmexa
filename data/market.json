@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-16T14:45:14.352Z",
+ "updatedAt": "2026-12-16T14:45:52.809Z",
  "sessionDate": "2026-12-16",
  "sessionTime": "14:30",
  "source": "brvm.org",
  "transactionsValue": 977496932,
  "capitalisationActions": 18980947986865,
  "capitalisationBonds": 13512236899246,
- "advancing": 13,
- "declining": 23,
- "unchanged": 12,
- "totalVolume": 368170,
+ "advancing": 12,
+ "declining": 25,
+ "unchanged": 11,
+ "totalVolume": 369765,
  "gainers": [
   {
    "symbol": "PRSC",
@@ -56,6 +56,20 @@
    "volume": 836
   },
   {
+   "symbol": "BICC",
+   "shortName": "BICI Côte d’Ivoire",
+   "close": 28150,
+   "change": -6.14,
+   "volume": 46
+  },
+  {
+   "symbol": "FTSC",
+   "shortName": "Filtisac CI",
+   "close": 1500,
+   "change": -4.15,
+   "volume": 959
+  },
+  {
    "symbol": "CFAC",
    "shortName": "CFAO Motors CI",
    "close": 1190,
@@ -68,20 +82,6 @@
    "close": 4300,
    "change": -4.02,
    "volume": 6863
-  },
-  {
-   "symbol": "SDSC",
-   "shortName": "Africa Global Logistics CI",
-   "close": 2300,
-   "change": -3.97,
-   "volume": 4634
-  },
-  {
-   "symbol": "SLBC",
-   "shortName": "Solibra CI",
-   "close": 37500,
-   "change": -3.85,
-   "volume": 243
   }
  ],
  "mostActive": [
@@ -97,14 +97,14 @@
    "shortName": "Société Générale CI",
    "close": 37000,
    "change": -0.4,
-   "volume": 3052
+   "volume": 3156
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
-   "close": 7400,
-   "change": 0,
-   "volume": 14309
+   "close": 7105,
+   "change": -3.99,
+   "volume": 14609
   },
   {
    "symbol": "BOAC",
