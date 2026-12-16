@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T14:45:23.272Z",
+ "updatedAt": "2026-12-16T15:00:59.629Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66404",
+   "title": "Nigeria : Relance du projet gazier d'Olokola pour un investissement de 12 milliards USD",
+   "summary": "La NNPC et Renaissance Africa Energy s'associent pour réactiver le projet GNL d'Olokola, visant une décision finale d'investissement pour fin 2028.",
+   "body": [
+    "Le Nigeria redonne vie au projet de terminal de gaz naturel liquéfié (GNL) d'Olokola, situé dans le Sud-ouest du pays. La Nigerian National Petroleum Company Limited (NNPC) et Renaissance Africa Energy Company Limited ont officialisé ce partenariat par la signature d'un protocole d'accord à Lagos, le 15 décembre. Cet investissement, évalué entre 10 et 12 milliards de dollars (soit jusqu'à 7 114,7 milliards FCFA), doit aboutir à une décision finale d'investissement au quatrième trimestre 2028.",
+    "Initialement lancé en 2005 avec des majors pétrolières internationales, le projet avait été mis en sommeil suite au retrait des partenaires étrangers. Cette nouvelle dynamique s'inscrit dans la stratégie nationale « Décennie du gaz », qui ambitionne d'atteindre une production de 12 milliards de pieds cubes de gaz par jour d'ici 2030. L'infrastructure d'Olokola viendra compléter les capacités d'exportation actuelles du pays, portées par les installations de Nigeria LNG à Bonny.",
+    "En consolidant ses infrastructures, Abuja cherche à valoriser ses vastes réserves gazières pour soutenir l'industrie, la production d'électricité et les exportations. Le succès de cette initiative dépendra de la capacité des partenaires à confirmer leurs engagements financiers lors de l'échéance fixée en 2028, ouvrant ainsi la voie à la construction effective du terminal."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66404",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T14:53:00Z",
+   "writtenAt": "2026-12-16T15:00:59.626Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/nigeria-la-nnpc-relance-le-projet-gnl-d-olokola-de-12-milliards-usd-avec-renaissance-africa-energy_66404",
+    "title": "Nigeria : La NNPC relance le projet GNL d'Olokola de 12 milliards USD avec Renaissance Africa Energy"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66403",
@@ -3752,30 +3777,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/nsia-banque-cote-d-ivoire-accompagne-les-entreprises-dans-la-protection-de-leurs-activites_66177",
     "title": "NSIA Banque Côte d'Ivoire accompagne les entreprises dans la protection de leurs activités"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66175",
-   "title": "Standard Chartered rétablit ses services bancaires mobiles en Afrique et en Asie",
-   "summary": "Après une suspension préventive pour renforcer ses mesures de sécurité, la banque britannique Standard Chartered a commencé à réactiver ses applications mobiles dans plusieurs pays.",
-   "body": [
-    "Depuis ce dimanche 6 décembre, les services bancaires numériques de Standard Chartered sont de nouveau opérationnels dans une douzaine de marchés, incluant notamment le Kenya, le Nigeria, le Ghana, le Botswana et la Zambie, ainsi que plusieurs pays d'Asie et du Moyen-Orient. Cette interruption, débutée samedi, avait été décidée par l'établissement pour déployer des protections supplémentaires, sans toutefois préciser la nature exacte de ces mesures ni confirmer une cyberattaque.",
-    "Durant cette période, les clients ont conservé l'accès à leurs comptes via les guichets automatiques, les agences physiques et les centres de contact. Si le retour progressif des applications est en cours, la banque n'a pas encore communiqué sur un rétablissement complet de toutes les fonctionnalités. Les autorités monétaires, notamment à Singapour, suivent de près l'évolution de la situation alors que l'institution cherche à identifier l'origine précise de ces perturbations."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66175",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T11:12:00Z",
-   "writtenAt": "2026-12-07T11:30:33.947Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/securite-standard-chartered-retablit-sa-banque-mobile-en-afrique-et-en-asie-apres-une-suspension-preventive_66175",
-    "title": "Sécurité : Standard Chartered rétablit sa banque mobile en Afrique et en Asie après une suspension préventive"
    },
    "rewritten": true
   }
