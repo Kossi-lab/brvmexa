@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T23:15:33.301Z",
+ "updatedAt": "2026-12-16T23:30:22.555Z",
  "items": [
   {
    "id": "sika-66415",
@@ -537,6 +537,22 @@
    "tries": 1
   },
   {
+   "id": "gn-eggoqc",
+   "title": "BRVM : pourquoi le régulateur enquête sur les placements éclair de Coris Bank",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUHFGX1hwc0x2ZjFpTWRhd2lhN2k4SmQ1VzdLTEFHSVpWZ3BXWTlsSGlRMWdXWTEtYnhyd0Z1dVJLYUF4ekZkZkI4ZUJnWkY0NDRDQVBPY2lRdlQzRkw1b3hGbkNfc3VSSEMtVEJ4SFQwYmwwOGN4b25VZllzWkpneVRsLVlVdHViQUx2UzBSRkRYU2M3QndVaVNuVElSaWZ4VEJxdEZRc1BpTTNmbEQxNUd3bkQ5SE1hd20xLVp1YWtCVVdZX3ZJa2hUX0U1aVk?oc=5",
+   "image": null,
+   "source": "Jeune Afrique",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-15T02:27:00.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "gn-1l1lfcl",
    "title": "La création de patrimoine ne doit pas être le privilège de quelques-uns",
    "summary": null,
@@ -548,22 +564,6 @@
    "publishedAt": "2026-12-15T00:28:54.000Z",
    "symbols": [],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "gn-eggoqc",
-   "title": "BRVM : pourquoi le régulateur enquête sur les placements éclair de Coris Bank",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUHFGX1hwc0x2ZjFpTWRhd2lhN2k4SmQ1VzdLTEFHSVpWZ3BXWTlsSGlRMWdXWTEtYnhyd0Z1dVJLYUF4ekZkZkI4ZUJnWkY0NDRDQVBPY2lRdlQzRkw1b3hGbkNfc3VSSEMtVEJ4SFQwYmwwOGN4b25VZllzWkpneVRsLVlVdHViQUx2UzBSRkRYU2M3QndVaVNuVElSaWZ4VEJxdEZRc1BpTTNmbEQxNUd3bkQ5SE1hd20xLVp1YWtCVVdZX3ZJa2hUX0U1aVk?oc=5",
-   "image": null,
-   "source": "Jeune Afrique",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-14T17:27:32.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
    "tries": 1
   },
   {
