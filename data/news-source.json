@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-16T16:15:27.121Z",
+ "updatedAt": "2026-12-16T16:34:49.274Z",
  "items": [
+  {
+   "id": "sika-66409",
+   "title": "BRVM : Tractafric Motors CI résiste à la baisse généralisée du marché",
+   "summary": "Cette séance marque un retournement de tendance à la BRVM, avec un repli généralisé des principaux indices après deux s...",
+   "url": "https://www.sikafinance.com/marches/brvm-tractafric-motors-ci-resiste-a-la-baisse-generalisee-du-marche_66409",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T16:20:00Z",
+   "symbols": [
+    "PRSC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66406",
    "title": "Afrique : Afreximbank lance un mécanisme pour payer les importations de carburant en monnaies locales",
@@ -4311,22 +4327,6 @@
    "premium": false,
    "publishedAt": "2026-11-26T12:30:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65973",
-   "title": "Société Générale Côte d’Ivoire s’allie à la BERD pour mobiliser 250 millions d’euros en faveur des entreprises",
-   "summary": "Le financement des entreprises ivoiriennes franchit une étape nouvelle avec le rapprochement entre Société Générale C&o...",
-   "url": "https://www.sikafinance.com/marches/societe-generale-cote-divoire-sallie-a-la-berd-pour-mobiliser-250-millions-deuros-en-faveur-des-entreprises_65973",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-26T11:51:00Z",
-   "symbols": [
-    "SGBC"
-   ],
    "status": "done",
    "tries": 1
   }

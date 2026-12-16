@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T16:15:27.123Z",
+ "updatedAt": "2026-12-16T16:34:49.276Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,39 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66409",
+   "title": "BRVM : repli général du marché malgré la résistance de Tractafric Motors CI",
+   "summary": "Après deux séances positives, la BRVM a basculé dans le rouge. La chute de Sonatel a pesé sur les indices, malgré quelques hausses notables.",
+   "body": [
+    "Après deux journées consécutives de hausse, la place boursière régionale a clôturé dans le rouge. L'indice de référence, le BRVM-Composite, a lâché 0,57 % pour se fixer à 482,45 points, pendant que le BRVM-30 s'est effrité de 0,44 % à 234,07 points. La baisse a été plus modérée sur le BRVM-Prestige, en retrait de 0,19 % à 181,05 points. Cette orientation vendeuse s'est nettement ressentie sur l'ensemble de la cote, avec 25 titres en repli face à seulement 12 lignes dans le vert.",
+    "Le marché a notamment pâti de la baisse de Sonatel, dont l'action a fléchi de 1,30 % à 3 800 FCFA, réduisant sa capitalisation d'environ 50 milliards de FCFA. D'autres titres ont essuyé des pertes encore plus prononcées, à l'image d'Erium qui a dégringolé de 6,67 % à 1 400 FCFA, suivi par la BICICI (-6,14 % à 28 150 FCFA) et Filtisac (-4,15 % à 1 500 FCFA).",
+    "En sens inverse, quelques sociétés se sont distinguées par de solides performances. Tractafric Motors CI a dominé le tableau des hausses avec une progression de 6,44 % à 3 885 FCFA, talonnée par Servair Abidjan CI (+6,43 % à 2 980 FCFA) et Onatel BF (+3,92 % à 2 785 FCFA). Enfin, le montant global des transactions s'est établi à 939,32 millions de FCFA, en léger recul comparé aux 985,32 millions de la veille. Sonatel est restée la valeur la plus négociée en captant 291,95 millions de FCFA, soit 31,08 % des flux de la journée."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66409",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T16:20:00Z",
+   "writtenAt": "2026-12-16T16:34:49.272Z",
+   "symbols": [
+    "ABJC",
+    "BICC",
+    "FTSC",
+    "ONTBF",
+    "PRSC",
+    "SIVC",
+    "SNTS"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-tractafric-motors-ci-resiste-a-la-baisse-generalisee-du-marche_66409",
+    "title": "BRVM : Tractafric Motors CI résiste à la baisse généralisée du marché"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66406",
@@ -3747,33 +3780,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/carine-niaye-domoraud-directrice-des-pme-de-nsia-banque-ci-comment-financer-durablement-le-developpement-des-etablissements-prives_66182",
     "title": "Carine Niaye Domoraud, Directrice des PME de NSIA Banque CI : ‘’Comment financer durablement le développement des établissements privés’’"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66180",
-   "title": "Orange et le WIC s'allient pour financer les entrepreneures en Côte d'Ivoire",
-   "summary": "Un partenariat entre Orange et le WIC Côte d'Ivoire vise à mobiliser 250 millions de FCFA chaque année pour soutenir les cheffes d'entreprise.",
-   "body": [
-    "Le groupe Orange et le Women's Investment Club (WIC) Côte d'Ivoire ont officialisé, le vendredi 4 décembre à Abidjan, un partenariat stratégique. Cette convention, qui implique Orange Côte d'Ivoire, Orange Money et Orange Bank Africa, prévoit de rassembler une enveloppe annuelle de 250 millions de FCFA afin de soutenir le développement des structures dirigées par des femmes.",
-    "Cette initiative a été dévoilée lors de la quatrième édition de la Journée de l'investissement au féminin. Les discussions ont notamment souligné les difficultés rencontrées par ces entreprises, dont 98 % évoluent dans l'informel malgré une forte représentation dans la création d'activités économiques du pays. Pour pallier le manque d'états financiers formels, les solutions numériques et l'historique des transactions mobiles sont présentés comme des leviers pour faciliter l'accès au crédit.",
-    "De son côté, le WIC Côte d'Ivoire continue de structurer son action à travers son réseau de membres et ses fonds d'investissement. L'événement a également permis de rappeler l'importance d'adapter les conditions de financement aux réalités des entrepreneures, tout en encourageant la formalisation et la diversification des sources de capitaux pour favoriser leur croissance."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66180",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T13:00:00Z",
-   "writtenAt": "2026-12-07T13:30:32.107Z",
-   "symbols": [
-    "ORAC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-orange-et-le-wic-signent-une-convention-pour-mobiliser-250-millions-fcfa-par-an-en-faveur-des-entrepreneures_66180",
-    "title": "Côte d’Ivoire : Orange et le WIC signent une convention pour mobiliser 250 millions FCFA par an en faveur des entrepreneures"
    },
    "rewritten": true
   }
