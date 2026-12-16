@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T08:30:32.617Z",
+ "updatedAt": "2026-12-16T08:45:24.095Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-2il26p",
+   "title": "La Côte d'Ivoire lève 110 milliards FCFA sur le marché financier de l'UMOA",
+   "summary": "L'État ivoirien a réussi une opération de levée de fonds significative sur le marché financier régional ce 16 décembre 2026.",
+   "body": [
+    "Le Trésor public de Côte d'Ivoire a finalisé avec succès une opération de mobilisation de ressources sur le marché financier de l'Union monétaire ouest-africaine (UMOA). Le montant total collecté par l'État s'élève à 110 milliards FCFA.",
+    "Cette transaction, enregistrée le 16 décembre 2026, témoigne de la capacité de l'émetteur à solliciter les investisseurs de la zone pour financer ses besoins budgétaires au sein de cet espace économique régional."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-2il26p",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-16T08:34:53.000Z",
+   "writtenAt": "2026-12-16T08:45:24.091Z",
+   "symbols": [],
+   "origin": {
+    "name": "Financial Afrik",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmlYN0RveHh2WkFwSkdQdTJnQUJyVHF5bkEtSTBiUlNCUlMxZjhuMU90a0ZJX25ib0d1RnBadlpIMERnY3NWX1hKaFpBZWRhVTB5U2F5SmZwNm5hSGswVGtDc3NRQmlodkM0WFlrZDluUjFKUXJ3WGNtQ1FrRlZES2lYM1hUSEItVnBGMTVjdTExN2ZzRmVjX21XOUhlaTNUY29VZWRMaGRUUWctNWtyYkRTaUdwdjlMS0FmZloyM1BHZjg?oc=5",
+    "title": "La Côte d’Ivoire mobilise 110 milliards FCFA au niveau du marché financier de l’UMOA"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66383",
@@ -3759,32 +3783,6 @@
     "name": "Africtelegraph",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXhwZHNHZ3lvblpUTjhTeDhSbEpBTks0LVMtVHQ5U1VfWVB0RG05MmlsOTN3TXZ6a1luU0dRcHViWnBLcFltZTB2MTNZQ0QtSFhkM0lxeDg4eFY1ZGxucWtobU5pQ0FRc2ZwVEVIOXYzejhhLTRBcGd0Y2t2ek9KeG1fYzVjN0N2RV8xMmNHTjI?oc=5",
     "title": "Sonatel porte la BRVM, Dangote Refinery pèse sur la NGX"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1f8o19p",
-   "title": "BRVM : Sonatel affiche une dynamique positive face aux turbulences de Dangote Refinery",
-   "summary": "La séance boursière du 5 décembre 2026 est marquée par une performance notable de Sonatel à la BRVM, tandis que le titre Dangote Refinery traverse une phase d'instabilité.",
-   "body": [
-    "En ce vendredi 5 décembre 2026, l'activité sur les marchés financiers africains révèle des trajectoires divergentes. À la Bourse régionale des valeurs mobilières (BRVM), l'action Sonatel se distingue en prenant la tête d'un mouvement de reprise significatif.",
-    "Parallèlement, la séance est plus complexe pour Dangote Refinery. Le titre subit actuellement une pression vendeuse importante, illustrant la volatilité qui affecte la valeur sur les places financières concernées."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1f8o19p",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-05T09:30:09.000Z",
-   "writtenAt": "2026-12-05T09:45:23.000Z",
-   "symbols": [
-    "SNTS"
-   ],
-   "origin": {
-    "name": "Financial Afrik",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUEJ1LVMydXI2bzJGLUcxZGpIdEVWcnZpTk9VNUVMX0JQd2g2STNjLTB1TWFVU1VHYzF4cXdOcG55MGhtbjE4aThON1VpZHJzM2ZXdzZzcUJyYmdvNzVRajN3UVBfRHk0SW84V1I2bHp3UXlUeXJ1OXVlclplZ0VodlFHMVdYMzFfYWRnMjIzTWNjS3hERHZYUWVldGNGblhmclhnbG85VHFNZWhLLTFqY0M5UHprQWdNY1Faa2ZpQnlnTnpYZXNWNkQyMmI2VDFrZU1kRHJRZTIxNDczRXlzbVY5cDlCQQ?oc=5",
-    "title": "La quotidienne des marchés financiers africains : Sonatel sonne la révolte à la BRVM, Dangote Refinery chahutée"
    },
    "rewritten": true
   }
