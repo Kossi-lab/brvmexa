@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-16T10:30:31.760Z",
+ "updatedAt": "2026-12-16T10:45:27.364Z",
  "items": [
+  {
+   "id": "sika-66390",
+   "title": "Afrique subsaharienne : La discipline budgétaire, un levier décisif pour l’efficacité de la politique monétaire",
+   "summary": "La lutte contre l'inflation ne se joue pas uniquement dans les salles de marché des banques centrales. En Afrique subsa...",
+   "url": "https://www.sikafinance.com/marches/afrique-subsaharienne-la-discipline-budgetaire-un-levier-decisif-pour-lefficacite-de-la-politique-monetaire_66390",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T10:36:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66388",
    "title": "Nigeria : Après 25 milliards USD engloutis dans des réhabilitations infructueuses, la NNPC cède 51% de deux raffineries à un groupe chinois",
@@ -83,6 +97,22 @@
    "publishedAt": "2026-12-16T02:11:10.000Z",
    "symbols": [
     "CBIBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-pfcddy",
+   "title": "Bridge Bank Group (BBGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-16T00:28:54.000Z",
+   "symbols": [
+    "BBGC"
    ],
    "status": "done",
    "tries": 1
@@ -273,22 +303,6 @@
    "premium": false,
    "publishedAt": "2026-12-15T03:20:36.000Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-pfcddy",
-   "title": "Bridge Bank Group (BBGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-15T00:39:00.000Z",
-   "symbols": [
-    "BBGC"
-   ],
    "status": "done",
    "tries": 1
   },
@@ -1266,10 +1280,10 @@
    "tries": 1
   },
   {
-   "id": "gn-dmtuff",
+   "id": "gn-q2ksb3",
    "title": "UEMOA : La Bourse régionale lance BRVM Academy, une plateforme dédiée à l’éducation financière et aux métiers des marchés de capitaux",
    "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSbk9iVG1RcTZhOGdUaU9aM3NsNVAyMENNY1lOOGdpZzYxM3ptZmxpTzVMaDJmbnFGb0FvcVdxd21QMUhNTEN2WXJDdXVoRnIyWkEw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFhUNFJXcnBkcFJ0VzBEVkMzTjhyNEdmTUVabmQtMkpzSkU0T3ctS3RQQjJkbi1SQmhNNmhUZGt5TGFzdjMxSFJKakIxbmVvNGJ5QnlfbzdrVGZGM0p5QzZnbXM3Sm00aFUxX0s3T3I4Ul84VWV3eVc3S0s5T2Z1RV9PZGFKMmpwTDNJVmsxTmFhYmc?oc=5",
    "image": null,
    "source": "leFaso.net - L'actualité au Burkina Faso",
    "category": "Presse",
@@ -4314,20 +4328,6 @@
    "publishedAt": "2026-11-25T17:42:00Z",
    "symbols": [],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "sika-65956",
-   "title": "BRT et Métro : Abidjan accélère ses deux grands chantiers à l'approche de 2029",
-   "summary": "Abidjan s'apprête à franchir un cap important dans la modernisation de son système de transport urbain. Face à l'explos...",
-   "url": "https://www.sikafinance.com/marches/brt-et-metro-abidjan-accelere-ses-deux-grands-chantiers-a-l-approche-de-2029_65956",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-25T16:41:00Z",
-   "symbols": [],
-   "status": "done",
    "tries": 1
   }
  ]

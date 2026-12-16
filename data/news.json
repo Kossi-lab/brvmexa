@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T10:30:31.763Z",
+ "updatedAt": "2026-12-16T10:45:27.366Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66390",
+   "title": "Afrique subsaharienne : le rôle clé de la discipline budgétaire face à l'inflation",
+   "summary": "Selon une étude du FMI, la maîtrise de l'inflation en Afrique subsaharienne dépend étroitement de la coordination entre les politiques monétaires des banques centrales et la rigueur budgétaire des États.",
+   "body": [
+    "Le Fonds monétaire international (FMI) souligne que l'efficacité des mesures monétaires en Afrique subsaharienne est conditionnée par les arbitrages budgétaires des gouvernements. La persistance de l'inflation, exacerbée par la hausse des prix mondiaux des matières premières, est souvent liée à une « dominance budgétaire » où les besoins de financement de l'État entravent la stabilité des prix.",
+    "L'étude démontre que les pays ayant adopté le ciblage de l'inflation, à l'instar de la Côte d'Ivoire, du Sénégal, de l'Afrique du Sud ou du Kenya, ont mieux contenu la hausse des prix grâce à une cohérence renforcée entre leur politique monétaire et leurs ajustements budgétaires. À l'inverse, des cadres moins structurés ont montré des résultats plus mitigés.",
+    "Contrairement aux idées reçues, la transmission monétaire en Afrique subsaharienne n'est pas structurellement moins efficace qu'ailleurs. La réussite dépend de l'indépendance des banques centrales, de la transparence des institutions et de la maturité des systèmes financiers, confirmant que la discipline budgétaire est un levier indispensable pour garantir l'impact des décisions monétaires sur l'économie réelle."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66390",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T10:36:00Z",
+   "writtenAt": "2026-12-16T10:45:27.363Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/afrique-subsaharienne-la-discipline-budgetaire-un-levier-decisif-pour-lefficacite-de-la-politique-monetaire_66390",
+    "title": "Afrique subsaharienne : La discipline budgétaire, un levier décisif pour l’efficacité de la politique monétaire"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66388",
@@ -3756,30 +3781,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/electricite-le-benin-confie-a-lalgerie-la-construction-dune-centrale-de-40-mw_66168",
     "title": "Électricité : Le Bénin confie à l’Algérie la construction d’une centrale de 40 MW"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66165",
-   "title": "Matières premières : le pétrole et le coton en hausse, le sucre en repli",
-   "summary": "Le pétrole et le coton ont marqué la semaine avec des progressions respectives de 1,7 % et 5,9 %, portés par des tensions géopolitiques et une forte demande à l'export.",
-   "body": [
-    "Le marché pétrolier a connu un rebond significatif, le Brent atteignant 91,63 dollars le baril. Cette hausse fait suite aux inquiétudes liées aux incidents survenus dans le détroit d'Ormuz, qui ont interrompu la tendance baissière observée en novembre. De son côté, le coton a progressé de 5,9 %, porté par une augmentation spectaculaire de 178 % des ventes à l'exportation américaines, bien que la vigueur du dollar ait freiné cette dynamique en fin de période.",
-    "À l'inverse, le sucre a poursuivi son recul, perdant 4,1 % sur la semaine, une tendance confirmée par les récentes statistiques de la FAO sur les prix alimentaires. Parallèlement, le cacao et le robusta ont clôturé dans une relative stabilité après avoir traversé des séances volatiles. Enfin, l'huile de palme et le caoutchouc ont enregistré des gains modérés dans un contexte de marché globalement contrasté."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66165",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T07:39:00Z",
-   "writtenAt": "2026-12-07T08:00:32.256Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/sika-commodities-weekly-49-le-petrole-rebondit-sous-tension-a-ormuz-le-coton-accelere_66165",
-    "title": "SIKA COMMODITIES WEEKLY 49 : Le pétrole rebondit sous tension à Ormuz, le coton accélère"
    },
    "rewritten": true
   }
