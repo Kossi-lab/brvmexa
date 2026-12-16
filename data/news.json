@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T14:30:36.278Z",
+ "updatedAt": "2026-12-16T14:45:23.272Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66403",
+   "title": "Switch Metals confirme la présence de tantale et de niobium sur son projet minier à Issia",
+   "summary": "Le projet minier d'Issia en Côte d'Ivoire révèle des résultats prometteurs. Switch Metals prévoit d'évaluer ses ressources en tantale dès le début de l'année 2027.",
+   "body": [
+    "La société minière Switch Metals, cotée à Londres, a communiqué le 15 décembre de nouveaux résultats concernant ses activités d'exploration dans le sud-ouest ivoirien. Les forages menés sur le site d'Issia ont mis en évidence la présence de tantale et de niobium, en complément du lithium déjà identifié sur une étendue de 500 mètres.",
+    "Ce secteur, où la SODEMI a par le passé exploité du coltan, fait l'objet d'une stratégie de recherche ciblée. L'entreprise compte publier une première estimation des ressources en tantale au cours du premier trimestre 2027. Parallèlement, les campagnes de forage se poursuivront pour délimiter l'étendue des gisements de lithium, tandis que le potentiel en niobium reste à préciser."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66403",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T14:28:00Z",
+   "writtenAt": "2026-12-16T14:45:23.269Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-switch-metals-avance-sur-le-lithium-et-prepare-une-premiere-evaluation-du-tantale_66403",
+    "title": "Côte d’Ivoire : Switch Metals avance sur le lithium et prépare une première évaluation du tantale"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66400",
@@ -3752,31 +3776,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/securite-standard-chartered-retablit-sa-banque-mobile-en-afrique-et-en-asie-apres-une-suspension-preventive_66175",
     "title": "Sécurité : Standard Chartered rétablit sa banque mobile en Afrique et en Asie après une suspension préventive"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66174",
-   "title": "La Côte d'Ivoire maintient sa note souveraine BB avec une perspective stable",
-   "summary": "L'agence Fitch Ratings confirme la note BB de la Côte d'Ivoire, saluant une croissance économique robuste malgré des défis budgétaires liés au poids de la dette.",
-   "body": [
-    "Le 4 décembre 2026, Fitch Ratings a maintenu la note souveraine à long terme de la Côte d'Ivoire au niveau « BB », assortie d'une perspective stable. L'agence souligne la solidité de la croissance nationale, une inflation maîtrisée et une gestion budgétaire en progrès, tout en notant que certains indicateurs de gouvernance et le revenu par habitant demeurent inférieurs à ceux des pays de même catégorie.",
-    "L'économie ivoirienne devrait croître de 6,2 % en 2026, portée par l'or et le pétrole, bien que la production de cacao soit en repli en raison de conditions climatiques difficiles et de coûts d'intrants élevés. Si le déficit public s'établit à 3,6 % du PIB cette année, Fitch anticipe un retour sous le seuil de 3 % d'ici 2028, soutenu par une fiscalité renforcée sur le secteur aurifère.",
-    "Le niveau d'endettement public devrait légèrement reculer à 56,7 % du PIB fin 2026. Toutefois, l'agence pointe une vigilance nécessaire sur le service de la dette : les intérêts devraient absorber environ 15,8 % des recettes de l'État cette année, un taux supérieur à la médiane observée chez les pays comparables."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66174",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T10:48:00Z",
-   "writtenAt": "2026-12-07T11:15:21.867Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/fitch-confirme-la-note-bb-de-la-cote-divoire-avec-une-perspective-stable_66174",
-    "title": "Fitch confirme la note ‘’BB’’ de la Côte d’Ivoire, avec une perspective stable"
    },
    "rewritten": true
   }
