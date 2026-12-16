@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-16T11:00:43.306Z",
+ "updatedAt": "2026-12-16T11:15:36.300Z",
  "items": [
+  {
+   "id": "sika-66393",
+   "title": "Libéria : Rejetée en novembre, la concession biométrique controversée de 52 millions USD finalement ratifiée avec l’autrichien OeSD",
+   "summary": "La Chambre des représentants du Libéria a opéré un revirement spectaculaire en ratifiant finalement la concession contr...",
+   "url": "https://www.sikafinance.com/marches/liberia-rejetee-en-novembre-la-concession-biometrique-controversee-de-52-millions-usd-finalement-ratifiee-avec-lautrichien-oesd_66393",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T11:03:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66392",
    "title": "SOLIBRA CI : Le dynamisme commercial ne profite pas pleinement aux résultats à fin septembre",
@@ -14,8 +28,8 @@
    "symbols": [
     "SLBC"
    ],
-   "status": "new",
-   "tries": 1
+   "status": "done",
+   "tries": 2
   },
   {
    "id": "sika-66390",
@@ -4313,22 +4327,6 @@
    "premium": false,
    "publishedAt": "2026-11-26T08:01:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1dlcrta",
-   "title": "Coris Bank International Lance Deux IPO Sur La BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMkVtZkFxMjE3bl9Jd25ZcXYwRk9KMHdET0h0NW8zeWNncVIyNlVTTWlGQ0lUVWxlM1hNUmFwb3lpZEZPWDRuUXRFcDNtZ2VsX2ZPUkRTdkxzX0hDOUo4R1p1QkFQSDRlVHJMVWU1MUdGSnB3cU1LcHRrdnc5WGoybWZNZ01MeFA1MTdNb01kYTdVLURiaWJjc3htQjhpOUtm?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-26T08:00:00.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
    "status": "done",
    "tries": 1
   }
