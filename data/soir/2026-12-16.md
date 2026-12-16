@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 16 décembre 2026
 
-> Script généré automatiquement le 2026-12-16 à 13:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (580 mots).
+> Script généré automatiquement le 2026-12-16 à 13:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (581 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 16 décembre 2026.
-Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
+Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
 Servair Abidjan signe la meilleure performance du jour.
 Et à la une : BRVM : Essoufflement du rebond boursier et performance notable de FILTISAC.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en baisse de 0,4 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,4 %, et le BRVM Prestige en baisse de 0,06 %.
-Sur l’ensemble de la séance, 10 actions ont progressé, 25 ont reculé et 13 sont restées stables.
-Côté activité, environ 774 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,5 %, tandis que les Services publics ferme la marche, en baisse de 3,2 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 485 points, en baisse de 0,06 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,03 %, et le BRVM Prestige en hausse de 0,5 %.
+Sur l’ensemble de la séance, 8 actions ont progressé, 29 ont reculé et 11 sont restées stables.
+Côté activité, environ 835 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 1,6 %, tandis que les Services publics ferme la marche, en baisse de 3,2 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Servair Abidjan gagne 7,0 % à 2 995 francs CFA.
-Suivent Bernabé CI, en hausse de 5,0 %, et SAPH CI, en hausse de 2,5 %.
-En bas du tableau, TotalEnergies Marketing CI cède 6,8 %, Erium CI 6,7 % et SOGB CI 4,2 %.
-La valeur la plus échangée du jour est Sonatel, avec 51 723 titres, à 3 880 francs CFA, en hausse de 0,8 %.
+Suivent Onatel Burkina Faso, en hausse de 4,3 %, et Orange Côte d’Ivoire, en hausse de 2,4 %.
+En bas du tableau, SETAO CI cède 7,4 %, TotalEnergies Marketing CI 6,8 % et SODECI 4,1 %.
+La valeur la plus échangée du jour est Sonatel, avec 62 318 titres, à 3 880 francs CFA, en hausse de 0,8 %.
 
 ## 2:00 · L’actualité du jour
 
