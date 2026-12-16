@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-16T15:00:51.755Z",
+ "updatedAt": "2026-12-16T15:03:53.755Z",
  "sessionDate": "2026-12-16",
- "sessionTime": "14:45",
+ "sessionTime": "15:01",
  "source": "brvm.org",
  "items": [
   {
@@ -112,7 +112,7 @@
   {
    "symbol": "BOAC",
    "name": "BANK OF AFRICA COTE D'IVOIRE",
-   "volume": 4996,
+   "volume": 5080,
    "prevClose": 11500,
    "refPrice": 11400,
    "open": 11500,
@@ -457,7 +457,7 @@
   {
    "symbol": "SDSC",
    "name": "AFRICA GLOBAL LOGISTICS COTE D'IVOIRE",
-   "volume": 4634,
+   "volume": 4689,
    "prevClose": 2395,
    "refPrice": 2300,
    "open": 2305,
@@ -592,7 +592,7 @@
   {
    "symbol": "SNTS",
    "name": "SONATEL SENEGAL",
-   "volume": 76455,
+   "volume": 76705,
    "prevClose": 3850,
    "refPrice": 3750,
    "open": 3840,
@@ -682,7 +682,7 @@
   {
    "symbol": "TTLS",
    "name": "TOTALENERGIES MARKETING SENEGAL",
-   "volume": 2518,
+   "volume": 2561,
    "prevClose": 3480,
    "refPrice": 3480,
    "open": 3450,
