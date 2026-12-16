@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T23:30:22.555Z",
+ "updatedAt": "2026-12-16T23:45:25.049Z",
  "items": [
   {
    "id": "sika-66415",
@@ -204,6 +204,20 @@
    "tries": 2
   },
   {
+   "id": "gn-22px9t",
+   "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
+   "image": null,
+   "source": "L'economiste du faso",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-16T10:38:46.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "sika-66390",
    "title": "Afrique subsaharienne : La discipline budgétaire, un levier décisif pour l’efficacité de la politique monétaire",
    "summary": "La lutte contre l'inflation ne se joue pas uniquement dans les salles de marché des banques centrales. En Afrique subsa...",
@@ -227,20 +241,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-16T10:34:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-22px9t",
-   "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
-   "image": null,
-   "source": "L'economiste du faso",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-16T09:59:13.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -537,22 +537,6 @@
    "tries": 1
   },
   {
-   "id": "gn-eggoqc",
-   "title": "BRVM : pourquoi le régulateur enquête sur les placements éclair de Coris Bank",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUHFGX1hwc0x2ZjFpTWRhd2lhN2k4SmQ1VzdLTEFHSVpWZ3BXWTlsSGlRMWdXWTEtYnhyd0Z1dVJLYUF4ekZkZkI4ZUJnWkY0NDRDQVBPY2lRdlQzRkw1b3hGbkNfc3VSSEMtVEJ4SFQwYmwwOGN4b25VZllzWkpneVRsLVlVdHViQUx2UzBSRkRYU2M3QndVaVNuVElSaWZ4VEJxdEZRc1BpTTNmbEQxNUd3bkQ5SE1hd20xLVp1YWtCVVdZX3ZJa2hUX0U1aVk?oc=5",
-   "image": null,
-   "source": "Jeune Afrique",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-15T02:27:00.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-1l1lfcl",
    "title": "La création de patrimoine ne doit pas être le privilège de quelques-uns",
    "summary": null,
@@ -564,6 +548,22 @@
    "publishedAt": "2026-12-15T00:28:54.000Z",
    "symbols": [],
    "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "gn-eggoqc",
+   "title": "BRVM : pourquoi le régulateur enquête sur les placements éclair de Coris Bank",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUHFGX1hwc0x2ZjFpTWRhd2lhN2k4SmQ1VzdLTEFHSVpWZ3BXWTlsSGlRMWdXWTEtYnhyd0Z1dVJLYUF4ekZkZkI4ZUJnWkY0NDRDQVBPY2lRdlQzRkw1b3hGbkNfc3VSSEMtVEJ4SFQwYmwwOGN4b25VZllzWkpneVRsLVlVdHViQUx2UzBSRkRYU2M3QndVaVNuVElSaWZ4VEJxdEZRc1BpTTNmbEQxNUd3bkQ5SE1hd20xLVp1YWtCVVdZX3ZJa2hUX0U1aVk?oc=5",
+   "image": null,
+   "source": "Jeune Afrique",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-14T17:27:32.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "done",
    "tries": 1
   },
   {
