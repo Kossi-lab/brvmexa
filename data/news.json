@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T15:30:28.781Z",
+ "updatedAt": "2026-12-16T15:45:27.202Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66405",
+   "title": "Le groupe L'Archer investit dans Ring Africa pour soutenir les start-ups en phase d'amorçage",
+   "summary": "Le groupe financier L'Archer a officialisé son entrée au capital de Ring Africa, le fonds de capital-risque piloté par Élisabeth Moreno, afin de stimuler l'innovation en Afrique centrale.",
+   "body": [
+    "Le 15 décembre 2026, à Brazzaville, le groupe L'Archer et Ring Africa ont scellé un partenariat stratégique. Cette opération marque une première pour un groupe financier d'Afrique centrale, qui s'associe à un fonds international de capital-risque à impact pour financer les jeunes pousses dès leur phase d'amorçage.",
+    "Ce rapprochement vise à lever les freins financiers rencontrés par les entrepreneurs locaux, alors que l'Afrique francophone ne représentait que 8 % des opérations de capital-investissement entre 2012 et juin 2024. En combinant l'expertise de Ring Capital et la connaissance des marchés de L'Archer, cet investissement ambitionne d'accélérer l'émergence de nouveaux champions économiques sur le continent."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66405",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-16T15:32:00Z",
+   "writtenAt": "2026-12-16T15:45:27.199Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/le-groupe-l-archer-investit-dans-ring-africa-pour-financer-les-start-ups-des-l-amorcage_66405",
+    "title": "Le groupe L'Archer investit dans Ring Africa pour financer les start-ups dès l'amorçage"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66404",
@@ -3751,32 +3775,6 @@
     "name": "Pressecotedivoire",
     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUGtxcW43RHdlaVpySVdYVlRValNkUU9QU3gxZnl4VEVUN25LOVlfRVZiS0ljS1E1aXducC1QSHU2cTBmUXptQTEzVVZCRkgxUUwzRFZaRi1HMmdaZHVkT2ZZWV9UeGlxODJfamxPaDExUkFqczBfUWExVmRRSmpRRTd4dTg3Q2xLQmxNUEtkOFBzNDZKVHhZNEQ1SzAtSXkwc2tOUnVPdmhoaXpfWjVTTVdxZnNYN3YySzVzUXdBOVNjWE92OTgwejFrbHg3T1NBNUo1TC1WMjktSFBJMnRqOWtnRXloeTlhS3EwLXFvTXBjd08xdllPZF80VFpvTjNVN3JvOA?oc=5",
     "title": "Marché financier régional : l’offre publique de vente de Coris Bank Côte d’Ivoire bouclée en 2 h 30, pour une demande de 149,1 milliards FCFA"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66177",
-   "title": "NSIA Banque Côte d’Ivoire lance une campagne de protection pour les entreprises",
-   "summary": "NSIA Banque Côte d’Ivoire déploie l'initiative « Back to Secure 2026 » pour aider les entreprises à sécuriser leurs activités face aux risques opérationnels, avec des offres promotionnelles valables jusqu'au 4 janvier 2027.",
-   "body": [
-    "Face à la multiplication des risques opérationnels tels que les sinistres ou l'immobilisation d'équipements, NSIA Banque Côte d’Ivoire a initié le programme « Back to Secure 2026 ». Cette campagne vise à sensibiliser les dirigeants, notamment ceux des PME, sur l'importance cruciale de la continuité d'activité et de la préservation des actifs pour assurer la pérennité de leurs structures.",
-    "Jusqu'au 4 janvier 2027, la banque propose des conditions préférentielles sur ses solutions de protection, hors assurances Santé et Automobile. Les nouveaux clients peuvent obtenir des remises allant jusqu'à 20 % selon le nombre de contrats souscrits, tandis que les clients actuels peuvent bénéficier d'avantages atteignant 25 % pour l'ajout de nouvelles couvertures. Les entreprises souhaitant évaluer leurs besoins sont invitées à contacter leur chargé d'affaires ou à se rapprocher d'une agence du réseau."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66177",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T11:16:00Z",
-   "writtenAt": "2026-12-07T11:30:25.639Z",
-   "symbols": [
-    "NSBC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/nsia-banque-cote-d-ivoire-accompagne-les-entreprises-dans-la-protection-de-leurs-activites_66177",
-    "title": "NSIA Banque Côte d'Ivoire accompagne les entreprises dans la protection de leurs activités"
    },
    "rewritten": true
   }
