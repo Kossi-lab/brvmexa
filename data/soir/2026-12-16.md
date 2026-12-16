@@ -1,6 +1,6 @@
 # BRVMexa Soir — mercredi 16 décembre 2026
 
-> Script généré automatiquement le 2026-12-16 à 15:01 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-16 à 15:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (559 mots).
 
 ## 0:00 · Générique
@@ -20,7 +20,7 @@ Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 482 points, en baisse de 0,6 %.
 Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,4 %, et le BRVM Prestige en baisse de 0,2 %.
 Sur l’ensemble de la séance, 12 actions ont progressé, 25 ont reculé et 11 sont restées stables.
-Côté activité, environ 987 millions de francs CFA ont été échangés aujourd’hui.
+Côté activité, environ 989 millions de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,5 %, tandis que les Industriels ferme la marche, en baisse de 2,6 %.
 
 ## 1:15 · Le palmarès
@@ -28,7 +28,7 @@ Du côté des secteurs, meilleur score pour les Télécommunications, en hausse 
 Dans le haut du tableau, Tractafric Motors CI gagne 6,4 % à 3 885 francs CFA.
 Suivent Servair Abidjan, en hausse de 6,4 %, et Onatel Burkina Faso, en hausse de 3,9 %.
 En bas du tableau, Erium CI cède 6,7 %, BICI Côte d’Ivoire 6,1 % et Filtisac CI 4,2 %.
-La valeur la plus échangée du jour est Sonatel, avec 76 455 titres, à 3 800 francs CFA, en baisse de 1,3 %.
+La valeur la plus échangée du jour est Sonatel, avec 76 705 titres, à 3 800 francs CFA, en baisse de 1,3 %.
 
 ## 2:00 · L’actualité du jour
 
