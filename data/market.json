@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-17T14:30:22.277Z",
+ "updatedAt": "2026-12-17T14:34:23.966Z",
  "sessionDate": "2026-12-17",
- "sessionTime": "14:15",
+ "sessionTime": "14:30",
  "source": "brvm.org",
- "transactionsValue": 832870102,
- "capitalisationActions": 18802644005128,
+ "transactionsValue": 868571715,
+ "capitalisationActions": 18770859688356,
  "capitalisationBonds": 13485945484006,
- "advancing": 6,
- "declining": 31,
+ "advancing": 5,
+ "declining": 32,
  "unchanged": 11,
- "totalVolume": 390850,
+ "totalVolume": 679907,
  "gainers": [
   {
    "symbol": "SIVC",
@@ -19,6 +19,13 @@
    "volume": 417
   },
   {
+   "symbol": "CABC",
+   "shortName": "Sicable CI",
+   "close": 2520,
+   "change": 5,
+   "volume": 245
+  },
+  {
    "symbol": "CIEC",
    "shortName": "CIE Côte d’Ivoire",
    "close": 4485,
@@ -26,18 +33,11 @@
    "volume": 15098
   },
   {
-   "symbol": "CABC",
-   "shortName": "Sicable CI",
-   "close": 2500,
-   "change": 4.17,
-   "volume": 235
-  },
-  {
    "symbol": "SNTS",
    "shortName": "Sonatel",
    "close": 3900,
    "change": 2.63,
-   "volume": 55191
+   "volume": 55527
   },
   {
    "symbol": "TTLC",
@@ -53,7 +53,7 @@
    "shortName": "Onatel Burkina Faso",
    "close": 2580,
    "change": -7.36,
-   "volume": 6334
+   "volume": 6720
   },
   {
    "symbol": "NEIC",
@@ -63,25 +63,25 @@
    "volume": 405
   },
   {
+   "symbol": "SDCC",
+   "shortName": "SODECI",
+   "close": 10800,
+   "change": -6.05,
+   "volume": 150
+  },
+  {
+   "symbol": "BICC",
+   "shortName": "BICI Côte d’Ivoire",
+   "close": 26500,
+   "change": -5.86,
+   "volume": 791
+  },
+  {
    "symbol": "ORGT",
    "shortName": "Oragroup Togo",
    "close": 2500,
    "change": -5.66,
    "volume": 1819
-  },
-  {
-   "symbol": "UNXC",
-   "shortName": "Uniwax CI",
-   "close": 1665,
-   "change": -5.13,
-   "volume": 2861
-  },
-  {
-   "symbol": "ABJC",
-   "shortName": "Servair Abidjan",
-   "close": 2850,
-   "change": -4.36,
-   "volume": 745
   }
  ],
  "mostActive": [
@@ -90,7 +90,7 @@
    "shortName": "Sonatel",
    "close": 3900,
    "change": 2.63,
-   "volume": 55191
+   "volume": 55527
   },
   {
    "symbol": "ECOC",
@@ -118,7 +118,7 @@
    "shortName": "Bridge Bank Group CI",
    "close": 8000,
    "change": -0.62,
-   "volume": 7696
+   "volume": 7734
   }
  ]
 }
