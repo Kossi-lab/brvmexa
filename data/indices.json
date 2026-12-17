@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-17T13:15:54.372Z",
+ "updatedAt": "2026-12-17T13:18:53.449Z",
  "sessionDate": "2026-12-17",
- "sessionTime": "13:01",
+ "sessionTime": "13:15",
  "source": "brvm.org",
  "items": [
   {
@@ -9,8 +9,8 @@
    "name": "BRVM 30",
    "group": "main",
    "prevClose": 234.07,
-   "close": 231.01,
-   "change": -1.31,
+   "close": 231.97,
+   "change": -0.9,
    "ytd": 1.97
   },
   {
@@ -18,8 +18,8 @@
    "name": "BRVM Composite",
    "group": "main",
    "prevClose": 482.45,
-   "close": 475.5,
-   "change": -1.44,
+   "close": 477.49,
+   "change": -1.03,
    "ytd": 1.7
   },
   {
@@ -27,8 +27,8 @@
    "name": "BRVM Prestige",
    "group": "main",
    "prevClose": 181.05,
-   "close": 178.59,
-   "change": -1.36,
+   "close": 179.75,
+   "change": -0.72,
    "ytd": 1.47
   },
   {
@@ -36,8 +36,8 @@
    "name": "BRVM Principal",
    "group": "main",
    "prevClose": 330.71,
-   "close": 325.04,
-   "change": -1.71,
+   "close": 326.35,
+   "change": -1.32,
    "ytd": 0.78
   },
   {
@@ -54,8 +54,8 @@
    "name": "BRVM Consommation Discrétionnaire",
    "group": "main",
    "prevClose": 158.43,
-   "close": 156.29,
-   "change": -1.35,
+   "close": 156.25,
+   "change": -1.38,
    "ytd": -0.87
   },
   {
@@ -63,8 +63,8 @@
    "name": "BRVM Énergie",
    "group": "main",
    "prevClose": 155.31,
-   "close": 149.62,
-   "change": -3.66,
+   "close": 155.47,
+   "change": 0.1,
    "ytd": -0.11
   },
   {
@@ -81,8 +81,8 @@
    "name": "BRVM Services Financiers",
    "group": "main",
    "prevClose": 213.54,
-   "close": 209.58,
-   "change": -1.85,
+   "close": 210.98,
+   "change": -1.2,
    "ytd": 0.56
   },
   {
@@ -90,8 +90,8 @@
    "name": "BRVM Services Publics",
    "group": "main",
    "prevClose": 197.75,
-   "close": 200.62,
-   "change": 1.45,
+   "close": 203.12,
+   "change": 2.72,
    "ytd": 3.3
   },
   {
@@ -108,8 +108,8 @@
    "name": "BRVM Composite Total Return",
    "group": "total_return",
    "prevClose": 194.42,
-   "close": 191.62,
-   "change": -1.44,
+   "close": 192.42,
+   "change": -1.03,
    "ytd": 1.7
   }
  ]
