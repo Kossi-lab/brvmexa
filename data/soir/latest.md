@@ -1,7 +1,7 @@
-# BRVMexa Soir — mercredi 16 décembre 2026
+# BRVMexa Soir — jeudi 17 décembre 2026
 
-> Script généré automatiquement le 2026-12-17 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (475 mots).
+> Script généré automatiquement le 2026-12-17 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (450 mots).
 
 ## 0:00 · Générique
 
@@ -9,36 +9,32 @@
 
 ## 0:10 · Les titres
 
-Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 16 décembre 2026.
-Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
-Tractafric Motors CI signe la meilleure performance du jour.
-Et dans l’actualité : UMOA : les banques disposent de six ans pour adapter leur gouvernance.
+Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 17 décembre 2026.
+Au programme ce soir : une BRVM quasiment stable.
+Et à la une : SOLIBRA CI : Une croissance commerciale solide mais des marges sous pression.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 482 points, en baisse de 0,6 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,4 %, et le BRVM Prestige en baisse de 0,2 %.
-Sur l’ensemble de la séance, 12 actions ont progressé, 25 ont reculé et 11 sont restées stables.
-Côté activité, environ 989 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,5 %, tandis que les Industriels ferme la marche, en baisse de 2,6 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 482 points, stable.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
+Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Tractafric Motors CI gagne 6,4 % à 3 885 francs CFA.
-Suivent Servair Abidjan, en hausse de 6,4 %, et Onatel Burkina Faso, en hausse de 3,9 %.
-En bas du tableau, Erium CI cède 6,7 %, BICI Côte d’Ivoire 6,1 % et Filtisac CI 4,2 %.
-La valeur la plus échangée du jour est Sonatel, avec 76 705 titres, à 3 800 francs CFA, en baisse de 1,3 %.
-
 ## 2:00 · L’actualité du jour
 
-Dans l’actualité du jour :
+Notre sujet principal ce soir : SOLIBRA CI : Une croissance commerciale solide mais des marges sous pression.
+Au terme des neuf premiers mois de 2026, SOLIBRA affiche une progression de 10,9 % de son chiffre d'affaires. Toutefois, la rentabilité peine à suivre ce rythme, marquant une contraction des marges qui interpelle les investisseurs.
+Cette performance opérationnelle se traduit directement dans les comptes : le chiffre d'affaires s'établit à 264,66 milliards FCFA, soit une hausse de 10,9 %. Cette augmentation de près de 26 milliards FCFA de revenus confirme la capacité de l'entreprise à capter une demande croissante pour ses produits.
+Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
+En bref :
+Nigeria : La BAD débloque 400 millions USD pour l'électrification rurale. La Banque africaine de développement a approuvé un financement de 400 millions de dollars pour améliorer l'accès à l'électricité de 7,5 millions de Nigérians via le programme « Desert to Power ».
 UMOA : les banques disposent de six ans pour adapter leur gouvernance. À compter du 1er janvier 2027, de nouvelles règles bancaires imposeront une transition vers une gouvernance locale renforcée au sein des établissements financiers de l'UMOA.
-La BOAD injecte 100 milliards FCFA pour soutenir les infrastructures et l'énergie dans l'UEMOA. Réuni le 16 décembre, le conseil d'administration de la BOAD a validé une enveloppe de 100 milliards FCFA destinée à des projets publics et privés au sein de l'espace UEMOA.
 
 ## 3:15 · Le mot de la fin
 
-Le mot du jour : « fractionnement d’action ». C’est la division d’une action en plusieurs actions de valeur plus faible. La valeur totale ne change pas : on a simplement plus de titres, chacun moins cher, comme Sonatel en octobre 2026.
+Le mot du jour : « horizon de placement ». C’est la durée pendant laquelle vous comptez garder votre argent investi. En bourse, plus l’horizon est long, plus on peut traverser les baisses passagères ; l’argent dont on a besoin à court terme ne devrait pas y être placé.
 
 ## 3:35 · BRVMexa, partout avec vous
 

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T09:00:31.251Z",
+ "updatedAt": "2026-12-17T09:15:35.126Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66421",
+   "title": "Nigeria : La BAD débloque 400 millions USD pour l'électrification rurale",
+   "summary": "La Banque africaine de développement a approuvé un financement de 400 millions de dollars pour améliorer l'accès à l'électricité de 7,5 millions de Nigérians via le programme « Desert to Power ».",
+   "body": [
+    "Le 15 décembre dernier, le conseil d'administration de la Banque africaine de développement (BAD) a validé un prêt de 400 millions de dollars, équivalent à 237 milliards FCFA, destiné à renforcer l'infrastructure électrique au Nigeria. Ce projet, première étape de l'initiative « Desert to Power », cible prioritairement les zones mal desservies pour soutenir les ménages, les PME et les services publics essentiels comme les hôpitaux et les universités.",
+    "Au-delà de l'aide directe, le programme ambitionne de mobiliser 450 millions de dollars additionnels auprès d'investisseurs privés. L'objectif est de déployer des solutions solaires décentralisées et des mini-réseaux pour réduire la dépendance aux générateurs thermiques. Cette stratégie devrait permettre la création de 350 000 emplois et favoriser l'accès à l'énergie pour 86 millions de personnes actuellement privées de réseau fiable."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66421",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T08:56:00Z",
+   "writtenAt": "2026-12-17T09:15:35.123Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/nigeria-la-bad-mobilise-400-millions-usd-pour-electrifier-7-5-millions-de-personnes_66421",
+    "title": "Nigeria : La BAD mobilise 400 millions USD pour électrifier 7,5 millions de personnes"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66417",
@@ -3738,31 +3762,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/smartphones-en-afrique-la-chute-des-ventes-saccelere-de-7-a-40-le-credit-prend-le-relais_66190",
     "title": "Smartphones en Afrique : La chute des ventes s’accélère de 7% à 40%, le crédit prend le relais"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66189",
-   "title": "Solaire dans le Sahel : la BAD progresse sur les financements du programme Desert to Power",
-   "summary": "Malgré 205 millions de dollars mobilisés par la BAD via des fonds partenaires, le programme solaire sahélien fait face à des lenteurs de déploiement sur le terrain.",
-   "body": [
-    "L'initiative Desert to Power, portée par la Banque africaine de développement pour déployer 10 gigawatts de capacité photovoltaïque dans le Sahel d'ici 2030, poursuit la mobilisation de ses ressources. D'après le bilan annuel 2025 du projet, un montant de 205,37 millions de dollars a été engagé au moyen de trois mécanismes financiers : la Facility for Energy Inclusion avec 169,89 millions, le fonds Africa GoGreen pour 31,13 millions et l'Off-Grid Energy Access Fund à hauteur de 4,34 millions de dollars.",
-    "Ces financements s'appliquent à un portefeuille ciblant 35 mégawatts de production, le raccordement de 108 921 ménages et la création de 916 emplois directs. Durant l'année 2025, 74,5 millions de dollars de cofinancements supplémentaires ont également été apportés, en plus de l'approbation de trois opérations d'une valeur globale de 236,03 millions de dollars, dont 89,645 millions fournis directement par la Banque.",
-    "Sur le terrain, les concrétisations physiques demeurent modérées avec 18 mégawatts mis en service en 2025, répartis entre 12 mégawatts en Mauritanie et 6 mégawatts au Burkina Faso. Alors que douze projets restent en cours dans la zone, des blocages administratifs ou sécuritaires pèsent sur l'avancement des chantiers, ce qui amène l'institution à réévaluer l'échéancier global."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66189",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T16:23:00Z",
-   "writtenAt": "2026-12-07T16:30:48.519Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/desert-to-power-205-millions-usd-mobilises-mais-le-defi-des-10-gw-solaires-reste-entier_66189",
-    "title": "Desert to Power : 205 millions USD mobilisés, mais le défi des 10 GW solaires reste entier"
    },
    "rewritten": true
   }
