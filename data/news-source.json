@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-17T12:15:25.574Z",
+ "updatedAt": "2026-12-17T12:30:29.426Z",
  "items": [
+  {
+   "id": "gn-1dzixrn",
+   "title": "UEMOA : les acteurs de la finance régionale débattent des limites de leur modèle",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTkVMSmsxRm8weVVmdlRSQkNwWXg3b0p5bmdLbHNvUEdpanFxR3ZvUnZuaWpvWHB3b0V5dmhRRHllYWRwOEx2eWw5T18yTFdGbDVGWWxtZzNnbDgzNkp3Rk0xZWh1ZEFnRndoMWg2ekMyclVLQl9POHRMaFM1b0tDZkJYSHBvM01YRHJuZVZTcENoTlY2b0Jrb2dzM0FXR1oyZ3FhUWZkSllLeElOWEVWdHFsaXcwb2VmRXVUOVprcGc0Ylg5VzgtQzRucVczUGRtN0hjbFFuUQ?oc=5",
+   "image": null,
+   "source": "Opinion Internationale",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-17T12:23:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66426",
    "title": "Côte d’Ivoire : 7 nouveaux permis de recherche minière accordés à 3 sociétés",
@@ -4312,20 +4326,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-27T15:00:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66011",
-   "title": "Afrique : Scanning Systems décroche la certification ISO 9001 et renforce ses ambitions dans le commerce transfrontalier",
-   "summary": "Spécialiste de la conception, du financement et de l'exploitation des postes de contrôle juxtaposés en Afrique, S...",
-   "url": "https://www.sikafinance.com/marches/afrique-scanning-systems-decroche-la-certification-iso-9001-et-renforce-ses-ambitions-dans-le-commerce-transfrontalier_66011",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-27T14:46:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

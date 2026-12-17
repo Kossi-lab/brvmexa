@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T12:15:25.577Z",
+ "updatedAt": "2026-12-17T12:30:29.431Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1dzixrn",
+   "title": "UEMOA : réflexion sur les défis du modèle financier régional",
+   "summary": "Le 17 décembre 2026, les professionnels de la finance au sein de l'UEMOA se sont réunis pour analyser les contraintes actuelles de leur écosystème économique.",
+   "body": [
+    "Dans le cadre d'une rencontre organisée ce 17 décembre 2026, les experts et acteurs du secteur financier de l'UEMOA ont ouvert un dialogue sur les limites structurelles de leur modèle opérationnel.",
+    "Ces échanges visent à identifier les obstacles rencontrés par les institutions financières régionales, afin de mieux appréhender les enjeux de performance et de développement du marché dans la zone."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1dzixrn",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-17T12:23:00.000Z",
+   "writtenAt": "2026-12-17T12:30:29.426Z",
+   "symbols": [],
+   "origin": {
+    "name": "Opinion Internationale",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTkVMSmsxRm8weVVmdlRSQkNwWXg3b0p5bmdLbHNvUEdpanFxR3ZvUnZuaWpvWHB3b0V5dmhRRHllYWRwOEx2eWw5T18yTFdGbDVGWWxtZzNnbDgzNkp3Rk0xZWh1ZEFnRndoMWg2ekMyclVLQl9POHRMaFM1b0tDZkJYSHBvM01YRHJuZVZTcENoTlY2b0Jrb2dzM0FXR1oyZ3FhUWZkSllLeElOWEVWdHFsaXcwb2VmRXVUOVprcGc0Ylg5VzgtQzRucVczUGRtN0hjbFFuUQ?oc=5",
+    "title": "UEMOA : les acteurs de la finance régionale débattent des limites de leur modèle"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66426",
@@ -3736,30 +3760,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/telecoms-sonatel-acquiert-35-de-comium-gambia-et-vise-le-controle-total-de-l-operateur_66199",
     "title": "Télécoms : Sonatel acquiert 35 % de Comium Gambia et vise le contrôle total de l'opérateur"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-i9gz1v",
-   "title": "La Bourse régionale des valeurs mobilières face à une nouvelle étape de son développement",
-   "summary": "Le marché financier d'Abidjan suscite des interrogations sur son évolution future à l'aube de cette fin d'année 2026.",
-   "body": [
-    "En ce 8 décembre 2026, la place boursière d'Abidjan se retrouve au cœur des réflexions sur ses perspectives de croissance. Les observateurs s'interrogent sur la capacité de l'institution à franchir un cap significatif dans son développement opérationnel.",
-    "Cette dynamique soulève des questions sur l'avenir de la Bourse régionale des valeurs mobilières. Le marché financier régional semble ainsi entrer dans une phase charnière de son histoire, marquée par des attentes sur son positionnement futur au sein de l'écosystème économique ouest-africain."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-i9gz1v",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T08:00:00.000Z",
-   "writtenAt": "2026-12-09T17:30:26.536Z",
-   "symbols": [],
-   "origin": {
-    "name": "Jeune Afrique",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYlA4NFJFdjQzUThBNWpoSGJTNEgwMGNOV1ZMeWVXaW5CR2hNZFFDT19jVUp3c3RRbXRxX2oxZ2FKUklQMHl0OVJWc3lyWDV6UzB0T0g3WVBoSVdlVVo4dFFFWTBnZnFuNVJfY0tsOUZYSk5BSzVCRjBlLXVaYzhNNGtGMHdRcHpQYXhuQjJ3VlJpQjJHMm5ZOUhQNFE5MUZxRF9Jc2J4SThvU2xaZzVlR1FhUEtJdU9OVHZmd2xZMjN2TDVRWU1lc3pyNA?oc=5",
-    "title": "La Bourse d’Abidjan est-elle en passe d’entrer dans une nouvelle dimension ?"
    },
    "rewritten": true
   }
