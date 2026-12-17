@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 17 décembre 2026
 
-> Script généré automatiquement le 2026-12-17 à 11:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,1 minutes (612 mots).
+> Script généré automatiquement le 2026-12-17 à 11:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (601 mots).
 
 ## 0:00 · Générique
 
@@ -11,25 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 17 décembre 2026.
 Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
-Solibra CI signe la meilleure performance du jour.
+CIE Côte d’Ivoire signe la meilleure performance du jour.
 Et à la une : SOLIBRA CI : Une croissance commerciale solide mais des marges sous pression.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en baisse de 0,7 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,6 %, et le BRVM Prestige en baisse de 0,4 %.
-Sur l’ensemble de la séance, 6 actions ont progressé, 32 ont reculé et 10 sont restées stables.
-Côté activité, environ 348 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,7 %, tandis que les Services financiers ferme la marche, en baisse de 2,4 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en baisse de 0,9 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,8 %, et le BRVM Prestige en baisse de 0,7 %.
+Sur l’ensemble de la séance, 6 actions ont progressé, 29 ont reculé et 13 sont restées stables.
+Côté activité, environ 447 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,7 %, tandis que les Services financiers ferme la marche, en baisse de 2,0 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Solibra CI gagne 5,3 % à 39 495 francs CFA.
-Suivent Sicable CI, en hausse de 5,0 %, et CIE Côte d’Ivoire, en hausse de 4,7 %.
-En bas du tableau, Onatel Burkina Faso cède 7,4 %, Coris Bank International 5,9 % et BICI Côte d’Ivoire 5,9 %.
-La valeur la plus échangée du jour est Sonatel, avec 26 166 titres, à 3 850 francs CFA, en hausse de 1,3 %.
-À noter aussi : Coris Bank International, très échangée, recule de 5,9 %.
+Dans le haut du tableau, CIE Côte d’Ivoire gagne 4,7 % à 4 500 francs CFA.
+Suivent Sicable CI, en hausse de 4,2 %, et CFAO Motors CI, en hausse de 3,4 %.
+En bas du tableau, Onatel Burkina Faso cède 7,4 %, BICI Côte d’Ivoire 5,9 % et NSIA Banque CI 5,3 %.
+La valeur la plus échangée du jour est Sonatel, avec 35 492 titres, à 3 880 francs CFA, en hausse de 2,1 %.
 
 ## 2:00 · L’actualité du jour
 
