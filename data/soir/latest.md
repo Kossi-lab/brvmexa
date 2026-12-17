@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 17 décembre 2026
 
-> Script généré automatiquement le 2026-12-17 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (591 mots).
+> Script généré automatiquement le 2026-12-17 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (600 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 17 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
-Uniwax CI signe la meilleure performance du jour.
+Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
+Sicable CI signe la meilleure performance du jour.
 Et à la une : SOLIBRA CI : Une croissance commerciale solide mais des marges sous pression.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 482 points, en baisse de 0,07 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,07 %, et le BRVM Prestige en hausse de 0,07 %.
-Sur l’ensemble de la séance, 8 actions ont progressé, 6 ont reculé et 34 sont restées stables.
-Côté activité, environ 52 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,09 %, tandis que les Services publics ferme la marche, en baisse de 0,5 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 482 points, en baisse de 0,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,05 %, et le BRVM Prestige en hausse de 0,3 %.
+Sur l’ensemble de la séance, 9 actions ont progressé, 21 ont reculé et 18 sont restées stables.
+Côté activité, environ 188 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 1,0 %, tandis que les Industriels ferme la marche, en baisse de 1,7 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Uniwax CI gagne 2,0 % à 1 790 francs CFA.
-Suivent Sucrivoire CI, en hausse de 1,5 %, et Bernabé CI, en hausse de 0,8 %.
-En bas du tableau, Ecobank Transnational (ETI) cède 2,0 %, SODECI 1,7 % et Loterie Nationale du Bénin 1,4 %.
-La valeur la plus échangée du jour est Ecobank Côte d’Ivoire, avec 1 050 titres, à 14 000 francs CFA, stable.
+Dans le haut du tableau, Sicable CI gagne 5,2 % à 2 525 francs CFA.
+Suivent CFAO Motors CI, en hausse de 3,4 %, et Filtisac CI, en hausse de 3,3 %.
+En bas du tableau, BICI Côte d’Ivoire cède 6,2 %, NSIA Banque CI 5,4 % et NEI-CEDA CI 5,4 %.
+La valeur la plus échangée du jour est Sonatel, avec 14 948 titres, à 3 870 francs CFA, en hausse de 1,8 %.
 
 ## 2:00 · L’actualité du jour
 
