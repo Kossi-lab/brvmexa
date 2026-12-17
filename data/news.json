@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T08:45:23.648Z",
+ "updatedAt": "2026-12-17T09:00:31.251Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66417",
+   "title": "UMOA : les banques disposent de six ans pour adapter leur gouvernance",
+   "summary": "À compter du 1er janvier 2027, de nouvelles règles bancaires imposeront une transition vers une gouvernance locale renforcée au sein des établissements financiers de l'UMOA.",
+   "body": [
+    "Dès le 1er janvier 2027, 22 nouveaux textes d'application de la loi bancaire entreront en vigueur au sein de l'Union monétaire ouest-africaine. Cette réforme impose notamment un quota de 50 % de ressortissants de l'Union au sein des conseils d'administration et organes exécutifs des établissements de paiement et de monnaie électronique. Par ailleurs, les dirigeants locaux devront répondre à des critères plus stricts en matière d'expérience et de qualifications académiques.",
+    "Pour les dirigeants non ressortissants de l'UMOA, une période dérogatoire de six ans est accordée afin de préparer la relève. Ce délai constitue une fenêtre stratégique pour les groupes bancaires, qui doivent anticiper la transmission des responsabilités. L'enjeu est de structurer le développement des talents internes pour identifier et former les futurs leaders, évitant ainsi des recrutements précipités dans un marché où les profils qualifiés seront très sollicités."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66417",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T08:44:00Z",
+   "writtenAt": "2026-12-17T09:00:31.249Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/umoa-6-ans-pour-preparer-la-releve-des-dirigeants-de-banques-et-detablissements-de-paiement_66417",
+    "title": "UMOA : 6 ans pour préparer la relève des dirigeants de banques et d’établissements de paiement"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66415",
@@ -3739,41 +3763,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/desert-to-power-205-millions-usd-mobilises-mais-le-defi-des-10-gw-solaires-reste-entier_66189",
     "title": "Desert to Power : 205 millions USD mobilisés, mais le défi des 10 GW solaires reste entier"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66188",
-   "title": "BRVM : repli de la cote régionale en plein lancement de l'OPV de Coris Bank Bénin",
-   "summary": "Après cinq journées consécutives dans le vert, la place boursière régionale a amorcé une pause ce lundi 7 décembre, plombée par des arbitrages et la baisse marquée de Sonatel.",
-   "body": [
-    "La dynamique positive observée récemment à la Bourse régionale des valeurs mobilières s'est interrompue en ce début de semaine. Le marché a enregistré un repli d'ensemble, avec 25 actions orientées à la baisse contre 16 titres en hausse. En conséquence, le BRVM-Composite a reculé de 0,55 % à 485,85 points, tandis que le BRVM-30 a lâché 0,70 % à 235,42 points et l'indice BRVM-Prestige s'est replié de 0,53 % à 181,98 points.",
-    "Cette inflexion coïncide avec le démarrage des souscriptions à l'offre publique de vente de Coris Bank International Bénin, prévues du 7 au 11 décembre, incitant certains intervenants à céder des titres pour se procurer de la liquidité. Ce mouvement s'est trouvé renforcé par le repli de la valeur Sonatel Sénégal, dont la perte de 100 milliards FCFA de capitalisation boursière a fortement pesé sur la tendance.",
-    "Parmi les plus forts reculs de la session, Bernabé CI a essuyé le repli le plus net (-6,38 % à 1 760 FCFA), suivie par Africa Global Logistics CI (-4,08 % à 2 350 FCFA) et CIE CI (-3,12 % à 4 505 FCFA). En revanche, Unilever CI s'est distinguée du côté des hausses (+7,50 % à 43 000 FCFA), devançant Oragroup Togo (+7,46 % à 2 665 FCFA) et Filtisac CI (+4,90 % à 1 500 FCFA).",
-    "Au terme de la journée, le volume global des transactions a atteint 1,08 milliard FCFA, témoignant de la prudence des investisseurs. Sonatel Sénégal a dominé les échanges en captant 297,5 millions FCFA, soit 27,52 % de l'activité totale du marché."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66188",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T16:14:00Z",
-   "writtenAt": "2026-12-07T16:31:10.732Z",
-   "symbols": [
-    "BNBC",
-    "CBIBF",
-    "CIEC",
-    "FTSC",
-    "ORGT",
-    "SDSC",
-    "SNTS",
-    "UNLC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-l-opv-de-coris-bank-benin-freine-la-dynamique-de-reprise-du-marche_66188",
-    "title": "BRVM : L'OPV de Coris Bank Bénin freine la dynamique de reprise du marché"
    },
    "rewritten": true
   }

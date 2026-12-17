@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-17T08:45:23.646Z",
+ "updatedAt": "2026-12-17T09:00:31.249Z",
  "items": [
+  {
+   "id": "sika-66417",
+   "title": "UMOA : 6 ans pour préparer la relève des dirigeants de banques et d’établissements de paiement",
+   "summary": "Le compte à rebours est lancé pour les banques et les établissements de paiement de l'Union monétaire ouest-africaine (...",
+   "url": "https://www.sikafinance.com/marches/umoa-6-ans-pour-preparer-la-releve-des-dirigeants-de-banques-et-detablissements-de-paiement_66417",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T08:44:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-mfpk6q",
    "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
@@ -4312,20 +4326,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-27T08:00:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65984",
-   "title": "Côte d’Ivoire : Ces 10 plus grandes entreprises ayant dépassé pour la 1ère fois les 100 milliards FCFA de chiffre d’affaires en 2025",
-   "summary": "Entre infrastructures, agro-industrie, distribution et jeux en ligne, un nouveau groupe d'entreprises s'installe dans l...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-ces-10-plus-grandes-entreprises-ayant-depasse-pour-la-1ere-fois-les-100-milliards-fcfa-de-chiffre-daffaires-en-2025_65984",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-26T18:00:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

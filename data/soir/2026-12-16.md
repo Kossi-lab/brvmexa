@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 16 décembre 2026
 
-> Script généré automatiquement le 2026-12-17 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (578 mots).
+> Script généré automatiquement le 2026-12-17 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (475 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 16 décembre 2026.
 Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
 Tractafric Motors CI signe la meilleure performance du jour.
-Et à la une : BRVM : Essoufflement du rebond boursier et performance notable de FILTISAC.
+Et dans l’actualité : UMOA : les banques disposent de six ans pour adapter leur gouvernance.
 
 ## 0:30 · La séance
 
@@ -32,13 +32,9 @@ La valeur la plus échangée du jour est Sonatel, avec 76 705 titres, à 3 800 f
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : BRVM : Essoufflement du rebond boursier et performance notable de FILTISAC.
-Après une dynamique positive, le marché financier régional marque un temps d'arrêt ce 14 décembre 2026. Dans ce contexte de repli général, le titre FILTISAC parvient à se démarquer en évoluant à contre-courant.
-Le BRVM-Composite, qui reflète la tendance globale du marché, s'établit désormais à 483,08 points, accusant un repli de 1,12 %. Le BRVM-30, qui regroupe les trente valeurs les plus actives, suit une trajectoire similaire avec une baisse de 1,16 %, s'affichant à 234,31 points.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
+UMOA : les banques disposent de six ans pour adapter leur gouvernance. À compter du 1er janvier 2027, de nouvelles règles bancaires imposeront une transition vers une gouvernance locale renforcée au sein des établissements financiers de l'UMOA.
 La BOAD injecte 100 milliards FCFA pour soutenir les infrastructures et l'énergie dans l'UEMOA. Réuni le 16 décembre, le conseil d'administration de la BOAD a validé une enveloppe de 100 milliards FCFA destinée à des projets publics et privés au sein de l'espace UEMOA.
-Côte d'Ivoire : Le CEPICI laisse place à une nouvelle structure pour les investissements. Le gouvernement ivoirien a acté la dissolution du CEPICI au profit d'un nouvel établissement public doté d'une autonomie accrue pour dynamiser l'investissement privé.
 
 ## 3:15 · Le mot de la fin
 
