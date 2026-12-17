@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T07:00:33.664Z",
+ "updatedAt": "2026-12-17T07:15:21.061Z",
  "items": [
   {
    "id": "gn-mfpk6q",
@@ -1251,20 +1251,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1ej1pcr",
-   "title": "Célébration du 30è anniversaire de la BRVM : L’Antenne Nationale de Bourse du Niger organise une journée portes ouvertes à Niamey",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaFpUeVZDQmJVbzhWY3Y4NWRZOVdRRE9haTBScDJoM2lPdVIzTFFEUzdaZXBqNkZkczVJZHRSYVMzblhFd1ZhaEdjVzExRUFSdF9QZlFVUVBDejREWUpId3dWamUtSFFZU1RZV3F6NTRYUnVXem9QZm9IbVN1NGNfT3M5ZUNaWmNpbklWOVA0SjV3OXpNenF5Qm04NktPY1pYR19TbEtOOERpbTE1REo4OWNFa2VLY1I0ODc2TWxIWlowZlBqQTNLYkJnM2VaQnhocVNPNl9UTldsRkFVMm55ZGhPU2dGQQ?oc=5",
-   "image": null,
-   "source": "Le Sahel.org",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-10T16:55:06.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "sika-66280",
    "title": "BRVM : Sonatel pèse sur les indices, Coris Bank BF concentre près de la moitié des échanges",
    "summary": "Les vendeurs ont légèrement repris l'avantage à la BRVM ce jeudi 10 décembre, entraînant un repli généralisé des ...",
@@ -1434,6 +1420,20 @@
    "symbols": [
     "ORGT"
    ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1ej1pcr",
+   "title": "Célébration du 30è anniversaire de la BRVM : L’Antenne Nationale de Bourse du Niger organise une journée portes ouvertes à Niamey",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaFpUeVZDQmJVbzhWY3Y4NWRZOVdRRE9haTBScDJoM2lPdVIzTFFEUzdaZXBqNkZkczVJZHRSYVMzblhFd1ZhaEdjVzExRUFSdF9QZlFVUVBDejREWUpId3dWamUtSFFZU1RZV3F6NTRYUnVXem9QZm9IbVN1NGNfT3M5ZUNaWmNpbklWOVA0SjV3OXpNenF5Qm04NktPY1pYR19TbEtOOERpbTE1REo4OWNFa2VLY1I0ODc2TWxIWlowZlBqQTNLYkJnM2VaQnhocVNPNl9UTldsRkFVMm55ZGhPU2dGQQ?oc=5",
+   "image": null,
+   "source": "Le Sahel.org",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T08:48:17.000Z",
+   "symbols": [],
    "status": "done",
    "tries": 1
   },
