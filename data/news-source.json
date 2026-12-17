@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T19:30:34.602Z",
+ "updatedAt": "2026-12-17T19:45:40.460Z",
  "items": [
   {
    "id": "sika-66435",
@@ -130,22 +130,6 @@
    "tries": 1
   },
   {
-   "id": "gn-wlw5cj",
-   "title": "Coris Bank International (CBIBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-17T12:14:35.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
    "id": "sika-66426",
    "title": "Côte d’Ivoire : 7 nouveaux permis de recherche minière accordés à 3 sociétés",
    "summary": "La Côte d'Ivoire renforce son dispositif d'exploration minière avec l'octroi de sept nouveaux permis de recherche...",
@@ -227,22 +211,6 @@
    "publishedAt": "2026-12-17T08:44:00Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-mfpk6q",
-   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-16T21:25:21.000Z",
-   "symbols": [
-    "SGBC"
-   ],
-   "status": "skip",
    "tries": 1
   },
   {
@@ -386,22 +354,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-16T11:17:25.000Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "sika-66394",
@@ -4328,6 +4280,52 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1x5tkjz",
+   "title": "BRVM : 4,9 milliards $ de capitalisation perdus en dix séances de baisse",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdHF0dGlZUkt3bVhmSWl1YlBNNHlZUm9IUWxaRnhOV3Fock5IRFEtMVl3NkMtX2xKY3hOcVFPSk5MUjhHVUZiZDZMbVc5dDRLZmJ6VWtQdHFOT25tQzdxRjBSdVF5YmFGUW5FaW9VenVoS3pVdjFFcnlhV1oza3NYTldOVzdIaE01bnpLSTZSX1EySnBnNFF0S21XOFBYQVBvM3hWeXNvb3FQZ0Y0dG1tSUFZSWp4dzAxaFJoRjZuLXVtS01McHdN?oc=5",
+   "image": null,
+   "source": "AGENCE ECOFIN",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-27T08:00:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-1dlcrta",
+   "title": "Coris Bank International Lance Deux IPO Sur La BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMkVtZkFxMjE3bl9Jd25ZcXYwRk9KMHdET0h0NW8zeWNncVIyNlVTTWlGQ0lUVWxlM1hNUmFwb3lpZEZPWDRuUXRFcDNtZ2VsX2ZPUkRTdkxzX0hDOUo4R1p1QkFQSDRlVHJMVWU1MUdGSnB3cU1LcHRrdnc5WGoybWZNZ01MeFA1MTdNb01kYTdVLURiaWJjc3htQjhpOUtm?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-26T08:00:00.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-i40t2e",
+   "title": "BRVM : Coris Holding ramènera sa participation à 64,6 % après l’OPV de Coris Bank CI",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQVpaTFJaa3BsMDR6NElvalBDQVZ6R3M4YXI0UE9VaTJRMUZtQ0R4TGdjMEdTVno4R1ZKSjlMWV9LQ1hOR3hBd2dfM1I5akp6eURWQU5ueE91RE10VXVZVzRfRWRKX3U5YjV6ZTB1bzhVcVB2clJxX1dtbjFBdl9uVEMyTmVDbUVfby1SM0MyLWluNWZOWHd0Slh5dGRhbElCZ0VSY2EtWHM4cG96V1Nha1F0cmQ1dXdYdHZnbzJZRmtKUGhXOEZyMmxEN19wbzNqcmZELWJQYw?oc=5",
+   "image": null,
+   "source": "AGENCE ECOFIN",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-23T08:00:00.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "new",
+   "tries": 0
   }
  ]
 }
