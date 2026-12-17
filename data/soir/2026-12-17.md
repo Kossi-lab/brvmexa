@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 17 décembre 2026
 
-> Script généré automatiquement le 2026-12-17 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (600 mots).
+> Script généré automatiquement le 2026-12-17 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,1 minutes (613 mots).
 
 ## 0:00 · Générique
 
@@ -17,9 +17,9 @@ Et à la une : SOLIBRA CI : Une croissance commerciale solide mais des marges so
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en hausse de 0,07 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en hausse de 0,04 %.
 Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en hausse de 0,3 %.
-Sur l’ensemble de la séance, 9 actions ont progressé, 26 ont reculé et 13 sont restées stables.
+Sur l’ensemble de la séance, 9 actions ont progressé, 29 ont reculé et 10 sont restées stables.
 Côté activité, environ 233 millions de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 1,0 %, tandis que les Industriels ferme la marche, en baisse de 1,9 %.
 
@@ -27,8 +27,9 @@ Du côté des secteurs, meilleur score pour les Télécommunications, en hausse 
 
 Dans le haut du tableau, Solibra CI gagne 5,3 % à 39 495 francs CFA.
 Suivent Sicable CI, en hausse de 5,2 %, et CFAO Motors CI, en hausse de 3,4 %.
-En bas du tableau, BICI Côte d’Ivoire cède 5,9 %, NEI-CEDA CI 5,4 % et Africa Global Logistics CI 4,4 %.
-La valeur la plus échangée du jour est Sonatel, avec 16 433 titres, à 3 875 francs CFA, en hausse de 2,0 %.
+En bas du tableau, Tractafric Motors CI cède 6,1 %, BICI Côte d’Ivoire 5,9 % et TotalEnergies Marketing CI 5,4 %.
+La valeur la plus échangée du jour est Sonatel, avec 16 853 titres, à 3 875 francs CFA, en hausse de 2,0 %.
+À noter aussi : BICI Côte d’Ivoire, très échangée, recule de 5,9 %.
 
 ## 2:00 · L’actualité du jour
 
