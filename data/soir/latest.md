@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 17 décembre 2026
 
-> Script généré automatiquement le 2026-12-17 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,1 minutes (613 mots).
+> Script généré automatiquement le 2026-12-17 à 11:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (600 mots).
 
 ## 0:00 · Générique
 
@@ -17,19 +17,18 @@ Et à la une : SOLIBRA CI : Une croissance commerciale solide mais des marges so
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en hausse de 0,04 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en hausse de 0,3 %.
-Sur l’ensemble de la séance, 9 actions ont progressé, 29 ont reculé et 10 sont restées stables.
-Côté activité, environ 233 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 1,0 %, tandis que les Industriels ferme la marche, en baisse de 1,9 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 482 points, en baisse de 0,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,03 %, et le BRVM Prestige en baisse de 0,1 %.
+Sur l’ensemble de la séance, 6 actions ont progressé, 33 ont reculé et 9 sont restées stables.
+Côté activité, environ 267 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,9 %, tandis que les Services publics ferme la marche, en baisse de 3,4 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Solibra CI gagne 5,3 % à 39 495 francs CFA.
 Suivent Sicable CI, en hausse de 5,2 %, et CFAO Motors CI, en hausse de 3,4 %.
-En bas du tableau, Tractafric Motors CI cède 6,1 %, BICI Côte d’Ivoire 5,9 % et TotalEnergies Marketing CI 5,4 %.
-La valeur la plus échangée du jour est Sonatel, avec 16 853 titres, à 3 875 francs CFA, en hausse de 2,0 %.
-À noter aussi : BICI Côte d’Ivoire, très échangée, recule de 5,9 %.
+En bas du tableau, Onatel Burkina Faso cède 6,5 %, Tractafric Motors CI 6,1 % et BICI Côte d’Ivoire 5,9 %.
+La valeur la plus échangée du jour est Sonatel, avec 17 024 titres, à 3 875 francs CFA, en hausse de 2,0 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -38,8 +37,8 @@ Au terme des neuf premiers mois de 2026, SOLIBRA affiche une progression de 10,9
 Cette performance opérationnelle se traduit directement dans les comptes : le chiffre d'affaires s'établit à 264,66 milliards FCFA, soit une hausse de 10,9 %. Cette augmentation de près de 26 milliards FCFA de revenus confirme la capacité de l'entreprise à capter une demande croissante pour ses produits.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Énergie : un projet de centrale à biomasse de 25 MW validé à Boundiali. Le gouvernement ivoirien a déclaré d'utilité publique un terrain de 20 hectares à Boundiali pour la construction d'une future centrale thermique utilisant les résidus de coton.
 Sénégal : L'État s'associe à l'IFC pour lancer le projet solaire Sunu Jant de 150 MW. Le Sénégal a officialisé un partenariat avec la Société Financière Internationale pour développer une centrale solaire photovoltaïque de 150 MW, pilier de la stratégie énergétique nationale à l'horizon 2029.
-Nigeria : La BAD débloque 400 millions USD pour l'électrification rurale. La Banque africaine de développement a approuvé un financement de 400 millions de dollars pour améliorer l'accès à l'électricité de 7,5 millions de Nigérians via le programme « Desert to Power ».
 
 ## 3:15 · Le mot de la fin
 

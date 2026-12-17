@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-17T10:45:27.121Z",
+ "updatedAt": "2026-12-17T11:00:26.799Z",
  "items": [
+  {
+   "id": "sika-66424",
+   "title": "Côte d'Ivoire : Une centrale à biomasse de coton de 25 MW projetée à Boundiali",
+   "summary": "La Côte d'Ivoire entend tirer davantage profit de sa production agricole pour renforcer son approvisionnement en ...",
+   "url": "https://www.sikafinance.com/marches/cote-d-ivoire-une-centrale-a-biomasse-de-coton-de-25-mw-projetee-a-boundiali_66424",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T10:26:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66422",
    "title": "Sénégal : Un partenariat noué avec IFC pour la réalisation d’une centrale solaire photovoltaïque de 150 MW",
@@ -4312,20 +4326,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-27T09:53:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65989",
-   "title": "Sénégal : Inauguration de la 3e mine industrielle d’or du pays, dotée d’un investissement de 270 milliards FCFA",
-   "summary": "Le Sénégal dispose désormais de trois mines industrielles d'or. Cela, grâce à l'entrée en exploitation du site de...",
-   "url": "https://www.sikafinance.com/marches/senegal-inauguration-de-la-3e-mine-industrielle-dor-du-pays-dotee-dun-investissement-de-270-milliards-fcfa_65989",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-27T08:50:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

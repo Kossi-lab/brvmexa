@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T10:45:27.123Z",
+ "updatedAt": "2026-12-17T11:00:26.801Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66424",
+   "title": "Énergie : un projet de centrale à biomasse de 25 MW validé à Boundiali",
+   "summary": "Le gouvernement ivoirien a déclaré d'utilité publique un terrain de 20 hectares à Boundiali pour la construction d'une future centrale thermique utilisant les résidus de coton.",
+   "body": [
+    "Le projet ECOSTAR, d'une capacité de 25 MW, franchit une étape clé avec la sécurisation d'un foncier de 20 hectares dans le nord du pays. Ce site transformera les déchets issus de la culture cotonnière en électricité, s'inscrivant dans la stratégie nationale de valorisation des sous-produits agricoles. L'investissement est estimé à 31,3 milliards FCFA pour une production annuelle prévue de 213 GWh, avec une mise en service envisagée pour 2030.",
+    "Cette initiative complète le déploiement de la filière biomasse en Côte d'Ivoire, marquée par l'inauguration récente de la centrale BIOVEA à Ayébo. Avec une capacité cumulée de 71 MW une fois ECOSTAR opérationnel, le pays poursuit son objectif de diversification énergétique. CI-ENERGIES prévoit d'ailleurs le développement de dix unités supplémentaires à l'horizon 2030, visant une capacité totale de 265 MW pour renforcer la sécurité électrique nationale."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66424",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T10:26:00Z",
+   "writtenAt": "2026-12-17T11:00:26.798Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-d-ivoire-une-centrale-a-biomasse-de-coton-de-25-mw-projetee-a-boundiali_66424",
+    "title": "Côte d'Ivoire : Une centrale à biomasse de coton de 25 MW projetée à Boundiali"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66422",
@@ -3737,31 +3761,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/sextorsion-migration-clandestine-protection-des-mineurs-meta-et-tiktok-a-lepreuve-de-la-regulation_66192",
     "title": "Sextorsion, migration clandestine, protection des mineurs : Meta et TikTok à l’épreuve de la régulation"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66191",
-   "title": "Le Nigeria adopte de nouvelles règles fiscales pour le pouvoir d'achat et le numérique",
-   "summary": "Le gouvernement nigérian introduit des allègements fiscaux pour les ménages et taxe les plateformes numériques étrangères à partir du 1er janvier.",
-   "body": [
-    "Sous l'impulsion du président Bola Tinubu et du ministre des Finances Taiwo Oyedele, le Nigeria s'apprête à appliquer de nouvelles réglementations fiscales dès le 1er janvier prochain. Signées fin novembre, ces mesures visent à soutenir le pouvoir d'achat tout en augmentant les recettes de l'État.",
-    "Le volet social et économique prévoit d'exonérer de TVA les denrées alimentaires, les médicaments, les fournitures scolaires, les engrais, les semences ainsi que divers services de transport et billets d'avion. Des incitations fiscales sont également prévues pour les transports aériens et maritimes commerciaux, ainsi que pour les véhicules propres et les équipements d'énergies renouvelables.",
-    "En parallèle, la réforme cible les géants du web étrangers. Les firmes technologiques réalisant un chiffre d'affaires d'au moins 100 millions de nairas (environ 73 438 dollars) auprès des utilisateurs locaux devront désormais s'enregistrer et payer leurs impôts au Nigeria, rétablissant ainsi l'équité avec les sociétés locales."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66191",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T17:03:00Z",
-   "writtenAt": "2026-12-07T17:30:49.997Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/le-nigeria-mise-sur-des-allegements-fiscaux-pour-reduire-le-cout-de-la-vie-et-taxe-les-geants-du-numerique_66191",
-    "title": "Le Nigeria mise sur des allègements fiscaux pour réduire le coût de la vie et taxe les géants du numérique"
    },
    "rewritten": true
   }
