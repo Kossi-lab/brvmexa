@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-17T13:15:18.948Z",
+ "updatedAt": "2026-12-17T13:15:54.372Z",
  "sessionDate": "2026-12-17",
  "sessionTime": "13:01",
  "source": "brvm.org",
  "transactionsValue": 702215020,
  "capitalisationActions": 18646913279081,
  "capitalisationBonds": 13489680484006,
- "advancing": 2,
- "declining": 36,
- "unchanged": 10,
- "totalVolume": 356331,
+ "advancing": 4,
+ "declining": 32,
+ "unchanged": 12,
+ "totalVolume": 364748,
  "gainers": [
   {
    "symbol": "CIEC",
    "shortName": "CIE Côte d’Ivoire",
    "close": 4500,
    "change": 4.65,
-   "volume": 12071
+   "volume": 12085
   },
   {
    "symbol": "CABC",
@@ -24,6 +24,20 @@
    "close": 2500,
    "change": 4.17,
    "volume": 186
+  },
+  {
+   "symbol": "SIBC",
+   "shortName": "Société Ivoirienne de Banque",
+   "close": 7250,
+   "change": 2.04,
+   "volume": 8767
+  },
+  {
+   "symbol": "TTLC",
+   "shortName": "TotalEnergies Marketing CI",
+   "close": 2845,
+   "change": 1.61,
+   "volume": 8457
   }
  ],
  "losers": [
@@ -32,28 +46,14 @@
    "shortName": "Onatel Burkina Faso",
    "close": 2580,
    "change": -7.36,
-   "volume": 5938
+   "volume": 6182
   },
   {
    "symbol": "NEIC",
    "shortName": "NEI-CEDA CI",
    "close": 1470,
    "change": -7.26,
-   "volume": 302
-  },
-  {
-   "symbol": "TTLC",
-   "shortName": "TotalEnergies Marketing CI",
-   "close": 2600,
-   "change": -7.14,
-   "volume": 8437
-  },
-  {
-   "symbol": "SDCC",
-   "shortName": "SODECI",
-   "close": 10805,
-   "change": -6,
-   "volume": 104
+   "volume": 360
   },
   {
    "symbol": "BICC",
@@ -61,6 +61,20 @@
    "close": 26700,
    "change": -5.15,
    "volume": 285
+  },
+  {
+   "symbol": "UNXC",
+   "shortName": "Uniwax CI",
+   "close": 1665,
+   "change": -5.13,
+   "volume": 2834
+  },
+  {
+   "symbol": "NSBC",
+   "shortName": "NSIA Banque CI",
+   "close": 16100,
+   "change": -4.85,
+   "volume": 448
   }
  ],
  "mostActive": [
@@ -69,35 +83,35 @@
    "shortName": "Sonatel",
    "close": 3800,
    "change": 0,
-   "volume": 49607
+   "volume": 50501
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
-   "close": 13900,
-   "change": -0.71,
-   "volume": 4446
-  },
-  {
-   "symbol": "BBGC",
-   "shortName": "Bridge Bank Group CI",
-   "close": 7900,
-   "change": -1.86,
-   "volume": 7312
+   "close": 14000,
+   "change": 0,
+   "volume": 6949
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
-   "close": 7000,
-   "change": -1.48,
-   "volume": 8215
+   "close": 7250,
+   "change": 2.04,
+   "volume": 8767
+  },
+  {
+   "symbol": "BBGC",
+   "shortName": "Bridge Bank Group CI",
+   "close": 8000,
+   "change": -0.62,
+   "volume": 7448
   },
   {
    "symbol": "CIEC",
    "shortName": "CIE Côte d’Ivoire",
    "close": 4500,
    "change": 4.65,
-   "volume": 12071
+   "volume": 12085
   }
  ]
 }
