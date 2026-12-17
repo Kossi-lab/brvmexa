@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T00:30:29.311Z",
+ "updatedAt": "2026-12-17T00:45:29.543Z",
  "items": [
   {
    "id": "sika-66415",
@@ -204,20 +204,6 @@
    "tries": 2
   },
   {
-   "id": "gn-22px9t",
-   "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
-   "image": null,
-   "source": "L'economiste du faso",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-16T10:38:46.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "sika-66390",
    "title": "Afrique subsaharienne : La discipline budgétaire, un levier décisif pour l’efficacité de la politique monétaire",
    "summary": "La lutte contre l'inflation ne se joue pas uniquement dans les salles de marché des banques centrales. En Afrique subsa...",
@@ -241,6 +227,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-16T10:34:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-22px9t",
+   "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
+   "image": null,
+   "source": "L'economiste du faso",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-16T09:59:13.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
