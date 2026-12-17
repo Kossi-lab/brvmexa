@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-17T12:00:20.646Z",
+ "updatedAt": "2026-12-17T12:03:24.112Z",
  "sessionDate": "2026-12-17",
- "sessionTime": "11:45",
+ "sessionTime": "12:01",
  "source": "brvm.org",
- "transactionsValue": 558886314,
- "capitalisationActions": 18620581076128,
+ "transactionsValue": 567731507,
+ "capitalisationActions": 18717808282853,
  "capitalisationBonds": 13489680484006,
- "advancing": 6,
- "declining": 34,
- "unchanged": 8,
- "totalVolume": 235605,
+ "advancing": 4,
+ "declining": 35,
+ "unchanged": 9,
+ "totalVolume": 275674,
  "gainers": [
   {
    "symbol": "CIEC",
    "shortName": "CIE Côte d’Ivoire",
    "close": 4500,
    "change": 4.65,
-   "volume": 7945
+   "volume": 7947
   },
   {
    "symbol": "CABC",
@@ -30,7 +30,7 @@
    "shortName": "Société Ivoirienne de Banque",
    "close": 7285,
    "change": 2.53,
-   "volume": 7906
+   "volume": 7976
   },
   {
    "symbol": "SMBC",
@@ -38,13 +38,6 @@
    "close": 17650,
    "change": 0.86,
    "volume": 62
-  },
-  {
-   "symbol": "BNBC",
-   "shortName": "Bernabé CI",
-   "close": 1805,
-   "change": 0.84,
-   "volume": 3
   }
  ],
  "losers": [
@@ -53,7 +46,7 @@
    "shortName": "Onatel Burkina Faso",
    "close": 2580,
    "change": -7.36,
-   "volume": 4704
+   "volume": 4746
   },
   {
    "symbol": "TTLC",
@@ -70,55 +63,55 @@
    "volume": 270
   },
   {
+   "symbol": "UNXC",
+   "shortName": "Uniwax CI",
+   "close": 1660,
+   "change": -5.41,
+   "volume": 2119
+  },
+  {
    "symbol": "LNBB",
    "shortName": "Loterie Nationale du Bénin",
    "close": 3510,
    "change": -5.14,
    "volume": 2192
-  },
-  {
-   "symbol": "SPHC",
-   "shortName": "SAPH CI",
-   "close": 7300,
-   "change": -5.07,
-   "volume": 2801
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3705,
-   "change": -2.5,
-   "volume": 45618
+   "close": 3800,
+   "change": 0,
+   "volume": 46031
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
    "close": 7285,
    "change": 2.53,
-   "volume": 7906
+   "volume": 7976
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
-   "close": 13915,
-   "change": -0.61,
-   "volume": 3964
+   "close": 13920,
+   "change": -0.57,
+   "volume": 3974
   },
   {
    "symbol": "CIEC",
    "shortName": "CIE Côte d’Ivoire",
    "close": 4500,
    "change": 4.65,
-   "volume": 7945
+   "volume": 7947
   },
   {
    "symbol": "BOAC",
    "shortName": "BOA Côte d’Ivoire",
    "close": 11250,
    "change": -0.22,
-   "volume": 2485
+   "volume": 2495
   }
  ]
 }
