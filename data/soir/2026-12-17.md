@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 17 décembre 2026
 
-> Script généré automatiquement le 2026-12-17 à 14:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (603 mots).
+> Script généré automatiquement le 2026-12-17 à 15:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (601 mots).
 
 ## 0:00 · Générique
 
@@ -17,11 +17,11 @@ Et à la une : SOLIBRA CI : Une croissance commerciale solide mais des marges so
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en baisse de 0,8 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,6 %, et le BRVM Prestige en baisse de 0,5 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 476 points, en baisse de 1,4 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 1,3 %, et le BRVM Prestige en baisse de 1,2 %.
 Sur l’ensemble de la séance, 4 actions ont progressé, 33 ont reculé et 11 sont restées stables.
-Côté activité, environ 869 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,2 %, tandis que les Services financiers ferme la marche, en baisse de 1,8 %.
+Côté activité, environ 973 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,1 %, tandis que les Services publics ferme la marche, en baisse de 6,7 %.
 
 ## 1:15 · Le palmarès
 
