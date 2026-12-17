@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-17T12:45:18.541Z",
+ "updatedAt": "2026-12-17T12:45:53.489Z",
  "sessionDate": "2026-12-17",
  "sessionTime": "12:30",
  "source": "brvm.org",
- "transactionsValue": 671602869,
- "capitalisationActions": 18642906698353,
+ "transactionsValue": 681491471,
+ "capitalisationActions": 18640037914903,
  "capitalisationBonds": 13489680484006,
- "advancing": 3,
+ "advancing": 2,
  "declining": 36,
- "unchanged": 9,
- "totalVolume": 328309,
+ "unchanged": 10,
+ "totalVolume": 336040,
  "gainers": [
   {
    "symbol": "CABC",
@@ -24,13 +24,6 @@
    "close": 2845,
    "change": 1.61,
    "volume": 4437
-  },
-  {
-   "symbol": "SIBC",
-   "shortName": "Société Ivoirienne de Banque",
-   "close": 7150,
-   "change": 0.63,
-   "volume": 8180
   }
  ],
  "losers": [
@@ -39,7 +32,7 @@
    "shortName": "Onatel Burkina Faso",
    "close": 2580,
    "change": -7.36,
-   "volume": 5306
+   "volume": 5722
   },
   {
    "symbol": "NEIC",
@@ -49,18 +42,18 @@
    "volume": 302
   },
   {
+   "symbol": "SDCC",
+   "shortName": "SODECI",
+   "close": 10805,
+   "change": -6,
+   "volume": 104
+  },
+  {
    "symbol": "BICC",
    "shortName": "BICI Côte d’Ivoire",
    "close": 26500,
    "change": -5.86,
    "volume": 270
-  },
-  {
-   "symbol": "UNXC",
-   "shortName": "Uniwax CI",
-   "close": 1660,
-   "change": -5.41,
-   "volume": 2709
   },
   {
    "symbol": "CIEC",
@@ -74,9 +67,9 @@
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3760,
-   "change": -1.05,
-   "volume": 48410
+   "close": 3800,
+   "change": 0,
+   "volume": 48821
   },
   {
    "symbol": "ECOC",
@@ -86,18 +79,18 @@
    "volume": 4439
   },
   {
-   "symbol": "SIBC",
-   "shortName": "Société Ivoirienne de Banque",
-   "close": 7150,
-   "change": 0.63,
-   "volume": 8180
-  },
-  {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
    "close": 8000,
    "change": -0.62,
-   "volume": 7204
+   "volume": 7237
+  },
+  {
+   "symbol": "SIBC",
+   "shortName": "Société Ivoirienne de Banque",
+   "close": 7000,
+   "change": -1.48,
+   "volume": 8215
   },
   {
    "symbol": "CIEC",
