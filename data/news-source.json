@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-17T22:30:30.753Z",
+ "updatedAt": "2026-12-17T22:45:21.040Z",
  "items": [
+  {
+   "id": "gn-c25ulg",
+   "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWnZodnlzMzFOTjBpZDZnTGMwcTlQcndqaF9mbWlNN053QkRMRUlZMGtHUFVaM3Q2RGNQc3RjNzBXdk5VR2Y5OFgta0lidndUdGw5X3hMNUJKaXh1ejhtNkZkUXM1QQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-17T19:49:07.000Z",
+   "symbols": [
+    "NSBC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66435",
    "title": "La RDC se rapproche des financements de l’agence américaine Millennium Challenge Corporation",
@@ -4312,20 +4328,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1x5tkjz",
-   "title": "BRVM : 4,9 milliards $ de capitalisation perdus en dix séances de baisse",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdHF0dGlZUkt3bVhmSWl1YlBNNHlZUm9IUWxaRnhOV3Fock5IRFEtMVl3NkMtX2xKY3hOcVFPSk5MUjhHVUZiZDZMbVc5dDRLZmJ6VWtQdHFOT25tQzdxRjBSdVF5YmFGUW5FaW9VenVoS3pVdjFFcnlhV1oza3NYTldOVzdIaE01bnpLSTZSX1EySnBnNFF0S21XOFBYQVBvM3hWeXNvb3FQZ0Y0dG1tSUFZSWp4dzAxaFJoRjZuLXVtS01McHdN?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }

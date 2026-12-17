@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T22:30:30.756Z",
+ "updatedAt": "2026-12-17T22:45:21.043Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-c25ulg",
+   "title": "Actualité de la valeur Nsia Banque Côte d'Ivoire sur le marché boursier",
+   "summary": "La rédaction fait le point sur la situation de la société Nsia Banque Côte d'Ivoire cotée à la Bourse régionale des valeurs mobilières.",
+   "body": [
+    "La valeur Nsia Banque Côte d'Ivoire, identifiée sous le mnémonique NSBC, fait l'objet d'un suivi au sein de la Bourse régionale des valeurs mobilières (BRVM).",
+    "Cette note intervient dans un contexte de mise à jour des informations relatives aux sociétés cotées sur le marché financier régional en cette fin d'année 2026."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-c25ulg",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-17T19:49:07.000Z",
+   "writtenAt": "2026-12-17T22:45:21.039Z",
+   "symbols": [
+    "NSBC"
+   ],
+   "origin": {
+    "name": "Dabafinance",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWnZodnlzMzFOTjBpZDZnTGMwcTlQcndqaF9mbWlNN053QkRMRUlZMGtHUFVaM3Q2RGNQc3RjNzBXdk5VR2Y5OFgta0lidndUdGw5X3hMNUJKaXh1ejhtNkZkUXM1QQ?oc=5",
+    "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66435",
@@ -3743,30 +3769,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cybersecurite-bancaire-dans-lumoa-quelle-autorite-pour-le-rssi-quelle-protection-pour-le-client-_66218",
     "title": "Cybersécurité bancaire dans l’UMOA : Quelle autorité pour le RSSI, quelle protection pour le client ?"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-ut5vww",
-   "title": "La BRVM et la SA2IF renforcent les compétences des journalistes financiers",
-   "summary": "Une initiative conjointe de la BRVM et de la SA2IF vise à former les professionnels des médias pour optimiser l'information boursière.",
-   "body": [
-    "Dans le but d'améliorer la qualité de l'information financière dans la région, la Bourse régionale des valeurs mobilières (BRVM) s'est associée à la SA2IF pour mener une action de formation auprès des journalistes.",
-    "Cette démarche pédagogique, relayée le 8 décembre 2026, cherche à donner aux professionnels de la presse les outils nécessaires pour décrypter plus efficacement les mécanismes et les actualités du marché boursier."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-ut5vww",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T13:12:51.000Z",
-   "writtenAt": "2026-12-08T17:15:39.277Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sidwaya",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS1BmMEo0dXJlVmNUUEhqblFreFc5SnNhMmlfdnZUUERYbWRmVEp3bGQ0SXdBMzNzcEtORHdIMG5KR2V6OW9qYlFNWHRyM2FnSklsZUFpbm1WTWhWUDFQMjQtbHoyNGdsWmZmUWVVTm9ZbkZJUW5zQWd2S05FcUFSX0RIcnpPaTlhaW1rTThac0VBakJfTW5PX25VYXBHVFZCYzlVOFRaUzk2ZFJNaW5VODl6akJYZnBoMVo0?oc=5",
-    "title": "Quotidien SidwayaMarché boursier : la SA2IF et la BRVM outillent des journalistes pour mieux informer"
    },
    "rewritten": true
   }
