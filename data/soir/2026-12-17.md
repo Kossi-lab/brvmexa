@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 17 décembre 2026
 
-> Script généré automatiquement le 2026-12-17 à 09:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (450 mots).
+> Script généré automatiquement le 2026-12-17 à 09:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (462 mots).
 
 ## 0:00 · Générique
 
@@ -19,6 +19,7 @@ Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 482 points, stable.
 Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
 Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
+Côté activité, environ 52 millions de francs CFA ont été échangés aujourd’hui.
 
 ## 1:15 · Le palmarès
 
