@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-17T17:45:25.094Z",
+ "updatedAt": "2026-12-17T18:00:34.272Z",
  "items": [
+  {
+   "id": "sika-66434",
+   "title": "Côte d’Ivoire : L’ANSUT étend le réseau de centres numériques jusque dans le Nord",
+   "summary": "L'Agence nationale du service universel des télécommunications/TIC (ANSUT) a inauguré, le lundi 14 décembre, le Centre ...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-lansut-etend-le-reseau-de-centres-numeriques-jusque-dans-le-nord_66434",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T17:47:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66433",
    "title": "NSIA Banque Côte d'Ivoire accompagne le Groupe DUVAL dans le financement de son développement en Côte d'Ivoire",
@@ -4311,20 +4325,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-27T17:57:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66008",
-   "title": "Côte d’Ivoire : Suisse, Chine, Pays-Bas… Comment évolue la carte des principaux partenaires commerciaux",
-   "summary": "La géographie commerciale ivoirienne connaît une recomposition notable. En 5 ans, la Suisse s'est imposée comme le...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-suisse-chine-pays-bas-comment-evolue-la-carte-des-principaux-partenaires-commerciaux_66008",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-11-27T17:52:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

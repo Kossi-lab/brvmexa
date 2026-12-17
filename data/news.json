@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T17:45:25.097Z",
+ "updatedAt": "2026-12-17T18:00:34.275Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66434",
+   "title": "L'ANSUT accélère le déploiement de ses centres numériques en Côte d'Ivoire",
+   "summary": "L'ANSUT renforce son maillage territorial avec l'ouverture de huit nouveaux centres d'innovation numérique, visant à réduire la fracture technologique et favoriser l'inclusion socioéconomique dans les zones rurales.",
+   "body": [
+    "Dans le cadre de sa campagne « ANSUT sur les territoires », l'Agence nationale du service universel des télécommunications/TIC a inauguré plusieurs Centres d'innovation et de culture numérique (CICN). Après une étape à Ferkessédougou le 12 décembre, en présence du ministre Djibril Ouattara, un nouveau centre a été ouvert le 14 décembre au Lycée Moderne 1 d'Odienné. Ces infrastructures, déployées également à Kouto, Sakassou, Katiola, Bongouanou, Djékanou et Dabou, visent à offrir aux élèves un accès performant aux outils informatiques et à la recherche documentaire.",
+    "Ce déploiement s'inscrit dans le Plan stratégique 2026-2030 de l'agence, qui cherche à pallier le manque d'accès à Internet touchant près de 70 % des ménages ruraux. Pour le directeur général Gilles Thierry Beugré, ces centres constituent un levier d'équité essentiel pour le développement socioéconomique. Au-delà de l'équipement, l'initiative propose des formations gratuites aux populations locales afin de préparer la jeunesse aux mutations de l'économie mondiale et de garantir un accès universel aux services numériques."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66434",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T17:47:00Z",
+   "writtenAt": "2026-12-17T18:00:34.272Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-lansut-etend-le-reseau-de-centres-numeriques-jusque-dans-le-nord_66434",
+    "title": "Côte d’Ivoire : L’ANSUT étend le réseau de centres numériques jusque dans le Nord"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66433",
@@ -3743,30 +3767,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/burkina-lorpaillage-genere-1-877-milliards-fcfa-et-pres-de-372-000-emplois-en-2025_66212",
     "title": "Burkina : L’orpaillage génère 1 877 milliards FCFA et près de 372 000 emplois en 2025"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-xcecbr",
-   "title": "Le marché financier de Nairobi inaugure un nouvel ETF dédié au secteur bancaire",
-   "summary": "La place boursière de Nairobi lance un fonds indiciel coté (ETF) ciblant les valeurs bancaires, marquant une étape significative pour le développement des marchés financiers africains.",
-   "body": [
-    "Le 8 décembre 2026, la bourse de Nairobi a franchi une étape importante avec l'introduction d'un ETF bancaire. Ce nouvel instrument financier représente un test majeur pour l'attractivité et la maturité des produits boursiers sur le continent africain.",
-    "En se concentrant sur le secteur bancaire, ce fonds offre aux investisseurs une exposition diversifiée à travers un seul véhicule coté. Cette initiative est scrutée de près par les observateurs du marché, qui y voient une expérimentation grandeur nature pour l'avenir des ETF dans la région."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-xcecbr",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T11:07:17.000Z",
-   "writtenAt": "2026-12-08T11:15:23.933Z",
-   "symbols": [],
-   "origin": {
-    "name": "Africtelegraph",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMlJsODJaSGFTOGhUV2xnX3FfazluRHpYY2ptNDdpQnBWNVV6dURJSHJBUFV3NS15a1hqbFc5QUEyR0hMUnNUa3AyRGVHSEk0MHhiSGZVRjVXMkp5Vmk5Yl9vSUJTSTA5Ry1sM3lhT3B2US1yZlhKam1XSDJuZUoxakFwdWZIbFVQWWtXVHgzcFA2WEFqa2RjeW1yQkxhUQ?oc=5",
-    "title": "Nairobi lance un ETF bancaire, test grandeur nature pour l’Afrique"
    },
    "rewritten": true
   }
