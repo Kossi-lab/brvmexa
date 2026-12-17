@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T12:00:28.986Z",
+ "updatedAt": "2026-12-17T12:15:25.577Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66426",
+   "title": "Côte d’Ivoire : sept nouveaux permis de recherche minière attribués à trois entreprises",
+   "summary": "Le gouvernement ivoirien a validé l'octroi de sept permis d'exploration minière à la SODEMI, Vertu Metals et Ecominier, ciblant principalement l'or, le fer, l'ilménite et le manganèse.",
+   "body": [
+    "Lors du conseil des ministres du 16 décembre, les autorités ivoiriennes ont officialisé l'attribution de sept autorisations de recherche minière. Ces titres, valables pour une période de quatre ans, concernent la SODEMI, Vertu Metals Sarl et Ecominier Sarl. Les travaux porteront sur l'or, le fer, l'ilménite et le manganèse à travers divers départements, dont Sassandra, Issia, Soubré et Daoukro.",
+    "La SODEMI, société publique, se voit confier cinq de ces permis, principalement axés sur l'or et le manganèse. De leur côté, Vertu Metals Sarl explorera le fer, l'ilménite et l'or dans le département de Sassandra, tandis qu'Ecominier Sarl se concentrera sur la recherche aurifère à Bocanda, Bongouanou et M'Batto. Cette phase d'exploration est essentielle pour évaluer le potentiel minéral des zones désignées dans le respect des normes environnementales."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66426",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T11:56:00Z",
+   "writtenAt": "2026-12-17T12:15:25.574Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-7-nouveaux-permis-de-recherche-miniere-accordes-a-3-societes_66426",
+    "title": "Côte d’Ivoire : 7 nouveaux permis de recherche minière accordés à 3 sociétés"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66425",
@@ -3736,30 +3760,6 @@
     "name": "Jeune Afrique",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYlA4NFJFdjQzUThBNWpoSGJTNEgwMGNOV1ZMeWVXaW5CR2hNZFFDT19jVUp3c3RRbXRxX2oxZ2FKUklQMHl0OVJWc3lyWDV6UzB0T0g3WVBoSVdlVVo4dFFFWTBnZnFuNVJfY0tsOUZYSk5BSzVCRjBlLXVaYzhNNGtGMHdRcHpQYXhuQjJ3VlJpQjJHMm5ZOUhQNFE5MUZxRF9Jc2J4SThvU2xaZzVlR1FhUEtJdU9OVHZmd2xZMjN2TDVRWU1lc3pyNA?oc=5",
     "title": "La Bourse d’Abidjan est-elle en passe d’entrer dans une nouvelle dimension ?"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1flkopz",
-   "title": "Le potentiel des marchés boursiers africains au-delà du manque de visibilité",
-   "summary": "L'opacité apparente de certains marchés financiers en Afrique ne reflète pas nécessairement leur réelle capacité de croissance et leurs opportunités d'investissement.",
-   "body": [
-    "Le 7 décembre 2026, une analyse sur les places boursières africaines a souligné une distinction importante pour les investisseurs. Il est essentiel de ne pas assimiler le manque de visibilité actuel d'un marché à une carence de potentiel économique.",
-    "Cette perspective invite à regarder au-delà des difficultés d'accès à l'information pour évaluer la valeur intrinsèque des places financières sur le continent. La prudence est donc de mise pour distinguer la perception du marché de sa dynamique de développement réelle."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1flkopz",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-07T19:30:22.000Z",
-   "writtenAt": "2026-12-07T19:34:40.953Z",
-   "symbols": [],
-   "origin": {
-    "name": "Afrik",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONFh3OEJlU0s5THhmMkpndmpxT2YyWGo5d3J4SEhJbHAtUjFwVmdGSzlfelg0MzFjQThUdFRtWThDcUd0MUFFbXBad2gzZ0ZJbTNHNy04V0hQb1R1THE2Tk9HOG56N3JpWmxWWDZsSVFlV2xEa2tabTgzQUZGNkppOElyMEticmFXaDN3NUtBUzJOQXNpN1BVcmtKZmFYQkVlNGRaUUtaVldUMVBZUzlURG9LQnhGZDU1NGRmQ3kwcHhWQ2lYcXJCZXZPbnI?oc=5",
-    "title": "Bourses africaines : « Le manque de visibilité d'un marché ne doit pas être confondu avec une absence de potentiel »"
    },
    "rewritten": true
   }
