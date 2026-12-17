@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T02:15:25.031Z",
+ "updatedAt": "2026-12-17T02:30:27.941Z",
  "items": [
   {
    "id": "gn-mfpk6q",
@@ -4104,20 +4104,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1vmldg8",
-   "title": "​BRVM : plus de 2 milliards de FCFA échangés le jeudi malgré le repli des indices",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSi1LOERHajlJT0p4VHgwUG5FekpOMDRwekpNSWdibTR1T0JZd3NoRUMwWGFUbE90bmZ2RGNQWTR5Y0p0cXdwYk54b1R3OHlZRGY2eHhZakxxZ1dVTnhSVGJSSmdUWFR3UWZTOHkxVGJqQXdRODMySThnU1U1ZW4xandiUDZOVkdkTjM4cjduUTJQQS1jQ1UyVTJEU21hazR0Tnk0c2FOTzZfZzFEaVVtWEhWQVN6MjFzbEdzRFdVZ2xQV3Rmbnc?oc=5",
-   "image": null,
-   "source": "Pressafrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-27T22:05:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "sika-66010",
    "title": "IA : Alertes de Moody’s sur les prix, l’électricité et les équipements, quel écho en Afrique ?",
    "summary": "Dans une note publiée le 23 novembre 2026, l'agence Moody's Ratings montre que les limites physiques et financières ral...",
@@ -4309,6 +4295,20 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdHF0dGlZUkt3bVhmSWl1YlBNNHlZUm9IUWxaRnhOV3Fock5IRFEtMVl3NkMtX2xKY3hOcVFPSk5MUjhHVUZiZDZMbVc5dDRLZmJ6VWtQdHFOT25tQzdxRjBSdVF5YmFGUW5FaW9VenVoS3pVdjFFcnlhV1oza3NYTldOVzdIaE01bnpLSTZSX1EySnBnNFF0S21XOFBYQVBvM3hWeXNvb3FQZ0Y0dG1tSUFZSWp4dzAxaFJoRjZuLXVtS01McHdN?oc=5",
    "image": null,
    "source": "AGENCE ECOFIN",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-11-27T08:00:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1vmldg8",
+   "title": "​BRVM : plus de 2 milliards de FCFA échangés le jeudi malgré le repli des indices",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSi1LOERHajlJT0p4VHgwUG5FekpOMDRwekpNSWdibTR1T0JZd3NoRUMwWGFUbE90bmZ2RGNQWTR5Y0p0cXdwYk54b1R3OHlZRGY2eHhZakxxZ1dVTnhSVGJSSmdUWFR3UWZTOHkxVGJqQXdRODMySThnU1U1ZW4xandiUDZOVkdkTjM4cjduUTJQQS1jQ1UyVTJEU21hazR0Tnk0c2FOTzZfZzFEaVVtWEhWQVN6MjFzbEdzRFdVZ2xQV3Rmbnc?oc=5",
+   "image": null,
+   "source": "Pressafrik",
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-27T08:00:00.000Z",
