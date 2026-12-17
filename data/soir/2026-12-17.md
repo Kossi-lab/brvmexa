@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 17 décembre 2026
 
-> Script généré automatiquement le 2026-12-17 à 13:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (570 mots).
+> Script généré automatiquement le 2026-12-17 à 13:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (590 mots).
 
 ## 0:00 · Générique
 
@@ -17,17 +17,18 @@ Et à la une : SOLIBRA CI : Une croissance commerciale solide mais des marges so
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 476 points, en baisse de 1,4 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 1,3 %, et le BRVM Prestige en baisse de 1,4 %.
-Sur l’ensemble de la séance, 2 actions ont progressé, 36 ont reculé et 10 sont restées stables.
-Côté activité, environ 702 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,5 %, tandis que l’Énergie ferme la marche, en baisse de 3,7 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en baisse de 1,0 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,9 %, et le BRVM Prestige en baisse de 0,7 %.
+Sur l’ensemble de la séance, 4 actions ont progressé, 32 ont reculé et 12 sont restées stables.
+Côté activité, environ 755 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,7 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 1,4 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, CIE Côte d’Ivoire gagne 4,7 % à 4 500 francs CFA.
-En bas du tableau, Onatel Burkina Faso cède 7,4 %, NEI-CEDA CI 7,3 % et TotalEnergies Marketing CI 7,1 %.
-La valeur la plus échangée du jour est Sonatel, avec 49 607 titres, à 3 800 francs CFA, stable.
+Suivent Sicable CI, en hausse de 4,2 %, et Société Ivoirienne de Banque, en hausse de 2,0 %.
+En bas du tableau, Onatel Burkina Faso cède 7,4 %, NEI-CEDA CI 7,3 % et BICI Côte d’Ivoire 5,2 %.
+La valeur la plus échangée du jour est Sonatel, avec 50 501 titres, à 3 800 francs CFA, stable.
 
 ## 2:00 · L’actualité du jour
 
