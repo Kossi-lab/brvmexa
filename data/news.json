@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T12:45:28.719Z",
+ "updatedAt": "2026-12-17T13:00:28.110Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66427",
+   "title": "Côte d'Ivoire : 119 milliards FCFA de la Banque mondiale pour la protection sociale",
+   "summary": "Le gouvernement ivoirien a acté la réception d'un financement de 119 milliards FCFA de la Banque mondiale pour consolider son programme de filets sociaux et soutenir les ménages vulnérables.",
+   "body": [
+    "Lors du conseil des ministres du 16 décembre 2026, l'État ivoirien a officialisé la ratification de deux accords de financement conclus le 9 octobre dernier avec le groupe de la Banque mondiale. Cette enveloppe globale de 119 milliards FCFA se compose d'un prêt de 113,15 milliards FCFA octroyé par l'Association internationale de développement (AID) et d'un don de 5,85 milliards FCFA via la BIRD et l'AID.",
+    "Ces fonds visent à pérenniser le Programme de Renforcement du Système des Filets Sociaux. L'objectif est d'optimiser les transferts monétaires destinés aux familles précaires, tout en renforçant les infrastructures de proximité. Le dispositif prévoit également une augmentation des effectifs de travailleurs sociaux pour assurer un meilleur suivi opérationnel des bénéficiaires sur l'ensemble du territoire."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66427",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T12:44:00Z",
+   "writtenAt": "2026-12-17T13:00:28.108Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-119-milliards-fcfa-mobilises-aupres-de-la-banque-mondiale-pour-renforcer-les-filets-sociaux_66427",
+    "title": "Côte d’Ivoire : 119 milliards FCFA mobilisés auprès de la Banque mondiale pour renforcer les filets sociaux"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1dzixrn",
@@ -3734,32 +3758,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/bourses-detudes-la-banque-islamique-de-developpement-ouvre-les-candidatures-pour-lannee-academique-2027-2028_66201",
     "title": "Bourses d’études : La Banque islamique de développement ouvre les candidatures pour l’année académique 2027-2028"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66199",
-   "title": "Sonatel entame une prise de participation dans l'opérateur Comium Gambia",
-   "summary": "Le Groupe Sonatel a acquis 35 % du capital de Comium Gambia, avec l'objectif de devenir l'actionnaire unique de l'opérateur gambien sous réserve d'autorisations réglementaires.",
-   "body": [
-    "Annoncée le 7 décembre 2026, cette opération marque une étape clé dans la stratégie d'expansion régionale de Sonatel. Déjà présent dans cinq pays avec plus de 40,3 millions de clients, le groupe souhaite renforcer sa présence en Gambie en s'appuyant sur l'expertise de Monty Mobile, qui assure la gestion technique de Comium depuis 2021.",
-    "Le projet prévoit une modernisation accrue des infrastructures, incluant le déploiement de la 4G, de la 5G et de la fibre optique, ainsi qu'un accès aux capacités internationales de câbles sous-marins du groupe. Parallèlement, Sonatel compte implanter un Orange Digital Center à Banjul pour former 5 000 jeunes Gambiens par an aux métiers du numérique, consolidant ainsi son engagement social et économique dans la sous-région."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66199",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T08:27:00Z",
-   "writtenAt": "2026-12-08T09:00:35.725Z",
-   "symbols": [
-    "SNTS"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/telecoms-sonatel-acquiert-35-de-comium-gambia-et-vise-le-controle-total-de-l-operateur_66199",
-    "title": "Télécoms : Sonatel acquiert 35 % de Comium Gambia et vise le contrôle total de l'opérateur"
    },
    "rewritten": true
   }
