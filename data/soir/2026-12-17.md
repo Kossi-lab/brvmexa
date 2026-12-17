@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 17 décembre 2026
 
-> Script généré automatiquement le 2026-12-17 à 11:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (601 mots).
+> Script généré automatiquement le 2026-12-17 à 11:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (605 mots).
 
 ## 0:00 · Générique
 
@@ -11,24 +11,25 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 17 décembre 2026.
 Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
-CIE Côte d’Ivoire signe la meilleure performance du jour.
+Sicable CI signe la meilleure performance du jour.
 Et à la une : SOLIBRA CI : Une croissance commerciale solide mais des marges sous pression.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en baisse de 0,9 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,8 %, et le BRVM Prestige en baisse de 0,7 %.
-Sur l’ensemble de la séance, 6 actions ont progressé, 29 ont reculé et 13 sont restées stables.
-Côté activité, environ 447 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,7 %, tandis que les Services financiers ferme la marche, en baisse de 2,0 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 475 points, en baisse de 1,6 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 1,6 %, et le BRVM Prestige en baisse de 1,6 %.
+Sur l’ensemble de la séance, 4 actions ont progressé, 32 ont reculé et 12 sont restées stables.
+Côté activité, environ 559 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 2,7 %, tandis que l’Énergie ferme la marche, en baisse de 2,6 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, CIE Côte d’Ivoire gagne 4,7 % à 4 500 francs CFA.
-Suivent Sicable CI, en hausse de 4,2 %, et CFAO Motors CI, en hausse de 3,4 %.
-En bas du tableau, Onatel Burkina Faso cède 7,4 %, BICI Côte d’Ivoire 5,9 % et NSIA Banque CI 5,3 %.
-La valeur la plus échangée du jour est Sonatel, avec 35 492 titres, à 3 880 francs CFA, en hausse de 2,1 %.
+Dans le haut du tableau, Sicable CI gagne 4,2 % à 2 500 francs CFA.
+Suivent CFAO Motors CI, en hausse de 3,4 %, et TotalEnergies Marketing CI, en hausse de 1,8 %.
+En bas du tableau, Onatel Burkina Faso cède 7,4 %, SAPH CI 7,0 % et CIE Côte d’Ivoire 7,0 %.
+La valeur la plus échangée du jour est Sonatel, avec 41 157 titres, à 3 800 francs CFA, stable.
+À noter aussi : CIE Côte d’Ivoire, très échangée, recule de 7,0 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +38,8 @@ Au terme des neuf premiers mois de 2026, SOLIBRA affiche une progression de 10,9
 Cette performance opérationnelle se traduit directement dans les comptes : le chiffre d'affaires s'établit à 264,66 milliards FCFA, soit une hausse de 10,9 %. Cette augmentation de près de 26 milliards FCFA de revenus confirme la capacité de l'entreprise à capter une demande croissante pour ses produits.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Le groupe français GEOS va piloter la sûreté du Port autonome de San Pedro. Le gouvernement ivoirien a officialisé la concession de la sûreté du port de San Pedro au groupe GEOS, visant à moderniser ses infrastructures et à s'aligner sur les standards internationaux.
 Énergie : un projet de centrale à biomasse de 25 MW validé à Boundiali. Le gouvernement ivoirien a déclaré d'utilité publique un terrain de 20 hectares à Boundiali pour la construction d'une future centrale thermique utilisant les résidus de coton.
-Sénégal : L'État s'associe à l'IFC pour lancer le projet solaire Sunu Jant de 150 MW. Le Sénégal a officialisé un partenariat avec la Société Financière Internationale pour développer une centrale solaire photovoltaïque de 150 MW, pilier de la stratégie énergétique nationale à l'horizon 2029.
 
 ## 3:15 · Le mot de la fin
 

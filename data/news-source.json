@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-17T11:30:35.826Z",
+ "updatedAt": "2026-12-17T11:45:39.384Z",
  "items": [
+  {
+   "id": "sika-66425",
+   "title": "Côte d'Ivoire : Après Abidjan, la sûreté du port de San Pedro confiée au français GEOS",
+   "summary": "Marquage et signalétique de sûreté normalisés, déploiement performant de la vidéoprotection par caméras et drones...",
+   "url": "https://www.sikafinance.com/marches/cote-d-ivoire-apres-abidjan-la-surete-du-port-de-san-pedro-confiee-au-francais-geos_66425",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T11:40:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66424",
    "title": "Côte d'Ivoire : Une centrale à biomasse de coton de 25 MW projetée à Boundiali",
@@ -4312,20 +4326,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-27T13:35:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-65993",
-   "title": "Banque : AFG Holding mobilise 25 millions USD auprès de BluePeak pour accélérer son expansion en Afrique",
-   "summary": "AFG Holding passe un cap nouveau dans sa stratégie de développement bancaire sur le continent. En effet, la holding ban...",
-   "url": "https://www.sikafinance.com/marches/banque-afg-holding-mobilise-25-millions-usd-aupres-de-bluepeak-pour-accelerer-son-expansion-en-afrique_65993",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-27T09:53:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

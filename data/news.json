@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T11:30:35.829Z",
+ "updatedAt": "2026-12-17T11:45:39.386Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66425",
+   "title": "Le groupe français GEOS va piloter la sûreté du Port autonome de San Pedro",
+   "summary": "Le gouvernement ivoirien a officialisé la concession de la sûreté du port de San Pedro au groupe GEOS, visant à moderniser ses infrastructures et à s'aligner sur les standards internationaux.",
+   "body": [
+    "À la suite du Conseil des ministres du 16 décembre 2026, l'État ivoirien a validé la convention de concession confiée à la société Ivoire Sûreté Portuaire San Pedro, filiale du groupe français GEOS. Ce contrat prévoit l'installation de dispositifs de sécurité avancés, incluant une signalétique normalisée, des systèmes de vidéoprotection par drones et caméras, ainsi qu'un contrôle renforcé des zones d'accès restreint.",
+    "Cette initiative stratégique, portée par plusieurs ministères, ambitionne d'harmoniser les mesures de protection de San Pedro avec celles du Port autonome d'Abidjan. Premier port mondial pour l'exportation de cacao, San Pedro a traité près de 7,8 millions de tonnes de marchandises en 2025. Avec cette nouvelle mission, GEOS consolide sa présence en Côte d'Ivoire, où il assure déjà la gestion sécuritaire du port d'Abidjan depuis 2024."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66425",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T11:40:00Z",
+   "writtenAt": "2026-12-17T11:45:39.383Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-d-ivoire-apres-abidjan-la-surete-du-port-de-san-pedro-confiee-au-francais-geos_66425",
+    "title": "Côte d'Ivoire : Après Abidjan, la sûreté du port de San Pedro confiée au français GEOS"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66424",
@@ -3736,31 +3760,6 @@
     "name": "Afrik",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONFh3OEJlU0s5THhmMkpndmpxT2YyWGo5d3J4SEhJbHAtUjFwVmdGSzlfelg0MzFjQThUdFRtWThDcUd0MUFFbXBad2gzZ0ZJbTNHNy04V0hQb1R1THE2Tk9HOG56N3JpWmxWWDZsSVFlV2xEa2tabTgzQUZGNkppOElyMEticmFXaDN3NUtBUzJOQXNpN1BVcmtKZmFYQkVlNGRaUUtaVldUMVBZUzlURG9LQnhGZDU1NGRmQ3kwcHhWQ2lYcXJCZXZPbnI?oc=5",
     "title": "Bourses africaines : « Le manque de visibilité d'un marché ne doit pas être confondu avec une absence de potentiel »"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66192",
-   "title": "Réseaux sociaux : Meta et TikTok renforcent leur modération sous la pression réglementaire",
-   "summary": "Face aux exigences des États et aux risques financiers illicites, Meta et TikTok accentuent la suppression de comptes et de contenus en Afrique de l'Ouest et à l'international.",
-   "body": [
-    "Les géants du numérique intensifient leurs actions de modération. Début décembre 2026, TikTok a entrepris de supprimer les publications promouvant l'émigration clandestine. Dans la foulée, Meta a annoncé la fermeture de plus de 1,8 million de comptes gérés depuis la Côte d'Ivoire et le Nigeria, impliqués dans des réseaux de sextorsion financière. Ces opérations, menées notamment avec le FBI, visent à contrer des activités criminelles tout en évitant d'éventuelles sanctions étatiques.",
-    "En Afrique de l'Ouest, les autorités durcissent également leurs exigences. La police sénégalaise impose désormais le retrait immédiat des contenus jugés illicites, dans un contexte où TikTok a supprimé 551 812 vidéos dans le pays entre avril et juin 2026. De leur côté, la Côte d'Ivoire et le Nigeria privilégient l'entraide judiciaire internationale pour traquer les réseaux financiers illégaux qui exploitent les plateformes.",
-    "Cette évolution de la réglementation comporte des enjeux économiques majeurs pour l'écosystème numérique régional. Bien qu'un blocage des applications menacerait l'activité des commerçants et des startups locales, le renforcement de la conformité crée de nouvelles opportunités dans la cybersécurité et la modération. La répartition des coûts d'adaptation reste toutefois une interrogation centrale pour les acteurs du marché."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66192",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T17:31:00Z",
-   "writtenAt": "2026-12-07T18:03:04.021Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/sextorsion-migration-clandestine-protection-des-mineurs-meta-et-tiktok-a-lepreuve-de-la-regulation_66192",
-    "title": "Sextorsion, migration clandestine, protection des mineurs : Meta et TikTok à l’épreuve de la régulation"
    },
    "rewritten": true
   }
