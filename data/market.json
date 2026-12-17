@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-17T15:01:00.489Z",
+ "updatedAt": "2026-12-17T15:04:16.805Z",
  "sessionDate": "2026-12-17",
- "sessionTime": "14:45",
+ "sessionTime": "15:01",
  "source": "brvm.org",
- "transactionsValue": 972809115,
+ "transactionsValue": 972810415,
  "capitalisationActions": 18655102249851,
  "capitalisationBonds": 13485945484006,
  "advancing": 4,
  "declining": 33,
  "unchanged": 11,
- "totalVolume": 706522,
+ "totalVolume": 706523,
  "gainers": [
   {
    "symbol": "SIVC",
