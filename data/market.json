@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T13:33:24.280Z",
+ "updatedAt": "2026-12-17T13:45:28.566Z",
  "sessionDate": "2026-12-17",
  "sessionTime": "13:30",
  "source": "brvm.org",
@@ -7,9 +7,9 @@
  "capitalisationActions": 18733314127828,
  "capitalisationBonds": 13489680484006,
  "advancing": 5,
- "declining": 29,
- "unchanged": 14,
- "totalVolume": 374408,
+ "declining": 31,
+ "unchanged": 12,
+ "totalVolume": 383009,
  "gainers": [
   {
    "symbol": "SIVC",
@@ -21,9 +21,9 @@
   {
    "symbol": "CIEC",
    "shortName": "CIE Côte d’Ivoire",
-   "close": 4495,
-   "change": 4.53,
-   "volume": 12090
+   "close": 4485,
+   "change": 4.3,
+   "volume": 12093
   },
   {
    "symbol": "CABC",
@@ -33,11 +33,11 @@
    "volume": 190
   },
   {
-   "symbol": "SIBC",
-   "shortName": "Société Ivoirienne de Banque",
-   "close": 7270,
-   "change": 2.32,
-   "volume": 8855
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 3900,
+   "change": 2.63,
+   "volume": 55145
   },
   {
    "symbol": "TTLC",
@@ -53,21 +53,21 @@
    "shortName": "Onatel Burkina Faso",
    "close": 2580,
    "change": -7.36,
-   "volume": 6199
+   "volume": 6304
   },
   {
    "symbol": "UNXC",
    "shortName": "Uniwax CI",
    "close": 1665,
    "change": -5.13,
-   "volume": 2834
+   "volume": 2861
   },
   {
    "symbol": "NSBC",
    "shortName": "NSIA Banque CI",
    "close": 16100,
    "change": -4.85,
-   "volume": 450
+   "volume": 475
   },
   {
    "symbol": "ABJC",
@@ -88,37 +88,37 @@
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3800,
-   "change": 0,
-   "volume": 52144
+   "close": 3900,
+   "change": 2.63,
+   "volume": 55145
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 14000,
    "change": 0,
-   "volume": 7041
+   "volume": 7048
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
-   "close": 7270,
-   "change": 2.32,
-   "volume": 8855
+   "close": 7000,
+   "change": -1.48,
+   "volume": 11897
   },
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
    "close": 8030,
    "change": -0.25,
-   "volume": 7576
+   "volume": 7599
   },
   {
    "symbol": "CIEC",
    "shortName": "CIE Côte d’Ivoire",
-   "close": 4495,
-   "change": 4.53,
-   "volume": 12090
+   "close": 4485,
+   "change": 4.3,
+   "volume": 12093
   }
  ]
 }
