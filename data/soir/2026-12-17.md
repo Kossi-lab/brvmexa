@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 17 décembre 2026
 
-> Script généré automatiquement le 2026-12-17 à 09:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (462 mots).
+> Script généré automatiquement le 2026-12-17 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (591 mots).
 
 ## 0:00 · Générique
 
@@ -11,17 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 17 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
+Uniwax CI signe la meilleure performance du jour.
 Et à la une : SOLIBRA CI : Une croissance commerciale solide mais des marges sous pression.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 482 points, stable.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
-Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 482 points, en baisse de 0,07 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,07 %, et le BRVM Prestige en hausse de 0,07 %.
+Sur l’ensemble de la séance, 8 actions ont progressé, 6 ont reculé et 34 sont restées stables.
 Côté activité, environ 52 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,09 %, tandis que les Services publics ferme la marche, en baisse de 0,5 %.
 
 ## 1:15 · Le palmarès
+
+Dans le haut du tableau, Uniwax CI gagne 2,0 % à 1 790 francs CFA.
+Suivent Sucrivoire CI, en hausse de 1,5 %, et Bernabé CI, en hausse de 0,8 %.
+En bas du tableau, Ecobank Transnational (ETI) cède 2,0 %, SODECI 1,7 % et Loterie Nationale du Bénin 1,4 %.
+La valeur la plus échangée du jour est Ecobank Côte d’Ivoire, avec 1 050 titres, à 14 000 francs CFA, stable.
 
 ## 2:00 · L’actualité du jour
 
@@ -30,8 +37,8 @@ Au terme des neuf premiers mois de 2026, SOLIBRA affiche une progression de 10,9
 Cette performance opérationnelle se traduit directement dans les comptes : le chiffre d'affaires s'établit à 264,66 milliards FCFA, soit une hausse de 10,9 %. Cette augmentation de près de 26 milliards FCFA de revenus confirme la capacité de l'entreprise à capter une demande croissante pour ses produits.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Sénégal : L'État s'associe à l'IFC pour lancer le projet solaire Sunu Jant de 150 MW. Le Sénégal a officialisé un partenariat avec la Société Financière Internationale pour développer une centrale solaire photovoltaïque de 150 MW, pilier de la stratégie énergétique nationale à l'horizon 2029.
 Nigeria : La BAD débloque 400 millions USD pour l'électrification rurale. La Banque africaine de développement a approuvé un financement de 400 millions de dollars pour améliorer l'accès à l'électricité de 7,5 millions de Nigérians via le programme « Desert to Power ».
-UMOA : les banques disposent de six ans pour adapter leur gouvernance. À compter du 1er janvier 2027, de nouvelles règles bancaires imposeront une transition vers une gouvernance locale renforcée au sein des établissements financiers de l'UMOA.
 
 ## 3:15 · Le mot de la fin
 
