@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 17 décembre 2026
 
-> Script généré automatiquement le 2026-12-17 à 16:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (601 mots).
+> Script généré automatiquement le 2026-12-17 à 16:31 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,1 minutes (609 mots).
 
 ## 0:00 · Générique
 
@@ -38,8 +38,8 @@ Au terme des neuf premiers mois de 2026, SOLIBRA affiche une progression de 10,9
 Cette performance opérationnelle se traduit directement dans les comptes : le chiffre d'affaires s'établit à 264,66 milliards FCFA, soit une hausse de 10,9 %. Cette augmentation de près de 26 milliards FCFA de revenus confirme la capacité de l'entreprise à capter une demande croissante pour ses produits.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-Côte d'Ivoire : 119 milliards FCFA de la Banque mondiale pour la protection sociale. Le gouvernement ivoirien a acté la réception d'un financement de 119 milliards FCFA de la Banque mondiale pour consolider son programme de filets sociaux et soutenir les ménages vulnérables.
-UEMOA : réflexion sur les défis du modèle financier régional. Le 17 décembre 2026, les professionnels de la finance au sein de l'UEMOA se sont réunis pour analyser les contraintes actuelles de leur écosystème économique.
+Cybersécurité : L'Inde impose le SIM Binding aux messageries dès 2027. À compter du 1er janvier 2027, l'Inde rendra obligatoire la liaison entre les comptes de messagerie et les cartes SIM pour renforcer la sécurité numérique et limiter les fraudes.
+La BIDC et la BEI débloquent 150 millions d'euros pour la transition écologique en Afrique de l'Ouest. La BIDC et la BEI lancent une facilité de financement de 150 millions d'euros destinée à soutenir les projets durables et climatiques dans les secteurs public et privé ouest-africains.
 
 ## 3:15 · Le mot de la fin
 

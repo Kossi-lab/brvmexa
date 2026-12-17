@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-17T16:15:26.514Z",
+ "updatedAt": "2026-12-17T16:31:04.684Z",
  "items": [
+  {
+   "id": "sika-66430",
+   "title": "Cybersécurité : L’Inde impose le \"SIM Binding\" à WhatsApp, Telegram et autres applications de messagerie",
+   "summary": "Par Gaëlle Koanda, CISA, CISM, CCA | Experte en cybersécurité Face à la multiplication des fraudes numériques et à...",
+   "url": "https://www.sikafinance.com/marches/cybersecurite-linde-impose-le-sim-binding-a-whatsapp-telegram-et-autres-applications-de-messagerie_66430",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T16:13:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66429",
+   "title": "BRVM : Seulement 4 valeurs échappent à la vague de baisses",
+   "summary": "La pression vendeuse s'intensifie à la BRVM et entraîne les principaux indices dans un repli marqué. Le BRVM-Comp...",
+   "url": "https://www.sikafinance.com/marches/brvm-seulement-4-valeurs-echappent-a-la-vague-de-baisses_66429",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T16:13:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66431",
+   "title": "Afrique de l’Ouest : La BIDC et la BEI mettent 150 millions d’euros à la disposition des projets verts",
+   "summary": "Une nouvelle source de financement se dessine pour les investissements verts en Afrique de l'Ouest. En effet, la Banque...",
+   "url": "https://www.sikafinance.com/marches/afrique-de-louest-la-bidc-et-la-bei-mettent-150-millions-deuros-a-la-disposition-des-projets-verts_66431",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T16:07:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66427",
    "title": "Côte d’Ivoire : 119 milliards FCFA mobilisés auprès de la Banque mondiale pour renforcer les filets sociaux",
@@ -3740,12 +3782,12 @@
    "tries": 1
   },
   {
-   "id": "gn-11qcu2d",
-   "title": "BRVM : AFINHAB inaugure une double cotation historique avec la Bourse de Luxembourg",
+   "id": "gn-xziv2a",
+   "title": "AFINHAB réussit la double cotation de son 2e Social Bond à la BRVM et à la Bourse de Luxembourg",
    "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYlN6NlE1WGVnYjRiOHFWcFFYZHVjVWZUX2x6eHRpZ0lfZFN2anc4ODRxRHI0LWxTV1lvYkFabmcwSlJlRnl4QkhDLWxlQlVqNVhqMzhoc0ZSWFU3ZWdDa3lBZlBzSDg5SjVqZURHdlRzQUNNTDZNQ094OGloS0lJZDhueU5sYS1KTnF5UjVrelNuUXV0dnFGUUxrM3NKR1JLYTB4cURRSUY2cFNvVmpwWmpYb1hCRzU0dGgzUmdKbml2UQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX1pYUmxEQWFQT3N2cXBlQWF1SG9rZVZqS2JjeGtPN05SczFrMGpvTkxCWHRZQWJjR0tuR09icDVtWXNHeHVCTExXaFhPem80MWM2Mi1qWXozZ3F4c0taUDVqR2tSYmdnSmdqbzdxV0ZJZGtxalZLYTlEbXF6SzBKREZuNXRzOHlWT3Vla2lNZUJ3bmFTeTR4dmtDSXgtcTAwc19FMHhIT0VyX2ZIRnFpM0xIWlFoMmxuSXg5SXB6UnRTNkx6TTJ5amlncnZ4dzRnUDJfZVlzVDRXSUE5TW1wNUdaQ3dkckxmWEhv?oc=5",
    "image": null,
-   "source": "Financial Afrik",
+   "source": "AGENCE ECOFIN",
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-01T08:00:00.000Z",
@@ -3754,12 +3796,12 @@
    "tries": 1
   },
   {
-   "id": "gn-xziv2a",
-   "title": "AFINHAB réussit la double cotation de son 2e Social Bond à la BRVM et à la Bourse de Luxembourg",
+   "id": "gn-11qcu2d",
+   "title": "BRVM : AFINHAB inaugure une double cotation historique avec la Bourse de Luxembourg",
    "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX1pYUmxEQWFQT3N2cXBlQWF1SG9rZVZqS2JjeGtPN05SczFrMGpvTkxCWHRZQWJjR0tuR09icDVtWXNHeHVCTExXaFhPem80MWM2Mi1qWXozZ3F4c0taUDVqR2tSYmdnSmdqbzdxV0ZJZGtxalZLYTlEbXF6SzBKREZuNXRzOHlWT3Vla2lNZUJ3bmFTeTR4dmtDSXgtcTAwc19FMHhIT0VyX2ZIRnFpM0xIWlFoMmxuSXg5SXB6UnRTNkx6TTJ5amlncnZ4dzRnUDJfZVlzVDRXSUE5TW1wNUdaQ3dkckxmWEhv?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYlN6NlE1WGVnYjRiOHFWcFFYZHVjVWZUX2x6eHRpZ0lfZFN2anc4ODRxRHI0LWxTV1lvYkFabmcwSlJlRnl4QkhDLWxlQlVqNVhqMzhoc0ZSWFU3ZWdDa3lBZlBzSDg5SjVqZURHdlRzQUNNTDZNQ094OGloS0lJZDhueU5sYS1KTnF5UjVrelNuUXV0dnFGUUxrM3NKR1JLYTB4cURRSUY2cFNvVmpwWmpYb1hCRzU0dGgzUmdKbml2UQ?oc=5",
    "image": null,
-   "source": "AGENCE ECOFIN",
+   "source": "Financial Afrik",
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-01T08:00:00.000Z",
@@ -4285,48 +4327,6 @@
     "BOABF",
     "SAFC"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66003",
-   "title": "Sénégal : Planet One annonce un investissement de près d’un milliard USD pour relancer le projet de fer de la Falémé",
-   "summary": "Le Sénégal veut accélérer la valorisation de son potentiel minier et faire du minerai de fer l'un des nouveaux moteurs ...",
-   "url": "https://www.sikafinance.com/marches/senegal-planet-one-annonce-un-investissement-de-pres-dun-milliard-usd-pour-relancer-le-projet-de-fer-de-la-faleme_66003",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-27T16:14:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66002",
-   "title": "Assurance : AFG Assurances accélère son offensive régionale avec Mediterrania Capital Partners",
-   "summary": "Le groupe Atlantic renforce ses ambitions dans l'industrie de l'assurance en Afrique francophone. Sa filiale AFG Assura...",
-   "url": "https://www.sikafinance.com/marches/assurance-afg-assurances-accelere-son-offensive-regionale-avec-mediterrania-capital-partners_66002",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-27T15:25:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66001",
-   "title": "IA : 56% des banques africaines qui collaborent avec des prestataires dépassent leurs objectifs financiers",
-   "summary": "Alors que 82% des banques africaines ne mesurant pas encore le retour sur investissement de l'IA prévoient d'accroî...",
-   "url": "https://www.sikafinance.com/marches/ia-56-des-banques-africaines-qui-collaborent-avec-des-prestataires-depassent-leurs-objectifs-financiers_66001",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-27T15:21:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
