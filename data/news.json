@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T18:00:34.275Z",
+ "updatedAt": "2026-12-17T18:15:46.679Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66435",
+   "title": "La RDC franchit une étape clé pour accéder aux financements du Millennium Challenge Corporation",
+   "summary": "La République démocratique du Congo a été retenue par le MCC pour initier un programme Seuil, ouvrant la voie à de potentiels dons américains destinés à soutenir ses réformes structurelles.",
+   "body": [
+    "Le 8 décembre 2026, le conseil d'administration du Millennium Challenge Corporation (MCC) a officiellement sélectionné la RDC pour le lancement d'un programme Seuil. Cette phase préparatoire, annoncée par le ministère congolais des Finances le 16 décembre, vise à identifier les freins à la croissance et à renforcer les institutions nationales sur une période de deux à quatre ans.",
+    "Le MCC, agence publique américaine, conditionne ses aides à des critères stricts de bonne gouvernance et de lutte contre la corruption. Si cette étape est franchie avec succès, Kinshasa pourrait accéder au programme Compact, permettant d'obtenir des dons pour des projets d'infrastructures sans alourdir la dette publique. Ce processus s'inscrit dans le cadre du partenariat stratégique signé entre les deux pays en décembre 2025, visant à dynamiser les investissements dans des secteurs clés comme l'énergie et les transports."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66435",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T18:10:00Z",
+   "writtenAt": "2026-12-17T18:15:46.676Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/la-rdc-se-rapproche-des-financements-de-lagence-americaine-millennium-challenge-corporation_66435",
+    "title": "La RDC se rapproche des financements de l’agence américaine Millennium Challenge Corporation"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66434",
@@ -3743,30 +3767,6 @@
     "name": "Sidwaya",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS1BmMEo0dXJlVmNUUEhqblFreFc5SnNhMmlfdnZUUERYbWRmVEp3bGQ0SXdBMzNzcEtORHdIMG5KR2V6OW9qYlFNWHRyM2FnSklsZUFpbm1WTWhWUDFQMjQtbHoyNGdsWmZmUWVVTm9ZbkZJUW5zQWd2S05FcUFSX0RIcnpPaTlhaW1rTThac0VBakJfTW5PX25VYXBHVFZCYzlVOFRaUzk2ZFJNaW5VODl6akJYZnBoMVo0?oc=5",
     "title": "Quotidien SidwayaMarché boursier : la SA2IF et la BRVM outillent des journalistes pour mieux informer"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66212",
-   "title": "Burkina Faso : l'orpaillage artisanal pèse 1 877 milliards FCFA en 2025",
-   "summary": "L'exploitation artisanale de l'or au Burkina Faso a généré 1 877 milliards FCFA en 2025 et emploie près de 372 000 personnes, selon une étude officielle visant à mieux structurer ce secteur clé.",
-   "body": [
-    "L'Institut national de la statistique et de la démographie (INSD) a dévoilé les résultats de l'étude EPAO-2026, révélant que l'orpaillage a produit 32,5 tonnes de métal précieux en 2025. Cette activité représente désormais 38,7 % de la production aurifère nationale, avec une valeur ajoutée estimée à 1 316,1 milliards FCFA. Entre 2022 et 2025, le volume extrait a progressé de 42,5 %, tandis que les revenus générés ont bondi de 111,5 %.",
-    "Le secteur soutient un vaste écosystème composé de 79 235 unités économiques, totalisant 371 920 emplois directs et indirects. La production demeure toutefois concentrée, les régions du Djôrô, de la Yaadga et des Koulsé assurant 61 % des volumes nationaux. Face à la prédominance de l'informel — seuls sept sites sur 569 étaient autorisés en 2025 — le gouvernement burkinabè intensifie ses efforts pour encadrer la filière, améliorer la fiabilité des statistiques et mieux contrôler les circuits de commercialisation."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66212",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T12:16:00Z",
-   "writtenAt": "2026-12-08T12:30:41.899Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/burkina-lorpaillage-genere-1-877-milliards-fcfa-et-pres-de-372-000-emplois-en-2025_66212",
-    "title": "Burkina : L’orpaillage génère 1 877 milliards FCFA et près de 372 000 emplois en 2025"
    },
    "rewritten": true
   }

@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-17T18:00:34.272Z",
+ "updatedAt": "2026-12-17T18:15:46.677Z",
  "items": [
+  {
+   "id": "sika-66435",
+   "title": "La RDC se rapproche des financements de l’agence américaine Millennium Challenge Corporation",
+   "summary": "La République démocratique du Congo (RDC) a été sélectionnée par le conseil d'administration du Millennium Chall...",
+   "url": "https://www.sikafinance.com/marches/la-rdc-se-rapproche-des-financements-de-lagence-americaine-millennium-challenge-corporation_66435",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T18:10:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66434",
    "title": "Côte d’Ivoire : L’ANSUT étend le réseau de centres numériques jusque dans le Nord",
@@ -4311,20 +4325,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-27T18:16:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66009",
-   "title": "Coura Sène (Wave mobile money) : ‘’Nos clients ont économisé 1 milliard de dollars en frais de transaction’’",
-   "summary": "Coura Sène, Directrice régionale et des Affaires publiques de Wave Mobile Money Lors de The Fintech Event, une ren...",
-   "url": "https://www.sikafinance.com/marches/coura-sene-wave-mobile-money-nos-clients-ont-economise-1-milliard-de-dollars-en-frais-de-transaction_66009",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-27T17:57:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

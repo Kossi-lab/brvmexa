@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 17 décembre 2026
 
-> Script généré automatiquement le 2026-12-17 à 18:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (600 mots).
+> Script généré automatiquement le 2026-12-17 à 18:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (605 mots).
 
 ## 0:00 · Générique
 
@@ -38,8 +38,8 @@ Au terme des neuf premiers mois de 2026, SOLIBRA affiche une progression de 10,9
 Cette performance opérationnelle se traduit directement dans les comptes : le chiffre d'affaires s'établit à 264,66 milliards FCFA, soit une hausse de 10,9 %. Cette augmentation de près de 26 milliards FCFA de revenus confirme la capacité de l'entreprise à capter une demande croissante pour ses produits.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+La RDC franchit une étape clé pour accéder aux financements du Millennium Challenge Corporation. La République démocratique du Congo a été retenue par le MCC pour initier un programme Seuil, ouvrant la voie à de potentiels dons américains destinés à soutenir ses réformes structurelles.
 L'ANSUT accélère le déploiement de ses centres numériques en Côte d'Ivoire. L'ANSUT renforce son maillage territorial avec l'ouverture de huit nouveaux centres d'innovation numérique, visant à réduire la fracture technologique et favoriser l'inclusion socioéconomique dans les zones rurales.
-NSIA Banque Côte d'Ivoire finance les projets de développement du Groupe DUVAL. Le 8 décembre 2026, NSIA Banque Côte d'Ivoire et le Groupe DUVAL ont officialisé un accord de financement pour soutenir les investissements du groupe en Côte d'Ivoire.
 
 ## 3:15 · Le mot de la fin
 
