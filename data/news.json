@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T17:00:36.186Z",
+ "updatedAt": "2026-12-17T17:16:01.342Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66432",
+   "title": "Métro d'Abidjan : la BOAD débloque 25 milliards FCFA pour soutenir le chantier",
+   "summary": "La Banque ouest-africaine de développement accorde un nouveau financement de 25 milliards FCFA à l'État ivoirien pour garantir la poursuite des travaux de la ligne 1 du métro d'Abidjan.",
+   "body": [
+    "Le conseil d'administration de la BOAD a validé, le 16 décembre 2026, le renouvellement d'une facilité de caisse de 25 milliards FCFA au profit de la Côte d'Ivoire. Ce soutien financier vise à assurer la continuité opérationnelle du projet de la ligne 1 du métro abidjanais, un chantier dont l'avancement global atteignait 66 % à la mi-novembre.",
+    "Le projet, qui s'étend sur 37,5 kilomètres, progresse avec des niveaux d'exécution variables selon les segments techniques. Si le viaduc reliant le Plateau à Treichville est désormais achevé, d'autres étapes comme la pose des voies et l'installation des équipements se poursuivent. La mise en service commerciale est programmée pour janvier 2029, avec une capacité de transport estimée à 540 000 passagers quotidiens grâce à une flotte de 25 à 30 trains."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66432",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T16:34:00Z",
+   "writtenAt": "2026-12-17T17:16:01.338Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/la-boad-annonce-un-decaissement-de-25-milliards-fcfa-pour-le-metro-dabidjan_66432",
+    "title": "La BOAD annonce un décaissement de 25 milliards FCFA pour le Métro d’Abidjan"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66430",
@@ -3741,30 +3765,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/nigeria-la-bad-entend-structurer-la-filiere-tomate-et-soutenir-30-000-producteurs_66210",
     "title": "Nigéria : La BAD entend structurer la filière tomate et soutenir 30 000 producteurs"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66208",
-   "title": "La raffinerie Dangote exporte plus de 410 000 barils de carburant par jour en novembre",
-   "summary": "La raffinerie Dangote renforce sa présence sur le marché africain avec un volume d'exportation quotidien dépassant les 410 000 barils de carburant au cours du mois de novembre 2026.",
-   "body": [
-    "Le complexe pétrolier Dangote a franchi une étape significative dans sa stratégie d'expansion continentale. Durant le mois de novembre 2026, l'infrastructure a atteint un rythme d'exportation supérieur à 410 000 barils de carburant par jour.",
-    "Cette montée en puissance positionne l'unité de production comme un acteur central dans la dynamique énergétique régionale. Ces volumes témoignent de la capacité de l'installation à influencer la structure de l'approvisionnement en produits pétroliers en Afrique de l'Ouest."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66208",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T10:31:00Z",
-   "writtenAt": "2026-12-08T10:45:25.401Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/dangote-accelere-sa-conquete-du-marche-africain-avec-plus-de-410-000-barilsjour-de-carburant-exportes-en-novembre_66208",
-    "title": "Dangote accélère sa conquête du marché africain avec plus de 410 000 barils/jour de carburant exportés en novembre"
    },
    "rewritten": true
   }

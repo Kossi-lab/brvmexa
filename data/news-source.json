@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-17T17:00:36.184Z",
+ "updatedAt": "2026-12-17T17:16:01.340Z",
  "items": [
+  {
+   "id": "sika-66432",
+   "title": "La BOAD annonce un décaissement de 25 milliards FCFA pour le Métro d’Abidjan",
+   "summary": "La Banque ouest-africaine de développement renouvelle pour la deuxième fois sa facilité de caisse en faveur de l'&Eacut...",
+   "url": "https://www.sikafinance.com/marches/la-boad-annonce-un-decaissement-de-25-milliards-fcfa-pour-le-metro-dabidjan_66432",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T16:34:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66430",
    "title": "Cybersécurité : L’Inde impose le \"SIM Binding\" à WhatsApp, Telegram et autres applications de messagerie",
@@ -4310,23 +4324,6 @@
    "premium": false,
    "publishedAt": "2026-11-27T17:11:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66006",
-   "title": "BRVM : BOA Burkina Faso et SAFCA donnent du relief à une séance en demi-teinte",
-   "summary": "Après plusieurs journées de correction, le marché semble marquer une pause, sans toutefois parvenir à inverser sa traje...",
-   "url": "https://www.sikafinance.com/marches/brvm-boa-burkina-faso-et-safca-donnent-du-relief-a-une-seance-en-demi-teinte_66006",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-27T16:54:00Z",
-   "symbols": [
-    "BOABF",
-    "SAFC"
-   ],
    "status": "done",
    "tries": 1
   }
