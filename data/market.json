@@ -1,16 +1,124 @@
 {
- "updatedAt": "2026-12-17T09:45:15.245Z",
+ "updatedAt": "2026-12-17T09:48:19.417Z",
  "sessionDate": "2026-12-17",
- "sessionTime": "09:30",
+ "sessionTime": "09:45",
  "source": "brvm.org",
  "transactionsValue": 52183390,
  "capitalisationActions": 18905513997303,
  "capitalisationBonds": 13495787909246,
- "advancing": 0,
- "declining": 0,
- "unchanged": 48,
- "totalVolume": 0,
- "gainers": [],
- "losers": [],
- "mostActive": []
+ "advancing": 8,
+ "declining": 6,
+ "unchanged": 34,
+ "totalVolume": 39453,
+ "gainers": [
+  {
+   "symbol": "UNXC",
+   "shortName": "Uniwax CI",
+   "close": 1790,
+   "change": 1.99,
+   "volume": 8
+  },
+  {
+   "symbol": "SCRC",
+   "shortName": "Sucrivoire CI",
+   "close": 1350,
+   "change": 1.5,
+   "volume": 70
+  },
+  {
+   "symbol": "BNBC",
+   "shortName": "Bernabé CI",
+   "close": 1805,
+   "change": 0.84,
+   "volume": 2
+  },
+  {
+   "symbol": "SOGC",
+   "shortName": "SOGB CI",
+   "close": 7765,
+   "change": 0.84,
+   "volume": 33
+  },
+  {
+   "symbol": "SIBC",
+   "shortName": "Société Ivoirienne de Banque",
+   "close": 7150,
+   "change": 0.63,
+   "volume": 372
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "ETIT",
+   "shortName": "Ecobank Transnational (ETI)",
+   "close": 49,
+   "change": -2,
+   "volume": 33179
+  },
+  {
+   "symbol": "SDCC",
+   "shortName": "SODECI",
+   "close": 11295,
+   "change": -1.74,
+   "volume": 20
+  },
+  {
+   "symbol": "LNBB",
+   "shortName": "Loterie Nationale du Bénin",
+   "close": 3650,
+   "change": -1.35,
+   "volume": 1473
+  },
+  {
+   "symbol": "BOAN",
+   "shortName": "BOA Niger",
+   "close": 4385,
+   "change": -0.34,
+   "volume": 26
+  },
+  {
+   "symbol": "BOABF",
+   "shortName": "BOA Burkina Faso",
+   "close": 7650,
+   "change": -0.07,
+   "volume": 42
+  }
+ ],
+ "mostActive": [
+  {
+   "symbol": "ECOC",
+   "shortName": "Ecobank Côte d’Ivoire",
+   "close": 14000,
+   "change": 0,
+   "volume": 1050
+  },
+  {
+   "symbol": "LNBB",
+   "shortName": "Loterie Nationale du Bénin",
+   "close": 3650,
+   "change": -1.35,
+   "volume": 1473
+  },
+  {
+   "symbol": "BBGC",
+   "shortName": "Bridge Bank Group CI",
+   "close": 8050,
+   "change": 0,
+   "volume": 359
+  },
+  {
+   "symbol": "NTLC",
+   "shortName": "Nestlé CI",
+   "close": 11505,
+   "change": 0.04,
+   "volume": 248
+  },
+  {
+   "symbol": "BOAC",
+   "shortName": "BOA Côte d’Ivoire",
+   "close": 11275,
+   "change": 0,
+   "volume": 237
+  }
+ ]
 }
