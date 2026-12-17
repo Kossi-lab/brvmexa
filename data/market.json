@@ -1,29 +1,29 @@
 {
- "updatedAt": "2026-12-17T13:00:20.051Z",
+ "updatedAt": "2026-12-17T13:06:23.332Z",
  "sessionDate": "2026-12-17",
- "sessionTime": "12:45",
+ "sessionTime": "13:01",
  "source": "brvm.org",
- "transactionsValue": 681491471,
- "capitalisationActions": 18640037914903,
+ "transactionsValue": 702215020,
+ "capitalisationActions": 18646913279081,
  "capitalisationBonds": 13489680484006,
  "advancing": 2,
  "declining": 36,
  "unchanged": 10,
- "totalVolume": 336040,
+ "totalVolume": 356331,
  "gainers": [
+  {
+   "symbol": "CIEC",
+   "shortName": "CIE Côte d’Ivoire",
+   "close": 4500,
+   "change": 4.65,
+   "volume": 12071
+  },
   {
    "symbol": "CABC",
    "shortName": "Sicable CI",
    "close": 2500,
    "change": 4.17,
    "volume": 186
-  },
-  {
-   "symbol": "TTLC",
-   "shortName": "TotalEnergies Marketing CI",
-   "close": 2845,
-   "change": 1.61,
-   "volume": 4437
   }
  ],
  "losers": [
@@ -32,7 +32,7 @@
    "shortName": "Onatel Burkina Faso",
    "close": 2580,
    "change": -7.36,
-   "volume": 5722
+   "volume": 5938
   },
   {
    "symbol": "NEIC",
@@ -40,6 +40,13 @@
    "close": 1470,
    "change": -7.26,
    "volume": 302
+  },
+  {
+   "symbol": "TTLC",
+   "shortName": "TotalEnergies Marketing CI",
+   "close": 2600,
+   "change": -7.14,
+   "volume": 8437
   },
   {
    "symbol": "SDCC",
@@ -51,16 +58,9 @@
   {
    "symbol": "BICC",
    "shortName": "BICI Côte d’Ivoire",
-   "close": 26500,
-   "change": -5.86,
-   "volume": 270
-  },
-  {
-   "symbol": "CIEC",
-   "shortName": "CIE Côte d’Ivoire",
-   "close": 4070,
-   "change": -5.35,
-   "volume": 12057
+   "close": 26700,
+   "change": -5.15,
+   "volume": 285
   }
  ],
  "mostActive": [
@@ -69,21 +69,21 @@
    "shortName": "Sonatel",
    "close": 3800,
    "change": 0,
-   "volume": 48821
+   "volume": 49607
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 13900,
    "change": -0.71,
-   "volume": 4439
+   "volume": 4446
   },
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
-   "close": 8000,
-   "change": -0.62,
-   "volume": 7237
+   "close": 7900,
+   "change": -1.86,
+   "volume": 7312
   },
   {
    "symbol": "SIBC",
@@ -95,9 +95,9 @@
   {
    "symbol": "CIEC",
    "shortName": "CIE Côte d’Ivoire",
-   "close": 4070,
-   "change": -5.35,
-   "volume": 12057
+   "close": 4500,
+   "change": 4.65,
+   "volume": 12071
   }
  ]
 }
