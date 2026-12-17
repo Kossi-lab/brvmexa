@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T17:16:01.342Z",
+ "updatedAt": "2026-12-17T17:30:36.116Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66433",
+   "title": "NSIA Banque Côte d'Ivoire finance les projets de développement du Groupe DUVAL",
+   "summary": "Le 8 décembre 2026, NSIA Banque Côte d'Ivoire et le Groupe DUVAL ont officialisé un accord de financement pour soutenir les investissements du groupe en Côte d'Ivoire.",
+   "body": [
+    "La convention de crédit a été paraphée au siège de NSIA Banque Côte d'Ivoire, situé à l'Immeuble Acacia à Abidjan. Cet accord, signé par le Directeur Général de la banque, Benito FADO, et le Président Fondateur du Groupe DUVAL, Éric DUVAL, vise à soutenir les ambitions de croissance du groupe dans plusieurs secteurs clés, notamment l'immobilier, la microfinance et l'hôtellerie.",
+    "Cette collaboration souligne la stratégie de NSIA Banque Côte d'Ivoire de se positionner comme un partenaire financier privilégié pour les entreprises internationales. En proposant des solutions de financement sur mesure, l'établissement bancaire entend renforcer son rôle dans la réalisation de projets structurants qui génèrent de la valeur au sein de l'économie ivoirienne."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66433",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T17:05:00Z",
+   "writtenAt": "2026-12-17T17:30:36.114Z",
+   "symbols": [
+    "NSBC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/nsia-banque-cote-d-ivoire-accompagne-le-groupe-duval-dans-le-financement-de-son-developpement-en-cote-d-ivoire_66433",
+    "title": "NSIA Banque Côte d'Ivoire accompagne le Groupe DUVAL dans le financement de son développement en Côte d'Ivoire"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66432",
@@ -3741,30 +3767,6 @@
     "name": "Africtelegraph",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMlJsODJaSGFTOGhUV2xnX3FfazluRHpYY2ptNDdpQnBWNVV6dURJSHJBUFV3NS15a1hqbFc5QUEyR0hMUnNUa3AyRGVHSEk0MHhiSGZVRjVXMkp5Vmk5Yl9vSUJTSTA5Ry1sM3lhT3B2US1yZlhKam1XSDJuZUoxakFwdWZIbFVQWWtXVHgzcFA2WEFqa2RjeW1yQkxhUQ?oc=5",
     "title": "Nairobi lance un ETF bancaire, test grandeur nature pour l’Afrique"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66210",
-   "title": "Nigéria : La BAD lance le projet HORTISUN pour structurer la filière tomate",
-   "summary": "La Banque africaine de développement déploie 990 000 dollars pour soutenir 30 000 producteurs de tomates dans l'État de Kaduna, visant à réduire les pertes post-récolte et renforcer l'agro-industrie nigériane.",
-   "body": [
-    "Le projet HORTISUN, doté d'une enveloppe de 575 millions FCFA (990 000 dollars), a été officiellement lancé le 7 décembre. Financée par le Fonds d'assistance au secteur privé africain et pilotée par l'organisation WEWE, cette initiative cible l'État de Kaduna. Elle ambitionne d'accompagner 30 000 producteurs et entreprises agroalimentaires en améliorant les circuits de commercialisation, les capacités de stockage et l'accès aux technologies agricoles durables.",
-    "Cette intervention répond à un déficit structurel marqué : avec une production annuelle de 1,8 million de tonnes pour une demande de 3,1 millions, le Nigéria subit des pertes après récolte atteignant 50 %. En renforçant les maillons de la chaîne de valeur, le programme cherche à limiter la dépendance aux importations de pâte de tomates, tout en favorisant l'insertion économique des jeunes et des femmes au sein de ce bassin agricole stratégique."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66210",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T10:45:00Z",
-   "writtenAt": "2026-12-08T11:00:26.888Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/nigeria-la-bad-entend-structurer-la-filiere-tomate-et-soutenir-30-000-producteurs_66210",
-    "title": "Nigéria : La BAD entend structurer la filière tomate et soutenir 30 000 producteurs"
    },
    "rewritten": true
   }

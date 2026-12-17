@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 17 décembre 2026
 
-> Script généré automatiquement le 2026-12-17 à 17:16 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (605 mots).
+> Script généré automatiquement le 2026-12-17 à 17:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (604 mots).
 
 ## 0:00 · Générique
 
@@ -38,8 +38,8 @@ Au terme des neuf premiers mois de 2026, SOLIBRA affiche une progression de 10,9
 Cette performance opérationnelle se traduit directement dans les comptes : le chiffre d'affaires s'établit à 264,66 milliards FCFA, soit une hausse de 10,9 %. Cette augmentation de près de 26 milliards FCFA de revenus confirme la capacité de l'entreprise à capter une demande croissante pour ses produits.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+NSIA Banque Côte d'Ivoire finance les projets de développement du Groupe DUVAL. Le 8 décembre 2026, NSIA Banque Côte d'Ivoire et le Groupe DUVAL ont officialisé un accord de financement pour soutenir les investissements du groupe en Côte d'Ivoire.
 Métro d'Abidjan : la BOAD débloque 25 milliards FCFA pour soutenir le chantier. La Banque ouest-africaine de développement accorde un nouveau financement de 25 milliards FCFA à l'État ivoirien pour garantir la poursuite des travaux de la ligne 1 du métro d'Abidjan.
-Cybersécurité : L'Inde impose le SIM Binding aux messageries dès 2027. À compter du 1er janvier 2027, l'Inde rendra obligatoire la liaison entre les comptes de messagerie et les cartes SIM pour renforcer la sécurité numérique et limiter les fraudes.
 
 ## 3:15 · Le mot de la fin
 

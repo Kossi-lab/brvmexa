@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-17T17:16:01.340Z",
+ "updatedAt": "2026-12-17T17:30:36.114Z",
  "items": [
+  {
+   "id": "sika-66433",
+   "title": "NSIA Banque Côte d'Ivoire accompagne le Groupe DUVAL dans le financement de son développement en Côte d'Ivoire",
+   "summary": "NSIA Banque Côte d'Ivoire et le Groupe DUVAL ont signé, le mardi 8 décembre 2026, une convention de crédit destin...",
+   "url": "https://www.sikafinance.com/marches/nsia-banque-cote-d-ivoire-accompagne-le-groupe-duval-dans-le-financement-de-son-developpement-en-cote-d-ivoire_66433",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-17T17:05:00Z",
+   "symbols": [
+    "NSBC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66432",
    "title": "La BOAD annonce un décaissement de 25 milliards FCFA pour le Métro d’Abidjan",
@@ -4309,20 +4325,6 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-11-27T17:52:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66007",
-   "title": "Côte d’Ivoire : Les recettes d’exportation de l’anacarde franchissent le cap des 1 000 milliards FCFA en 2025",
-   "summary": "La filière ivoirienne de l'anacarde confirme son poids grandissant dans l'économie nationale. Portées par la progressio...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-les-recettes-dexportation-de-lanacarde-franchissent-le-cap-des-1-000-milliards-fcfa-en-2025_66007",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-27T17:11:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
