@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T14:15:38.165Z",
+ "updatedAt": "2026-12-18T14:30:33.143Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1nb65zs",
+   "title": "L'équipe du professeur Koffi Sodokin distinguée pour ses travaux de recherche par la BRVM",
+   "summary": "À l'occasion de son trentième anniversaire, la Bourse régionale des valeurs mobilières a décerné un prix de recherche à l'équipe dirigée par le professeur Koffi Sodokin.",
+   "body": [
+    "Dans le cadre des célébrations marquant les trois décennies d'existence de la Bourse régionale des valeurs mobilières (BRVM), une distinction a été remise pour récompenser l'excellence académique.",
+    "Le prix de la recherche a été attribué à l'équipe menée par le professeur Koffi Sodokin, une reconnaissance qui s'inscrit dans les festivités organisées le 18 décembre 2026 à Abidjan."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1nb65zs",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T14:19:29.000Z",
+   "writtenAt": "2026-12-18T14:30:33.140Z",
+   "symbols": [],
+   "origin": {
+    "name": "Le Nouveau Reporter",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVm9yZGNscjNZNkh0UV9fcmcxaGFXTXhJVkNBUUZjMlFQVU81WjNmTzFvdHlsRU50NFRMTFY0YkpnZFBlcEU2NWMtVjBQOHlSLS03YUZyNGM1Y181LVhiVXdpSU5STUNyMklMcnZpU2xTd2NIQkpCdWhIMHBMN1JRNWlPOTdiV18tQ3Vza2wxdy00OTRSMTJEM2MtZXJtUHVCYmdacjRZSmI1MDFHcGtlT0dQUjBrNnNH?oc=5",
+    "title": "Abidjan / 30 ans de la BRVM : l’équipe du Pr Koffi Sodokin remporte le prix de la recherche"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66451",
@@ -3736,31 +3760,6 @@
     "name": "Financial Afrik",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQnE5MFBselZUWHZEdUl2WEVPeVV3Y2VMbklTM3hXcmVRYWdGdFNMR0VCZ2VOWmk4N2Q3T191dUNZRm5VMFl6N2g2UERoYjBpTDQ1T2NMSlc2anVyb3YwUWRkYU9MRy1sNnd2SmZoUkhUVzFmUjhHYk5pa3E3YURodlpvLTBMa0RIOGdtaGJtSFIwQ0h0WVkxQWQ0bWR4Q1JqcDktLXVtQ21rd08tNTM5REtLRFdlY1FtUW84T3dwMzJnX2dlTEhOU1h2YllTT3Q5NnRxMU1LN2s?oc=5",
     "title": "Casablanca : WATEC prépare son entrée en Bourse avec une levée équivalente à 77,3 millions de dollars"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66229",
-   "title": "La BOAD et HEC Paris diplôment 22 femmes cadres dans le cadre du programme YENNENGA",
-   "summary": "Vingt-deux collaboratrices de la BOAD ont validé un parcours de leadership certifiant conçu avec HEC Paris pour favoriser leur accession aux postes de décision.",
-   "body": [
-    "Vingt-deux collaboratrices de la Banque ouest-africaine de développement (BOAD) ont récemment validé deux parcours certifiants en management. Ce projet, baptisé YENNENGA, a été élaboré en collaboration avec HEC Paris Executive Education dans le cadre de l'initiative interne \"BOAD Au Féminin\". Lancée en 2022, cette démarche vise à encourager la mixité dans les hautes fonctions et à accompagner la transformation interne de l'institution financière.",
-    "Durant vingt-quatre jours, les participantes ont suivi un enseignement axé sur la gestion des équipes, l'intelligence émotionnelle, la prise de parole publique ainsi que les simulations stratégiques, sous la supervision académique de Christine Castan. Ce cursus a également permis de formuler quatre projets soumis à un jury, portant sur l'accès des femmes aux directions, l'optimisation des pratiques managériales, un modèle de leadership culturellement adapté et le dépassement du plafond de verre.",
-    "Pour Serge Ekué, président de la Banque, promouvoir les femmes d'influence constitue un levier indispensable pour l'avenir du continent. Lors de la cérémonie de remise des attestations, une conférence animée par la journaliste Dominique Tchimbakala a également permis d'aborder les défis liés à la désinformation et à l'intelligence artificielle pour la réputation des entreprises et des dirigeantes."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66229",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T17:10:00Z",
-   "writtenAt": "2026-12-08T17:31:01.503Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/la-boad-organise-un-programme-de-formation-au-leadership-feminin-en-partenariat-avec-hec-paris_66229",
-    "title": "La BOAD organise un programme de formation au leadership féminin en partenariat avec HEC Paris"
    },
    "rewritten": true
   }
