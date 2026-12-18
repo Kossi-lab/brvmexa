@@ -1,16 +1,23 @@
 {
- "updatedAt": "2026-12-18T14:45:18.603Z",
+ "updatedAt": "2026-12-18T14:48:34.300Z",
  "sessionDate": "2026-12-18",
- "sessionTime": "14:30",
+ "sessionTime": "14:45",
  "source": "brvm.org",
- "transactionsValue": 7990483194,
- "capitalisationActions": 18679661740259,
+ "transactionsValue": 7993175419,
+ "capitalisationActions": 18701007074659,
  "capitalisationBonds": 13506901794386,
- "advancing": 12,
- "declining": 27,
- "unchanged": 9,
- "totalVolume": 942937,
+ "advancing": 13,
+ "declining": 25,
+ "unchanged": 10,
+ "totalVolume": 943945,
  "gainers": [
+  {
+   "symbol": "NEIC",
+   "shortName": "NEI-CEDA CI",
+   "close": 1700,
+   "change": 7.26,
+   "volume": 880
+  },
   {
    "symbol": "ONTBF",
    "shortName": "Onatel Burkina Faso",
@@ -33,18 +40,11 @@
    "volume": 208
   },
   {
-   "symbol": "SDCC",
-   "shortName": "SODECI",
-   "close": 11255,
-   "change": 4.21,
-   "volume": 287
-  },
-  {
-   "symbol": "UNXC",
-   "shortName": "Uniwax CI",
-   "close": 1735,
-   "change": 3.89,
-   "volume": 4301
+   "symbol": "ORGT",
+   "shortName": "Oragroup Togo",
+   "close": 2625,
+   "change": 5,
+   "volume": 1207
   }
  ],
  "losers": [
