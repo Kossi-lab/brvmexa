@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-18T14:15:31.993Z",
+ "updatedAt": "2026-12-18T14:18:16.617Z",
  "sessionDate": "2026-12-18",
- "sessionTime": "14:01",
+ "sessionTime": "14:15",
  "source": "brvm.org",
  "items": [
   {
@@ -352,13 +352,13 @@
   {
    "symbol": "ORAC",
    "name": "ORANGE COTE D'IVOIRE",
-   "volume": 643,
+   "volume": 703,
    "prevClose": 20000,
-   "refPrice": 20990,
+   "refPrice": 19800,
    "open": 19800,
-   "close": 20990,
-   "change": 4.95,
-   "changeAbs": 990,
+   "close": 19800,
+   "change": -1,
+   "changeAbs": -200,
    "shortName": "Orange Côte d’Ivoire",
    "sector": "Télécommunications",
    "country": "CI",

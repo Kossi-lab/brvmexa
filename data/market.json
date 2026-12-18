@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-18T14:15:31.993Z",
+ "updatedAt": "2026-12-18T14:18:16.617Z",
  "sessionDate": "2026-12-18",
- "sessionTime": "14:01",
+ "sessionTime": "14:15",
  "source": "brvm.org",
  "transactionsValue": 7847184074,
  "capitalisationActions": 18839939596331,
  "capitalisationBonds": 13506901794386,
- "advancing": 13,
- "declining": 26,
+ "advancing": 12,
+ "declining": 27,
  "unchanged": 9,
- "totalVolume": 806890,
+ "totalVolume": 806950,
  "gainers": [
   {
    "symbol": "ONTBF",
@@ -33,18 +33,18 @@
    "volume": 148
   },
   {
-   "symbol": "ORAC",
-   "shortName": "Orange Côte d’Ivoire",
-   "close": 20990,
-   "change": 4.95,
-   "volume": 643
-  },
-  {
    "symbol": "SDCC",
    "shortName": "SODECI",
    "close": 11265,
    "change": 4.31,
    "volume": 241
+  },
+  {
+   "symbol": "UNXC",
+   "shortName": "Uniwax CI",
+   "close": 1735,
+   "change": 3.89,
+   "volume": 4255
   }
  ],
  "losers": [
