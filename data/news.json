@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T11:15:47.282Z",
+ "updatedAt": "2026-12-18T11:30:34.403Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66442",
+   "title": "Le Nigeria vise une production pétrolière de 1,91 million de barils par jour d'ici 2027",
+   "summary": "Le Nigeria ambitionne de relancer son industrie pétrolière en misant sur des réformes réglementaires et l'essor des producteurs locaux, visant une production de 1,91 million de barils par jour en 2027.",
+   "body": [
+    "Le Nigeria, premier producteur africain de pétrole, prévoit une montée en puissance de son industrie pour atteindre 1,91 million de barils par jour en 2027. Cette cible, annoncée par Oritsemeyiwa Eyesan, directrice générale de la NUPRC, marque une volonté de dépasser la moyenne actuelle de 1,7 million de barils, après une période difficile marquée par des vols de brut et un sous-investissement chronique.",
+    "Pour soutenir cette dynamique, Abuja a mis en œuvre des réformes structurelles, dont la transformation de la compagnie nationale NNPC et l'introduction de 19 modifications réglementaires. Parallèlement, les entreprises locales jouent un rôle croissant, assurant désormais 60 % de la production nationale. Ces acteurs locaux s'attellent à réactiver des capacités de production précédemment interrompues, tandis que la raffinerie Dangote absorbe désormais 98 % du pétrole brut destiné au marché domestique.",
+    "À terme, les autorités nigérianes projettent une production de 2,1 millions de barils par jour en 2028. Le pays espère également convaincre l'OPEP de réviser à la hausse son quota actuel de 1,5 million de barils par jour, en s'appuyant sur l'amélioration de son environnement d'investissement et sur l'attribution régulière de nouveaux blocs pétroliers, dont 40 sont actuellement en cours de processus."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66442",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-18T11:20:00Z",
+   "writtenAt": "2026-12-18T11:30:34.400Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/nigeria-la-production-petroliere-attendue-a-1-91-million-de-barils-par-jour-en-2027_66442",
+    "title": "Nigeria : La production pétrolière attendue à 1,91 million de barils par jour en 2027"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66440",
@@ -3745,30 +3770,6 @@
     "name": "AIP - Agence Ivoirienne de Presse",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcU5fUXAyRWhhMWY5NDNwTkhQdExBamxjYnl2WVRQX3FOanhHLVJKbm5neWxPZ1ZHV0wtUmJhcVdNYlFRS0dzanV3bUJwOVd6Zld6NzIxdmp6dnlBQWFZVkRxNWFWTkFXQmoxR21VUGJXbTZzTlNJNjBKOVhhTXhMN3FyUWFPb0FxYlNUcEtRVG5DcE5jRUxEMy12TlJuNG9xNEZ0Qk12ZkNhTjFiT1NsWlVzak9rbjNyUXVMSXA4dmdkeFliQXM1aTMxaU1vQmQ3LVN0YWpQeUVlMndmcUlaZmNBWQ?oc=5",
     "title": "Côte d’Ivoire-AIP/ La BRVM lance son Académie pour démocratiser la Bourse et former les professionnels du marché financier régional - AIP - Agence Ivoirienne de Presse"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-5vzarj",
-   "title": "Lancement officiel de la Brvm Academy pour renforcer l'éducation financière dans l'Uemoa",
-   "summary": "La Bourse régionale des valeurs mobilières a inauguré sa nouvelle plateforme éducative, la Brvm Academy, afin de promouvoir la culture boursière au sein de l'espace Uemoa.",
-   "body": [
-    "Le 8 décembre 2026, la Bourse régionale des valeurs mobilières (BRVM) a officialisé le déploiement de la Brvm Academy. Cette initiative vise à améliorer la compréhension des mécanismes financiers auprès du public de la zone Uemoa.",
-    "Ce programme pédagogique a pour ambition de démocratiser l'accès aux connaissances liées aux marchés financiers. Il s'inscrit dans une volonté de structurer et d'accompagner le développement de la culture boursière dans l'ensemble des pays membres de l'Union."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-5vzarj",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T15:17:00.000Z",
-   "writtenAt": "2026-12-08T19:00:29.816Z",
-   "symbols": [],
-   "origin": {
-    "name": "FratMat",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbGUwY0IzT0FFMmxRdXdsWU5NT3NMVEI0ZzlmYUNETHNjWnJxT3A1eHduS1o5VXo5VXgxQl94UEZHZlItQ1RuR3dLaWpNckZXemp1eVlnclFHa0t3dlEyb3puSXdIdC1hSTdjWU1xTlJNY2tDcTRpNjIzUlpiLXU4RzZoODRiWTFYb19NVXpCX0dvVEEzeWo3aDkxYzNoTG0xTnJJbGF6eDY0U295b1RoNXhYbTJLb1dvUTdiZjRwNXFFekZ1QTk3MGl4ckZPTFBxdmc?oc=5",
-    "title": "Maîtrise de la culture boursière dans l’espace Uemoa : Brvm Academy officiellement lancée"
    },
    "rewritten": true
   }
