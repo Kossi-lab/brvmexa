@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T16:45:37.492Z",
+ "updatedAt": "2026-12-18T17:00:51.910Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66455",
+   "title": "Nigeria : La NNPC scelle sept accords pour dynamiser le secteur gazier et électrique",
+   "summary": "La compagnie nationale nigériane NNPC a signé sept contrats stratégiques le 16 décembre pour optimiser l'usage de ses ressources gazières et injecter 430 MW supplémentaires dans le réseau électrique national.",
+   "body": [
+    "Signés lors du forum d'affaires AKK-CNG à Abuja, ces engagements impliquent plusieurs filiales de NNPC Limited. L'objectif est de sécuriser l'approvisionnement en gaz, de soutenir le développement du gaz naturel comprimé pour les transports et de renforcer la production électrique du pays, en s'appuyant notamment sur le déploiement du gazoduc Ajaokuta-Kaduna-Kano.",
+    "Le volet électrique porte sur la commercialisation de 430 MW issus de la centrale d'Okpai. Des contrats d'achat ont été conclus avec Onction Services Limited (250 MW), Electric Utility Limited (100 MW), ainsi que TradeWatt Energy Solutions et Utidock Limited pour les 80 MW restants. Parallèlement, trois accords de fourniture de gaz et un cadre de collaboration ont été établis pour structurer les échanges entre producteurs et consommateurs industriels, optimisant ainsi la chaîne de valeur énergétique nigériane."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66455",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-18T16:49:00Z",
+   "writtenAt": "2026-12-18T17:00:51.907Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/nigeria-la-nnpc-signe-7-accords-pour-renforcer-l-approvisionnement-en-gaz-et-injecter-430-mw-dans-le-reseau-electrique_66455",
+    "title": "Nigeria : La NNPC signe 7 accords pour renforcer l'approvisionnement en gaz et injecter 430 MW dans le réseau électrique"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66454",
@@ -3743,30 +3767,6 @@
     "name": "AIP - Agence Ivoirienne de Presse",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQUR4eHlTQkloQW01U3FzREt0dXR6OVBoQUExaWI3cEZjcnFEXzZzQlp6S01GeXpQend1WW94bk9MQVJuZFh5VGV3TkJDVTJkeFN5eHhBZGFNT0pJbkFIR0k1MV9mUk5JZVpvMFpLNHR5QzN6bGlFeTh6MU1xMC1zNmZYLXJraDNJb0ZUU29TaGM3MlNMbXlYNTRwb0RBVmdPeVFMVzJsSkRmUzBkRlpUMGZWOA?oc=5",
     "title": "Côte d’Ivoire-AIP/La BRVM lance une plateforme de formation aux métiers des marchés financiers"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66234",
-   "title": "Congo : 617 milliards FCFA de dettes à rembourser au dernier trimestre 2026",
-   "summary": "Le Congo doit régler 617,1 milliards FCFA de dettes entre octobre et décembre 2026, un montant concentré majoritairement sur les échéances intérieures.",
-   "body": [
-    "Selon les données de la Caisse congolaise d'amortissement (CCA) publiées le 2 décembre 2026, l'État congolais fait face à des échéances de 617,1 milliards FCFA pour clore l'exercice. Ce montant se répartit entre 505,3 milliards FCFA de dette intérieure et 111,8 milliards FCFA de créances extérieures. Le calendrier prévoit des décaissements de 237 milliards en octobre, 91 milliards en novembre et 289,1 milliards en décembre, dont 502 milliards dédiés au remboursement du capital.",
-    "Ce volume de paiements représente environ un quart de l'objectif annuel initial de 2 703 milliards FCFA. Toutefois, avec 1 975,8 milliards FCFA réglés sur les neuf premiers mois de l'année, le taux d'exécution s'établit à 94,7 %, laissant un écart de 110,1 milliards FCFA par rapport aux prévisions initiales. Par ailleurs, l'encours de la dette publique a atteint 9 646,9 milliards FCFA à fin septembre 2026, marqué par une légère hausse mensuelle de 0,3 % influencée par les fluctuations des taux de change."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66234",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T21:12:00Z",
-   "writtenAt": "2026-12-08T21:30:34.210Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/le-congo-fait-face-a-un-remboursement-de-617-milliards-fcfa-pour-boucler-son-programme-annuel-de-service-de-la-dette_66234",
-    "title": "Le Congo fait face à un remboursement de 617 milliards FCFA pour boucler son programme annuel de service de la dette*"
    },
    "rewritten": true
   }
