@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T16:00:30.480Z",
+ "updatedAt": "2026-12-18T16:15:34.269Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,38 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66454",
+   "title": "La BRVM termine en hausse grâce à la performance notable de Sonatel",
+   "summary": "Malgré une majorité de titres en baisse, les indices de la BRVM ont progressé ce 18 décembre 2026, portés par le poids boursier de l'opérateur télécom Sonatel.",
+   "body": [
+    "La séance de cotation du 18 décembre 2026 s'est conclue sur une note positive pour les indices boursiers régionaux, malgré un marché globalement orienté à la baisse. Le BRVM-Composite a progressé de 0,25 % à 476,88 points, tandis que le BRVM-30 et le BRVM-Prestige ont respectivement gagné 0,33 % et 0,64 %. Cette dynamique repose essentiellement sur la solidité des grandes capitalisations, Sonatel ayant à elle seule permis un gain de 100 milliards FCFA de capitalisation boursière, compensant ainsi le repli de 25 des 38 titres ayant varié.",
+    "Au niveau des variations individuelles, NEI-CEDA CI a enregistré la meilleure performance (+7,26 %), suivie par ONATEL Burkina Faso (+7,17 %) et Tractafric Motors CI (+6,81 %). À l'opposé, Unilever CI a accusé une baisse de 7,50 %, TotalEnergies Marketing Côte d'Ivoire a reculé de 7,21 % et SAFCA CI a perdu 6,76 %. Le volume total des transactions s'est élevé à 2,64 milliards FCFA, dont 1,64 milliard FCFA concentré sur le titre Sonatel, illustrant la sélectivité des investisseurs face à une tendance vendeuse persistante sur le reste du marché."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66454",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-18T16:04:00Z",
+   "writtenAt": "2026-12-18T16:15:34.266Z",
+   "symbols": [
+    "NEIC",
+    "ONTBF",
+    "PRSC",
+    "SAFC",
+    "SNTS",
+    "TTLC",
+    "UNLC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-sonatel-en-premiere-ligne-d-un-rebond-etroit-sur-la-cote_66454",
+    "title": "BRVM : Sonatel en première ligne d'un rebond étroit sur la cote"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66452",
@@ -3735,30 +3767,6 @@
     "name": "AIP - Agence Ivoirienne de Presse",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSjIyTTAtUVM5X1lmTnNHU0ZLTFZzQVJ6OUpCN1puSU9fdVZrM0ZnYkdYejZkQjk2cWdTdUY5UUN0RmdFdUxSWktONk1Gbm15Mk04bFUxLW5WYkpEMzhVNm9QaFI4T2lvMzNMRnlEbjc5Z25BSjQtcjFzZElQRnRqUlFncDNCenRraTM0ZDdJTjFqRUx5dUIwQnkwTmxIMThFVzM2QmhZbURzS2g3VG0wVjhLSGR4N2I1enJ1Q0UzZ1o2WGo0b0E?oc=5",
     "title": "Côte d’Ivoire-AIP/ Le véritable défi est désormais de faire entrer les Africains dans la Bourse (DG de la BRVM)"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66232",
-   "title": "Le secteur technologique africain enregistre 281 millions USD de levées en novembre 2026",
-   "summary": "Le mois de novembre 2026 marque un rebond significatif pour les startups africaines du numérique, avec 281 millions USD récoltés, soit une progression de 53% par rapport au mois précédent.",
-   "body": [
-    "Cette performance dépasse de 18% la moyenne mensuelle observée sur les douze derniers mois. Au total, 46 transactions ont été finalisées, portées par une forte activité des « Big Four » qui ont concentré 91% des financements. L'Afrique du Sud mène le bal avec 118 millions USD, suivie par le Nigeria avec 95 millions USD, tandis que le Maroc se distingue avec 12 millions USD pour l'entreprise Journify.",
-    "La structure des financements se divise presque équitablement entre la dette, qui totalise 139 millions USD, et les capitaux propres, à hauteur de 134 millions USD. La fintech domine largement le paysage avec 71% des fonds captés. Malgré ce dynamisme récent, le bilan annuel depuis janvier affiche 2,6 milliards USD levés, soit un recul de 7% par rapport à 2025, dans un contexte de baisse du nombre d'entreprises financées et d'investisseurs actifs."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66232",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T17:57:00Z",
-   "writtenAt": "2026-12-08T18:15:26.587Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/tech-les-startups-africaines-ont-leve-281-millions-usd-en-novembre-2026_66232",
-    "title": "Tech : Les startups africaines ont levé 281 millions USD en novembre 2026"
    },
    "rewritten": true
   }

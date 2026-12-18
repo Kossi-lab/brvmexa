@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-18T16:00:30.479Z",
+ "updatedAt": "2026-12-18T16:15:34.267Z",
  "items": [
+  {
+   "id": "sika-66454",
+   "title": "BRVM : Sonatel en première ligne d'un rebond étroit sur la cote",
+   "summary": "La BRVM a renoué avec le vert au terme d'une séance contrastée, sans pour autant dissiper la domination des vendeurs su...",
+   "url": "https://www.sikafinance.com/marches/brvm-sonatel-en-premiere-ligne-d-un-rebond-etroit-sur-la-cote_66454",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-18T16:04:00Z",
+   "symbols": [
+    "SNTS"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66452",
    "title": "Côte d’Ivoire : GNA-CI et Kaydan Technology s’allient pour développer l’assurance contre les cyberrisques",
@@ -4308,20 +4324,6 @@
    ],
    "status": "done",
    "tries": 2
-  },
-  {
-   "id": "sika-66026",
-   "title": "Sénégal : Diomaye Faye n’écarte pas un décret de mise en vigueur de la loi de finances 2027",
-   "summary": "Au Sénégal, le président de la République Bassirou Diomaye Faye s'est prononcé publiquement sur le blocage des lois de ...",
-   "url": "https://www.sikafinance.com/marches/senegal-diomaye-faye-necarte-pas-un-decret-de-mise-en-vigueur-de-la-loi-de-finances-2027_66026",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-30T10:17:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
   }
  ]
 }
