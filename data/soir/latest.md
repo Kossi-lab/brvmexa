@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 18 décembre 2026
 
-> Script généré automatiquement le 2026-12-18 à 13:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (559 mots).
+> Script généré automatiquement le 2026-12-18 à 14:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (555 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Analyse de la valeur NSIA Banque CI : un point sur la dynamique d
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en hausse de 0,8 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,8 %, et le BRVM Prestige en hausse de 1,5 %.
-Sur l’ensemble de la séance, 13 actions ont progressé, 25 ont reculé et 10 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en hausse de 1,0 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,1 %, et le BRVM Prestige en hausse de 1,7 %.
+Sur l’ensemble de la séance, 14 actions ont progressé, 26 ont reculé et 8 sont restées stables.
 Côté activité, environ 7,8 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 2,3 %, tandis que les Industriels ferme la marche, en baisse de 4,9 %.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 2,8 %, tandis que les Industriels ferme la marche, en baisse de 4,8 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Onatel Burkina Faso gagne 7,2 % à 2 765 francs CFA.
 Suivent Tractafric Motors CI, en hausse de 6,8 %, et Solibra CI, en hausse de 6,4 %.
-En bas du tableau, Africa Global Logistics CI cède 7,4 %, NEI-CEDA CI 7,3 % et TotalEnergies Marketing CI 7,2 %.
-La valeur la plus échangée du jour est Sonatel, avec 382 931 titres, à 3 900 francs CFA, stable.
+En bas du tableau, NEI-CEDA CI cède 7,3 %, TotalEnergies Marketing CI 7,2 % et Africa Global Logistics CI 7,2 %.
+La valeur la plus échangée du jour est Sonatel, avec 385 515 titres, à 3 935 francs CFA, en hausse de 0,9 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ Alors que l'année 2026 touche à sa fin, le titre NSIA Banque CI affiche une va
 Cette clôture s'inscrit dans un contexte de volatilité, le titre ayant enregistré un recul de 3,07 % au terme de la journée de transactions sur le parquet de la BRVM.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Ghana : une nouvelle tarification pour la diffusion TNT dès janvier 2027. Le gouvernement ghanéen a dévoilé un calendrier progressif pour les frais de diffusion TNT, atteignant 4 200 dollars mensuels dès 2027 pour les chaînes nationales.
 Google lance Gemini Titanium, une IA spécialisée dans la cybersécurité. Google présente Gemini Titanium, un modèle d'intelligence artificielle conçu pour détecter les vulnérabilités informatiques.
-Le Togo officialise son adhésion au FEDA pour stimuler le financement des entreprises locales. Le gouvernement togolais a adopté un projet de loi pour ratifier l'accord de création du Fonds pour le développement des exportations en Afrique, visant à soutenir l'industrialisation et les exportations nationales.
 
 ## 3:15 · Le mot de la fin
 

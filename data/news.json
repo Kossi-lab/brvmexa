@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T13:45:26.392Z",
+ "updatedAt": "2026-12-18T14:00:37.899Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66451",
+   "title": "Ghana : une nouvelle tarification pour la diffusion TNT dès janvier 2027",
+   "summary": "Le gouvernement ghanéen a dévoilé un calendrier progressif pour les frais de diffusion TNT, atteignant 4 200 dollars mensuels dès 2027 pour les chaînes nationales.",
+   "body": [
+    "Le ministre des Communications, Samuel Nartey George, a annoncé le 17 décembre 2026 l'instauration d'un nouveau modèle tarifaire pour la télévision numérique terrestre. À compter de janvier 2027, les diffuseurs devront s'acquitter de 60 % du tarif complet, soit 4 200 dollars par mois et par chaîne. Ce montant augmentera graduellement pour atteindre 70 % en 2028, 80 % en 2029, avant de s'établir à 100 % du coût total — estimé à environ 7 000 dollars — dès 2030.",
+    "Ce dispositif, issu de neuf recommandations sectorielles, s'accompagne de la création d'une société publique de gestion sous la tutelle de la State Interests and Governance Authority. Si le secteur a accueilli favorablement cet accord après plusieurs années de tensions, la Ghana Independent Broadcasters Association a toutefois souligné les risques de pression financière pour certains acteurs, tout en précisant que les coûts d'exploitation feront l'objet d'un réexamen annuel par la National Communications Authority."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66451",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-18T13:52:00Z",
+   "writtenAt": "2026-12-18T14:00:37.896Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/ghana-les-frais-de-diffusion-de-la-tnt-fixes-a-4-200-dollars-par-mois-des-2027_66451",
+    "title": "Ghana : Les frais de diffusion de la TNT fixés à 4 200 dollars par mois dès 2027"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66448",
@@ -3737,31 +3761,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/la-boad-organise-un-programme-de-formation-au-leadership-feminin-en-partenariat-avec-hec-paris_66229",
     "title": "La BOAD organise un programme de formation au leadership féminin en partenariat avec HEC Paris"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66228",
-   "title": "Coton : La Côte d'Ivoire en position de devancer le Burkina Faso",
-   "summary": "Selon le PR-PICA, la Côte d'Ivoire devancerait le Burkina Faso en volume de coton-graine grâce à de meilleurs rendements.",
-   "body": [
-    "D'après les projections d'octobre 2026 publiées par le Programme régional de production intégrée du coton en Afrique (PR-PICA), la production ivoirienne de coton-graine est estimée à 393 017 tonnes. Ce volume dépasse les prévisions du Burkina Faso, fixées à 368 916 tonnes, creusant ainsi un écart positif de 24 101 tonnes en faveur de la Côte d'Ivoire.",
-    "Cette performance s'appuie sur une productivité agricole supérieure, malgré des surfaces cultivées plus restreintes. La Côte d'Ivoire affiche un rendement prévisionnel de 1 117 kilos par hectare sur une superficie de 351 719 hectares. À l'inverse, le Burkina Faso consacre 443 441 hectares à cette culture, soit une surface supérieure de 26 %, mais limite son rendement moyen à 832 kilos par hectare.",
-    "Au niveau régional, le Bénin occupe la tête des pays évalués avec une récolte projetée à 602 773 tonnes, tandis que le Cameroun atteint 303 122 tonnes. Si ces données confirment l'ascendant ivoirien sur son voisin burkinabè au sein des sept pays membres du PR-PICA, le classement continental définitif reste suspendu aux évaluations en cours au Mali, au Tchad et au Togo."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66228",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T16:59:00Z",
-   "writtenAt": "2026-12-08T17:15:30.109Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/coton-la-cote-divoire-pourrait-evincer-le-burkina-faso-et-retrouver-le-3e-rang-africain-en-2026-2027_66228",
-    "title": "Coton : La Côte d’Ivoire pourrait évincer le Burkina Faso et retrouver le 3è rang africain en 2026-2027"
    },
    "rewritten": true
   }

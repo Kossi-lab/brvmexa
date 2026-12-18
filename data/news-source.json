@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-18T13:45:26.390Z",
+ "updatedAt": "2026-12-18T14:00:37.896Z",
  "items": [
+  {
+   "id": "sika-66451",
+   "title": "Ghana : Les frais de diffusion de la TNT fixés à 4 200 dollars par mois dès 2027",
+   "summary": "Les diffuseurs de la télévision numérique terrestre (TNT) s'acquitteront de 60 % des frais applicables la première anné...",
+   "url": "https://www.sikafinance.com/marches/ghana-les-frais-de-diffusion-de-la-tnt-fixes-a-4-200-dollars-par-mois-des-2027_66451",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-18T13:52:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66448",
    "title": "Cybersécurité : Google dévoile Gemini Titanium, une IA puissante réservée aux partenaires et entreprises",
@@ -4307,20 +4321,6 @@
     "SCRC",
     "STAC"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66020",
-   "title": "Côte d’Ivoire : Yango veut faire de son application un nouveau canal pour les annonceurs",
-   "summary": "L'application Yango pourrait bientôt devenir un espace de visibilité privilégié pour les marques en Côte d'...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-yango-veut-faire-de-son-application-un-nouveau-canal-pour-les-annonceurs_66020",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-30T08:53:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
