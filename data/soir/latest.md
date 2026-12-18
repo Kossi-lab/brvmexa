@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 17 décembre 2026
 
-> Script généré automatiquement le 2026-12-18 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (588 mots).
+> Script généré automatiquement le 2026-12-18 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (477 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 17 décembre 2026.
 Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
 Erium CI signe la meilleure performance du jour.
-Et à la une : SOLIBRA CI : Une croissance commerciale solide mais des marges sous pression.
+Et dans l’actualité : Orange Côte d'Ivoire présente ses innovations numériques au Village de la Bourse.
 
 ## 0:30 · La séance
 
@@ -33,11 +33,7 @@ La valeur la plus échangée du jour est Sonatel, avec 79 900 titres, à 3 900 f
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : SOLIBRA CI : Une croissance commerciale solide mais des marges sous pression.
-Au terme des neuf premiers mois de 2026, SOLIBRA affiche une progression de 10,9 % de son chiffre d'affaires. Toutefois, la rentabilité peine à suivre ce rythme, marquant une contraction des marges qui interpelle les investisseurs.
-Cette performance opérationnelle se traduit directement dans les comptes : le chiffre d'affaires s'établit à 264,66 milliards FCFA, soit une hausse de 10,9 %. Cette augmentation de près de 26 milliards FCFA de revenus confirme la capacité de l'entreprise à capter une demande croissante pour ses produits.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
 Orange Côte d'Ivoire présente ses innovations numériques au Village de la Bourse. L'opérateur Orange Côte d'Ivoire a profité du Village de la Bourse pour mettre en avant son expertise technologique.
 Actualité de la valeur Nsia Banque Côte d'Ivoire sur le marché boursier. La rédaction fait le point sur la situation de la société Nsia Banque Côte d'Ivoire cotée à la Bourse régionale des valeurs mobilières.
 
