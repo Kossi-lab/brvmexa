@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-18T04:30:26.296Z",
+ "updatedAt": "2026-12-18T04:45:27.478Z",
  "items": [
+  {
+   "id": "gn-pfcddy",
+   "title": "Bridge Bank Group (BBGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T02:25:58.000Z",
+   "symbols": [
+    "BBGC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-wlw5cj",
    "title": "Coris Bank International (CBIBF) — BRVM",
@@ -587,22 +603,6 @@
    "publishedAt": "2026-12-16T02:11:10.000Z",
    "symbols": [
     "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-pfcddy",
-   "title": "Bridge Bank Group (BBGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-16T00:28:54.000Z",
-   "symbols": [
-    "BBGC"
    ],
    "status": "done",
    "tries": 1
