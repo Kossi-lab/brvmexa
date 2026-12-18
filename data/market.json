@@ -1,16 +1,110 @@
 {
- "updatedAt": "2026-12-18T09:45:21.292Z",
+ "updatedAt": "2026-12-18T09:48:10.338Z",
  "sessionDate": "2026-12-18",
- "sessionTime": "09:30",
+ "sessionTime": "09:45",
  "source": "brvm.org",
  "transactionsValue": 0,
  "capitalisationActions": 18655102249851,
  "capitalisationBonds": 13485945484006,
- "advancing": 0,
- "declining": 0,
- "unchanged": 48,
- "totalVolume": 0,
- "gainers": [],
- "losers": [],
- "mostActive": []
+ "advancing": 6,
+ "declining": 3,
+ "unchanged": 39,
+ "totalVolume": 26015,
+ "gainers": [
+  {
+   "symbol": "SOGC",
+   "shortName": "SOGB CI",
+   "close": 7790,
+   "change": 1.17,
+   "volume": 30
+  },
+  {
+   "symbol": "UNXC",
+   "shortName": "Uniwax CI",
+   "close": 1680,
+   "change": 0.6,
+   "volume": 25
+  },
+  {
+   "symbol": "SCRC",
+   "shortName": "Sucrivoire CI",
+   "close": 1305,
+   "change": 0.38,
+   "volume": 20
+  },
+  {
+   "symbol": "CABC",
+   "shortName": "Sicable CI",
+   "close": 2525,
+   "change": 0.2,
+   "volume": 147
+  },
+  {
+   "symbol": "BICC",
+   "shortName": "BICI Côte d’Ivoire",
+   "close": 26505,
+   "change": 0.02,
+   "volume": 40
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "SAFC",
+   "shortName": "SAFCA CI",
+   "close": 2700,
+   "change": -1.28,
+   "volume": 93
+  },
+  {
+   "symbol": "ORAC",
+   "shortName": "Orange Côte d’Ivoire",
+   "close": 19800,
+   "change": -1,
+   "volume": 200
+  },
+  {
+   "symbol": "BOAN",
+   "shortName": "BOA Niger",
+   "close": 4325,
+   "change": -0.57,
+   "volume": 1
+  }
+ ],
+ "mostActive": [
+  {
+   "symbol": "SGBC",
+   "shortName": "Société Générale CI",
+   "close": 37000,
+   "change": 0.01,
+   "volume": 584
+  },
+  {
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 3900,
+   "change": 0,
+   "volume": 5275
+  },
+  {
+   "symbol": "ORAC",
+   "shortName": "Orange Côte d’Ivoire",
+   "close": 19800,
+   "change": -1,
+   "volume": 200
+  },
+  {
+   "symbol": "BOAM",
+   "shortName": "BOA Mali",
+   "close": 5350,
+   "change": 0,
+   "volume": 349
+  },
+  {
+   "symbol": "BOABF",
+   "shortName": "BOA Burkina Faso",
+   "close": 7600,
+   "change": 0,
+   "volume": 151
+  }
+ ]
 }
