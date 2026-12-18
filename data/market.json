@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-18T12:15:19.910Z",
+ "updatedAt": "2026-12-18T12:19:12.541Z",
  "sessionDate": "2026-12-18",
- "sessionTime": "12:01",
+ "sessionTime": "12:15",
  "source": "brvm.org",
- "transactionsValue": 1938893581,
- "capitalisationActions": 18701036746806,
+ "transactionsValue": 1975750736,
+ "capitalisationActions": 18686202556676,
  "capitalisationBonds": 13488031496767,
- "advancing": 15,
- "declining": 19,
- "unchanged": 14,
- "totalVolume": 620067,
+ "advancing": 13,
+ "declining": 23,
+ "unchanged": 12,
+ "totalVolume": 634514,
  "gainers": [
   {
    "symbol": "PRSC",
@@ -35,39 +35,39 @@
   {
    "symbol": "SDCC",
    "shortName": "SODECI",
-   "close": 11290,
-   "change": 4.54,
-   "volume": 39
+   "close": 11265,
+   "change": 4.31,
+   "volume": 184
   },
   {
    "symbol": "UNXC",
    "shortName": "Uniwax CI",
-   "close": 1745,
-   "change": 4.49,
-   "volume": 3943
+   "close": 1740,
+   "change": 4.19,
+   "volume": 4218
   }
  ],
  "losers": [
+  {
+   "symbol": "NEIC",
+   "shortName": "NEI-CEDA CI",
+   "close": 1470,
+   "change": -7.26,
+   "volume": 219
+  },
   {
    "symbol": "TTLC",
    "shortName": "TotalEnergies Marketing CI",
    "close": 2640,
    "change": -7.21,
-   "volume": 16011
+   "volume": 16059
   },
   {
    "symbol": "SDSC",
    "shortName": "Africa Global Logistics CI",
    "close": 2000,
    "change": -7.19,
-   "volume": 9336
-  },
-  {
-   "symbol": "NEIC",
-   "shortName": "NEI-CEDA CI",
-   "close": 1480,
-   "change": -6.62,
-   "volume": 24
+   "volume": 9426
   },
   {
    "symbol": "STAC",
@@ -90,14 +90,14 @@
    "shortName": "Sonatel",
    "close": 3900,
    "change": 0,
-   "volume": 370322
+   "volume": 373589
   },
   {
    "symbol": "TTLC",
    "shortName": "TotalEnergies Marketing CI",
    "close": 2640,
    "change": -7.21,
-   "volume": 16011
+   "volume": 16059
   },
   {
    "symbol": "ONTBF",
@@ -111,14 +111,14 @@
    "shortName": "CIE Côte d’Ivoire",
    "close": 4000,
    "change": 0,
-   "volume": 8203
+   "volume": 9447
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 36800,
-   "change": -0.53,
-   "volume": 868
+   "close": 36900,
+   "change": -0.26,
+   "volume": 970
   }
  ]
 }
