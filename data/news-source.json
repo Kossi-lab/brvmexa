@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-18T12:00:33.784Z",
+ "updatedAt": "2026-12-18T12:15:35.860Z",
  "items": [
+  {
+   "id": "sika-66446",
+   "title": "Togo : Le gouvernement ratifie l’accord de création du FEDA pour renforcer le financement des entreprises et les exportations",
+   "summary": "Le Togo entend élargir les possibilités de financement de ses entreprises et soutenir le développement de ses exportati...",
+   "url": "https://www.sikafinance.com/marches/togo-le-gouvernement-ratifie-laccord-de-creation-du-feda-pour-renforcer-le-financement-des-entreprises-et-les-exportations_66446",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-18T11:52:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66444",
    "title": "Haut débit : La longue odyssée de la donnée, des profondeurs de l’océan jusqu'au smartphone de Dikodougou, dans le Nord de la Côte d’Ivoire",
@@ -4312,20 +4326,6 @@
    ],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1pitp5t",
-   "title": "BRVM : Coris Holding boucle en 2 h 30 la vente de 20 % de sa banque ivoirienne",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSjdvVVp0Q3NrNHpUQlRsVlJJakY5YnRzWGRsVWxpdG9IclYtelkyX1JCQnNTLUlNczI3U2xnQlpZWFFRc2xrNWMxUEQyNVNHeTB0YktTUjB0akNGM0R2RW00akgyMzZRYXJwQW80OWRlcHZxUnU5dUNtY3FXNU81TFpBdXFkUWxtcktwVFlTVjBnMk93X3pIRXdJUQ?oc=5",
-   "image": null,
-   "source": "EcoMatin",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-30T08:00:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 3
   }
  ]
 }

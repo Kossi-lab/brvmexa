@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T12:00:33.787Z",
+ "updatedAt": "2026-12-18T12:15:35.862Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66446",
+   "title": "Le Togo officialise son adhésion au FEDA pour stimuler le financement des entreprises locales",
+   "summary": "Le gouvernement togolais a adopté un projet de loi pour ratifier l'accord de création du Fonds pour le développement des exportations en Afrique, visant à soutenir l'industrialisation et les exportations nationales.",
+   "body": [
+    "Lors du Conseil des ministres du 17 décembre 2026, le Togo a franchi une étape clé en autorisant la ratification de l'accord fondateur du Fonds pour le développement des exportations en Afrique (FEDA). Cette institution, portée par Afreximbank, a pour vocation d'accompagner les entreprises locales dans leur croissance, notamment par l'acquisition d'équipements, le renforcement des capacités de production et la transformation de matières premières destinées aux marchés extérieurs.",
+    "Ce mécanisme financier doit permettre aux opérateurs économiques togolais de mieux s'implanter sur les marchés africains et de favoriser l'exportation de produits à haute valeur ajoutée. Déjà adhérent depuis juin 2021, le Togo consolide ainsi son cadre juridique pour s'intégrer pleinement à cet outil panafricain. À terme, cette démarche ambitionne d'accélérer l'industrialisation du pays et de renforcer son attractivité en tant que hub commercial et logistique en Afrique de l'Ouest."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66446",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-18T11:52:00Z",
+   "writtenAt": "2026-12-18T12:15:35.859Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/togo-le-gouvernement-ratifie-laccord-de-creation-du-feda-pour-renforcer-le-financement-des-entreprises-et-les-exportations_66446",
+    "title": "Togo : Le gouvernement ratifie l’accord de création du FEDA pour renforcer le financement des entreprises et les exportations"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66444",
@@ -3737,39 +3761,6 @@
     "name": "APAnews - Agence de Presse Africaine",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlJYLVlWWHVZS2s1bm5lRTFGLXNKb3Vfbmhiem14blY5RGEwODhkZE1hS1R5b255aEo2OVZnOXFPY08tVUtwc0JwVl90c09sWEh1YVlVNTlHei1SZWJxMWEwa0x5UHNUSUx0QTJjdUhNZ25rR09hbDV5bW9qWldrbHRkOTFHTzJPM0E?oc=5",
     "title": "UEMOA : la BRVM lance une académie de formation"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66226",
-   "title": "La BRVM termine en légère hausse grâce au soutien de Solibra ce mardi",
-   "summary": "Malgré un marché prudent et des volumes restreints, les indices phares de la BRVM ont grappillé quelques points, portés par de belles performances individuelles.",
-   "body": [
-    "Ce mardi, la Bourse régionale des valeurs mobilières a connu une animation mesurée. Le BRVM-Composite a progressé de 0,07 % pour s'établir à 486,21 points, tandis que le BRVM-30 a gagné 0,42 % à 236,42 points. En revanche, le compartiment BRVM-Prestige a reculé de 0,14 % pour finir à 181,72 points. Les forces en présence sont restées à l'équilibre avec exactement 19 actions en progression et 19 en repli, sur un total de 38 variations.",
-    "Du côté des valorisations, Solibra CI a joué un rôle moteur en permettant au marché d'engranger 24,28 milliards de FCFA de capitalisation supplémentaire. Les acheteurs se sont particulièrement positionnés sur SOGB CI, qui s'adjuge 6,05 % à 7 800 FCFA, suivie d'Africa Global Logistics CI en hausse de 5,96 % à 2 490 FCFA et de Bernabé CI qui s'est appréciée de 5,68 % à 1 860 FCFA.",
-    "À l'opposé, les baisses les plus notables ont touché SAFCA CI, en recul de 7,11 % à 3 200 FCFA, la Banque Internationale pour l'Industrie et le Commerce du Bénin (-5,66 % à 7 170 FCFA) et BICI CI (-4,98 % à 28 505 FCFA). Les transactions globales se sont chiffrées à 808 millions de FCFA, dominées par le titre Sonatel Sénégal qui a capté 203,66 millions de FCFA, soit plus d'un quart des volumes totaux de la séance."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66226",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T16:39:00Z",
-   "writtenAt": "2026-12-08T17:01:13.605Z",
-   "symbols": [
-    "BICC",
-    "BNBC",
-    "SAFC",
-    "SDSC",
-    "SLBC",
-    "SNTS",
-    "SOGC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-solibra-soutient-a-un-marche-en-quete-d-elan_66226",
-    "title": "BRVM : Solibra soutient à un marché en quête d'élan"
    },
    "rewritten": true
   }

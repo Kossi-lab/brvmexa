@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 18 décembre 2026
 
-> Script généré automatiquement le 2026-12-18 à 12:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (588 mots).
+> Script généré automatiquement le 2026-12-18 à 12:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (584 mots).
 
 ## 0:00 · Générique
 
@@ -11,24 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 18 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
-Onatel Burkina Faso signe la meilleure performance du jour.
+Tractafric Motors CI signe la meilleure performance du jour.
 Et à la une : Analyse de la valeur NSIA Banque CI : un point sur la dynamique du titre NSBC.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 474 points, en baisse de 0,3 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,5 %, et le BRVM Prestige en baisse de 0,3 %.
-Sur l’ensemble de la séance, 16 actions ont progressé, 18 ont reculé et 14 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en hausse de 0,3 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,1 %, et le BRVM Prestige en hausse de 0,2 %.
+Sur l’ensemble de la séance, 15 actions ont progressé, 19 ont reculé et 14 sont restées stables.
 Côté activité, environ 1,9 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 2,4 %, tandis que les Industriels ferme la marche, en baisse de 4,0 %.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 2,3 %, tandis que les Industriels ferme la marche, en baisse de 4,0 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Onatel Burkina Faso gagne 7,4 % à 2 770 francs CFA.
-Suivent Tractafric Motors CI, en hausse de 6,8 %, et Solibra CI, en hausse de 6,7 %.
+Dans le haut du tableau, Tractafric Motors CI gagne 6,8 % à 3 845 francs CFA.
+Suivent Onatel Burkina Faso, en hausse de 6,8 %, et Solibra CI, en hausse de 6,6 %.
 En bas du tableau, TotalEnergies Marketing CI cède 7,2 %, Africa Global Logistics CI 7,2 % et NEI-CEDA CI 6,6 %.
-La valeur la plus échangée du jour est Sonatel, avec 369 277 titres, à 3 810 francs CFA, en baisse de 2,3 %.
+La valeur la plus échangée du jour est Sonatel, avec 370 322 titres, à 3 900 francs CFA, stable.
 À noter aussi : TotalEnergies Marketing CI, très échangée, recule de 7,2 %.
 
 ## 2:00 · L’actualité du jour
@@ -38,8 +38,8 @@ Alors que l'année 2026 touche à sa fin, le titre NSIA Banque CI affiche une va
 Cette clôture s'inscrit dans un contexte de volatilité, le titre ayant enregistré un recul de 3,07 % au terme de la journée de transactions sur le parquet de la BRVM.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Le Togo officialise son adhésion au FEDA pour stimuler le financement des entreprises locales. Le gouvernement togolais a adopté un projet de loi pour ratifier l'accord de création du Fonds pour le développement des exportations en Afrique, visant à soutenir l'industrialisation et les exportations nationales.
 Le déploiement du haut débit en Afrique : des câbles sous-marins aux zones rurales. L'expansion du haut débit en Afrique repose sur une infrastructure complexe reliant les câbles sous-marins aux zones rurales, un processus nécessitant des investissements massifs et une coopération accrue.
-Sénégal et Côte d'Ivoire : le free roaming devient une réalité pour les usagers. L'Artp et l'Artci ont officialisé le lancement du « free roaming » entre le Sénégal et la Côte d'Ivoire, permettant aux usagers de communiquer à moindre coût lors de leurs déplacements.
 
 ## 3:15 · Le mot de la fin
 
