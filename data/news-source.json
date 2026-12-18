@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-18T11:45:32.640Z",
+ "updatedAt": "2026-12-18T12:00:33.784Z",
  "items": [
   {
    "id": "sika-66444",
-   "title": "Haut débit : la longue odyssée de la donnée, des profondeurs de l’océan jusqu'au smartphone de Dikodougou, dans le nord de la Côte d’Ivoire",
+   "title": "Haut débit : La longue odyssée de la donnée, des profondeurs de l’océan jusqu'au smartphone de Dikodougou, dans le Nord de la Côte d’Ivoire",
    "summary": "Du câble immergé aux réseaux régionaux, le parcours de la donnée illustre la manière dont le haut débit s'infiltre...",
    "url": "https://www.sikafinance.com/marches/haut-debit-la-longue-odyssee-de-la-donnee-des-profondeurs-de-locean-jusqu-au-smartphone-de-dikodougou-dans-le-nord-de-la-cote-divoire_66444",
    "image": null,
@@ -11,6 +11,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-18T11:34:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66445",
+   "title": "Le Sénégal et la Côte d’Ivoire signent le lancement officiel \"du Free roaming\" entre les deux pays",
+   "summary": "L'Agence de régulation des télécommunications et postes (Artp) et l'Autorité de régulation des télécommunications de C&...",
+   "url": "https://www.sikafinance.com/marches/le-senegal-et-la-cote-divoire-signent-le-lancement-officiel-du-free-roaming-entre-les-deux-pays_66445",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-18T11:24:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4312,22 +4326,6 @@
    "symbols": [],
    "status": "done",
    "tries": 3
-  },
-  {
-   "id": "gn-1mknoba",
-   "title": "L'introduction en bourse de Coris Bank, d'un montant de 105 millions de dollars, à la BRVM bat tous les records : la vente des actions s'est conclue en quelques heures",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOeHZUeF9idG4yNlJfSDVyQzhMVGNxeGVBajJ3VjBtOFlxLTNnR1YzUFVqMWp5bkhFNjg4Nk9vNUVfUGh6S25hajFDYlVQeEx4ZmRxMlRLdUhtUS1nbDRkblNueFgtbHJwb0NzQ1hoR2diSkpabUx2MmQ4WERIc2VFMkpQbUNkOUVlY3NiVTJvWjUtZThkcWp0ejZkQ05RNFllbVlTS19lUWZIWjFsZTZrTVBWNFRtcm1GTWpkMXpZcDNsamVlTjd4aUtjTUVmR3hneS1LbUVId0NTWWJkY19KV0drcnhKVE1mZmpBQlZDMXgwa2M0N0RleGNtU19qMVkzYnc?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-30T08:00:00.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
   }
  ]
 }

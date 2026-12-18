@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T11:45:32.642Z",
+ "updatedAt": "2026-12-18T12:00:33.787Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -57,6 +57,30 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/haut-debit-la-longue-odyssee-de-la-donnee-des-profondeurs-de-locean-jusqu-au-smartphone-de-dikodougou-dans-le-nord-de-la-cote-divoire_66444",
     "title": "Haut débit : la longue odyssée de la donnée, des profondeurs de l’océan jusqu'au smartphone de Dikodougou, dans le nord de la Côte d’Ivoire"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66445",
+   "title": "Sénégal et Côte d'Ivoire : le free roaming devient une réalité pour les usagers",
+   "summary": "L'Artp et l'Artci ont officialisé le lancement du « free roaming » entre le Sénégal et la Côte d'Ivoire, permettant aux usagers de communiquer à moindre coût lors de leurs déplacements.",
+   "body": [
+    "Le 17 décembre 2026, l'Agence de régulation des télécommunications et postes (Artp) du Sénégal et l'Autorité de régulation des télécommunications de Côte d'Ivoire (Artci) ont acté la mise en œuvre de l'itinérance gratuite entre les deux nations. Ce dispositif, qui s'inscrit dans les directives de la CEDEAO, permet aux abonnés de conserver leur numéro habituel tout en bénéficiant de tarifs locaux pour leurs appels, SMS et données mobiles lors de leurs déplacements.",
+    "Concrètement, les utilisateurs profitent de la gratuité de réception des appels pendant une durée maximale de trente jours. Selon les directeurs généraux des deux institutions, Cheikh Tidiane Sarr et Lakoun Ouattara, cette mesure vise à faciliter les échanges économiques et sociaux entre les deux pays, tout en renforçant l'intégration numérique régionale au profit des étudiants, des entrepreneurs et des familles."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66445",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-18T11:24:00Z",
+   "writtenAt": "2026-12-18T12:00:33.784Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/le-senegal-et-la-cote-divoire-signent-le-lancement-officiel-du-free-roaming-entre-les-deux-pays_66445",
+    "title": "Le Sénégal et la Côte d’Ivoire signent le lancement officiel \"du Free roaming\" entre les deux pays"
    },
    "rewritten": true
   },
@@ -3746,30 +3770,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-solibra-soutient-a-un-marche-en-quete-d-elan_66226",
     "title": "BRVM : Solibra soutient à un marché en quête d'élan"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66227",
-   "title": "Côte d'Ivoire : Un budget 2027 tourné vers l'éducation, la santé et les infrastructures",
-   "summary": "Le gouvernement ivoirien a dévoilé un projet de budget 2027 de 18 466,1 milliards FCFA, marquant une hausse de 6,4 % axée sur le développement humain et les investissements publics.",
-   "body": [
-    "Le ministre de l'Économie, des Finances et du Budget, Adama Coulibaly, a présenté aux sénateurs le 7 décembre 2026 un budget en progression. L'éducation et la recherche capteront 21,3 % des dépenses, tandis que la santé et le social en recevront 11,1 %. Les infrastructures demeurent une priorité majeure avec une enveloppe globale de 4 638,4 milliards FCFA, incluant des projets de transport urbain et rural, en ligne avec le Plan national de développement 2026-2030.",
-    "Sur le plan macroéconomique, le gouvernement anticipe une croissance de 6,6 % en 2027. L'objectif est de réduire le déficit budgétaire à 3,5 % du PIB, tout en maintenant la masse salariale sous le plafond communautaire de 35 % des recettes fiscales. Cette présentation a été précédée par l'adoption des règlements budgétaires de 2025 et de la loi de finances rectificative 2026, cette dernière ayant été ajustée à 17 372,7 milliards FCFA pour intégrer notamment des mesures de soutien aux prix du carburant et du gaz."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66227",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T16:28:00Z",
-   "writtenAt": "2026-12-08T17:01:45.031Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-education-sante-transports-les-grandes-priorites-du-budget-2027_66227",
-    "title": "Côte d’Ivoire : Éducation, santé, transports… les grandes priorités du budget 2027"
    },
    "rewritten": true
   }
