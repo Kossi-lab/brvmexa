@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-18T10:45:29.347Z",
+ "updatedAt": "2026-12-18T10:48:09.318Z",
  "sessionDate": "2026-12-18",
- "sessionTime": "10:30",
+ "sessionTime": "10:45",
  "source": "brvm.org",
  "transactionsValue": 392414540,
  "capitalisationActions": 18946354745076,
  "capitalisationBonds": 13488031496767,
- "advancing": 14,
- "declining": 13,
- "unchanged": 21,
- "totalVolume": 187456,
+ "advancing": 17,
+ "declining": 19,
+ "unchanged": 12,
+ "totalVolume": 510524,
  "gainers": [
   {
-   "symbol": "CIEC",
-   "shortName": "CIE Côte d’Ivoire",
-   "close": 4300,
+   "symbol": "PRSC",
+   "shortName": "Tractafric Motors CI",
+   "close": 3870,
    "change": 7.5,
-   "volume": 272
+   "volume": 110
   },
   {
    "symbol": "SLBC",
@@ -26,18 +26,11 @@
    "volume": 123
   },
   {
-   "symbol": "ORAC",
-   "shortName": "Orange Côte d’Ivoire",
-   "close": 20995,
-   "change": 4.98,
-   "volume": 262
-  },
-  {
    "symbol": "ONTBF",
    "shortName": "Onatel Burkina Faso",
    "close": 2700,
    "change": 4.65,
-   "volume": 463
+   "volume": 550
   },
   {
    "symbol": "SDCC",
@@ -45,15 +38,22 @@
    "close": 11295,
    "change": 4.58,
    "volume": 31
+  },
+  {
+   "symbol": "CIEC",
+   "shortName": "CIE Côte d’Ivoire",
+   "close": 4150,
+   "change": 3.75,
+   "volume": 860
   }
  ],
  "losers": [
   {
-   "symbol": "PRSC",
-   "shortName": "Tractafric Motors CI",
-   "close": 3330,
-   "change": -7.5,
-   "volume": 100
+   "symbol": "TTLC",
+   "shortName": "TotalEnergies Marketing CI",
+   "close": 2650,
+   "change": -6.85,
+   "volume": 3637
   },
   {
    "symbol": "NEIC",
@@ -81,44 +81,44 @@
    "shortName": "Africa Global Logistics CI",
    "close": 2100,
    "change": -2.55,
-   "volume": 947
+   "volume": 952
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3975,
-   "change": 1.92,
-   "volume": 50197
+   "close": 3900,
+   "change": 0,
+   "volume": 357881
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 36900,
-   "change": -0.26,
-   "volume": 650
+   "close": 36800,
+   "change": -0.53,
+   "volume": 679
+  },
+  {
+   "symbol": "BBGC",
+   "shortName": "Bridge Bank Group CI",
+   "close": 7900,
+   "change": -1.25,
+   "volume": 2123
+  },
+  {
+   "symbol": "TTLC",
+   "shortName": "TotalEnergies Marketing CI",
+   "close": 2650,
+   "change": -6.85,
+   "volume": 3637
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
-   "close": 13990,
-   "change": 2.08,
-   "volume": 506
-  },
-  {
-   "symbol": "ETIT",
-   "shortName": "Ecobank Transnational (ETI)",
-   "close": 48,
-   "change": 0,
-   "volume": 126218
-  },
-  {
-   "symbol": "ORAC",
-   "shortName": "Orange Côte d’Ivoire",
-   "close": 20995,
-   "change": 4.98,
-   "volume": 262
+   "close": 13995,
+   "change": 2.12,
+   "volume": 577
   }
  ]
 }
