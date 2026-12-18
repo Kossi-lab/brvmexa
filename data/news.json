@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T12:15:35.862Z",
+ "updatedAt": "2026-12-18T12:30:37.981Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66448",
+   "title": "Google lance Gemini Titanium, une IA spécialisée dans la cybersécurité",
+   "summary": "Google présente Gemini Titanium, un modèle d'intelligence artificielle conçu pour détecter les vulnérabilités informatiques. Son accès est strictement réservé aux partenaires stratégiques et aux entreprises.",
+   "body": [
+    "Gemini Titanium affiche des performances supérieures aux modèles précédents, identifiant en dix heures des failles logicielles restées invisibles après 400 heures d'analyse par Gemini 4 Neon. Lors de tests indépendants, plus de 100 vulnérabilités critiques ont été découvertes en deux jours au sein d'infrastructures web et de logiciels libres.",
+    "Alphabet, la maison mère de Google, a décidé de limiter l'usage de cette technologie, notamment via l'intégration de la société Wiz, acquise pour 32 milliards USD. Si l'accès direct est restreint à des partenaires sélectionnés, les entreprises pourront utiliser des outils dérivés comme Red Agent pour automatiser la détection et la correction de failles.",
+    "Ce déploiement intervient dans un contexte de tensions technologiques mondiales, marqué par des pannes majeures chez plusieurs acteurs du secteur. Cette stratégie de verrouillage, partagée par d'autres géants de l'IA, suscite toutefois la controverse au sein de la communauté scientifique, plus de 300 chercheurs demandant une levée des restrictions d'accès."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66448",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-18T12:15:00Z",
+   "writtenAt": "2026-12-18T12:30:37.976Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cybersecurite-google-devoile-gemini-titanium-une-ia-puissante-reservee-aux-partenaires-et-entreprises_66448",
+    "title": "Cybersécurité : Google dévoile Gemini Titanium, une IA puissante réservée aux partenaires et entreprises"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66446",
@@ -3737,30 +3762,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/coton-la-cote-divoire-pourrait-evincer-le-burkina-faso-et-retrouver-le-3e-rang-africain-en-2026-2027_66228",
     "title": "Coton : La Côte d’Ivoire pourrait évincer le Burkina Faso et retrouver le 3è rang africain en 2026-2027"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1imgxj",
-   "title": "La Bourse régionale des valeurs mobilières inaugure sa nouvelle académie",
-   "summary": "La BRVM se dote d'une structure dédiée à l'apprentissage pour renforcer les compétences sur le marché financier régional.",
-   "body": [
-    "La Bourse régionale des valeurs mobilières (BRVM) a officialisé, le 8 décembre 2026, l'ouverture d'une académie de formation au sein de l'Union économique et monétaire ouest-africaine (UEMOA).",
-    "Cette nouvelle initiative vise à développer l'expertise des différents acteurs et à sensibiliser le public aux mécanismes boursiers de la zone."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1imgxj",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T16:54:45.000Z",
-   "writtenAt": "2026-12-08T17:00:45.744Z",
-   "symbols": [],
-   "origin": {
-    "name": "APAnews - Agence de Presse Africaine",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlJYLVlWWHVZS2s1bm5lRTFGLXNKb3Vfbmhiem14blY5RGEwODhkZE1hS1R5b255aEo2OVZnOXFPY08tVUtwc0JwVl90c09sWEh1YVlVNTlHei1SZWJxMWEwa0x5UHNUSUx0QTJjdUhNZ25rR09hbDV5bW9qWldrbHRkOTFHTzJPM0E?oc=5",
-    "title": "UEMOA : la BRVM lance une académie de formation"
    },
    "rewritten": true
   }
