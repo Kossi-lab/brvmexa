@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T00:00:29.505Z",
+ "updatedAt": "2026-12-18T00:15:26.533Z",
  "items": [
   {
    "id": "gn-myg7ng",
@@ -16,6 +16,22 @@
    ],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-c25ulg",
+   "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWnZodnlzMzFOTjBpZDZnTGMwcTlQcndqaF9mbWlNN053QkRMRUlZMGtHUFVaM3Q2RGNQc3RjNzBXdk5VR2Y5OFgta0lidndUdGw5X3hMNUJKaXh1ejhtNkZkUXM1QQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-17T19:49:07.000Z",
+   "symbols": [
+    "NSBC"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "sika-66435",
@@ -4311,20 +4327,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-28T12:36:53.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66010",
-   "title": "IA : Alertes de Moody’s sur les prix, l’électricité et les équipements, quel écho en Afrique ?",
-   "summary": "Dans une note publiée le 23 novembre 2026, l'agence Moody's Ratings montre que les limites physiques et financières ral...",
-   "url": "https://www.sikafinance.com/marches/ia-alertes-de-moodys-sur-les-prix-lelectricite-et-les-equipements-quel-echo-en-afrique-_66010",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-27T18:16:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
