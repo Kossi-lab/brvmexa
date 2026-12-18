@@ -1,29 +1,29 @@
 {
- "updatedAt": "2026-12-18T13:00:28.100Z",
+ "updatedAt": "2026-12-18T13:03:44.316Z",
  "sessionDate": "2026-12-18",
- "sessionTime": "12:45",
+ "sessionTime": "13:01",
  "source": "brvm.org",
- "transactionsValue": 2314539633,
- "capitalisationActions": 18829161679176,
+ "transactionsValue": 2507204068,
+ "capitalisationActions": 18814218833344,
  "capitalisationBonds": 13488031496767,
- "advancing": 12,
- "declining": 23,
- "unchanged": 13,
- "totalVolume": 708035,
+ "advancing": 13,
+ "declining": 24,
+ "unchanged": 11,
+ "totalVolume": 758053,
  "gainers": [
+  {
+   "symbol": "ONTBF",
+   "shortName": "Onatel Burkina Faso",
+   "close": 2760,
+   "change": 6.98,
+   "volume": 14377
+  },
   {
    "symbol": "PRSC",
    "shortName": "Tractafric Motors CI",
    "close": 3845,
    "change": 6.81,
    "volume": 160
-  },
-  {
-   "symbol": "ONTBF",
-   "shortName": "Onatel Burkina Faso",
-   "close": 2755,
-   "change": 6.78,
-   "volume": 14213
   },
   {
    "symbol": "SLBC",
@@ -42,9 +42,9 @@
   {
    "symbol": "SDCC",
    "shortName": "SODECI",
-   "close": 11265,
-   "change": 4.31,
-   "volume": 225
+   "close": 11295,
+   "change": 4.58,
+   "volume": 227
   }
  ],
  "losers": [
@@ -60,14 +60,14 @@
    "shortName": "TotalEnergies Marketing CI",
    "close": 2640,
    "change": -7.21,
-   "volume": 23531
+   "volume": 23686
   },
   {
    "symbol": "SDSC",
    "shortName": "Africa Global Logistics CI",
    "close": 2000,
    "change": -7.19,
-   "volume": 9570
+   "volume": 9776
   },
   {
    "symbol": "SAFC",
@@ -90,35 +90,35 @@
    "shortName": "Sonatel",
    "close": 3900,
    "change": 0,
-   "volume": 380075
+   "volume": 380400
   },
   {
    "symbol": "BICB",
    "shortName": "BIIC Bénin",
-   "close": 7100,
-   "change": -1.66,
-   "volume": 32750
-  },
-  {
-   "symbol": "TTLC",
-   "shortName": "TotalEnergies Marketing CI",
-   "close": 2640,
-   "change": -7.21,
-   "volume": 23531
-  },
-  {
-   "symbol": "SIBC",
-   "shortName": "Société Ivoirienne de Banque",
    "close": 7000,
-   "change": 0,
-   "volume": 8412
+   "change": -3.05,
+   "volume": 32807
   },
   {
    "symbol": "CIEC",
    "shortName": "CIE Côte d’Ivoire",
    "close": 4000,
    "change": 0,
-   "volume": 11325
+   "volume": 26511
+  },
+  {
+   "symbol": "SGBC",
+   "shortName": "Société Générale CI",
+   "close": 37135,
+   "change": 0.38,
+   "volume": 2651
+  },
+  {
+   "symbol": "BOAB",
+   "shortName": "BOA Bénin",
+   "close": 8155,
+   "change": -3.49,
+   "volume": 7848
   }
  ]
 }
