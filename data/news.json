@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T17:00:51.910Z",
+ "updatedAt": "2026-12-18T17:15:35.449Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66456",
+   "title": "Alerte du ministère de l'Urbanisme face à une fraude foncière sur les réseaux sociaux",
+   "summary": "Le ministère ivoirien de l'Urbanisme met en garde contre une page Facebook usurpant son identité pour proposer de fausses ventes de terrains.",
+   "body": [
+    "Le ministère de l'Urbanisme, du Logement et du Cadre de vie a identifié un compte Facebook frauduleux utilisant son logo et son nom. Cette page incite les internautes à souscrire à des offres de parcelles résidentielles et commerciales à Abidjan, Yamoussoukro, Abengourou, Bouaké et Korhogo, en s'appuyant sur de faux documents administratifs et des références inventées.",
+    "Les autorités précisent que ces propositions, qui utilisent des sites web et des comptes bancaires non affiliés à l'Agence de gestion foncière, sont totalement fictives. Le ministère exhorte la population à la plus grande vigilance et demande de ne procéder à aucun versement financier, rappelant que toute transaction immobilière doit être vérifiée auprès des canaux officiels.",
+    "Cette mise en garde intervient dans un climat marqué par une recrudescence des litiges fonciers. La justice traite actuellement un dossier impliquant la société Ivoire Challenge Corporation SARL, accusée d'avoir collecté environ 320,7 millions FCFA auprès d'une soixantaine de victimes pour des terrains dont elle ne possédait pas les droits."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66456",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-18T17:01:00Z",
+   "writtenAt": "2026-12-18T17:15:35.447Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/arnaque-fonciere-en-cote-d-ivoire-le-ministere-de-l-urbanisme-alerte-sur-une-fausse-page-facebook_66456",
+    "title": "Arnaque foncière en Côte d'Ivoire : Le ministère de l'Urbanisme alerte sur une fausse page Facebook"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66455",
@@ -3743,30 +3768,6 @@
     "name": "Bénin Web TV",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdGlRbnBXTk5DSzFMZFJ1NUdUVkhTa2NoRGZTb0pfNVpvZDdTSEU2TDdyZEJGMTJOQU4wNXhtdmhfUG9YT1MyQWlvRjY1WlVhWmxxVkpIUG91RU9lNmpBUlFFbWNwX091elRHVnNJYzVPa2V2bU1TNjFwaE1jRlN5dnFDTzZmeGJqUmRLZg?oc=5",
     "title": "UEMOA : la BRVM ouvre ses inscriptions pour former les particuliers à la Bourse"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1kmhrmz",
-   "title": "La BRVM inaugure un nouvel outil pédagogique dédié aux métiers de la finance",
-   "summary": "La Bourse régionale des valeurs mobilières a officiellement déployé une plateforme numérique destinée à l'apprentissage des professions liées aux marchés financiers.",
-   "body": [
-    "Dans une démarche visant à renforcer les compétences sur le marché financier régional, la BRVM a mis en place un espace de formation en ligne. Ce dispositif est spécifiquement conçu pour accompagner les acteurs et les futurs professionnels dans la maîtrise des métiers boursiers.",
-    "Cette initiative, rendue publique le 9 décembre 2026, s'inscrit dans la volonté de l'institution de favoriser une meilleure compréhension des rouages de la Bourse régionale des valeurs mobilières auprès de ses différents publics."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1kmhrmz",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T07:01:31.000Z",
-   "writtenAt": "2026-12-09T07:30:30.394Z",
-   "symbols": [],
-   "origin": {
-    "name": "AIP - Agence Ivoirienne de Presse",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQUR4eHlTQkloQW01U3FzREt0dXR6OVBoQUExaWI3cEZjcnFEXzZzQlp6S01GeXpQend1WW94bk9MQVJuZFh5VGV3TkJDVTJkeFN5eHhBZGFNT0pJbkFIR0k1MV9mUk5JZVpvMFpLNHR5QzN6bGlFeTh6MU1xMC1zNmZYLXJraDNJb0ZUU29TaGM3MlNMbXlYNTRwb0RBVmdPeVFMVzJsSkRmUzBkRlpUMGZWOA?oc=5",
-    "title": "Côte d’Ivoire-AIP/La BRVM lance une plateforme de formation aux métiers des marchés financiers"
    },
    "rewritten": true
   }
