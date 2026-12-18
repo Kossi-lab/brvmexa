@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 18 décembre 2026
 
-> Script généré automatiquement le 2026-12-18 à 19:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (560 mots).
+> Script généré automatiquement le 2026-12-18 à 19:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (559 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Alors que l'année 2026 touche à sa fin, le titre NSIA Banque CI affiche une va
 Cette clôture s'inscrit dans un contexte de volatilité, le titre ayant enregistré un recul de 3,07 % au terme de la journée de transactions sur le parquet de la BRVM.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-La BRVM franchit le cap des 32 000 milliards FCFA de capitalisation boursière. Trente ans après son lancement, la Bourse régionale des valeurs mobilières affiche une capitalisation boursière dépassant les 32 000 milliards FCFA.
-Vers une intégration boursière entre Casablanca, la BRVM et le Rwanda. Les places boursières de Casablanca, de la BRVM et du Rwanda s'associent pour faciliter le déploiement de cotations simultanées sur leurs marchés respectifs.
+La BRVM célèbre ses trente ans avec l'ambition d'élargir son marché financier. À l'occasion de son trentième anniversaire, la Bourse régionale des valeurs mobilières affiche sa volonté de renforcer la profondeur et l'inclusivité de ses activités.
+Trois bourses africaines s'unissent pour soutenir l'industrialisation du continent. Trois places boursières africaines ont conclu un partenariat stratégique visant à mobiliser des financements pour stimuler le développement industriel de la région.
 
 ## 3:15 · Le mot de la fin
 
