@@ -1,6 +1,6 @@
 # BRVMexa Soir — vendredi 18 décembre 2026
 
-> Script généré automatiquement le 2026-12-18 à 20:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-18 à 20:05 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (561 mots).
 
 ## 0:00 · Générique
@@ -37,8 +37,8 @@ Alors que l'année 2026 touche à sa fin, le titre NSIA Banque CI affiche une va
 Cette clôture s'inscrit dans un contexte de volatilité, le titre ayant enregistré un recul de 3,07 % au terme de la journée de transactions sur le parquet de la BRVM.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Coopération boursière entre Casablanca, la BRVM et le Rwanda pour l'industrie. Les places boursières de Casablanca, de la BRVM et du Rwanda unissent leurs efforts pour favoriser le financement du secteur industriel africain.
 La BRVM célèbre ses trente ans avec l'ambition d'élargir son marché financier. À l'occasion de son trentième anniversaire, la Bourse régionale des valeurs mobilières affiche sa volonté de renforcer la profondeur et l'inclusivité de ses activités.
-Coopération financière entre le Maroc, le Rwanda et la BRVM pour l'industrie. Le Maroc, le Rwanda et la BRVM s'unissent dans un partenariat stratégique visant à soutenir le développement industriel du continent africain.
 
 ## 3:15 · Le mot de la fin
 
