@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-18T17:45:26.647Z",
+ "updatedAt": "2026-12-18T18:00:54.513Z",
  "items": [
+  {
+   "id": "gn-1q6ofng",
+   "title": "BRVM : la Bourse régionale affiche un marché de plus de 32 000 milliards FCFA 30 ans après sa création",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTGVJOWctSkdjdkstcDRIcXlwZjdxX0tSYmJWZkpoY1UtdWk3ZWFlUjN6SnNlcWozWGEyQTRxdlZ2Vk15dzBQa1BaeE5vQ3pyTkotcm5QaEw4a2RfT0JaeEdtanZReThjTFlKbjlUZ1JvM2RqamhJamtJU3MyWFY2M1N0ZFlQNFk4UHlqeHEzZEJBUDhNZk8zNWF0ZVBqaHBfWWRTQXl1emE5d3NCLUdhLVFoQ3dhbEF4VHc0Smo2d3BwcEJ1Q2hUQ3JBTVFlNTVMSC1EOFYwbTA?oc=5",
+   "image": null,
+   "source": "Abidjan.net News",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T17:57:49.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1awa524",
+   "title": "La Bourse de Casablanca, la BRVM et la Bourse du Rwanda ouvrent la voie aux cotations simultanées",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSHUxMUhWbFpVOTJZSVRmbjhNdmdqZll5Szl4VkUwa1huUEZ5S0VDZTFDTGIwRWpsdU1yLWI2QWRFRndTdzlHWmkzYkRrV0kwbjhkZno0Wk9aN1JfUHAyR2gtcjFBQURncGV0X2pXdFM3MTF5YTJnb01ERThTcGdnYXF1VG9tcWJkVGdhUVNlU195eFNE?oc=5",
+   "image": null,
+   "source": "Boursenews.ma",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T17:50:21.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66460",
+   "title": "À 30 ans, la BRVM veut faire de l’épargne ouest-africaine un capital de long terme",
+   "summary": "Les huit pays de l'UEMOA ont bâti une Bourse commune dont le marché a mobilisé un montant record de 4 204,7...",
+   "url": "https://www.sikafinance.com/marches/a-30-ans-la-brvm-veut-faire-de-lepargne-ouest-africaine-un-capital-de-long-terme_66460",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-18T17:42:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66459",
    "title": "Notation Financière : S&P Global finalise le rachat du nigérian Agusto & Co",
@@ -96,7 +138,7 @@
    "source": "Le Nouveau Reporter",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-18T14:19:29.000Z",
+   "publishedAt": "2026-12-18T14:34:15.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4278,50 +4320,6 @@
    ],
    "status": "done",
    "tries": 2
-  },
-  {
-   "id": "gn-1fe8oh1",
-   "title": "Coup de Trafalgar à la BRVM : Coris Bank Côte d’Ivoire franchit le mur du son",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbDR3ZktMeDZQcENTREd5OHlwQzJSZllOVzZNbFNkaFZsMnFtSXFpWWFjMHA0T0Qwd0c2UTF4Ukx1VWdlbTdEczN5NFJMOFRmRGM0bkhXYzdfb01GbmplVnV3eTdTTnRIUm92ajBBenF6ZmtrdWdyVDlWQy0ybDlaV1hORXFtcnJYTjBWTERKdUNPdFVPb1N1Q3ZidG5DMXA1bWxrVmtXM0pHR3BsMVNYMmhaRFhldkFC?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-30T16:24:33.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1yaqym2",
-   "title": "BRVM : L'OPV de Coris CI ravive les couleurs du marché",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUZJLWVaUmkyZjBoLWJrRXpzMUZSZ1NLQlpMWTZoT3BQMHEtNmJrOF9YY2RzMFR1Z0l0WU9qRG54bjBQRzdmXzJBamJsNzlhTWZwN1hOUExObFNET3ZubmdSTGh6VUdmMlo3d2RCalZZMUdRQW16OElpSWNnR1NHU2xTLWdwQlI3Zzl4MWYwT0d0ZmdNcnF5dElR?oc=5",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-30T15:43:08.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66037",
-   "title": "Niger : Niamey menace de reprendre des gisements pétroliers à ses partenaires chinois",
-   "summary": "Le gouvernement nigérien entend durcir le ton face aux compagnies pétrolières chinoises opérant dans le pays. Après avo...",
-   "url": "https://www.sikafinance.com/marches/niger-niamey-menace-de-reprendre-des-gisements-petroliers-a-ses-partenaires-chinois_66037",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-30T15:41:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
   }
  ]
 }
