@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-18T17:15:35.447Z",
+ "updatedAt": "2026-12-18T17:30:32.890Z",
  "items": [
+  {
+   "id": "sika-66459",
+   "title": "Notation Financière : S&P Global finalise le rachat du nigérian Agusto & Co",
+   "summary": "Le marché africain de la notation de crédit attire davantage les grands acteurs internationaux. Le groupe américain S&a...",
+   "url": "https://www.sikafinance.com/marches/notation-financiere-sp-global-finalise-le-rachat-du-nigerian-agusto-co_66459",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-18T17:14:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66456",
    "title": "Arnaque foncière en Côte d'Ivoire : Le ministère de l'Urbanisme alerte sur une fausse page Facebook",
@@ -1922,6 +1936,20 @@
    "tries": 1
   },
   {
+   "id": "gn-i9gz1v",
+   "title": "La Bourse d’Abidjan est-elle en passe d’entrer dans une nouvelle dimension ?",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYlA4NFJFdjQzUThBNWpoSGJTNEgwMGNOV1ZMeWVXaW5CR2hNZFFDT19jVUp3c3RRbXRxX2oxZ2FKUklQMHl0OVJWc3lyWDV6UzB0T0g3WVBoSVdlVVo4dFFFWTBnZnFuNVJfY0tsOUZYSk5BSzVCRjBlLXVaYzhNNGtGMHdRcHpQYXhuQjJ3VlJpQjJHMm5ZOUhQNFE5MUZxRF9Jc2J4SThvU2xaZzVlR1FhUEtJdU9OVHZmd2xZMjN2TDVRWU1lc3pyNA?oc=5",
+   "image": null,
+   "source": "Jeune Afrique",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T08:00:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "gn-10o4vls",
    "title": "BRVM : Le bénéfice de la société Bernabé Côte d’Ivoire fait un bond de 189%",
    "summary": null,
@@ -1934,20 +1962,6 @@
    "symbols": [
     "BNBC"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-i9gz1v",
-   "title": "La Bourse d’Abidjan est-elle en passe d’entrer dans une nouvelle dimension ?",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYlA4NFJFdjQzUThBNWpoSGJTNEgwMGNOV1ZMeWVXaW5CR2hNZFFDT19jVUp3c3RRbXRxX2oxZ2FKUklQMHl0OVJWc3lyWDV6UzB0T0g3WVBoSVdlVVo4dFFFWTBnZnFuNVJfY0tsOUZYSk5BSzVCRjBlLXVaYzhNNGtGMHdRcHpQYXhuQjJ3VlJpQjJHMm5ZOUhQNFE5MUZxRF9Jc2J4SThvU2xaZzVlR1FhUEtJdU9OVHZmd2xZMjN2TDVRWU1lc3pyNA?oc=5",
-   "image": null,
-   "source": "Jeune Afrique",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-10T02:18:00.000Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   },
@@ -4305,20 +4319,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-11-30T15:41:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66036",
-   "title": "Nigeria : Dangote lève 2 milliards USD en Bourse pour financer le doublement de sa raffinerie",
-   "summary": "La raffinerie de pétrole du milliardaire nigérian Aliko Dangote signe une entrée fracassante sur le marché financier. &...",
-   "url": "https://www.sikafinance.com/marches/nigeria-dangote-leve-2-milliards-usd-en-bourse-pour-financer-le-doublement-de-sa-raffinerie_66036",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-30T15:40:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

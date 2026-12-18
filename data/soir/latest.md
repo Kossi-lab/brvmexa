@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 18 décembre 2026
 
-> Script généré automatiquement le 2026-12-18 à 17:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (572 mots).
+> Script généré automatiquement le 2026-12-18 à 17:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (575 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Alors que l'année 2026 touche à sa fin, le titre NSIA Banque CI affiche une va
 Cette clôture s'inscrit dans un contexte de volatilité, le titre ayant enregistré un recul de 3,07 % au terme de la journée de transactions sur le parquet de la BRVM.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+S&P Global renforce son empreinte sur le marché africain avec le rachat d'Agusto & Co. Le géant américain S&P Global a finalisé le 14 décembre l'acquisition d'une participation majoritaire dans l'agence de notation panafricaine Agusto & Co, présente au Nigeria, au Kenya, au Rwanda et au Ghana.
 Alerte du ministère de l'Urbanisme face à une fraude foncière sur les réseaux sociaux. Le ministère ivoirien de l'Urbanisme met en garde contre une page Facebook usurpant son identité pour proposer de fausses ventes de terrains.
-Nigeria : La NNPC scelle sept accords pour dynamiser le secteur gazier et électrique. La compagnie nationale nigériane NNPC a signé sept contrats stratégiques le 16 décembre pour optimiser l'usage de ses ressources gazières et injecter 430 MW supplémentaires dans le réseau électrique national.
 
 ## 3:15 · Le mot de la fin
 
