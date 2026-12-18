@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 18 décembre 2026
 
-> Script généré automatiquement le 2026-12-18 à 09:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (424 mots).
+> Script généré automatiquement le 2026-12-18 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (566 mots).
 
 ## 0:00 · Générique
 
@@ -10,17 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 18 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
+Au programme ce soir : une BRVM quasiment stable, avec nettement plus de hausses que de baisses.
+SOGB CI signe la meilleure performance du jour.
 Et à la une : Analyse de la valeur NSIA Banque CI : un point sur la dynamique du titre NSBC.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 476 points, stable.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
-Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 475 points, en baisse de 0,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,2 %, et le BRVM Prestige en baisse de 0,2 %.
+Sur l’ensemble de la séance, 6 actions ont progressé, 3 ont reculé et 39 sont restées stables.
+Côté activité, environ 59 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,09 %, tandis que les Télécommunications ferme la marche, en baisse de 0,4 %.
 
 ## 1:15 · Le palmarès
+
+Dans le haut du tableau, SOGB CI gagne 1,2 % à 7 790 francs CFA.
+Suivent Uniwax CI, en hausse de 0,6 %, et Sucrivoire CI, en hausse de 0,4 %.
+En bas du tableau, SAFCA CI cède 1,3 %, Orange Côte d’Ivoire 1,0 % et BOA Niger 0,6 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 584 titres, à 37 000 francs CFA, en hausse de 0,01 %.
 
 ## 2:00 · L’actualité du jour
 
