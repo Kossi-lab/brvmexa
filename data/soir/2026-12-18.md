@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 18 décembre 2026
 
-> Script généré automatiquement le 2026-12-18 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (555 mots).
+> Script généré automatiquement le 2026-12-18 à 11:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (563 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,26 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 18 décembre 2026.
-Au programme ce soir : une BRVM en hausse.
-CIE Côte d’Ivoire signe la meilleure performance du jour.
+Au programme ce soir : une BRVM quasiment stable.
+Tractafric Motors CI signe la meilleure performance du jour.
 Et à la une : Analyse de la valeur NSIA Banque CI : un point sur la dynamique du titre NSBC.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en hausse de 1,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,7 %, et le BRVM Prestige en hausse de 2,2 %.
-Sur l’ensemble de la séance, 14 actions ont progressé, 13 ont reculé et 21 sont restées stables.
-Côté activité, environ 392 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 6,6 %, tandis que les Industriels ferme la marche, en baisse de 1,3 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en hausse de 0,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige en hausse de 0,1 %.
+Sur l’ensemble de la séance, 17 actions ont progressé, 19 ont reculé et 12 sont restées stables.
+Côté activité, environ 1,6 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 3,1 %, tandis que l’Énergie ferme la marche, en baisse de 2,1 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, CIE Côte d’Ivoire gagne 7,5 % à 4 300 francs CFA.
-Suivent Solibra CI, en hausse de 6,7 %, et Orange Côte d’Ivoire, en hausse de 5,0 %.
-En bas du tableau, Tractafric Motors CI cède 7,5 %, NEI-CEDA CI 6,6 % et BOA Niger 3,3 %.
-La valeur la plus échangée du jour est Sonatel, avec 50 197 titres, à 3 975 francs CFA, en hausse de 1,9 %.
+Dans le haut du tableau, Tractafric Motors CI gagne 7,5 % à 3 870 francs CFA.
+Suivent Solibra CI, en hausse de 6,7 %, et Onatel Burkina Faso, en hausse de 4,7 %.
+En bas du tableau, TotalEnergies Marketing CI cède 6,9 %, NEI-CEDA CI 6,6 % et BOA Niger 3,3 %.
+La valeur la plus échangée du jour est Sonatel, avec 357 881 titres, à 3 900 francs CFA, stable.
+À noter aussi : TotalEnergies Marketing CI, très échangée, recule de 6,9 %.
 
 ## 2:00 · L’actualité du jour
 
