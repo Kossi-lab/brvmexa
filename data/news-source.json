@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-18T10:30:28.927Z",
+ "updatedAt": "2026-12-18T10:45:36.243Z",
  "items": [
+  {
+   "id": "sika-66440",
+   "title": "Niger : Près de 24 milliards FCFA mobilisés pour développer 1 749 hectares de périmètres irrigués",
+   "summary": "Le Niger accélère ses investissements dans l'agriculture irriguée pour renforcer sa sécurité alimentaire et réduire la ...",
+   "url": "https://www.sikafinance.com/marches/niger-pres-de-24-milliards-fcfa-mobilises-pour-developper-1-749-hectares-de-perimetres-irrigues_66440",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-18T10:20:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-pfcddy",
    "title": "Bridge Bank Group (BBGC) — BRVM",
@@ -4314,20 +4328,6 @@
    "symbols": [
     "BBGC"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-3fes47",
-   "title": "L'hebdo des marchés financiers : unis et Johannesburg rebondissent, la BRVM décroche, les grandes IPO animent la cote",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeUlOaHhpbnZrS0NlQlVqMGNMUGlXekNTcE05b0Zfam11STRjVHcyV09oYzNXUU5zU1BBQWE2YS14UDhRaGJEemhYQnNIbWdaZGY4Z193bGlWWXNUeHRsbmQwSG81b3hYRnB2NVFnTUF6MVNCclVwQWwwVVdVZVNmY1NsX2owVV9qcURFQk9TNmlyd0Z5RVVHNXFpYmFwdjhHc0gyNE5obU94bTBLNVdGRTlqcnhDUUJSX2U2bjVOYmY0N2hjUG1xdnNCT05iZWJuNV9udjRBXzJuSE9jcjBST2o2bnBvdDRtb184?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-28T12:36:53.000Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }

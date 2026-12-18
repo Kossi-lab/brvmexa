@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T10:30:28.928Z",
+ "updatedAt": "2026-12-18T10:45:36.245Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66440",
+   "title": "Le Niger investit 24 milliards FCFA pour moderniser 1 749 hectares de périmètres irrigués",
+   "summary": "Le Niger lance le projet PAHA-AIC, financé à hauteur de 24 milliards FCFA, pour développer l'irrigation et renforcer la souveraineté alimentaire nationale face aux enjeux climatiques.",
+   "body": [
+    "Le 17 décembre dernier, le ministre nigérien de l'Agriculture et de l'Élevage, le colonel Bilaly Elhadji Gambobo, a officiellement inauguré le Projet d'aménagements hydro-agricoles avec des pratiques d'Agriculture intelligente et résiliente au changement climatique (PAHA-AIC). Ce programme bénéficie d'une enveloppe globale de près de 24 milliards FCFA, mobilisée grâce à une collaboration entre l'État nigérien, la Banque ouest-africaine de développement (BOAD) et le Fonds vert pour le climat.",
+    "L'objectif principal est de transformer 1 749 hectares de terres agricoles réparties sur cinq régions : Agadez, Diffa, Maradi, Tahoua et Zinder. Cette opération se décompose en la création de 1 000 hectares de nouveaux périmètres et la remise en état de 749 hectares déjà existants. S'inscrivant dans le Programme de Refondation de la République 2025-2029, cette initiative vise à sécuriser la production locale et à renforcer la résilience des exploitants face aux aléas climatiques."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66440",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-18T10:20:00Z",
+   "writtenAt": "2026-12-18T10:45:36.242Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/niger-pres-de-24-milliards-fcfa-mobilises-pour-developper-1-749-hectares-de-perimetres-irrigues_66440",
+    "title": "Niger : Près de 24 milliards FCFA mobilisés pour développer 1 749 hectares de périmètres irrigués"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-myg7ng",
@@ -3745,31 +3769,6 @@
     "name": "FratMat",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbGUwY0IzT0FFMmxRdXdsWU5NT3NMVEI0ZzlmYUNETHNjWnJxT3A1eHduS1o5VXo5VXgxQl94UEZHZlItQ1RuR3dLaWpNckZXemp1eVlnclFHa0t3dlEyb3puSXdIdC1hSTdjWU1xTlJNY2tDcTRpNjIzUlpiLXU4RzZoODRiWTFYb19NVXpCX0dvVEEzeWo3aDkxYzNoTG0xTnJJbGF6eDY0U295b1RoNXhYbTJLb1dvUTdiZjRwNXFFekZ1QTk3MGl4ckZPTFBxdmc?oc=5",
     "title": "Maîtrise de la culture boursière dans l’espace Uemoa : Brvm Academy officiellement lancée"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66219",
-   "title": "L'AFC injecte 306 millions USD pour moderniser les réseaux électriques",
-   "summary": "L'Africa Finance Corporation investit 306 millions de dollars pour prendre le contrôle de Gridworks et accélérer le développement des infrastructures électriques africaines.",
-   "body": [
-    "L'Africa Finance Corporation (AFC) et sa filiale AFC Capital Partners (ACP) ont engagé 306 millions de dollars, l'équivalent de 177,7 milliards de francs CFA, dans Gridworks. Cette société est spécialisée dans le financement et le développement de structures de transport et de distribution d'électricité, un secteur qui souffre traditionnellement d'un manque de capitaux sur le continent.",
-    "À l'issue de cette opération, l'AFC et sa filiale obtiendront la majorité du capital de l'entreprise, tandis que British International Investment, l'initiateur de Gridworks en 2019, gardera une part minoritaire importante. Une partie de cette enveloppe, s'élevant jusqu'à 75 millions de dollars, sera fournie par l'Infrastructure Climate Resilient Fund (ICRF) d'ACP.",
-    "Gridworks détient déjà des participations dans divers projets à travers le continent, tels qu'Amari et Gamani en Ouganda, Anzana Electric Group au Burundi, Moyi Power en République démocratique du Congo, ainsi que LTEC au Mozambique. Ce nouvel apport financier doit permettre d'amplifier ces initiatives et d'optimiser l'acheminement de l'énergie pour les ménages et les entreprises."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66219",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T14:35:00Z",
-   "writtenAt": "2026-12-08T14:45:29.854Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/afrique-lafc-investit-306-millions-usd-dans-les-reseaux-electriques-pour-accelerer-lelectrification_66219",
-    "title": "Afrique : L’AFC investit 306 millions USD dans les réseaux électriques pour accélérer l’électrification"
    },
    "rewritten": true
   }

@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 18 décembre 2026
 
-> Script généré automatiquement le 2026-12-18 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (581 mots).
+> Script généré automatiquement le 2026-12-18 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (555 mots).
 
 ## 0:00 · Générique
 
@@ -10,26 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 18 décembre 2026.
-Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
+Au programme ce soir : une BRVM en hausse.
 CIE Côte d’Ivoire signe la meilleure performance du jour.
 Et à la une : Analyse de la valeur NSIA Banque CI : un point sur la dynamique du titre NSBC.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en hausse de 0,4 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,4 %, et le BRVM Prestige en hausse de 0,5 %.
-Sur l’ensemble de la séance, 14 actions ont progressé, 9 ont reculé et 25 sont restées stables.
-Côté activité, environ 207 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 6,6 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 0,6 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en hausse de 1,5 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,7 %, et le BRVM Prestige en hausse de 2,2 %.
+Sur l’ensemble de la séance, 14 actions ont progressé, 13 ont reculé et 21 sont restées stables.
+Côté activité, environ 392 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 6,6 %, tandis que les Industriels ferme la marche, en baisse de 1,3 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, CIE Côte d’Ivoire gagne 7,5 % à 4 300 francs CFA.
-Suivent Solibra CI, en hausse de 6,7 %, et Onatel Burkina Faso, en hausse de 4,7 %.
-En bas du tableau, Tractafric Motors CI cède 7,5 %, BOA Niger 1,2 % et Orange Côte d’Ivoire 1,0 %.
-La valeur la plus échangée du jour est Sonatel, avec 7 074 titres, à 3 895 francs CFA, en baisse de 0,1 %.
-À noter aussi : Solibra CI, très échangée, progresse de 6,7 %.
+Suivent Solibra CI, en hausse de 6,7 %, et Orange Côte d’Ivoire, en hausse de 5,0 %.
+En bas du tableau, Tractafric Motors CI cède 7,5 %, NEI-CEDA CI 6,6 % et BOA Niger 3,3 %.
+La valeur la plus échangée du jour est Sonatel, avec 50 197 titres, à 3 975 francs CFA, en hausse de 1,9 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -38,8 +37,8 @@ Alors que l'année 2026 touche à sa fin, le titre NSIA Banque CI affiche une va
 Cette clôture s'inscrit dans un contexte de volatilité, le titre ayant enregistré un recul de 3,07 % au terme de la journée de transactions sur le parquet de la BRVM.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Le Niger investit 24 milliards FCFA pour moderniser 1 749 hectares de périmètres irrigués. Le Niger lance le projet PAHA-AIC, financé à hauteur de 24 milliards FCFA, pour développer l'irrigation et renforcer la souveraineté alimentaire nationale face aux enjeux climatiques.
 Orange Côte d'Ivoire présente ses innovations numériques au Village de la Bourse. L'opérateur Orange Côte d'Ivoire a profité du Village de la Bourse pour mettre en avant son expertise technologique.
-La RDC franchit une étape clé pour accéder aux financements du Millennium Challenge Corporation. La République démocratique du Congo a été retenue par le MCC pour initier un programme Seuil, ouvrant la voie à de potentiels dons américains destinés à soutenir ses réformes structurelles.
 
 ## 3:15 · Le mot de la fin
 
