@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 18 décembre 2026
 
-> Script généré automatiquement le 2026-12-18 à 14:56 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (569 mots).
+> Script généré automatiquement le 2026-12-18 à 15:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (571 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Alors que l'année 2026 touche à sa fin, le titre NSIA Banque CI affiche une va
 Cette clôture s'inscrit dans un contexte de volatilité, le titre ayant enregistré un recul de 3,07 % au terme de la journée de transactions sur le parquet de la BRVM.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Cybersécurité : GNA-CI et Kaydan Technology s'associent pour protéger les entreprises ivoiriennes. La compagnie d'assurances GNA-CI et l'expert en cybersécurité Kaydan Technology ont signé un partenariat pour coupler l'audit des systèmes d'information à la souscription d'assurances contre les cyberrisques.
 L'équipe du professeur Koffi Sodokin distinguée pour ses travaux de recherche par la BRVM. À l'occasion de son trentième anniversaire, la Bourse régionale des valeurs mobilières a décerné un prix de recherche à l'équipe dirigée par le professeur Koffi Sodokin.
-Ghana : une nouvelle tarification pour la diffusion TNT dès janvier 2027. Le gouvernement ghanéen a dévoilé un calendrier progressif pour les frais de diffusion TNT, atteignant 4 200 dollars mensuels dès 2027 pour les chaînes nationales.
 
 ## 3:15 · Le mot de la fin
 

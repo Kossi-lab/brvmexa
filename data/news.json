@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T14:56:07.260Z",
+ "updatedAt": "2026-12-18T15:00:35.948Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66452",
+   "title": "Cybersécurité : GNA-CI et Kaydan Technology s'associent pour protéger les entreprises ivoiriennes",
+   "summary": "La compagnie d'assurances GNA-CI et l'expert en cybersécurité Kaydan Technology ont signé un partenariat pour coupler l'audit des systèmes d'information à la souscription d'assurances contre les cyberrisques.",
+   "body": [
+    "Signé le 16 décembre, cet accord de deux ans, renouvelable, instaure une collaboration stratégique entre Romuald Kouassi, directeur général de GNA-CI, et Didier Kla, à la tête de Kaydan Technology. Le dispositif repose sur une évaluation préalable des vulnérabilités informatiques des entreprises par Kaydan Technology, titulaire de l'agrément PASSI de l'ANSSI, avant toute proposition de couverture par l'assureur.",
+    "Ce partenariat vise à mieux anticiper les menaces numériques tout en proposant des solutions financières, telles que l'offre « Cyber Edge » de GNA-CI. Si les deux entités collaborent, elles conservent une stricte indépendance : l'audit technique ne garantit pas l'obtention d'une assurance, la compagnie restant seule décisionnaire des conditions de couverture, dans le respect des réglementations sur la protection des données personnelles."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66452",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-18T14:51:00Z",
+   "writtenAt": "2026-12-18T15:00:35.945Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-gna-ci-et-kaydan-technology-sallient-pour-developper-lassurance-contre-les-cyberrisques_66452",
+    "title": "Côte d’Ivoire : GNA-CI et Kaydan Technology s’allient pour développer l’assurance contre les cyberrisques"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1nb65zs",
@@ -3736,30 +3760,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/ghana-500-millions-usd-prevus-pour-moderniser-le-reseau-electrique-entre-2027-et-2030_66230",
     "title": "Ghana : 500 millions USD prévus pour moderniser le réseau électrique entre 2027 et 2030"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1ob71gy",
-   "title": "WATEC se prépare à une introduction en Bourse majeure à Casablanca",
-   "summary": "WATEC prépare son entrée sur le marché boursier marocain avec un projet de levée de fonds s'élevant à 77,3 millions de dollars.",
-   "body": [
-    "La place boursière de Casablanca s'apprête à accueillir une nouvelle opération d'envergure. L'entreprise WATEC finalise actuellement les préparatifs en vue de son introduction sur le marché financier.",
-    "Dans le cadre de cette opération, la société ambitionne de mobiliser une somme équivalente à 77,3 millions de dollars, marquant ainsi une étape clé de son développement."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1ob71gy",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T17:12:28.000Z",
-   "writtenAt": "2026-12-08T17:30:28.059Z",
-   "symbols": [],
-   "origin": {
-    "name": "Financial Afrik",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQnE5MFBselZUWHZEdUl2WEVPeVV3Y2VMbklTM3hXcmVRYWdGdFNMR0VCZ2VOWmk4N2Q3T191dUNZRm5VMFl6N2g2UERoYjBpTDQ1T2NMSlc2anVyb3YwUWRkYU9MRy1sNnd2SmZoUkhUVzFmUjhHYk5pa3E3YURodlpvLTBMa0RIOGdtaGJtSFIwQ0h0WVkxQWQ0bWR4Q1JqcDktLXVtQ21rd08tNTM5REtLRFdlY1FtUW84T3dwMzJnX2dlTEhOU1h2YllTT3Q5NnRxMU1LN2s?oc=5",
-    "title": "Casablanca : WATEC prépare son entrée en Bourse avec une levée équivalente à 77,3 millions de dollars"
    },
    "rewritten": true
   }
