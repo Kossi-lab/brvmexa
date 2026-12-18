@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 18 décembre 2026
 
-> Script généré automatiquement le 2026-12-18 à 11:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (583 mots).
+> Script généré automatiquement le 2026-12-18 à 11:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (587 mots).
 
 ## 0:00 · Générique
 
@@ -17,11 +17,11 @@ Et à la une : Analyse de la valeur NSIA Banque CI : un point sur la dynamique d
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 482 points, en hausse de 1,3 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,4 %, et le BRVM Prestige en hausse de 1,6 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en hausse de 0,4 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,4 %, et le BRVM Prestige en hausse de 0,5 %.
 Sur l’ensemble de la séance, 17 actions ont progressé, 18 ont reculé et 13 sont restées stables.
-Côté activité, environ 1,8 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 2,9 %, tandis que les Industriels ferme la marche, en baisse de 3,8 %.
+Côté activité, environ 1,9 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 2,0 %, tandis que les Industriels ferme la marche, en baisse de 4,0 %.
 
 ## 1:15 · Le palmarès
 
@@ -38,8 +38,8 @@ Alors que l'année 2026 touche à sa fin, le titre NSIA Banque CI affiche une va
 Cette clôture s'inscrit dans un contexte de volatilité, le titre ayant enregistré un recul de 3,07 % au terme de la journée de transactions sur le parquet de la BRVM.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Le déploiement du haut débit en Afrique : des câbles sous-marins aux zones rurales. L'expansion du haut débit en Afrique repose sur une infrastructure complexe reliant les câbles sous-marins aux zones rurales, un processus nécessitant des investissements massifs et une coopération accrue.
 Le Nigeria vise une production pétrolière de 1,91 million de barils par jour d'ici 2027. Le Nigeria ambitionne de relancer son industrie pétrolière en misant sur des réformes réglementaires et l'essor des producteurs locaux, visant une production de 1,91 million de barils par jour en 2027.
-Le Niger investit 24 milliards FCFA pour moderniser 1 749 hectares de périmètres irrigués. Le Niger lance le projet PAHA-AIC, financé à hauteur de 24 milliards FCFA, pour développer l'irrigation et renforcer la souveraineté alimentaire nationale face aux enjeux climatiques.
 
 ## 3:15 · Le mot de la fin
 

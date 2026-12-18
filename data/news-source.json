@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-18T11:30:34.400Z",
+ "updatedAt": "2026-12-18T11:45:32.640Z",
  "items": [
+  {
+   "id": "sika-66444",
+   "title": "Haut débit : la longue odyssée de la donnée, des profondeurs de l’océan jusqu'au smartphone de Dikodougou, dans le nord de la Côte d’Ivoire",
+   "summary": "Du câble immergé aux réseaux régionaux, le parcours de la donnée illustre la manière dont le haut débit s'infiltre...",
+   "url": "https://www.sikafinance.com/marches/haut-debit-la-longue-odyssee-de-la-donnee-des-profondeurs-de-locean-jusqu-au-smartphone-de-dikodougou-dans-le-nord-de-la-cote-divoire_66444",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-18T11:34:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66442",
    "title": "Nigeria : La production pétrolière attendue à 1,91 million de barils par jour en 2027",
@@ -4312,20 +4326,6 @@
    "symbols": [
     "CBIBF"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-16ubuh2",
-   "title": "Les actions de la BRVM poursuivent leur baisse alors que le marché recule pour la quatrième semaine consécutive",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNekd1YTJwTnhvb2RwTzBHRUpKZlVfSHZ6VDE2bGhUSU1UZXNLb0ZvREZRVlV6dldYeV8xWUR4dDBpZEpWalEwMU51OXlYeVdvdlFQWmpqbWxQZVpfZ0pjRk5hOGxid3ZGNW1DNTZ4eWNkcWthcGM3OF9PalFYTTB4bTRhcXU4Nmc0MkpFQWFNalNKWW5wNzM2TmxaN3lwUHdZQWpJ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-30T00:29:00.000Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
