@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T19:45:33.621Z",
+ "updatedAt": "2026-12-18T20:00:46.578Z",
  "items": [
   {
    "id": "gn-19z2kag",
@@ -11,6 +11,20 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-18T19:22:54.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1n9pxky",
+   "title": "Bourse : le Maroc s’associe au Rwanda et à la BRVM pour financer l’industrialisation africaine",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zT0F6Z081MzFaRjNTQnNPb1RGTEQ4UnhyYUdxTFc5QXdLcFFnekp6eUo1Yk50RVdQMnI3TTZXZjdqeldIWkVUSW05RVc0dlo1Mnc4UFg0ZWg3OEpXNDkwNDZYUnBGNFloTjI1dXp4SThReUJaYUhkUEc2ZG9fUG8?oc=5",
+   "image": null,
+   "source": "Lebrief",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T18:47:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -44,10 +58,10 @@
    "tries": 1
   },
   {
-   "id": "gn-1awa524",
+   "id": "gn-uymiqt",
    "title": "La Bourse de Casablanca, la BRVM et la Bourse du Rwanda ouvrent la voie aux cotations simultanées",
    "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSHUxMUhWbFpVOTJZSVRmbjhNdmdqZll5Szl4VkUwa1huUEZ5S0VDZTFDTGIwRWpsdU1yLWI2QWRFRndTdzlHWmkzYkRrV0kwbjhkZno0Wk9aN1JfUHAyR2gtcjFBQURncGV0X2pXdFM3MTF5YTJnb01ERThTcGdnYXF1VG9tcWJkVGdhUVNlU195eFNE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONkloODZrWV9VTkFCd2d2YXNGNFVBSlZ2d1V1NG40SDM4MnpZVmRLWUl2bFRRQ053VTdaVWNMUHZFai1QeXo3TDBaNjRnVFN1UGhQU1lUZDZkWGx4XzBNRXllYUxLNF9zekRpQ3FtNE5tRU5FNkpWcHZKcHlPQVZ5b0ROWUJha1dpMmpzb2lucw?oc=5",
    "image": null,
    "source": "Boursenews.ma",
    "category": "Presse",
@@ -4304,20 +4318,6 @@
    ],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "sika-66044",
-   "title": "Tech : 196 000 emplois supprimés dans le monde depuis janvier 2026",
-   "summary": "Les entreprises du secteur technologique ont supprimé 196 335 emplois dans le monde depuis janvier 2026. Si cette tenda...",
-   "url": "https://www.sikafinance.com/marches/tech-196-000-emplois-supprimes-dans-le-monde-depuis-janvier-2026_66044",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-11-30T18:50:00Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 3
   }
  ]
 }

@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 18 décembre 2026
 
-> Script généré automatiquement le 2026-12-18 à 19:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (559 mots).
+> Script généré automatiquement le 2026-12-18 à 20:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (561 mots).
 
 ## 0:00 · Générique
 
@@ -38,7 +38,7 @@ Cette clôture s'inscrit dans un contexte de volatilité, le titre ayant enregis
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
 La BRVM célèbre ses trente ans avec l'ambition d'élargir son marché financier. À l'occasion de son trentième anniversaire, la Bourse régionale des valeurs mobilières affiche sa volonté de renforcer la profondeur et l'inclusivité de ses activités.
-Trois bourses africaines s'unissent pour soutenir l'industrialisation du continent. Trois places boursières africaines ont conclu un partenariat stratégique visant à mobiliser des financements pour stimuler le développement industriel de la région.
+Coopération financière entre le Maroc, le Rwanda et la BRVM pour l'industrie. Le Maroc, le Rwanda et la BRVM s'unissent dans un partenariat stratégique visant à soutenir le développement industriel du continent africain.
 
 ## 3:15 · Le mot de la fin
 

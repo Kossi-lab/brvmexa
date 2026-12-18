@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T19:45:33.623Z",
+ "updatedAt": "2026-12-18T20:00:46.580Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -57,6 +57,30 @@
     "name": "Financial Afrik",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa0dpNGkxSm1jWHk0aVV3dDV1eWZ6b2lnRk16ZVpWQURsSzlhRHcwb0RuZ1VGMmVPdnhXa3NBQmRaN0paSDMwVzMwWGNIRkd5V002ZWZJdUhnSWh3TEJtbjJ6ZG1pM2ZIaW1aaGRiNjdYc0dMc2JkOHdoWGFkOWU4MU9tYnJRLWRHeXlhcGoxRFJPeHRNSEdXeDNQUnNCLWlrbE9GN0FnZS1NQ1VDenNwZDdXc0swdkcwemU0Ug?oc=5",
     "title": "Trente ans de la BRVM : cap sur un marché des capitaux plus profond et inclusif"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-1n9pxky",
+   "title": "Coopération financière entre le Maroc, le Rwanda et la BRVM pour l'industrie",
+   "summary": "Le Maroc, le Rwanda et la BRVM s'unissent dans un partenariat stratégique visant à soutenir le développement industriel du continent africain.",
+   "body": [
+    "Le 18 décembre 2026, une alliance a été scellée entre le Maroc, le Rwanda et la Bourse Régionale des Valeurs Mobilières (BRVM). Cette collaboration a pour objectif principal de renforcer les mécanismes de financement dédiés à l'industrialisation en Afrique.",
+    "Ce rapprochement entre ces places boursières et acteurs économiques souligne une volonté commune de mobiliser des ressources pour accompagner la transformation industrielle du continent."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1n9pxky",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T18:47:00.000Z",
+   "writtenAt": "2026-12-18T20:00:46.578Z",
+   "symbols": [],
+   "origin": {
+    "name": "Lebrief",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zT0F6Z081MzFaRjNTQnNPb1RGTEQ4UnhyYUdxTFc5QXdLcFFnekp6eUo1Yk50RVdQMnI3TTZXZjdqeldIWkVUSW05RVc0dlo1Mnc4UFg0ZWg3OEpXNDkwNDZYUnBGNFloTjI1dXp4SThReUJaYUhkUEc2ZG9fUG8?oc=5",
+    "title": "Bourse : le Maroc s’associe au Rwanda et à la BRVM pour financer l’industrialisation africaine"
    },
    "rewritten": true
   },
@@ -3743,30 +3767,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/raffinage-apres-le-nigeria-et-le-kenya-dangote-projette-sa-3e-grande-raffinerie-africaine-en-egypte_66245",
     "title": "Raffinage : Après le Nigeria et le Kenya, Dangote projette sa 3e grande raffinerie africaine en Égypte"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66241",
-   "title": "La BAD renforce sa transformation numérique en recrutant des experts en Corée du Sud",
-   "summary": "En novembre 2026, la Banque africaine de développement a mené une mission de recrutement à Séoul pour attirer des talents technologiques et accélérer sa transition numérique.",
-   "body": [
-    "Une délégation de la Banque africaine de développement (BAD), menée par le vice-président Jacques Edjangue, s'est rendue à Séoul en novembre 2026. L'objectif était de renforcer les capacités numériques de l'institution en attirant des experts sud-coréens, reconnus pour leur maîtrise des technologies de pointe et de l'intelligence artificielle.",
-    "Lors du 18e Salon international de l'emploi des institutions financières internationales, la BAD a présenté ses programmes de recrutement et de stages. Parallèlement, des discussions ont été engagées avec des universités locales pour concevoir des formations hybrides, tandis que des projets pilotes sont à l'étude avec des organismes comme la NIPA pour intégrer l'IA dans la gestion des ressources humaines."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66241",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-09T10:39:00Z",
-   "writtenAt": "2026-12-09T11:00:29.402Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/technologie-et-ia-la-bad-courtise-les-experts-sud-coreens-a-seoul-pour-renforcer-ses-capacites-numeriques_66241",
-    "title": "Technologie et IA : La BAD courtise les experts sud-coréens à Séoul pour renforcer ses capacités numériques"
    },
    "rewritten": true
   }
