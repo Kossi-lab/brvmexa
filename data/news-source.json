@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-17T23:45:34.608Z",
+ "updatedAt": "2026-12-18T00:00:29.505Z",
  "items": [
+  {
+   "id": "gn-myg7ng",
+   "title": "Au village de la Bourse, Orange CI expose ses solutions tech",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT0ptWEZoUXlOZlliOTEwNjZKQUtHRS1oMlp3elNESHgtcE1vUzE5RVV1dkRoQ2V4NzI1dU9VZVRiYmtWUnJnb1pESlpUekxTUlo2a3laNVVWemE5bFcxODJ4aU5xOFpWVUs2OE1wNkRuNmozYUU3b3ZEQXE4TDYwTlVlbjNIVllpZ2lMSlJULWtYYUctTDF4d29BcUw?oc=5",
+   "image": null,
+   "source": "APAnews - Agence de Presse Africaine",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-17T23:50:47.000Z",
+   "symbols": [
+    "ORAC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66435",
    "title": "La RDC se rapproche des financements de l’agence américaine Millennium Challenge Corporation",
@@ -4312,20 +4328,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1x5tkjz",
-   "title": "BRVM : 4,9 milliards $ de capitalisation perdus en dix séances de baisse",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdHF0dGlZUkt3bVhmSWl1YlBNNHlZUm9IUWxaRnhOV3Fock5IRFEtMVl3NkMtX2xKY3hOcVFPSk5MUjhHVUZiZDZMbVc5dDRLZmJ6VWtQdHFOT25tQzdxRjBSdVF5YmFGUW5FaW9VenVoS3pVdjFFcnlhV1oza3NYTldOVzdIaE01bnpLSTZSX1EySnBnNFF0S21XOFBYQVBvM3hWeXNvb3FQZ0Y0dG1tSUFZSWp4dzAxaFJoRjZuLXVtS01McHdN?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
