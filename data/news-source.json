@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-19T11:30:24.032Z",
+ "updatedAt": "2026-12-19T11:45:22.086Z",
  "items": [
+  {
+   "id": "sika-66462",
+   "title": "La RDC obtient 755 millions USD auprès du FMI pour soutenir l’économie et la riposte contre Ebola",
+   "summary": "La République démocratique du Congo (RDC) va bénéficier d'environ 755 millions de dollars de financements du Fon...",
+   "url": "https://www.sikafinance.com/marches/la-rdc-obtient-755-millions-usd-aupres-du-fmi-pour-soutenir-leconomie-et-la-riposte-contre-ebola_66462",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-19T11:37:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-6acxxf",
    "title": "Alliance boursière historique à Abidjan : 3 places financières s'associent pour l'épargne et l'industrie",
@@ -4288,22 +4302,6 @@
    "premium": false,
    "publishedAt": "2026-12-01T08:00:00.000Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-9b110a",
-   "title": "Bourse : Coris Bank Côte d’Ivoire signe une offre publique de vente éclair",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeTJGUkxVajhEV0tEQ1cyNDRWWDNZcG9rcTUwTzZvamRUaEpkLVkxNTgtakJBdnFhZ0xLTHg4T0xPZHo5aHByY2txRThwUFJxZ2N4dzlSUFpRazRFQk1nME12ZTlSbGtsdlRjQ0pobXF5RG94SUs1cVNtaWtqRkhPTUlBWTNQOC1PRGVfNU9mMFZTVzRraHdmcHc3bFlJd2s?oc=5",
-   "image": null,
-   "source": "Forbes Afrique",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-01T08:00:00.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
    "status": "done",
    "tries": 1
   }

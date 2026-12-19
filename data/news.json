@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T11:30:24.036Z",
+ "updatedAt": "2026-12-19T11:45:22.089Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66462",
+   "title": "La RDC obtient un financement de 755 millions USD du FMI face à la crise sanitaire",
+   "summary": "Le FMI a validé deux revues de programmes économiques pour la RDC, débloquant 755 millions de dollars pour soutenir la stabilité macroéconomique et la lutte contre l'épidémie d'Ebola.",
+   "body": [
+    "Le 18 décembre 2026, le Conseil d'administration du Fonds monétaire international a finalisé la quatrième revue de la facilité élargie de crédit et la troisième revue de la facilité pour la résilience et la durabilité. Ces validations permettent le décaissement immédiat de 489,3 millions de dollars et 265,7 millions de dollars, portant les engagements cumulés du Fonds à des niveaux significatifs pour appuyer les autorités congolaises.",
+    "Au-delà de cette enveloppe, le FMI a approuvé des ressources additionnelles sous forme de droits de tirage spéciaux, représentant 266,5 millions pour la facilité élargie de crédit et 133,25 millions pour la facilité de résilience. Ces fonds sont destinés à financer le plan de riposte contre l'épidémie d'Ebola, qui a causé plus de 6 000 décès, tout en renforçant les capacités de préparation sanitaire du pays.",
+    "Sur le plan macroéconomique, le FMI prévoit une croissance de 5,2 % en 2026, malgré un ralentissement du secteur extractif. Le pays doit toutefois composer avec une inflation attendue à 9,1 % et une pression accrue sur les finances publiques, marquée par une hausse des dépenses sécuritaires et sociales. Le Fonds juge les résultats du programme globalement satisfaisants et encourage Kinshasa à poursuivre la discipline budgétaire."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66462",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-19T11:37:00Z",
+   "writtenAt": "2026-12-19T11:45:22.085Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/la-rdc-obtient-755-millions-usd-aupres-du-fmi-pour-soutenir-leconomie-et-la-riposte-contre-ebola_66462",
+    "title": "La RDC obtient 755 millions USD auprès du FMI pour soutenir l’économie et la riposte contre Ebola"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-6acxxf",
@@ -3731,38 +3756,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/transformation-numerique-en-cote-divoire-notre-selection-des-metiers-les-plus-lucratifs_66258",
     "title": "Transformation numérique en Côte d’Ivoire : Notre sélection des métiers les plus lucratifs"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66255",
-   "title": "BRVM : Une séance indécise portée par la performance d'Orange Côte d'Ivoire",
-   "summary": "La Bourse régionale des valeurs mobilières a clôturé la séance de ce jeudi dans une dynamique contrastée, marquée par une légère progression des indices principaux.",
-   "body": [
-    "Les indicateurs de la BRVM ont affiché des résultats disparates ce jeudi. Le BRVM-Composite a gagné 0,01 % à 486,28 points et le BRVM-Prestige a progressé de 0,64 % pour atteindre 182,88 points, tandis que le BRVM-30 a fléchi de 0,07 % à 236,26 points. Sur les 30 titres ayant varié, 17 ont clôturé dans le vert, 13 ont subi des pertes et 18 sont demeurés inchangés.",
-    "Orange Côte d'Ivoire a été un moteur essentiel de la séance en apportant 60,26 milliards FCFA à la capitalisation boursière totale. Parmi les meilleures performances, Nestlé CI a progressé de 5,79 % à 12 700 FCFA, suivie par Sicable CI (+4,17 %) et BOA Burkina Faso (+3,82 %). À l'inverse, CFAO Motors CI a enregistré le recul le plus marqué avec une baisse de 7 % à 1 195 FCFA.",
-    "Le volume total des échanges s'est élevé à 3,77 milliards FCFA. Coris Bank International BF a concentré l'activité des investisseurs avec 1,08 milliard FCFA de transactions, représentant près de 28,69 % du montant global. Ce titre a également terminé en baisse de 3,33 % à 29 000 FCFA, illustrant la concentration des opérations sur certaines valeurs phares du marché."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66255",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-09T16:32:00Z",
-   "writtenAt": "2026-12-09T16:45:23.265Z",
-   "symbols": [
-    "BOABF",
-    "CABC",
-    "CBIBF",
-    "CFAC",
-    "NTLC",
-    "ORAC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-orange-ci-dope-un-marche-sans-veritable-direction_66255",
-    "title": "BRVM : Orange CI dope un marché sans véritable direction"
    },
    "rewritten": true
   }
