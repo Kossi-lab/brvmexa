@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T14:00:26.279Z",
+ "updatedAt": "2026-12-19T14:09:22.460Z",
  "items": [
   {
    "id": "gn-1cvii6e",
@@ -113,6 +113,20 @@
    "publishedAt": "2026-12-18T23:30:29.000Z",
    "symbols": [],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-fs8y6v",
+   "title": "Elections - AIP | Leader de l'information de proximité",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WOUtBM2hEUmpQNFBwZmFlSHFVWWJlVWp5UmZoVVppYnRTUWFGX0Z4RjJibDBsMTg3REZrTFRwc0lSQ0lHYXU2MFZxTXFJYV84eHlHLWNLb1ZqRmNoOTdQRC1wVU5SMzAyay1NcUtpbDNQZk5FV0E?oc=5",
+   "image": null,
+   "source": "AIP - Agence Ivoirienne de Presse",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T22:35:00.000Z",
+   "symbols": [],
+   "status": "skip",
    "tries": 1
   },
   {
@@ -4292,20 +4306,6 @@
    "symbols": [],
    "status": "new",
    "tries": 3
-  },
-  {
-   "id": "sika-66050",
-   "title": "SIREXE 2026 : A Abidjan, l’Afrique s’engage à miser sur les infrastructures transnationales pour accélérer son industrialisation",
-   "summary": "Réunis le 18 novembre à Abidjan, à l'occasion du SIREXE 2026, des ministres africains chargés des mines, du pétrole et ...",
-   "url": "https://www.sikafinance.com/marches/sirexe-2026-a-abidjan-lafrique-sengage-a-miser-sur-les-infrastructures-transnationales-pour-accelerer-son-industrialisation_66050",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-01T10:36:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
   }
  ]
 }
