@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T09:00:26.928Z",
+ "updatedAt": "2026-12-19T09:15:20.076Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -1245,6 +1245,30 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-tractafric-motors-ci-resiste-a-la-baisse-generalisee-du-marche_66409",
     "title": "BRVM : Tractafric Motors CI résiste à la baisse généralisée du marché"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-1rd3am1",
+   "title": "Le MASI clôture en baisse sur la Bourse de Casablanca ce 16 décembre",
+   "summary": "L'indice de référence du marché boursier marocain, le MASI, a enregistré un recul lors de la séance du 16 décembre dans un contexte de faible activité.",
+   "body": [
+    "La séance boursière du 16 décembre à Casablanca a été marquée par une tendance baissière pour le MASI. L'indice principal du marché a poursuivi son repli au terme de la journée.",
+    "Cette performance s'inscrit dans un environnement caractérisé par un volume d'échanges limité, témoignant d'un marché peu animé par les investisseurs."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1rd3am1",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-16T16:06:19.000Z",
+   "writtenAt": "2026-12-19T09:15:20.070Z",
+   "symbols": [],
+   "origin": {
+    "name": "Boursenews.ma",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRXNpYVBac3cwcDhSUDl5azhCd1hKY3lWa2xrRVhBN3VYYS1OUzhjbmpGcTdQV19qYWhxOG5NS1J3WFZtR0R2QUwwcVJMdGpXQXY3d2NqSnR5Wnp3N2duVVN2MnBrZkpLZlEwcnhrSlJsNFRvWkx3VTFURjg1dlRzcms0Nk1zanV6bUwza0xkTlBNWTFYdXc?oc=5",
+    "title": "Bourse de Casablanca: Le MASI poursuit son repli dans un marché peu animé"
    },
    "rewritten": true
   },
@@ -3739,30 +3763,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/benin-la-boad-annonce-une-contribution-de-105-milliards-fcfa-au-financement-du-programme-de-valorisation-de-leau_66253",
     "title": "Bénin : La BOAD annonce une contribution de 105 milliards FCFA au financement du programme de valorisation de l’eau"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66251",
-   "title": "RDC : Un projet de raffinerie de cuivre et cobalt soutenu par les États-Unis",
-   "summary": "La DFC américaine s'engage dans le financement du projet de raffinerie de Buenassa Resources en RDC, un complexe industriel estimé à 700 millions USD pour transformer localement les minerais stratégiques.",
-   "body": [
-    "La Société américaine de financement du développement international (DFC) a officialisé le 8 décembre 2026 son soutien au projet de raffinerie de Buenassa Resources, situé dans la province du Lualaba. Ce complexe industriel, dont le coût est estimé à 700 millions USD, vise à traiter le cuivre et le cobalt sur place. Bien que le montant exact de l'apport de la DFC ne soit pas divulgué, cette initiative s'inscrit dans une stratégie régionale de développement de la chaîne de valeur des batteries électriques.",
-    "Le site de Kolwezi prévoit une montée en puissance progressive de ses capacités de production, avec une mise en service de la première phase désormais programmée pour 2029. Le projet, lancé en 2022 par Eddy B.K. Kioni, bénéficie également d'une participation de 10 % de l'État congolais depuis juin 2025 et d'un appui de l'USTDA pour ses études techniques. À terme, cette infrastructure ambitionne de produire des métaux répondant aux standards internationaux, tout en s'intégrant au corridor de Lobito."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66251",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-09T14:45:00Z",
-   "writtenAt": "2026-12-09T15:00:45.042Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/rdc-washington-va-mobiliser-des-financements-pour-un-projet-de-raffinerie-de-cuivre-et-de-cobalt-de-700-millions-usd_66251",
-    "title": "RDC : Washington va mobiliser des financements pour un projet de raffinerie de cuivre et de cobalt de 700 millions USD"
    },
    "rewritten": true
   }
