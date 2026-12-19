@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T17:30:26.263Z",
+ "updatedAt": "2026-12-19T17:45:21.433Z",
  "items": [
   {
    "id": "gn-1bfj1po",
@@ -85,6 +85,22 @@
    "publishedAt": "2026-12-19T10:31:14.000Z",
    "symbols": [],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1gfad7o",
+   "title": "Sogb Côte d'Ivoire (SOGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZUtjYXhXV041LTR6dVZsNkFvNzVIUXFtWlBibk55VUdnOV9OcEVSQzY3N1EzMGlhbEVJRFdBaUdPZ3dXLUpSUWppRXZZT1JTU29NeVJibE5XQU9UMkdLTWMyNEhzdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-19T07:48:22.000Z",
+   "symbols": [
+    "SOGC"
+   ],
+   "status": "skip",
    "tries": 1
   },
   {
@@ -944,6 +960,20 @@
    "tries": 1
   },
   {
+   "id": "gn-22px9t",
+   "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
+   "image": null,
+   "source": "L'economiste du faso",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-16T11:59:13.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "sika-66394",
    "title": "Le Bénin s'allie à IFC pour mettre en place un Fonds de développement industriel destiné à mobiliser les capitaux privés",
    "summary": "Le Bénin entend accélérer sa transformation industrielle en s'appuyant davantage sur les financements privés. Dans cett...",
@@ -986,20 +1016,6 @@
    ],
    "status": "done",
    "tries": 2
-  },
-  {
-   "id": "gn-22px9t",
-   "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
-   "image": null,
-   "source": "L'economiste du faso",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-16T10:38:46.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
   },
   {
    "id": "sika-66390",
@@ -4288,22 +4304,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-nqc1a9",
-   "title": "BTP : SETAO réduit ses pertes de 27 % à fin septembre 2026",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdl9hdHRnM3VBUE9wUG1hUWlKX1otaWlRaHRZU0JfNXFFVFJPdElTaEEyMkhCVnd6eDMzV1Z4S1pkYkhWX3VMRmpUeHd3QTg2RXhUd05rQ1lnUWw2djVneWNpVkQ5aWliX3ljeWVrVE5VZk9iSHN4cVFua0NpMVhlQXpqMzNWR1BCajlHbjVZWW9KVlBhQ1EyRDZNZkRXdw?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-01T12:27:07.000Z",
-   "symbols": [
-    "STAC"
-   ],
-   "status": "new",
-   "tries": 3
   }
  ]
 }
