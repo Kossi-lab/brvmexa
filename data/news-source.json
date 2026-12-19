@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-19T12:45:21.540Z",
+ "updatedAt": "2026-12-19T13:01:40.581Z",
  "items": [
+  {
+   "id": "gn-1cvii6e",
+   "title": "BRVM : après 30 ans de croissance, trois révolutions pour bâtir la bourse africaine de demain",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRDB0QkRYSURDUkY2YWFVWlJ6YlJ1bHRxa0Q5THFVQ1IyX3VEaDUtZzFaQXh5cDk5dk00YmRKXzhnZm5yUl9EeHc2UXk2RmllNng0SUdpekxoUkZMNlF2cHZRWDhWRzdsUHZ6ZGVvdHZzVXV1RG1LZmdyUjM4eUQ1N1UxWnJIV3FKN1VyUXg2NkEwcjBNOTRtVDBQSUtqVVUwYkFkRjZsdVpWR0pGdFRKa1I2TVNyd2U4NVNWcVpfYUV4ZV9IY2F6QVRyRlF1dw?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-19T12:45:21.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1bfj1po",
    "title": "BRVM : 30 ans et le pari de l’éducation financière",
@@ -27,6 +41,22 @@
    "publishedAt": "2026-12-19T11:37:00Z",
    "symbols": [],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1bkqz72",
+   "title": "Saph Côte d'Ivoire (SPHC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVWZyMmlqQ1JyNjFwRnlINzU3WEp4VDh1Ykszano4RXU1TzJSa3RTaklKVWN1UTZDNllocVY4d05fcDNXdVN1M0pyWDE1RU9zS2xLSzN0UEtuZVE5RExzR1N5amN3QQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-19T10:57:41.000Z",
+   "symbols": [
+    "SPHC"
+   ],
+   "status": "skip",
    "tries": 1
   },
   {
@@ -1901,20 +1931,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1q0qbcn",
-   "title": "La BRVM lance son Académie à l’approche de ses 30 ans",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbHo5VGZMX0l2cERqVXQ5a1VUU1h1T2RyZWNodl9fbWRUV1JKVEp2VXV4eHhhUWtVYW40enUwM211MXZwU1JnSlRRVTRseEFMUlBnSEFGdHBFbGRiSFVranNndlRLZTZYLWV2Zmc1WjgyYjgtYXF3dWlxeVc0UEtlZ0pXRDRxR19rVDM4NHA0MXg4R1p4aTFNT28wdw?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-10T23:26:50.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "sika-66280",
    "title": "BRVM : Sonatel pèse sur les indices, Coris Bank BF concentre près de la moitié des échanges",
    "summary": "Les vendeurs ont légèrement repris l'avantage à la BRVM ce jeudi 10 décembre, entraînant un repli généralisé des ...",
@@ -2136,6 +2152,20 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYlA4NFJFdjQzUThBNWpoSGJTNEgwMGNOV1ZMeWVXaW5CR2hNZFFDT19jVUp3c3RRbXRxX2oxZ2FKUklQMHl0OVJWc3lyWDV6UzB0T0g3WVBoSVdlVVo4dFFFWTBnZnFuNVJfY0tsOUZYSk5BSzVCRjBlLXVaYzhNNGtGMHdRcHpQYXhuQjJ3VlJpQjJHMm5ZOUhQNFE5MUZxRF9Jc2J4SThvU2xaZzVlR1FhUEtJdU9OVHZmd2xZMjN2TDVRWU1lc3pyNA?oc=5",
    "image": null,
    "source": "Jeune Afrique",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T08:00:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1q0qbcn",
+   "title": "La BRVM lance son Académie à l’approche de ses 30 ans",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbHo5VGZMX0l2cERqVXQ5a1VUU1h1T2RyZWNodl9fbWRUV1JKVEp2VXV4eHhhUWtVYW40enUwM211MXZwU1JnSlRRVTRseEFMUlBnSEFGdHBFbGRiSFVranNndlRLZTZYLWV2Zmc1WjgyYjgtYXF3dWlxeVc0UEtlZ0pXRDRxR19rVDM4NHA0MXg4R1p4aTFNT28wdw?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-10T08:00:00.000Z",
@@ -4273,34 +4303,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-01T10:36:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66049",
-   "title": "CDC Sénégal et Côte d’Ivoire nouent un partenariat pour plus de performances et d’impacts",
-   "summary": "La Caisse de dépôts et des Consignations (CDC) de la Côte d'Ivoire et sa consœur du Sénégal...",
-   "url": "https://www.sikafinance.com/marches/cdc-senegal-et-cote-divoire-nouent-un-partenariat-pour-plus-de-performances-et-dimpacts_66049",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-01T10:34:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-xziv2a",
-   "title": "AFINHAB réussit la double cotation de son 2e Social Bond à la BRVM et à la Bourse de Luxembourg",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX1pYUmxEQWFQT3N2cXBlQWF1SG9rZVZqS2JjeGtPN05SczFrMGpvTkxCWHRZQWJjR0tuR09icDVtWXNHeHVCTExXaFhPem80MWM2Mi1qWXozZ3F4c0taUDVqR2tSYmdnSmdqbzdxV0ZJZGtxalZLYTlEbXF6SzBKREZuNXRzOHlWT3Vla2lNZUJ3bmFTeTR4dmtDSXgtcTAwc19FMHhIT0VyX2ZIRnFpM0xIWlFoMmxuSXg5SXB6UnRTNkx6TTJ5amlncnZ4dzRnUDJfZVlzVDRXSUE5TW1wNUdaQ3dkckxmWEhv?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-01T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
