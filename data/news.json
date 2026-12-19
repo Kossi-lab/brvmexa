@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T17:00:23.792Z",
+ "updatedAt": "2026-12-19T17:15:28.226Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -228,6 +228,54 @@
     "name": "AIP - Agence Ivoirienne de Presse",
     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPc09mcWN3Y0pyYXg3UTRhSUNpalRBazF6R2MzMjExQW0tTlpySTV5RmIzTHppa1RJdWx0ZV9aVjJ4LWN2VU15OFRoU0dtaDlGaUJZSmxZMFc1LWJMaHp5TnctVTktbnVCT3ctdTRlbW5TNXlGREpCUElGQThGNzYxZUdva0xrYk1SajRrX2tlV0ZJYjkwUFBpdk5vVVk1SV9ncHR1VjNid3FBWFF0aVRJOThrZk52ZHJJSk5RTUxfdGc4TTNzRDhoRDFsbjJzSHZyMDB4MjdodUhNN1o0Q1o2T0xjYXlPdVkyZGUxdHZUbkN1QjZoeFlV?oc=5",
     "title": "Côte d’Ivoire-AIP/ Marché financier régional: la BRVM ambitionne d’attirer plusieurs millions d’investisseurs particuliers dans les prochaines années - AIP - Agence Ivoirienne de Presse"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-5p0rwm",
+   "title": "La BRVM ambitionne de renforcer le financement des économies de l'UEMOA",
+   "summary": "La Bourse régionale des valeurs mobilières déploie une nouvelle stratégie pour faciliter l'accès aux capitaux au sein de l'espace UEMOA.",
+   "body": [
+    "Dans une démarche visant à dynamiser le développement économique de la zone UEMOA, la Bourse régionale des valeurs mobilières (BRVM) a annoncé, ce 18 décembre 2026, son intention d'élargir les mécanismes de financement à disposition des acteurs régionaux.",
+    "Cette initiative souligne la volonté de l'institution boursière de renforcer son rôle de levier financier pour les économies des pays membres de l'Union, en facilitant davantage l'accès aux ressources nécessaires à leur croissance."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-5p0rwm",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T23:13:49.000Z",
+   "writtenAt": "2026-12-19T17:15:20.157Z",
+   "symbols": [],
+   "origin": {
+    "name": "BENIN WEB TV",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdnFvdjN5Q3R0MkNvR0pfalpQRjlwRlFLbEE5MjIyaGxqUGgtMkxfMHh3UFJBVFFwZWo0V1Y5Q3JRcWo0ODV6SGVzNi1ab1RHTVUwa2d4RUJZeVRnR2lRbDNpRVloSm5kRVRCQ2VZYnNwOGF2WDZtaWdBQmVibkVBM00tOXZTQm9FMXd5X0xCRmduak5wdURyN1diSHU?oc=5",
+    "title": "UEMOA : la BRVM veut élargir l’accès au financement des économies de l’Union"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-wqspd7",
+   "title": "La BRVM célèbre trois décennies d'activité avec une capitalisation de 32 000 milliards FCFA",
+   "summary": "La Bourse régionale des valeurs mobilières marque son trentième anniversaire en atteignant un niveau de capitalisation boursière historique de 32 000 milliards de francs CFA.",
+   "body": [
+    "Le 18 décembre 2026, la place boursière de l'Afrique de l'Ouest a franchi une étape symbolique majeure en soufflant ses trente bougies. Cette célébration coïncide avec une performance financière notable pour l'institution régionale.",
+    "Le marché affiche désormais une capitalisation globale dépassant les 32 000 milliards de francs CFA. Ce chiffre illustre l'évolution et la solidité de la plateforme boursière au terme de trois décennies d'existence au service du financement des économies de la zone."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-wqspd7",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T23:12:00.000Z",
+   "writtenAt": "2026-12-19T17:15:28.221Z",
+   "symbols": [],
+   "origin": {
+    "name": "Bénin Web TV",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQekpPZFJYSi1WVmd5TkJrZ1Fja0VuWjc4U2thRFJNQlFvVHFFRFlNZUZKNW9yRklqT3RmNlhyNVo2RGNSc2FqR0NYNTIwUFpTc2ZuTFo0eGNGUG84aDVFeC1aU0sxX25SRUktZ2xad29pUjNoWXlqM0dMY3UyOS05aWJWQTZwaVMwcGZVSkJRSnBGTzdjdnhqampR?oc=5",
+    "title": "La BRVM fête ses 30 ans avec un marché de plus de 32 000 milliards FCFA"
    },
    "rewritten": true
   },
@@ -3712,54 +3760,6 @@
     "name": "Financial Afrik",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNemV6U25HcTRxazRVUUNFTmdaMVF1MS02TjMyN0RyZkhBaE91dDZYZjJpcDc4V1V5RXRJdFlMOF9vS0ZiOEhrNkh1SXNJd0pBMVU1SS16bjVTdFFNMjhVNWdQQUFCcFJHVzRxRXAtUUtHOTg3QjlTeDVnbGV6Q2VKS0J4U3gyaXdRVEpfNU0zaGtQU09ncHFGbDhjYUE4N2RNV2E0VXFjR0JEM2YwVXBWNkE3RWg?oc=5",
     "title": "BRVM : Le bénéfice de la société Bernabé Côte d’Ivoire fait un bond de 189%"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-sceab0",
-   "title": "La BRVM inaugure BRVM Academy pour renforcer l'éducation financière dans l'UEMOA",
-   "summary": "La Bourse régionale des valeurs mobilières lance une nouvelle plateforme numérique consacrée à l'apprentissage des marchés financiers et des compétences professionnelles associées.",
-   "body": [
-    "Ce 10 décembre 2026, la place boursière de l'UEMOA a officiellement ouvert l'accès à BRVM Academy. Ce portail en ligne a pour vocation principale de vulgariser les mécanismes de la bourse auprès du grand public tout en proposant des ressources spécialisées sur les métiers liés aux marchés de capitaux.",
-    "À travers cette initiative, l'institution souhaite accompagner le développement des compétences financières au sein de la zone. Cette plateforme se positionne comme un outil pédagogique central pour les investisseurs et les professionnels désireux d'approfondir leurs connaissances techniques sur le fonctionnement du marché régional."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-sceab0",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-10T00:30:21.000Z",
-   "writtenAt": "2026-12-10T02:30:27.590Z",
-   "symbols": [],
-   "origin": {
-    "name": "leFaso.net - L'actualité au Burkina Faso",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JYVZtOF9IMVd2QWMtVGVVWUN5aGUzOXZhS0sxZXpkcFRkNGJCem1FN1otTWYyeFdhelNxdUQ2YnVmX1VKWktDTzFvU3FSdHdGTWswa3hNcjhyQTJUTjQtaDhuSQ?oc=5",
-    "title": "UEMOA : La Bourse régionale lance BRVM Academy, une plateforme dédiée à l’éducation financière et aux métiers des marchés de capitaux"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-dmtuff",
-   "title": "La BRVM inaugure BRVM Academy pour renforcer l'éducation financière dans l'UEMOA",
-   "summary": "La Bourse régionale des valeurs mobilières déploie une nouvelle plateforme numérique axée sur la formation aux marchés financiers et aux métiers de la finance.",
-   "body": [
-    "Dans le cadre de ses initiatives pour le développement du marché financier régional, la BRVM a officiellement lancé, ce 9 décembre 2026, son portail baptisé BRVM Academy. Cet outil pédagogique vise à améliorer les connaissances des investisseurs et du grand public sur le fonctionnement des marchés de capitaux.",
-    "En plus de la vulgarisation financière, cette plateforme propose des ressources spécialisées dédiées aux métiers du secteur. Ce lancement marque une étape supplémentaire dans la stratégie de la Bourse pour accompagner les acteurs de l'UEMOA dans leur montée en compétence technique."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-dmtuff",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T20:03:00.000Z",
-   "writtenAt": "2026-12-09T23:00:30.982Z",
-   "symbols": [],
-   "origin": {
-    "name": "leFaso.net - L'actualité au Burkina Faso",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSbk9iVG1RcTZhOGdUaU9aM3NsNVAyMENNY1lOOGdpZzYxM3ptZmxpTzVMaDJmbnFGb0FvcVdxd21QMUhNTEN2WXJDdXVoRnIyWkEw?oc=5",
-    "title": "UEMOA : La Bourse régionale lance BRVM Academy, une plateforme dédiée à l’éducation financière et aux métiers des marchés de capitaux"
    },
    "rewritten": true
   }

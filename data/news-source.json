@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T17:00:23.782Z",
+ "updatedAt": "2026-12-19T17:15:28.222Z",
  "items": [
   {
    "id": "gn-1bfj1po",
@@ -125,6 +125,34 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-18T23:30:29.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-5p0rwm",
+   "title": "UEMOA : la BRVM veut élargir l’accès au financement des économies de l’Union",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdnFvdjN5Q3R0MkNvR0pfalpQRjlwRlFLbEE5MjIyaGxqUGgtMkxfMHh3UFJBVFFwZWo0V1Y5Q3JRcWo0ODV6SGVzNi1ab1RHTVUwa2d4RUJZeVRnR2lRbDNpRVloSm5kRVRCQ2VZYnNwOGF2WDZtaWdBQmVibkVBM00tOXZTQm9FMXd5X0xCRmduak5wdURyN1diSHU?oc=5",
+   "image": null,
+   "source": "BENIN WEB TV",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T23:13:49.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-wqspd7",
+   "title": "La BRVM fête ses 30 ans avec un marché de plus de 32 000 milliards FCFA",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQekpPZFJYSi1WVmd5TkJrZ1Fja0VuWjc4U2thRFJNQlFvVHFFRFlNZUZKNW9yRklqT3RmNlhyNVo2RGNSc2FqR0NYNTIwUFpTc2ZuTFo0eGNGUG84aDVFeC1aU0sxX25SRUktZ2xad29pUjNoWXlqM0dMY3UyOS05aWJWQTZwaVMwcGZVSkJRSnBGTzdjdnhqampR?oc=5",
+   "image": null,
+   "source": "Bénin Web TV",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T23:12:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -916,6 +944,20 @@
    "tries": 1
   },
   {
+   "id": "gn-22px9t",
+   "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
+   "image": null,
+   "source": "L'economiste du faso",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-16T11:59:13.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "sika-66394",
    "title": "Le Bénin s'allie à IFC pour mettre en place un Fonds de développement industriel destiné à mobiliser les capitaux privés",
    "summary": "Le Bénin entend accélérer sa transformation industrielle en s'appuyant davantage sur les financements privés. Dans cett...",
@@ -958,20 +1000,6 @@
    ],
    "status": "done",
    "tries": 2
-  },
-  {
-   "id": "gn-22px9t",
-   "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
-   "image": null,
-   "source": "L'economiste du faso",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-16T10:38:46.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
   },
   {
    "id": "sika-66390",
@@ -4276,36 +4304,6 @@
    ],
    "status": "new",
    "tries": 3
-  },
-  {
-   "id": "sika-66052",
-   "title": "Nigeria : 1,75 million de téléphones de contrefaçon détectés par le régulateur",
-   "summary": "Lors d'un point de presse tenu à Lagos le vendredi 27 novembre, la Commission nigériane des communications (NCC) a anno...",
-   "url": "https://www.sikafinance.com/marches/nigeria-1-75-million-de-telephones-de-contrefacon-detectes-par-le-regulateur_66052",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-01T11:24:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66053",
-   "title": "BRVM : Avec un flottant à 0,22 %, Unilever CI est-elle toujours une action cotée ?",
-   "summary": "Le changement de contrôle d'Unilever Côte d'Ivoire révèle une configuration atypique sur le marché financier...",
-   "url": "https://www.sikafinance.com/marches/brvm-avec-un-flottant-a-0-22--unilever-ci-est-elle-toujours-une-action-cotee-_66053",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-12-01T11:22:00Z",
-   "symbols": [
-    "UNLC"
-   ],
-   "status": "done",
-   "tries": 1
   }
  ]
 }
