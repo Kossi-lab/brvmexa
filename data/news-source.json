@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-19T05:00:24.305Z",
+ "updatedAt": "2026-12-19T05:10:06.592Z",
  "items": [
+  {
+   "id": "gn-1jp9z54",
+   "title": "BRVM : trois décennies plus tard, un marché régional encore étroit",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkRoN1RMY2RkZ0x6YWdoeEc5S2w4VHhVclN4VkQwMGpYdnk1S0VGcUpaMnpldHRPWFhKaURMYWJqQk1BWGV0VGUtX0gtS0M3RTFCSU1lQ1A1R25MbzA3T1ZhRTVMbkdUTElFemJQd1kzYzNZejhtU2xpNHBaUmpoN0VXekoyR1VJM1VUMVo3dnRSR2N5V3lGcHBIdEc?oc=5",
+   "image": null,
+   "source": "Africtelegraph",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-19T05:07:44.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1ju5sa0",
    "title": "Côte d’Ivoire-AIP/ Marché financier régional: la BRVM ambitionne d’attirer plusieurs millions d’investisseurs particuliers dans les prochaines années - AIP - Agence Ivoirienne de Presse",
@@ -4293,22 +4307,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-11-30T20:58:00.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-7zq6or",
-   "title": "BRVM : Coris Bank Côte d’Ivoire clôture son offre de vente dès le premier jour",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcnhFUlN6MFRfNm1QdHc3RlJSeXBrQ3NvSmlfbHpLRG5mUExQdy1lSGRyaVN4UEF6ZFFWdUhMUFBrLTlXVkdUSl9ockZoTENESUhDQjZKYldQN3dBYmZWcXJDMlk2b0t3SS16Wkx5d2FsYUwxcU5XWnRPcXZnbDBPcldhbFI?oc=5",
-   "image": null,
-   "source": "Bénin Web TV",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-30T19:35:15.000Z",
    "symbols": [
     "CBIBF"
    ],

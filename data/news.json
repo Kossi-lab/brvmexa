@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T05:00:24.307Z",
+ "updatedAt": "2026-12-19T05:10:06.595Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1jp9z54",
+   "title": "BRVM : un bilan contrasté après trente années d'existence sur le marché financier",
+   "summary": "Trente ans après sa création, la Bourse régionale des valeurs mobilières peine toujours à accroître significativement sa profondeur de marché.",
+   "body": [
+    "Le 19 décembre 2026 marque une étape symbolique pour la Bourse régionale des valeurs mobilières (BRVM). Trois décennies après son lancement, l'institution financière affiche un constat mitigé concernant son développement.",
+    "Malgré cette longévité, le marché financier de l'Afrique de l'Ouest demeure caractérisé par une étroitesse persistante. Cette situation souligne les défis structurels auxquels la place boursière continue de faire face pour s'imposer comme un levier de financement majeur dans la région."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1jp9z54",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-19T05:07:44.000Z",
+   "writtenAt": "2026-12-19T05:10:06.591Z",
+   "symbols": [],
+   "origin": {
+    "name": "Africtelegraph",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkRoN1RMY2RkZ0x6YWdoeEc5S2w4VHhVclN4VkQwMGpYdnk1S0VGcUpaMnpldHRPWFhKaURMYWJqQk1BWGV0VGUtX0gtS0M3RTFCSU1lQ1A1R25MbzA3T1ZhRTVMbkdUTElFemJQd1kzYzNZejhtU2xpNHBaUmpoN0VXekoyR1VJM1VUMVo3dnRSR2N5V3lGcHBIdEc?oc=5",
+    "title": "BRVM : trois décennies plus tard, un marché régional encore étroit"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1ju5sa0",
@@ -3739,31 +3763,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/maurice-google-scelle-un-accord-tripartite-pour-un-nouveau-cable-sous-marin-vers-lafrique-et-lasie_66248",
     "title": "Maurice : Google scelle un accord tripartite pour un nouveau câble sous-marin vers l’Afrique et l’Asie"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66247",
-   "title": "Olam cède sa participation dans ARISE P&L pour un montant allant jusqu'à 185 millions USD",
-   "summary": "Le groupe singapourien Olam a conclu un accord pour vendre ses 32,41% dans ARISE P&L. Cette opération, finalisée d'ici novembre 2027, pourrait permettre le versement de dividendes exceptionnels aux actionnaires.",
-   "body": [
-    "Olam a officialisé la vente de sa part résiduelle de 32,41% dans l'opérateur logistique ARISE P&L. L'acquéreur est un véhicule d'investissement lié à Africa Infrastructure Fund I, géré par AP Moller Capital. La transaction, dont le montant total peut atteindre 185 millions de dollars (environ 107,4 milliards FCFA), devrait être bouclée au plus tard en novembre 2027.",
-    "Le paiement se décompose en trois volets : un versement immédiat de 25 millions de dollars, un billet à ordre de 140 millions de dollars portant un intérêt annuel de 8% sur deux ans, et un complément de prix variable pouvant atteindre 20 millions de dollars selon les résultats financiers de 2027 et 2028. Cette cession, qui affiche une prime de 8% sur la valeur comptable, s'inscrit dans la stratégie de rationalisation du portefeuille d'Olam.",
-    "Le produit net de cette vente est destiné à être redistribué aux actionnaires sous forme de dividendes exceptionnels, sous réserve des besoins opérationnels du groupe. Cette opération permet à Olam de se désengager tout en confiant le développement futur d'ARISE P&L à un partenaire spécialisé dans les infrastructures africaines."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66247",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-09T14:07:00Z",
-   "writtenAt": "2026-12-09T14:15:43.976Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/olam-cede-ses-32-41-dans-arise-pl-pour-un-montant-pouvant-atteindre-185-millions-usd_66247",
-    "title": "Olam cède ses 32,41% dans ARISE P&L pour un montant pouvant atteindre 185 millions USD"
    },
    "rewritten": true
   }
