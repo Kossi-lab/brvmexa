@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T21:00:22.926Z",
+ "updatedAt": "2026-12-19T21:15:39.343Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1b8mkv",
+   "title": "Coopération stratégique entre la BRVM, Casablanca et le Rwanda pour l'industrie africaine",
+   "summary": "La Bourse régionale des valeurs mobilières, la Bourse de Casablanca et la Bourse du Rwanda s'associent pour soutenir le développement industriel du continent.",
+   "body": [
+    "Le 19 décembre 2026, trois places boursières majeures, dont la BRVM, ont officialisé un partenariat stratégique. Cette alliance vise à mobiliser des financements destinés à accélérer l'industrialisation à travers le continent africain.",
+    "En unissant leurs ressources et leurs expertises, ces institutions entendent renforcer le rôle des marchés financiers dans le développement économique régional et continental."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1b8mkv",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-19T21:04:55.000Z",
+   "writtenAt": "2026-12-19T21:15:39.340Z",
+   "symbols": [],
+   "origin": {
+    "name": "EcoActu",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMaXd3QXh3ZHpxWjNlbi0zUG83eEhRTUlKWFdNQVhrakd4NTg5M2g3eDlKTXNPM1BORmRMdTNoeV9menN6WHJ0aHdpVmhOdWFhcEFoNEdYZkRMMVJ6Y1RqelVfRm9tYXYxUUtRbnp6WTBwbU5FRTctWEJMaw?oc=5",
+    "title": "La Bourse de Casablanca, la BRVM et la Bourse du Rwanda unissent leurs forces pour financer l’industrialisation de l’Afrique"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-c7u12u",
@@ -3732,32 +3756,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-100-milliards-fcfa-mobilises-pour-lachat-de-250-000-tonnes-darachide_66260",
     "title": "Sénégal : 100 milliards FCFA mobilisés pour l’achat de 250 000 tonnes d’arachide"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "Actualité de la valeur Onatel Burkina Faso sur le marché de la BRVM",
-   "summary": "La rédaction de BRVMexa fait le point sur la situation boursière de l'opérateur de télécommunications Onatel Burkina Faso, coté sur le marché financier régional.",
-   "body": [
-    "La société Onatel Burkina Faso, identifiée sous le mnémonique ONTBF, fait l'objet d'un suivi au sein de la Bourse régionale des valeurs mobilières (BRVM).",
-    "Cette information, enregistrée le 10 décembre 2026, souligne la présence continue de l'opérateur parmi les titres suivis par les investisseurs sur la place boursière de l'UEMOA."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1lr0nmy",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-10T08:05:41.000Z",
-   "writtenAt": "2026-12-11T01:26:41.335Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "origin": {
-    "name": "Dabafinance",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-    "title": "Onatel Burkina Faso (ONTBF) — BRVM"
    },
    "rewritten": true
   }
