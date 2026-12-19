@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T13:30:21.895Z",
+ "updatedAt": "2026-12-19T13:45:24.424Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -106,6 +106,32 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/la-rdc-obtient-755-millions-usd-aupres-du-fmi-pour-soutenir-leconomie-et-la-riposte-contre-ebola_66462",
     "title": "La RDC obtient 755 millions USD auprès du FMI pour soutenir l’économie et la riposte contre Ebola"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-1bkqz72",
+   "title": "Actualité de la valeur Saph Côte d'Ivoire sur le marché financier régional",
+   "summary": "La rédaction de BRVMexa fait le point sur la situation boursière de la Société africaine de plantations d'hévéas (SAPH) en ce 19 décembre 2026.",
+   "body": [
+    "La séance de cotation de ce 19 décembre 2026 met en lumière le titre Saph Côte d'Ivoire, identifié sous le mnémonique SPHC sur la Bourse régionale des valeurs mobilières.",
+    "Les investisseurs suivant les activités de cette société cotée peuvent désormais intégrer cette mise à jour dans leur analyse du marché pour la journée en cours."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1bkqz72",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-19T10:57:41.000Z",
+   "writtenAt": "2026-12-19T13:45:24.419Z",
+   "symbols": [
+    "SPHC"
+   ],
+   "origin": {
+    "name": "Dabafinance",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVWZyMmlqQ1JyNjFwRnlINzU3WEp4VDh1Ykszano4RXU1TzJSa3RTaklKVWN1UTZDNllocVY4d05fcDNXdVN1M0pyWDE1RU9zS2xLSzN0UEtuZVE5RExzR1N5amN3QQ?oc=5",
+    "title": "Saph Côte d'Ivoire (SPHC) — BRVM"
    },
    "rewritten": true
   },
@@ -3733,30 +3759,6 @@
    "origin": {
     "name": "leFaso.net - L'actualité au Burkina Faso",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSbk9iVG1RcTZhOGdUaU9aM3NsNVAyMENNY1lOOGdpZzYxM3ptZmxpTzVMaDJmbnFGb0FvcVdxd21QMUhNTEN2WXJDdXVoRnIyWkEw?oc=5",
-    "title": "UEMOA : La Bourse régionale lance BRVM Academy, une plateforme dédiée à l’éducation financière et aux métiers des marchés de capitaux"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-q2ksb3",
-   "title": "La BRVM inaugure BRVM Academy pour renforcer l'éducation financière dans l'UEMOA",
-   "summary": "La Bourse régionale des valeurs mobilières lance une plateforme numérique dédiée à la formation aux métiers des marchés financiers et à la culture boursière.",
-   "body": [
-    "Dans le but de promouvoir les compétences liées aux marchés de capitaux, la Bourse régionale des valeurs mobilières (BRVM) a officiellement ouvert l'accès à BRVM Academy. Ce nouvel outil numérique vise à accompagner les acteurs de l'espace UEMOA dans leur apprentissage des rouages boursiers.",
-    "Cette initiative pédagogique propose des contenus spécialisés pour approfondir les connaissances sur le fonctionnement de la Bourse. Elle s'adresse aussi bien aux personnes souhaitant se former aux métiers du secteur qu'aux investisseurs désireux d'améliorer leur compréhension financière."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-q2ksb3",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T20:03:00.000Z",
-   "writtenAt": "2026-12-15T02:45:27.765Z",
-   "symbols": [],
-   "origin": {
-    "name": "leFaso.net - L'actualité au Burkina Faso",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFhUNFJXcnBkcFJ0VzBEVkMzTjhyNEdmTUVabmQtMkpzSkU0T3ctS3RQQjJkbi1SQmhNNmhUZGt5TGFzdjMxSFJKakIxbmVvNGJ5QnlfbzdrVGZGM0p5QzZnbXM3Sm00aFUxX0s3T3I4Ul84VWV3eVc3S0s5T2Z1RV9PZGFKMmpwTDNJVmsxTmFhYmc?oc=5",
     "title": "UEMOA : La Bourse régionale lance BRVM Academy, une plateforme dédiée à l’éducation financière et aux métiers des marchés de capitaux"
    },
    "rewritten": true
