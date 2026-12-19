@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T08:00:25.567Z",
+ "updatedAt": "2026-12-19T08:15:21.957Z",
  "items": [
   {
    "id": "gn-1jp9z54",
@@ -11,6 +11,20 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-19T05:07:44.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1vubw1w",
+   "title": "Abidjan: un pacte entre trois bourses pour orienter l’épargne africaine vers l’industrialisation",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOd3FMdTN6b3FmNExlcEFBeW1RZjg3YTlfUGd4dC1XcUlxbUZ0cl9rWEF3dHpVeHZCSERWMEtkdWFrRHh5WVRQVWZseFZUejRrLTlYWUduSFJBMFdRTlBDeTU4LXNYODhGNmdkclVpUmZIYjU0enhKNV9icHIwNVpIZWM2UGNjUUNxUXZ0UG5HanVuY1owc2QzUXNUQndzTG1VQU45YTZiVGl1ZFBUeDJTRkprUll4UHYwaWFKX2NxRjQ3Q3N0cFFqV1lMRmEyb0lxeUtON2QtcUJIT0trWHhPeUhSLVQ3WlI4N0pN?oc=5",
+   "image": null,
+   "source": "Le360 Afrique",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-19T00:05:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4296,22 +4310,6 @@
    ],
    "status": "done",
    "tries": 3
-  },
-  {
-   "id": "gn-1sxl0ne",
-   "title": "Coris Bank Côte d’Ivoire : 62,7 milliards FCFA raflés en un matin",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CSWNnOTFoVjZZQmk2MHpwaEV3eDkwbUJvSUk5cXJ5NGxJam4yaENrVWJqXzk2WHlYR0o0bEp3LTRQb29wclBOYUhNTXl3X0Z3cFJubGxvVmt2SGFwT3hRMjNzZ3IzOXVZNlFhTG5VVTBJeDlNYVVXRUNxWQ?oc=5",
-   "image": null,
-   "source": "Afrique sur 7",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-30T20:58:00.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
   }
  ]
 }
