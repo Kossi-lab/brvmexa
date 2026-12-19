@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-19T11:45:22.086Z",
+ "updatedAt": "2026-12-19T12:00:27.504Z",
  "items": [
+  {
+   "id": "gn-1bfj1po",
+   "title": "BRVM : 30 ans et le pari de l’éducation financière",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83VDM3ODdHSFVwaGI0U0VGTWtIU3FzenFjS2pYSGQzUHdHcHZHUzVYNnMyc1VycjRyVWFILWR6cXNNWi16NWlRd0JRZ2hUREd6Vl9IZ1VjT21ISVZHczlBWDRoX3p2OXdsb0VN?oc=5",
+   "image": null,
+   "source": "Afrimag",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-19T11:52:21.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 1
+  },
   {
    "id": "sika-66462",
    "title": "La RDC obtient 755 millions USD auprès du FMI pour soutenir l’économie et la riposte contre Ebola",
@@ -393,22 +407,6 @@
    "publishedAt": "2026-12-18T10:20:00Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1fn8wkf",
-   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T07:56:06.000Z",
-   "symbols": [
-    "STAC"
-   ],
-   "status": "skip",
    "tries": 1
   },
   {
