@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-19T15:00:24.329Z",
+ "updatedAt": "2026-12-19T15:15:21.145Z",
  "items": [
+  {
+   "id": "gn-1m196sm",
+   "title": "C'était évident !",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObjAtYkRlUG1yM1UwbDlHTnhKcUdpMzRRaDREUG9TMUhxNG1zSktvUDFkYzQweTF4VE53UGZtbVBaWnEwbUpsLV90RTZsaU9NNThPeXVCWTdIVmlzUDlpRGFXd3RHOXFQMFU5dWotTzdTMExiSVA4dUctdE0yLWFwVjhRQjhKdw?oc=5",
+   "image": null,
+   "source": "République Togolaise",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-19T15:07:00.000Z",
+   "symbols": [],
+   "status": "skip",
+   "tries": 1
+  },
   {
    "id": "gn-1cvii6e",
    "title": "BRVM : après 30 ans de croissance, trois révolutions pour bâtir la bourse africaine de demain",
@@ -4292,20 +4306,6 @@
    ],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "sika-66051",
-   "title": "Afrique de l’Ouest : Près de la moitié des poissons consommés provient de l’extérieur",
-   "summary": "Avec une production locale de 3,55 millions de tonnes destinée à l'alimentation humaine, la région peine à satisfaire un...",
-   "url": "https://www.sikafinance.com/marches/afrique-de-louest-pres-de-la-moitie-des-poissons-consommes-provient-de-lexterieur_66051",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-12-01T10:46:00Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 3
   }
  ]
 }
