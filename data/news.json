@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T02:00:24.642Z",
+ "updatedAt": "2026-12-19T02:15:24.503Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1ju5sa0",
+   "title": "La BRVM affiche son ambition d'élargir sa base d'investisseurs particuliers",
+   "summary": "La Bourse régionale des valeurs mobilières souhaite accroître significativement le nombre d'investisseurs individuels sur le marché financier régional au cours des prochaines années.",
+   "body": [
+    "La Bourse régionale des valeurs mobilières (BRVM) a dévoilé une stratégie ambitieuse visant à attirer plusieurs millions d'investisseurs particuliers. Cet objectif s'inscrit dans une volonté de dynamiser le marché financier régional sur le moyen et le long terme.",
+    "Ce projet de développement, annoncé en décembre 2026, marque une étape clé pour la place boursière ouest-africaine. L'institution mise sur cette augmentation du nombre d'acteurs individuels pour renforcer l'inclusion financière et la liquidité du marché."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1ju5sa0",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T23:30:29.000Z",
+   "writtenAt": "2026-12-19T02:15:24.499Z",
+   "symbols": [],
+   "origin": {
+    "name": "AIP - Agence Ivoirienne de Presse",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPc09mcWN3Y0pyYXg3UTRhSUNpalRBazF6R2MzMjExQW0tTlpySTV5RmIzTHppa1RJdWx0ZV9aVjJ4LWN2VU15OFRoU0dtaDlGaUJZSmxZMFc1LWJMaHp5TnctVTktbnVCT3ctdTRlbW5TNXlGREpCUElGQThGNzYxZUdva0xrYk1SajRrX2tlV0ZJYjkwUFBpdk5vVVk1SV9ncHR1VjNid3FBWFF0aVRJOThrZk52ZHJJSk5RTUxfdGc4TTNzRDhoRDFsbjJzSHZyMDB4MjdodUhNN1o0Q1o2T0xjYXlPdVkyZGUxdHZUbkN1QjZoeFlV?oc=5",
+    "title": "Côte d’Ivoire-AIP/ Marché financier régional: la BRVM ambitionne d’attirer plusieurs millions d’investisseurs particuliers dans les prochaines années - AIP - Agence Ivoirienne de Presse"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1o6bk60",
@@ -3740,33 +3764,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/olam-cede-ses-32-41-dans-arise-pl-pour-un-montant-pouvant-atteindre-185-millions-usd_66247",
     "title": "Olam cède ses 32,41% dans ARISE P&L pour un montant pouvant atteindre 185 millions USD"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66246",
-   "title": "NSIA Banque CI et Rimco Motors prolongent leur offre de crédit-bail Easy Leasing jusqu'au 23 décembre 2026",
-   "summary": "NSIA Banque Côte d'Ivoire et Rimco Motors étendent leur offre promotionnelle Easy Leasing jusqu'au 23 décembre 2026, facilitant l'acquisition de véhicules neufs par crédit-bail.",
-   "body": [
-    "L'établissement bancaire NSIA Banque Côte d'Ivoire, désormais sous la tutelle de NSIA Holding Financière, poursuit son opération conjointe avec le concessionnaire Rimco Motors. Nommée « Easy Leasing », cette formule de financement par crédit-bail permet aux particuliers et aux entreprises éligibles d'acquérir un véhicule neuf à des conditions avantageuses, sans compromettre leur capacité d'investissement.",
-    "Ce programme donne accès à l'ensemble du catalogue commercialisé par Rimco Motors, qui distribue en Côte d'Ivoire des marques telles que Kia, Great Wall, Tank ou Sinotruk. Les souscripteurs profitent d'un accompagnement personnalisé des conseillers de la banque pour monter leur dossier de prêt. Selon Pascale Forson, directrice du développement commercial de NSIA Holding Financière, ce rapprochement permet de concrétiser les projets de mobilité des clients grâce à des solutions adaptées.",
-    "S'appuyant sur un réseau de plus de 80 agences, 120 guichets automatiques et une représentation à Paris, NSIA Banque Côte d'Ivoire confirme sa volonté de dynamiser le financement de l'économie locale. L'institution, distinguée notamment à la BRVM en tant que meilleure banque teneur de compte et conservateur, réaffirme ainsi son soutien aux acteurs économiques pour la réalisation de leurs projets."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66246",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-09T13:11:00Z",
-   "writtenAt": "2026-12-09T13:32:12.920Z",
-   "symbols": [
-    "NSBC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/easy-leasing-nsia-banque-cote-divoire-et-rimco-motors-prolongent-leur-campagne-promotionnelle-de-fin-d-annee_66246",
-    "title": "Easy Leasing : NSIA Banque Côte d’Ivoire et Rimco Motors prolongent leur campagne promotionnelle de fin d'année"
    },
    "rewritten": true
   }

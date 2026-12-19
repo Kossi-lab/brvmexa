@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-19T02:00:24.581Z",
+ "updatedAt": "2026-12-19T02:15:24.499Z",
  "items": [
+  {
+   "id": "gn-1ju5sa0",
+   "title": "Côte d’Ivoire-AIP/ Marché financier régional: la BRVM ambitionne d’attirer plusieurs millions d’investisseurs particuliers dans les prochaines années - AIP - Agence Ivoirienne de Presse",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPc09mcWN3Y0pyYXg3UTRhSUNpalRBazF6R2MzMjExQW0tTlpySTV5RmIzTHppa1RJdWx0ZV9aVjJ4LWN2VU15OFRoU0dtaDlGaUJZSmxZMFc1LWJMaHp5TnctVTktbnVCT3ctdTRlbW5TNXlGREpCUElGQThGNzYxZUdva0xrYk1SajRrX2tlV0ZJYjkwUFBpdk5vVVk1SV9ncHR1VjNid3FBWFF0aVRJOThrZk52ZHJJSk5RTUxfdGc4TTNzRDhoRDFsbjJzSHZyMDB4MjdodUhNN1o0Q1o2T0xjYXlPdVkyZGUxdHZUbkN1QjZoeFlV?oc=5",
+   "image": null,
+   "source": "AIP - Agence Ivoirienne de Presse",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T23:30:29.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1o6bk60",
    "title": "La Bourse de Casablanca, la BRVM et la Bourse du Rwanda mobilisent l’épargne africaine pour l’industrie",
@@ -4300,23 +4314,6 @@
    ],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1iwcpdv",
-   "title": "BRVM : après Bridge Bank, Coris Bank CI clôture son OPV en moins de 24 heures",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS2d2VUxoMThmVGtYcFFGSER3NGZocmJlV0MwemtpaWF2clFSQm5fcGU3YXdVWWY0cUNQQU9oZ3RSS1dObXdFSDJqc1N3U1J6NlRweWlSVWpNem1JQVZLN2E3d01sMGdENzhaLUZZVTk2ekJqcDRCekl6ekhveTRmdG5RY0dSdlF4LTRMZV9LdDhib0JEZWNxLVBzSUhQOU1SUXM4aHppaHRqUW5fc3ZSR0NoSTNlSFdCWnlkcmRub0lQUDA2Rm15aFNOTlAyQWc?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-11-30T08:00:00.000Z",
-   "symbols": [
-    "BBGC",
-    "CBIBF"
-   ],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
