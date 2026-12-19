@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-19T19:15:24.440Z",
+ "updatedAt": "2026-12-19T19:30:26.242Z",
  "items": [
+  {
+   "id": "gn-c7u12u",
+   "title": "30 ans de la BRVM : Abdoulaye Bio Tchané, l’un des bâtisseurs du marché financier régional honoré à Abidjan",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZUhUZExnd3FEaFZZRDlwQ1VpejA2Mmg0WWpiaTRQX2UzdUtRS3ZXa3VJak9mQW9XNU5YdGZzVDdHdWNGZ1lUY3VULXVLT2czc1MwWmM0Y1Zob2tTS0t6ZEh0SW83akhDbGU5WG9wQkpJcTBiSFJUWUdBTkpXQkx4WEhUOUtGZmhPY1B1NTJGenhHVDk5VXdZWHc5MG1SODk4ZEViYWM2NTVib05iLWF5c05oczBqNW92M1I2cWRnZ1JRZDcwb0Y5QTNzWTlkMGZaNUtJag?oc=5",
+   "image": null,
+   "source": "Matin Libre",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-19T19:22:25.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1bfj1po",
    "title": "BRVM : 30 ans et le pari de l’éducation financière",
@@ -4287,20 +4301,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-01T13:55:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66057",
-   "title": "Ghana : La crise bancaire risque d’alourdir le coût des cyberattaques déjà estimé à plus de 17 millions USD",
-   "summary": "Les cyberattaques qui ont perturbé le secteur financier ghanéen fin novembre 2026 interviennent dans un contexte déjà l...",
-   "url": "https://www.sikafinance.com/marches/ghana-la-crise-bancaire-risque-dalourdir-le-cout-des-cyberattaques-deja-estime-a-plus-de-17-millions-usd_66057",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-01T12:40:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
