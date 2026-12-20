@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T21:00:26.579Z",
+ "updatedAt": "2026-12-20T21:15:30.101Z",
  "items": [
   {
    "id": "gn-teb360",
@@ -632,6 +632,22 @@
    "tries": 0
   },
   {
+   "id": "gn-cs5w6o",
+   "title": "Ecobank Transnational Inc (ETIT) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BalBJM2VTZWRpMEI5ZTJpRnFHTkJCXzhRQjFGZVhlY2lUcGFSbjhjbC1WUTB3ZWUwNDVhZ09CellTVnpUWk5lcGdTRmRWT2g1ejRucTBrSjFUMUtqMWlkY3ctc2x1QQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "ETIT"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "gn-pfcddy",
    "title": "Bridge Bank Group (BBGC) — BRVM",
    "summary": null,
@@ -643,6 +659,22 @@
    "publishedAt": "2026-12-18T08:00:00.000Z",
    "symbols": [
     "BBGC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "ONTBF"
    ],
    "status": "done",
    "tries": 1
@@ -4275,34 +4307,6 @@
    "publishedAt": "2026-12-02T08:11:26.000Z",
    "symbols": [],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "sika-66070",
-   "title": "Satellites contre opérateurs terrestres : 220 milliards USD au cœur de la bataille des télécoms africaines",
-   "summary": "L'arrivée des constellations de satellites en orbite basse (LEO) crée des frictions avec les opérateurs terrestres afri...",
-   "url": "https://www.sikafinance.com/marches/satellites-contre-operateurs-terrestres-220-milliards-usd-au-c%C5%93ur-de-la-bataille-des-telecoms-africaines_66070",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-12-01T17:53:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66068",
-   "title": "Mali : Les échanges commerciaux avec la Chine franchissent les 2 milliards USD, en hausse de près de 80% en 9 mois",
-   "summary": "Le partenariat économique entre le Mali et la Chine franchit un nouveau cap. Cette accélération traduit le renforcement...",
-   "url": "https://www.sikafinance.com/marches/mali-les-echanges-commerciaux-avec-la-chine-franchissent-les-2-milliards-usd-en-hausse-de-pres-de-80-en-9-mois_66068",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-12-01T16:36:00Z",
-   "symbols": [],
-   "status": "done",
    "tries": 1
   }
  ]
