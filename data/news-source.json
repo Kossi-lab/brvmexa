@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T10:30:38.663Z",
+ "updatedAt": "2026-12-20T10:45:19.490Z",
  "items": [
   {
    "id": "gn-1b8mkv",
@@ -538,22 +538,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-khm6q7",
-   "title": "BICI Côte d'Ivoire (BICC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yRVJ2dDZLUmxnWnhVYzlCaWloTE1iTjE3c1lpSjdIYUJTX2lEV0RGbTZ6aFZRT1dfMXhHdDFZd1diblFBMVMyaWdGb2lSWGFnNEV0TGhoOFFOQVBXVUFtclN6eGc1dw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "BICC"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "gn-wlw5cj",
@@ -4306,6 +4290,20 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-11qcu2d",
+   "title": "BRVM : AFINHAB inaugure une double cotation historique avec la Bourse de Luxembourg",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYlN6NlE1WGVnYjRiOHFWcFFYZHVjVWZUX2x6eHRpZ0lfZFN2anc4ODRxRHI0LWxTV1lvYkFabmcwSlJlRnl4QkhDLWxlQlVqNVhqMzhoc0ZSWFU3ZWdDa3lBZlBzSDg5SjVqZURHdlRzQUNNTDZNQ094OGloS0lJZDhueU5sYS1KTnF5UjVrelNuUXV0dnFGUUxrM3NKR1JLYTB4cURRSUY2cFNvVmpwWmpYb1hCRzU0dGgzUmdKbml2UQ?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-01T08:00:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   }
  ]
 }
