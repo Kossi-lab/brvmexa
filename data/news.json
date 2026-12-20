@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T22:15:19.942Z",
+ "updatedAt": "2026-12-20T22:30:34.999Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,54 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66466",
+   "title": "Côte d'Ivoire : le plan ambitieux pour doubler la capacité électrique d'ici 2030",
+   "summary": "La Côte d'Ivoire prévoit d'atteindre 7 869 MW de puissance installée en 2030, contre 3 360 MW en 2026, en misant sur le gaz naturel et le développement des énergies renouvelables.",
+   "body": [
+    "Le Programme prioritaire de sécurisation de l'alimentation électrique 2026-2030 ambitionne d'ajouter 4 509 MW au parc national. Ce déploiement doit répondre à la hausse constante de la demande, dont la pointe est projetée à 3 626 MW en 2030. Le gaz naturel restera le pilier du système, représentant plus de 60 % des nouvelles capacités, avec une stratégie d'approvisionnement renforcée par la construction de nouveaux gazoducs vers des villes comme Yamoussoukro et Bouaké.",
+    "La diversification énergétique s'appuiera majoritairement sur le solaire, qui totalisera 1 576 MW sur les 1 742 MW prévus pour les énergies renouvelables. Pour stabiliser le réseau, des systèmes de stockage par batteries seront installés dès mars 2027 à Boundiali, Korhogo et Odienné. Ce plan de développement, qui décentralise la production vers des pôles comme San Pedro, s'inscrit dans une vision à long terme visant 11 400 MW à l'horizon 2040."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66466",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-20T22:26:00Z",
+   "writtenAt": "2026-12-20T22:30:26.433Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/gaz-solaire-biomasse-hydroelectricite-comment-la-cote-divoire-compte-plus-que-doubler-sa-capacite-electrique-dici-2030_66466",
+    "title": "Gaz, solaire, biomasse, hydroélectricité : Comment la Côte d’Ivoire compte plus que doubler sa capacité électrique d’ici 2030"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66465",
+   "title": "Côte d’Ivoire : 500 chantiers pour renforcer la fiabilité du réseau électrique",
+   "summary": "La Côte d'Ivoire lance un vaste programme de modernisation de ses infrastructures électriques afin de réduire les coupures et d'accompagner la croissance économique du pays d'ici 2030.",
+   "body": [
+    "Présenté le 19 décembre 2026 à Bingerville, le Programme prioritaire de sécurisation de l'alimentation électrique 2026-2030 vise à optimiser la distribution d'énergie. Cette initiative se concentre sur la modernisation des réseaux de proximité, avec 498 chantiers prévus sur la période 2026-2027, dont 378 localisés à Abidjan. Ces travaux incluent l'installation de 381 postes de quartier, la création de 90 départs de moyenne tension et le remplacement de 132 câbles vétustes.",
+    "L'objectif est de stabiliser la tension et d'améliorer la continuité du service, alors que le temps moyen annuel de coupure est passé de 56 heures en 2010 à 18,6 heures en 2025, avec une cible fixée à 12 heures pour 2030. Parallèlement, CI-Énergies pilote un plan ambitieux d'augmentation des capacités de production, visant à porter la puissance installée de 3 360 MW en novembre 2026 à 7 869 MW à l'horizon 2030, tout en étendant significativement le réseau de transport à haute tension."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66465",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-20T22:11:00Z",
+   "writtenAt": "2026-12-20T22:30:34.994Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-500-chantiers-engages-pour-ameliorer-la-qualite-de-la-fourniture-delectricite_66465",
+    "title": "Côte d’Ivoire : 500 chantiers engagés pour améliorer la qualité de la fourniture d’électricité"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-teb360",
@@ -3709,55 +3757,6 @@
     "name": "Agence Nigérienne de Presse",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTHBNaGsxaU9CZnAtazBUOVF2X1FUZTFtRTF1VVdzeFZoQmhWMTFrYVMxLVd4ZDB6c0FVNWtZTk9MdE50V2RhNkEzZkJTZDd5bmNqS1dBX1FGWndXUktNZWZkMzlMb2lveTNnVE44aVFSU190ZEJrVWhzaXNTMEp1TDJEZmlkUnIyaE9CTUxoczU5SExrM0tEWDBHdXFNbDQ4VjdUYVlmTlk4eUc3TmwyLWV4NWZyVms?oc=5",
     "title": "BRVM Niger : Une participation limitée au marché boursier, des sociétés qui rechignent à se faire coter"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66269",
-   "title": "Côte d'Ivoire : le mobile money domine les transferts mais nourrit la consommation",
-   "summary": "En Côte d'Ivoire, le mobile money capte la grande majorité des transferts de fonds des migrants, mais ces ressources financent essentiellement la consommation courante plutôt que l'investissement.",
-   "body": [
-    "D'après l'Enquête nationale sur la migration 2025 de l'Agence nationale de la statistique (ANStat), le mobile money est le canal privilégié pour les envois d'argent des migrants. Il concentre 78% des flux des migrants internes et 72,5% de ceux provenant de l'international. Les solutions bancaires numériques et les acteurs transfrontaliers traditionnels comme Western Union, Ria ou MoneyGram se partagent le reste des parts de marché.",
-    "Cependant, ces flux financiers servent en premier lieu à faire face aux besoins immédiats. L'alimentation arrive en tête des affectations, absorbant 62,1% des montants internes et 56,1% des sommes internationales. Les envois profitent principalement aux parents et à la famille, finançant les dépenses de santé, de scolarité et les cérémonies, tandis que les parts dédiées à l'investissement productif restent limitées à 11,6% pour les flux internes et 20% pour l'international.",
-    "Pour transformer cette manne financière en capital durable, le rapport suggère d'intégrer des solutions d'épargne bloquée, de crédit et d'assurance au sein des portefeuilles mobiles. L'objectif est de structurer l'épargne longue pour faire de la fintech un levier de croissance économique en Côte d'Ivoire."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66269",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-10T10:49:00Z",
-   "writtenAt": "2026-12-10T11:00:31.648Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-le-mobile-money-capte-jusqua-78-des-transferts-des-migrants-mais-la-consommation-absorbe-tout_66269",
-    "title": "Côte d’Ivoire : Le mobile money capte jusqu’à 78% des transferts des migrants, mais la consommation absorbe tout"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66266",
-   "title": "Côte d'Ivoire : la carte biométrique CMU unique dès 2027",
-   "summary": "À partir de 2027, la carte biométrique de la CMU deviendra l'unique justificatif d'assurance santé en Côte d'Ivoire.",
-   "body": [
-    "À partir du 1er janvier 2027, les habitants résidant en Côte d'Ivoire n'auront plus besoin de présenter qu'une seule carte dans les structures de santé et les officines. La carte biométrique de la Couverture maladie universelle (CMU) deviendra l'unique support requis, éliminant l'obligation de s'équiper simultanément d'une carte d'assureur privé.",
-    "Cette évolution découle d'une transformation numérique menée par la Caisse nationale d'assurance maladie, basée sur l'interopérabilité des systèmes. Les données des mutuelles et des assurances privées sont désormais rattachées à l'identifiant unique de la CMU, ce qui simplifie les démarches au guichet sans modifier les rôles des assureurs ni les règles de remboursement."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66266",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-10T10:27:00Z",
-   "writtenAt": "2026-12-10T10:45:26.960Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-a-compter-du-1er-janvier-2027-la-carte-biometrique-de-la-cmu-sera-lunique-carte-dassurance-maladie_66266",
-    "title": "Côte d’Ivoire : À compter du 1er janvier 2027, la carte biométrique de la CMU sera l’unique carte d’assurance maladie"
    },
    "rewritten": true
   }
