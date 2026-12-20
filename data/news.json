@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T23:15:17.337Z",
+ "updatedAt": "2026-12-20T23:30:28.825Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -612,6 +612,30 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/a-30-ans-la-brvm-veut-faire-de-lepargne-ouest-africaine-un-capital-de-long-terme_66460",
     "title": "À 30 ans, la BRVM veut faire de l’épargne ouest-africaine un capital de long terme"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-ri17nh",
+   "title": "La Bourse Régionale des Valeurs Mobilières célèbre ses trois décennies d'existence",
+   "summary": "La BRVM marque officiellement son trentième anniversaire ce 18 décembre 2026, célébrant ainsi trois décennies au service du développement économique régional.",
+   "body": [
+    "Ce 18 décembre 2026, la Bourse Régionale des Valeurs Mobilières (BRVM) franchit une étape symbolique importante en fêtant ses 30 ans d'activité sur le marché financier de l'Union économique et monétaire ouest-africaine.",
+    "Depuis sa création, l'institution a joué un rôle central dans la structuration et l'animation des échanges boursiers au sein de la zone, consolidant son parcours à travers cet anniversaire marquant."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-ri17nh",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T17:35:21.000Z",
+   "writtenAt": "2026-12-20T23:30:28.821Z",
+   "symbols": [],
+   "origin": {
+    "name": "UEMOA",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNjJGRm5xRzVlZmstRmJZMG5yV3FiU18wcmtrdThSRUF5OTZwcm14eGpnT1F1LWt2R2IyUG82dlFjcFU3TG1wcWZoRTJqU1oyV1U3THR3VlNkVGwxb0dwYzJscUFaMlhiR2czeWRQU00xMGttUkI0QmYwNEs5cHc5SEdFWWlFS283V3NOTHludElYVjZqd3F4eUUyV0xrWTlXNUFlRThYVVR5Zw?oc=5",
+    "title": "Célébration des 30 ans de la Bourse Régionale des Valeurs Mobilières (BRVM)"
    },
    "rewritten": true
   },
@@ -3733,30 +3757,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-le-firca-et-deloitte-signent-un-partenariat-lia-agricole-en-premiere-ligne_66273",
     "title": "Côte d’Ivoire : Le FIRCA et Deloitte signent un partenariat, l’IA agricole en première ligne"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-8gckbh",
-   "title": "BRVM Niger : Une implication restreinte sur le marché financier régional",
-   "summary": "Le Niger affiche une présence encore timide sur la place boursière régionale, marquée par un faible attrait des entreprises locales pour la cote.",
-   "body": [
-    "Le marché financier de l'Union monétaire ouest-africaine fait face à un défi persistant concernant l'implication des acteurs économiques nigériens. En cette fin d'année 2026, la participation du pays à la Bourse régionale des valeurs mobilières demeure particulièrement restreinte.",
-    "Cette situation s'explique principalement par la réticence des sociétés locales à s'introduire sur le marché boursier. Les entreprises du pays hésitent encore à franchir le pas de la cotation publique pour financer leurs activités."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-8gckbh",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-10T11:04:00.000Z",
-   "writtenAt": "2026-12-10T11:15:26.528Z",
-   "symbols": [],
-   "origin": {
-    "name": "Agence Nigérienne de Presse",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTHBNaGsxaU9CZnAtazBUOVF2X1FUZTFtRTF1VVdzeFZoQmhWMTFrYVMxLVd4ZDB6c0FVNWtZTk9MdE50V2RhNkEzZkJTZDd5bmNqS1dBX1FGWndXUktNZWZkMzlMb2lveTNnVE44aVFSU190ZEJrVWhzaXNTMEp1TDJEZmlkUnIyaE9CTUxoczU5SExrM0tEWDBHdXFNbDQ4VjdUYVlmTlk4eUc3TmwyLWV4NWZyVms?oc=5",
-    "title": "BRVM Niger : Une participation limitée au marché boursier, des sociétés qui rechignent à se faire coter"
    },
    "rewritten": true
   }

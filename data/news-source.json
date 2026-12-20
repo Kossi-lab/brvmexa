@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T23:15:17.327Z",
+ "updatedAt": "2026-12-20T23:30:28.822Z",
  "items": [
   {
    "id": "sika-66466",
@@ -138,22 +138,6 @@
    "premium": false,
    "publishedAt": "2026-12-19T11:37:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1bkqz72",
-   "title": "Saph Côte d'Ivoire (SPHC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVWZyMmlqQ1JyNjFwRnlINzU3WEp4VDh1Ykszano4RXU1TzJSa3RTaklKVWN1UTZDNllocVY4d05fcDNXdVN1M0pyWDE1RU9zS2xLSzN0UEtuZVE5RExzR1N5amN3QQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-19T10:57:41.000Z",
-   "symbols": [
-    "SPHC"
-   ],
    "status": "done",
    "tries": 1
   },
@@ -365,6 +349,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-18T17:42:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-ri17nh",
+   "title": "Célébration des 30 ans de la Bourse Régionale des Valeurs Mobilières (BRVM)",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNjJGRm5xRzVlZmstRmJZMG5yV3FiU18wcmtrdThSRUF5OTZwcm14eGpnT1F1LWt2R2IyUG82dlFjcFU3TG1wcWZoRTJqU1oyV1U3THR3VlNkVGwxb0dwYzJscUFaMlhiR2czeWRQU00xMGttUkI0QmYwNEs5cHc5SEdFWWlFS283V3NOTHludElYVjZqd3F4eUUyV0xrWTlXNUFlRThYVVR5Zw?oc=5",
+   "image": null,
+   "source": "UEMOA",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T17:35:21.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -612,6 +610,22 @@
    "tries": 0
   },
   {
+   "id": "gn-1bkqz72",
+   "title": "Saph Côte d'Ivoire (SPHC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVWZyMmlqQ1JyNjFwRnlINzU3WEp4VDh1Ykszano4RXU1TzJSa3RTaklKVWN1UTZDNllocVY4d05fcDNXdVN1M0pyWDE1RU9zS2xLSzN0UEtuZVE5RExzR1N5amN3QQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "SPHC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "gn-khm6q7",
    "title": "BICI Côte d'Ivoire (BICC) — BRVM",
    "summary": null,
@@ -692,22 +706,6 @@
    "tries": 1
   },
   {
-   "id": "gn-mfpk6q",
-   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "SGBC"
-   ],
-   "status": "skip",
-   "tries": 1
-  },
-  {
    "id": "gn-1lr0nmy",
    "title": "Onatel Burkina Faso (ONTBF) — BRVM",
    "summary": null,
@@ -721,6 +719,22 @@
     "ONTBF"
    ],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-mfpk6q",
+   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "SGBC"
+   ],
+   "status": "skip",
    "tries": 1
   },
   {
@@ -4291,20 +4305,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-02T10:08:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66076",
-   "title": "Sénégal : Le gel des importations de banane levé à partir du 1er décembre 2026",
-   "summary": "Au Sénégal, le gouvernement a décidé à partir de ce 1er décembre 2026, de procéder à la levée de la mesure de gel des i...",
-   "url": "https://www.sikafinance.com/marches/senegal-le-gel-des-importations-de-banane-leve-a-partir-du-1er-decembre-2026_66076",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T09:25:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
