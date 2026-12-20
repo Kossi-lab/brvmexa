@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:00:28.569Z",
+ "updatedAt": "2026-12-20T05:15:24.240Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -911,6 +911,32 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/niger-pres-de-24-milliards-fcfa-mobilises-pour-developper-1-749-hectares-de-perimetres-irrigues_66440",
     "title": "Niger : Près de 24 milliards FCFA mobilisés pour développer 1 749 hectares de périmètres irrigués"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-khm6q7",
+   "title": "Actualités boursières : focus sur la valeur BICI Côte d'Ivoire à la BRVM",
+   "summary": "La rédaction de BRVMexa fait le point sur la situation de l'action BICI Côte d'Ivoire (BICC) cotée sur le marché financier régional ce 18 décembre 2026.",
+   "body": [
+    "Ce vendredi 18 décembre 2026, l'attention des investisseurs se porte sur le titre BICI Côte d'Ivoire, identifié sous le mnémonique BICC au sein de la Bourse régionale des valeurs mobilières.",
+    "Cette séance de cotation permet aux acteurs du marché de suivre l'évolution de cette valeur bancaire, alors que les échanges se poursuivent sur la place financière ouest-africaine."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-khm6q7",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "writtenAt": "2026-12-20T05:15:24.236Z",
+   "symbols": [
+    "BICC"
+   ],
+   "origin": {
+    "name": "Dabafinance",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yRVJ2dDZLUmxnWnhVYzlCaWloTE1iTjE3c1lpSjdIYUJTX2lEV0RGbTZ6aFZRT1dfMXhHdDFZd1diblFBMVMyaWdGb2lSWGFnNEV0TGhoOFFOQVBXVUFtclN6eGc1dw?oc=5",
+    "title": "BICI Côte d'Ivoire (BICC) — BRVM"
    },
    "rewritten": true
   },
@@ -3731,31 +3757,6 @@
     "name": "Financial Afrik",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWVlFNFBFQlZheWZtelRGbEdfTlN2R09FQ0VmUmdvbW4wQ21JZWEwc2xrMWJ1bmIwaUh0eklqc3FxYWViS2lRYXVLME1lMHFuTVUzWWw1SEt1YXo1bGcxaDhYWnN0NDllVy02OXZYOU1FQndIQ0s5V0cydWJOeVcxS0NlSExMNExxRC1ybHZFQ2xYOEZEZ0Y1bEt1RGY4eHhNSlE5Uw?oc=5",
     "title": "Mali : 32,89 milliards de FCFA levés, des rendements jusqu’à 7,67 %"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66260",
-   "title": "Sénégal : 100 milliards de FCFA mobilisés pour la campagne d'arachide 2026-2027",
-   "summary": "La SONACOS a réuni 100 milliards de FCFA pour acquérir 250 000 tonnes d'arachides au Sénégal, avec un prix plancher maintenu à 305 FCFA le kilo pour la saison 2026-2027.",
-   "body": [
-    "Le directeur général de la SONACOS, Cheikh Ahmeth Tidiane Guèye, a annoncé le 9 décembre à Louga le déploiement de 100 milliards de FCFA afin de collecter 250 000 tonnes de graines lors de la saison 2026-2027. Lancée le 3 décembre 2026, cette campagne maintient le tarif d'achat du kilogramme à 305 FCFA, identique à celui de l'exercice précédent. Tout achat en dessous de ce seuil réglementaire est considéré comme illégal et passible de sanctions.",
-    "Le dispositif réglementaire impose un encadrement strict des opérations à travers les 14 régions sénégalaises. Les transactions doivent s'effectuer exclusivement dans des points de collecte agréés et dotés d'un numéro d'identification unique. De plus, le criblage des graines est rendu obligatoire sur l'ensemble des sites de réception pour garantir le respect des normes de qualité.",
-    "La traçabilité des volumes est également renforcée par l'obligation d'une lettre de voiture validée par les autorités pour tout transport de marchandises. Les intervenants de la filière devront tenir des registres précis et communiquer régulièrement leurs données d'activité, tandis qu'un basculement vers une plateforme numérique est prévu pour le suivi des transactions."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66260",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-10T08:23:00Z",
-   "writtenAt": "2026-12-10T08:45:23.672Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/senegal-100-milliards-fcfa-mobilises-pour-lachat-de-250-000-tonnes-darachide_66260",
-    "title": "Sénégal : 100 milliards FCFA mobilisés pour l’achat de 250 000 tonnes d’arachide"
    },
    "rewritten": true
   }
