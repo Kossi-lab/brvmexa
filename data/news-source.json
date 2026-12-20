@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T16:00:26.537Z",
+ "updatedAt": "2026-12-20T16:30:24.190Z",
  "items": [
   {
    "id": "gn-teb360",
@@ -171,22 +171,6 @@
    "publishedAt": "2026-12-19T05:07:44.000Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-mfpk6q",
-   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-19T01:22:51.000Z",
-   "symbols": [
-    "SGBC"
-   ],
-   "status": "skip",
    "tries": 1
   },
   {
@@ -616,6 +600,22 @@
    "tries": 0
   },
   {
+   "id": "gn-1fn8wkf",
+   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "STAC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "gn-wlw5cj",
    "title": "Coris Bank International (CBIBF) — BRVM",
    "summary": null,
@@ -632,22 +632,6 @@
    "tries": 0
   },
   {
-   "id": "gn-1fn8wkf",
-   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T07:56:06.000Z",
-   "symbols": [
-    "STAC"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-pfcddy",
    "title": "Bridge Bank Group (BBGC) — BRVM",
    "summary": null,
@@ -656,11 +640,27 @@
    "source": "Dabafinance",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-18T02:25:58.000Z",
+   "publishedAt": "2026-12-18T08:00:00.000Z",
    "symbols": [
     "BBGC"
    ],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-mfpk6q",
+   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "SGBC"
+   ],
+   "status": "skip",
    "tries": 1
   },
   {
