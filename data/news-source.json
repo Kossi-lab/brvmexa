@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T17:30:26.436Z",
+ "updatedAt": "2026-12-20T17:45:25.515Z",
  "items": [
   {
    "id": "gn-teb360",
@@ -600,6 +600,22 @@
    "tries": 0
   },
   {
+   "id": "gn-1fn8wkf",
+   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "STAC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "gn-wlw5cj",
    "title": "Coris Bank International (CBIBF) — BRVM",
    "summary": null,
@@ -645,22 +661,6 @@
     "SGBC"
    ],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "gn-1fn8wkf",
-   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T07:56:06.000Z",
-   "symbols": [
-    "STAC"
-   ],
-   "status": "done",
    "tries": 1
   },
   {
