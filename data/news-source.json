@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T13:30:28.847Z",
+ "updatedAt": "2026-12-21T13:45:32.552Z",
  "items": [
   {
    "id": "sika-66481",
@@ -297,6 +297,22 @@
    "premium": false,
    "publishedAt": "2026-12-19T10:31:14.000Z",
    "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1gfad7o",
+   "title": "Sogb Côte d'Ivoire (SOGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZUtjYXhXV041LTR6dVZsNkFvNzVIUXFtWlBibk55VUdnOV9OcEVSQzY3N1EzMGlhbEVJRFdBaUdPZ3dXLUpSUWppRXZZT1JTU29NeVJibE5XQU9UMkdLTWMyNEhzdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-19T07:48:22.000Z",
+   "symbols": [
+    "SOGC"
+   ],
    "status": "done",
    "tries": 1
   },
@@ -723,22 +739,6 @@
    "tries": 1
   },
   {
-   "id": "gn-27sa5h",
-   "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "BOABF"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
    "id": "gn-c25ulg",
    "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
    "summary": null,
@@ -787,22 +787,6 @@
    "tries": 0
   },
   {
-   "id": "gn-1fn8wkf",
-   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "STAC"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
    "id": "gn-wlw5cj",
    "title": "Coris Bank International (CBIBF) — BRVM",
    "summary": null,
@@ -835,22 +819,6 @@
    "tries": 0
   },
   {
-   "id": "gn-1gfad7o",
-   "title": "Sogb Côte d'Ivoire (SOGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZUtjYXhXV041LTR6dVZsNkFvNzVIUXFtWlBibk55VUdnOV9OcEVSQzY3N1EzMGlhbEVJRFdBaUdPZ3dXLUpSUWppRXZZT1JTU29NeVJibE5XQU9UMkdLTWMyNEhzdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "SOGC"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-pfcddy",
    "title": "Bridge Bank Group (BBGC) — BRVM",
    "summary": null,
@@ -862,6 +830,22 @@
    "publishedAt": "2026-12-18T08:00:00.000Z",
    "symbols": [
     "BBGC"
+   ],
+   "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "gn-mfpk6q",
+   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "SGBC"
    ],
    "status": "skip",
    "tries": 1
@@ -883,20 +867,20 @@
    "tries": 0
   },
   {
-   "id": "gn-mfpk6q",
-   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
+   "id": "gn-1fn8wkf",
+   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
    "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
    "image": null,
    "source": "Dabafinance",
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-18T08:00:00.000Z",
    "symbols": [
-    "SGBC"
+    "STAC"
    ],
-   "status": "skip",
-   "tries": 1
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-myg7ng",
@@ -4315,6 +4299,20 @@
    ],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-11qcu2d",
+   "title": "BRVM : AFINHAB inaugure une double cotation historique avec la Bourse de Luxembourg",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYlN6NlE1WGVnYjRiOHFWcFFYZHVjVWZUX2x6eHRpZ0lfZFN2anc4ODRxRHI0LWxTV1lvYkFabmcwSlJlRnl4QkhDLWxlQlVqNVhqMzhoc0ZSWFU3ZWdDa3lBZlBzSDg5SjVqZURHdlRzQUNNTDZNQ094OGloS0lJZDhueU5sYS1KTnF5UjVrelNuUXV0dnFGUUxrM3NKR1JLYTB4cURRSUY2cFNvVmpwWmpYb1hCRzU0dGgzUmdKbml2UQ?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-01T08:00:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   }
  ]
 }

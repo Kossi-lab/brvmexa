@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 21 décembre 2026
 
-> Script généré automatiquement le 2026-12-21 à 13:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (584 mots).
+> Script généré automatiquement le 2026-12-21 à 13:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (588 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 21 décembre 2026.
-Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
+Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
 Africa Global Logistics CI signe la meilleure performance du jour.
 Et à la une : Trade Finance : NSIA Banque CI outille les PME pour sécuriser leurs échanges internationaux.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 472 points, en baisse de 1,0 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 1,1 %, et le BRVM Prestige en baisse de 0,7 %.
-Sur l’ensemble de la séance, 8 actions ont progressé, 28 ont reculé et 12 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en hausse de 0,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige en hausse de 0,7 %.
+Sur l’ensemble de la séance, 11 actions ont progressé, 27 ont reculé et 10 sont restées stables.
 Côté activité, environ 1,6 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Industriels, en hausse de 2,2 %, tandis que les Services publics ferme la marche, en baisse de 1,8 %.
+Du côté des secteurs, meilleur score pour les Industriels, en hausse de 1,8 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,3 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Africa Global Logistics CI gagne 6,2 % à 2 135 francs CFA.
-Suivent Sicable CI, en hausse de 6,2 %, et Nestlé CI, en hausse de 2,2 %.
-En bas du tableau, SETAO CI cède 6,7 %, NEI-CEDA CI 5,9 % et SODECI 5,8 %.
-La valeur la plus échangée du jour est Sonatel, avec 33 773 titres, à 3 925 francs CFA, en baisse de 1,9 %.
+Suivent TotalEnergies Marketing CI, en hausse de 5,1 %, et Orange Côte d’Ivoire, en hausse de 3,3 %.
+En bas du tableau, SETAO CI cède 6,7 %, CFAO Motors CI 5,9 % et NEI-CEDA CI 5,9 %.
+La valeur la plus échangée du jour est Sonatel, avec 34 180 titres, à 3 985 francs CFA, en baisse de 0,4 %.
 
 ## 2:00 · L’actualité du jour
 
