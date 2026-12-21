@@ -1,16 +1,96 @@
 {
- "updatedAt": "2026-12-21T09:45:21.959Z",
+ "updatedAt": "2026-12-21T09:51:08.741Z",
  "sessionDate": "2026-12-21",
- "sessionTime": "09:30",
+ "sessionTime": "09:45",
  "source": "brvm.org",
  "transactionsValue": 0,
- "capitalisationActions": 18701007074659,
+ "capitalisationActions": 18691997878859,
  "capitalisationBonds": 13500617039036,
- "advancing": 0,
- "declining": 0,
- "unchanged": 48,
- "totalVolume": 0,
- "gainers": [],
- "losers": [],
- "mostActive": []
+ "advancing": 1,
+ "declining": 8,
+ "unchanged": 39,
+ "totalVolume": 36816,
+ "gainers": [
+  {
+   "symbol": "CBIBF",
+   "shortName": "Coris Bank International",
+   "close": 27700,
+   "change": 0.73,
+   "volume": 55
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "ABJC",
+   "shortName": "Servair Abidjan",
+   "close": 2800,
+   "change": -1.75,
+   "volume": 40
+  },
+  {
+   "symbol": "BBGC",
+   "shortName": "Bridge Bank Group CI",
+   "close": 7900,
+   "change": -1.19,
+   "volume": 312
+  },
+  {
+   "symbol": "BOAN",
+   "shortName": "BOA Niger",
+   "close": 4250,
+   "change": -1.16,
+   "volume": 28
+  },
+  {
+   "symbol": "LNBB",
+   "shortName": "Loterie Nationale du Bénin",
+   "close": 3625,
+   "change": -0.68,
+   "volume": 12
+  },
+  {
+   "symbol": "SLBC",
+   "shortName": "Solibra CI",
+   "close": 39800,
+   "change": -0.43,
+   "volume": 2
+  }
+ ],
+ "mostActive": [
+  {
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 3995,
+   "change": -0.12,
+   "volume": 4223
+  },
+  {
+   "symbol": "ECOC",
+   "shortName": "Ecobank Côte d’Ivoire",
+   "close": 13990,
+   "change": -0.04,
+   "volume": 810
+  },
+  {
+   "symbol": "ORAC",
+   "shortName": "Orange Côte d’Ivoire",
+   "close": 19800,
+   "change": 0,
+   "volume": 272
+  },
+  {
+   "symbol": "SIBC",
+   "shortName": "Société Ivoirienne de Banque",
+   "close": 6995,
+   "change": -0.07,
+   "volume": 695
+  },
+  {
+   "symbol": "TTLS",
+   "shortName": "TotalEnergies Marketing Sénégal",
+   "close": 3450,
+   "change": 0,
+   "volume": 1022
+  }
+ ]
 }
