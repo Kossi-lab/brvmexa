@@ -1,29 +1,29 @@
 {
- "updatedAt": "2026-12-21T12:30:21.912Z",
+ "updatedAt": "2026-12-21T12:31:12.965Z",
  "sessionDate": "2026-12-21",
  "sessionTime": "12:15",
  "source": "brvm.org",
  "transactionsValue": 1323011338,
  "capitalisationActions": 18571175931856,
  "capitalisationBonds": 13513817449692,
- "advancing": 12,
- "declining": 22,
- "unchanged": 14,
- "totalVolume": 194648,
+ "advancing": 11,
+ "declining": 24,
+ "unchanged": 13,
+ "totalVolume": 209703,
  "gainers": [
   {
    "symbol": "SDSC",
    "shortName": "Africa Global Logistics CI",
    "close": 2140,
    "change": 6.47,
-   "volume": 4203
+   "volume": 4218
   },
   {
    "symbol": "CABC",
    "shortName": "Sicable CI",
    "close": 2500,
    "change": 6.38,
-   "volume": 1017
+   "volume": 1022
   },
   {
    "symbol": "BICC",
@@ -37,14 +37,14 @@
    "shortName": "Sucrivoire CI",
    "close": 1335,
    "change": 3.09,
-   "volume": 2069
+   "volume": 2119
   },
   {
    "symbol": "ETIT",
    "shortName": "Ecobank Transnational (ETI)",
    "close": 48,
    "change": 2.13,
-   "volume": 120943
+   "volume": 125169
   }
  ],
  "losers": [
@@ -81,44 +81,44 @@
    "shortName": "BOA Sénégal",
    "close": 7615,
    "change": -2.93,
-   "volume": 1437
+   "volume": 1440
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3900,
-   "change": -2.5,
-   "volume": 21164
+   "close": 3990,
+   "change": -0.25,
+   "volume": 27954
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 13720,
    "change": -1.96,
-   "volume": 3510
+   "volume": 3511
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
    "close": 7030,
    "change": 0.43,
-   "volume": 3845
-  },
-  {
-   "symbol": "BOAB",
-   "shortName": "BOA Bénin",
-   "close": 8150,
-   "change": -0.61,
-   "volume": 2918
+   "volume": 4063
   },
   {
    "symbol": "CIEC",
    "shortName": "CIE Côte d’Ivoire",
    "close": 4000,
    "change": 0,
-   "volume": 5480
+   "volume": 6276
+  },
+  {
+   "symbol": "BOAB",
+   "shortName": "BOA Bénin",
+   "close": 8150,
+   "change": -0.61,
+   "volume": 2959
   }
  ]
 }
