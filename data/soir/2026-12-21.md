@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 21 décembre 2026
 
-> Script généré automatiquement le 2026-12-21 à 11:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (586 mots).
+> Script généré automatiquement le 2026-12-21 à 11:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (588 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 21 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
+Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
 BICI Côte d’Ivoire signe la meilleure performance du jour.
 Et à la une : Trade Finance : NSIA Banque CI outille les PME pour sécuriser leurs échanges internationaux.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 476 points, en baisse de 0,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,2 %, et le BRVM Prestige en hausse de 0,08 %.
-Sur l’ensemble de la séance, 7 actions ont progressé, 30 ont reculé et 11 sont restées stables.
-Côté activité, environ 699 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,1 %, tandis que les Industriels ferme la marche, en baisse de 4,6 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 474 points, en baisse de 0,6 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,8 %, et le BRVM Prestige en baisse de 0,7 %.
+Sur l’ensemble de la séance, 5 actions ont progressé, 30 ont reculé et 13 sont restées stables.
+Côté activité, environ 921 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,04 %, tandis que les Services publics ferme la marche, en baisse de 2,0 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, BICI Côte d’Ivoire gagne 5,5 % à 29 000 francs CFA.
-Suivent Orange Côte d’Ivoire, en hausse de 3,5 %, et Sucrivoire CI, en hausse de 2,3 %.
-En bas du tableau, Africa Global Logistics CI cède 7,0 %, SETAO CI 6,7 % et SODECI 5,8 %.
-La valeur la plus échangée du jour est Ecobank Côte d’Ivoire, avec 3 178 titres, à 13 800 francs CFA, en baisse de 1,4 %.
+Suivent Sucrivoire CI, en hausse de 3,5 %, et Nestlé CI, en hausse de 2,2 %.
+En bas du tableau, Erium CI cède 7,1 %, SETAO CI 6,7 % et Onatel Burkina Faso 6,0 %.
+La valeur la plus échangée du jour est Ecobank Côte d’Ivoire, avec 3 353 titres, à 13 800 francs CFA, en baisse de 1,4 %.
 
 ## 2:00 · L’actualité du jour
 
