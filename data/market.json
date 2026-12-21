@@ -1,25 +1,60 @@
 {
- "updatedAt": "2026-12-21T10:00:29.619Z",
+ "updatedAt": "2026-12-21T10:03:39.859Z",
  "sessionDate": "2026-12-21",
- "sessionTime": "09:45",
+ "sessionTime": "10:01",
  "source": "brvm.org",
  "transactionsValue": 0,
  "capitalisationActions": 18691997878859,
  "capitalisationBonds": 13500617039036,
- "advancing": 1,
- "declining": 8,
- "unchanged": 39,
- "totalVolume": 36816,
+ "advancing": 11,
+ "declining": 12,
+ "unchanged": 25,
+ "totalVolume": 45645,
  "gainers": [
   {
-   "symbol": "CBIBF",
-   "shortName": "Coris Bank International",
-   "close": 27700,
-   "change": 0.73,
-   "volume": 55
+   "symbol": "CIEC",
+   "shortName": "CIE Côte d’Ivoire",
+   "close": 4275,
+   "change": 6.88,
+   "volume": 201
+  },
+  {
+   "symbol": "BICC",
+   "shortName": "BICI Côte d’Ivoire",
+   "close": 29000,
+   "change": 5.45,
+   "volume": 1
+  },
+  {
+   "symbol": "ORGT",
+   "shortName": "Oragroup Togo",
+   "close": 2725,
+   "change": 3.81,
+   "volume": 690
+  },
+  {
+   "symbol": "NTLC",
+   "shortName": "Nestlé CI",
+   "close": 11490,
+   "change": 3.05,
+   "volume": 8
+  },
+  {
+   "symbol": "BOAB",
+   "shortName": "BOA Bénin",
+   "close": 8400,
+   "change": 2.44,
+   "volume": 35
   }
  ],
  "losers": [
+  {
+   "symbol": "CBIBF",
+   "shortName": "Coris Bank International",
+   "close": 27000,
+   "change": -1.82,
+   "volume": 200
+  },
   {
    "symbol": "ABJC",
    "shortName": "Servair Abidjan",
@@ -28,48 +63,55 @@
    "volume": 40
   },
   {
+   "symbol": "LNBB",
+   "shortName": "Loterie Nationale du Bénin",
+   "close": 3600,
+   "change": -1.37,
+   "volume": 15
+  },
+  {
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 3950,
+   "change": -1.25,
+   "volume": 5033
+  },
+  {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
    "close": 7900,
    "change": -1.19,
-   "volume": 312
-  },
-  {
-   "symbol": "BOAN",
-   "shortName": "BOA Niger",
-   "close": 4250,
-   "change": -1.16,
-   "volume": 28
-  },
-  {
-   "symbol": "LNBB",
-   "shortName": "Loterie Nationale du Bénin",
-   "close": 3625,
-   "change": -0.68,
-   "volume": 12
-  },
-  {
-   "symbol": "SLBC",
-   "shortName": "Solibra CI",
-   "close": 39800,
-   "change": -0.43,
-   "volume": 2
+   "volume": 479
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3995,
-   "change": -0.12,
-   "volume": 4223
+   "close": 3950,
+   "change": -1.25,
+   "volume": 5033
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 13990,
    "change": -0.04,
-   "volume": 810
+   "volume": 1074
+  },
+  {
+   "symbol": "SIBC",
+   "shortName": "Société Ivoirienne de Banque",
+   "close": 7050,
+   "change": 0.71,
+   "volume": 881
+  },
+  {
+   "symbol": "CBIBF",
+   "shortName": "Coris Bank International",
+   "close": 27000,
+   "change": -1.82,
+   "volume": 200
   },
   {
    "symbol": "ORAC",
@@ -77,20 +119,6 @@
    "close": 19800,
    "change": 0,
    "volume": 272
-  },
-  {
-   "symbol": "SIBC",
-   "shortName": "Société Ivoirienne de Banque",
-   "close": 6995,
-   "change": -0.07,
-   "volume": 695
-  },
-  {
-   "symbol": "TTLS",
-   "shortName": "TotalEnergies Marketing Sénégal",
-   "close": 3450,
-   "change": 0,
-   "volume": 1022
   }
  ]
 }
