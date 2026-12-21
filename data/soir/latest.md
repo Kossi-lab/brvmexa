@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 18 décembre 2026
 
-> Script généré automatiquement le 2026-12-21 à 08:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (476 mots).
+> Script généré automatiquement le 2026-12-21 à 08:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (478 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 18 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
 NEI-CEDA CI signe la meilleure performance du jour.
-Et dans l’actualité : Côte d'Ivoire : le plan ambitieux pour doubler la capacité électrique d'ici 2030.
+Et dans l’actualité : Trente ans de la BRVM : Aristide Medenou souligne l'enjeu de la souveraineté financière.
 
 ## 0:30 · La séance
 
@@ -33,8 +33,8 @@ La valeur la plus échangée du jour est Sonatel, avec 415 652 titres, à 4 000 
 ## 2:00 · L’actualité du jour
 
 Dans l’actualité du jour :
-Côte d'Ivoire : le plan ambitieux pour doubler la capacité électrique d'ici 2030. La Côte d'Ivoire prévoit d'atteindre 7 869 MW de puissance installée en 2030, contre 3 360 MW en 2026, en misant sur le gaz naturel et le développement des énergies renouvelables.
-Côte d’Ivoire : 500 chantiers pour renforcer la fiabilité du réseau électrique. La Côte d'Ivoire lance un vaste programme de modernisation de ses infrastructures électriques afin de réduire les coupures et d'accompagner la croissance économique du pays d'ici 2030.
+Trente ans de la BRVM : Aristide Medenou souligne l'enjeu de la souveraineté financière. À l'occasion du trentième anniversaire de la Bourse régionale, Aristide Medenou a rappelé que la souveraineté financière repose sur la capacité à définir ses propres modalités de financement.
+NSIA Banque Côte d'Ivoire accompagne les PME dans le financement du commerce international. Le 10 décembre 2026, NSIA Banque Côte d'Ivoire et CI-EXPORT ont réuni des dirigeants de PME pour une session dédiée à la sécurisation et au financement des opérations d'import-export.
 
 ## 3:15 · Le mot de la fin
 

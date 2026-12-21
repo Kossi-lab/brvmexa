@@ -1,6 +1,36 @@
 {
- "updatedAt": "2026-12-21T08:00:38.124Z",
+ "updatedAt": "2026-12-21T08:15:35.237Z",
  "items": [
+  {
+   "id": "gn-1kqn7av",
+   "title": "Aristide Medenou (Bénin), aux 30 ans de la BRVM : « La souveraineté financière, c'est choisir les conditions de son financement",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYXZta2s2aGQzUXE3blhJWU82NVFQUmVBMm9GUGM2VlFiYkNQMDYxcEQ2TXZLUkVXWlRvYkJyMF9ZdmpUQUxHTXZGc3ZBNnBvY0RaMkNfUFh0TjZSOFBnTThxbEhtODVLak16LUs1aS1KQnd5LTZ2WUZTWW5KTUlIalQwanFlajhlelBsbGlrVDhFZlp6dHlUaFllU1FhamhJdTh2Vk9zZUY5UWxLUzM2R09ZN0lLY3JYUTNGalJZM19qRG9ramk3aGhkeHpXUkZzNVl0WEZWM29tOHhMYXhwbGxpYVFUN1kxYUdwaGdpd0tib0k?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-21T08:08:56.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66469",
+   "title": "Trade Finance : NSIA Banque Côte d'Ivoire et CI-EXPORT sensibilisent les PME aux enjeux de la sécurisation du commerce international",
+   "summary": "Le 10 décembre 2026, NSIA Banque Côte d'Ivoire a organisé la dernière édition 2026 de son Business Club – L...",
+   "url": "https://www.sikafinance.com/marches/trade-finance-nsia-banque-cote-d-ivoire-et-ci-export-sensibilisent-les-pme-aux-enjeux-de-la-securisation-du-commerce-international_66469",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-21T08:04:00Z",
+   "symbols": [
+    "NSBC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66466",
    "title": "Gaz, solaire, biomasse, hydroélectricité : Comment la Côte d’Ivoire compte plus que doubler sa capacité électrique d’ici 2030",
@@ -4280,34 +4310,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "sika-66080",
-   "title": "Mali : Roscan Gold obtient l’approbation pour une mine d’or de 219 millions USD",
-   "summary": "Le secteur aurifère malien pourrait accueillir un nouvel acteur industriel de taille. Il s'agit du canadien Roscan Gold...",
-   "url": "https://www.sikafinance.com/marches/mali-roscan-gold-obtient-lapprobation-pour-une-mine-dor-de-219-millions-usd_66080",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T11:25:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-11qcu2d",
-   "title": "BRVM : AFINHAB inaugure une double cotation historique avec la Bourse de Luxembourg",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYlN6NlE1WGVnYjRiOHFWcFFYZHVjVWZUX2x6eHRpZ0lfZFN2anc4ODRxRHI0LWxTV1lvYkFabmcwSlJlRnl4QkhDLWxlQlVqNVhqMzhoc0ZSWFU3ZWdDa3lBZlBzSDg5SjVqZURHdlRzQUNNTDZNQ094OGloS0lJZDhueU5sYS1KTnF5UjVrelNuUXV0dnFGUUxrM3NKR1JLYTB4cURRSUY2cFNvVmpwWmpYb1hCRzU0dGgzUmdKbml2UQ?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-01T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
