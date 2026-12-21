@@ -1,29 +1,22 @@
 {
- "updatedAt": "2026-12-21T13:45:24.826Z",
+ "updatedAt": "2026-12-21T13:48:13.198Z",
  "sessionDate": "2026-12-21",
- "sessionTime": "13:30",
+ "sessionTime": "13:45",
  "source": "brvm.org",
- "transactionsValue": 1600311008,
- "capitalisationActions": 18730920005101,
+ "transactionsValue": 5111689459,
+ "capitalisationActions": 18715637153081,
  "capitalisationBonds": 13512471493392,
- "advancing": 11,
- "declining": 27,
- "unchanged": 10,
- "totalVolume": 296665,
+ "advancing": 12,
+ "declining": 25,
+ "unchanged": 11,
+ "totalVolume": 301271,
  "gainers": [
   {
    "symbol": "SDSC",
    "shortName": "Africa Global Logistics CI",
    "close": 2135,
    "change": 6.22,
-   "volume": 4220
-  },
-  {
-   "symbol": "TTLC",
-   "shortName": "TotalEnergies Marketing CI",
-   "close": 2775,
-   "change": 5.11,
-   "volume": 5145
+   "volume": 4234
   },
   {
    "symbol": "ORAC",
@@ -44,7 +37,14 @@
    "shortName": "Ecobank Transnational (ETI)",
    "close": 48,
    "change": 2.13,
-   "volume": 188944
+   "volume": 190421
+  },
+  {
+   "symbol": "BICC",
+   "shortName": "BICI Côte d’Ivoire",
+   "close": 28000,
+   "change": 1.82,
+   "volume": 7
   }
  ],
  "losers": [
@@ -54,13 +54,6 @@
    "close": 2005,
    "change": -6.74,
    "volume": 273
-  },
-  {
-   "symbol": "CFAC",
-   "shortName": "CFAO Motors CI",
-   "close": 1115,
-   "change": -5.91,
-   "volume": 321
   },
   {
    "symbol": "NEIC",
@@ -82,15 +75,22 @@
    "close": 1405,
    "change": -5.39,
    "volume": 1126
+  },
+  {
+   "symbol": "LNBB",
+   "shortName": "Loterie Nationale du Bénin",
+   "close": 3505,
+   "change": -3.97,
+   "volume": 408
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3985,
-   "change": -0.38,
-   "volume": 34180
+   "close": 3965,
+   "change": -0.88,
+   "volume": 35044
   },
   {
    "symbol": "ECOC",
@@ -104,7 +104,7 @@
    "shortName": "Société Ivoirienne de Banque",
    "close": 7030,
    "change": 0.43,
-   "volume": 5877
+   "volume": 5892
   },
   {
    "symbol": "BOAC",
@@ -118,7 +118,7 @@
    "shortName": "TotalEnergies Marketing Sénégal",
    "close": 3445,
    "change": -0.14,
-   "volume": 8504
+   "volume": 8649
   }
  ]
 }
