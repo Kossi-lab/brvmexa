@@ -1,6 +1,36 @@
 {
- "updatedAt": "2026-12-21T16:30:54.608Z",
+ "updatedAt": "2026-12-21T16:47:18.640Z",
  "items": [
+  {
+   "id": "gn-1pyyiuq",
+   "title": "African Markets 30: la Bourse de Casablanca lance un pacte pour financer l’industrialisation africaine",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWjZLTG5Vc1RiY1hnc2JQY0lGRGpONkxDVzE5ekNrZjVSTDNDV1h3S29MX19UQlZac05sNmlQc3pBTG01eXljNjM4SVpHbFpQWU1EOE5PSk5XdVh5bmV2T1JZaHdybzlycldsaHk2NTJFd0VjWUs0VUpaZVIySFpBUEdfMERrNWpwb1NWSWZ1bTJubzBUWkhrb2tCR0hBdnBaZWp4alhyOHRZYUpSUU5tU0s2S1puM3NHd0ZxY3l4WFpnYV9menhYTHlDbjI?oc=5",
+   "image": null,
+   "source": "LesEco.ma",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-21T16:42:32.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66489",
+   "title": "BRVM : Une ouverture hésitante, AGL CI reprend des couleurs",
+   "summary": "Pour cette première séance de la semaine, les investisseurs ont adopté une posture sélective, laissant la cote régional...",
+   "url": "https://www.sikafinance.com/marches/brvm-une-ouverture-hesitante-agl-ci-reprend-des-couleurs_66489",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-21T16:30:00Z",
+   "symbols": [
+    "SDSC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66488",
    "title": "Togo : Engelvin, Teolis et Yas retenus pour un projet numérique de 51,7 milliards FCFA",
@@ -4283,36 +4313,6 @@
    "premium": false,
    "publishedAt": "2026-12-03T08:15:00.000Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-8rreip",
-   "title": "Le Burkina Faso du capitaine Ibrahim Traoré engrange 30 milliards de FCFA sur UMOA-Titres",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb2RNQ0Ztc2l2Z2NIQ05NOUc3ejZEX3NrQ25rVW5YR0wxck9tYjF4eXluWUhKX20tYzJ3bTBCZkJ4bEJLVEl4UDVBal9TSm11Uk16ajl2a1RrSlpmZWF0dFlhWVkzMWRWTWEybEJlcFRtMEdnNG53VTBqR2tNbDhzcmVtb3JrQ3NRa2R1WHVtSkR6b2JuMUFLakd4b0NBVUo1U1hhaC1ORG16RTlCOVZZMTctVDVjemRiYlNNbExDcC1MZUJuU0tKRnNrdFk?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-03T07:52:01.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66100",
-   "title": "La Loterie Nationale du Bénin réalise chiffre d’affaires record à fin septembre 2026",
-   "summary": "Portée par le dynamisme des paris en ligne et une réduction sensible de ses charges d'exploitation, la Loterie Nationale...",
-   "url": "https://www.sikafinance.com/marches/la-loterie-nationale-du-benin-realise-chiffre-daffaires-record-a-fin-septembre-2026_66100",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T18:16:00Z",
-   "symbols": [
-    "LNBB"
-   ],
    "status": "done",
    "tries": 1
   }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T16:30:54.611Z",
+ "updatedAt": "2026-12-21T16:47:18.643Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,63 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1pyyiuq",
+   "title": "La Bourse de Casablanca initie un pacte pour soutenir l'industrie africaine",
+   "summary": "La place boursière marocaine impulse une initiative visant à stimuler le financement de l'industrie sur le continent.",
+   "body": [
+    "La Bourse de Casablanca vient d'officialiser le lancement d'un accord stratégique, baptisé African Markets 30, le 21 décembre 2026. Cette démarche ambitionne de mobiliser des capitaux pour accompagner le développement industriel à l'échelle du continent africain.",
+    "Ce projet s'inscrit dans une dynamique de coopération économique régionale, cherchant à offrir de nouveaux leviers de croissance aux entreprises et à renforcer l'attractivité des marchés financiers africains pour les investisseurs."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1pyyiuq",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-21T16:42:32.000Z",
+   "writtenAt": "2026-12-21T16:47:02.544Z",
+   "symbols": [],
+   "origin": {
+    "name": "LesEco.ma",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWjZLTG5Vc1RiY1hnc2JQY0lGRGpONkxDVzE5ekNrZjVSTDNDV1h3S29MX19UQlZac05sNmlQc3pBTG01eXljNjM4SVpHbFpQWU1EOE5PSk5XdVh5bmV2T1JZaHdybzlycldsaHk2NTJFd0VjWUs0VUpaZVIySFpBUEdfMERrNWpwb1NWSWZ1bTJubzBUWkhrb2tCR0hBdnBaZWp4alhyOHRZYUpSUU5tU0s2S1puM3NHd0ZxY3l4WFpnYV9menhYTHlDbjI?oc=5",
+    "title": "African Markets 30: la Bourse de Casablanca lance un pacte pour financer l’industrialisation africaine"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66489",
+   "title": "BRVM : séance timide et sélective, AGL CI en tête des progressions",
+   "summary": "La Bourse régionale a entamé la semaine sur une note de repli général, marquée par la prudence des investisseurs et un net recul des principaux indices.",
+   "body": [
+    "Le marché financier régional a débuté la semaine dans le rouge, pénalisé par une prudence marquée des investisseurs. L'indice BRVM Composite a abandonné 0,07 % pour finir à 476,55 points, tandis que le BRVM-30 a perdu 0,13 % à 231,54 points et que le BRVM Prestige a glissé de 0,32 % à 179,38 points. La tendance globale a été dominée par les baisses, avec 27 titres orientés à la baisse contre seulement 11 hausses. Ce repli a notamment été alourdi par la contraction de la capitalisation d'Orange Côte d'Ivoire, qui a perdu 15,06 milliards FCFA. Du côté des variations individuelles, Erium CI a essuyé la plus forte baisse en chutant de 5,72 % à 1 400 FCFA, suivie de Tractafric Motors CI à 3 655 FCFA en recul de 4,94 % et de la Loterie Nationale du Bénin à 3 505 FCFA en baisse de 3,97 %.",
+    "Malgré cette orientation défavorable, plusieurs actions ont su se démarquer. AGL CI s'est adjugé la plus forte hausse de la journée avec un gain de 6,22 % à 2 135 FCFA, accompagnée par ETI qui a progressé de 4,26 % à 49 FCFA et par BICI CI qui a gagné 2,36 % pour s'établir à 28 150 FCFA. Les transactions sont demeurées restreintes avec un montant total de 701,77 millions FCFA, illustrant l'attentisme du marché. À elle seule, Sonatel Sénégal a capté 24,75 % de cette activité, représentant 173,7 millions de FCFA de capitaux échangés."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66489",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-21T16:30:00Z",
+   "writtenAt": "2026-12-21T16:47:18.639Z",
+   "symbols": [
+    "BICC",
+    "ETIT",
+    "LNBB",
+    "ORAC",
+    "PRSC",
+    "SDSC",
+    "SIVC",
+    "SNTS"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-une-ouverture-hesitante-agl-ci-reprend-des-couleurs_66489",
+    "title": "BRVM : Une ouverture hésitante, AGL CI reprend des couleurs"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66488",
@@ -3700,55 +3757,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/orange-summer-challenge-2026-sacre-a-abidjan-adia-portera-les-couleurs-de-la-cote-divoire-a-la-competition-internationale_66296",
     "title": "Orange Summer Challenge 2026 : Sacré à Abidjan, ADIA portera les couleurs de la Côte d’Ivoire à la compétition internationale"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66295",
-   "title": "L'AUDA-NEPAD et la Fondation Spix s'allient pour l'éducation numérique en Afrique",
-   "summary": "L'Agence de développement de l'Union africaine et la Fondation Spix ont conclu un partenariat pour favoriser l'apprentissage numérique dans les zones africaines isolées et dépourvues d'infrastructures.",
-   "body": [
-    "Signé le 10 décembre 2026 à Accra, cet accord ambitionne de concrétiser le Plan African EdTech 2030. L'initiative cible particulièrement les établissements scolaires souffrant d'un manque d'accès à l'électricité et à une connexion internet stable.",
-    "Le programme s'appuiera sur la plateforme RESPECT, utilisable hors ligne, et sur le mouvement Mwanga wa Elimu pour accompagner les politiques nationales. Ce projet, qui s'inscrit dans la Stratégie continentale d'éducation 2026-2035, prévoit également une collecte de données pour mesurer l'impact réel de ces déploiements technologiques."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66295",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-11T14:49:00Z",
-   "writtenAt": "2026-12-11T15:00:29.639Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/l-ua-s-attaque-aux-inegalites-d-acces-a-l-education-numerique-dans-les-zones-depourvues-delectricite-et-de-connectivite-fiables_66295",
-    "title": "L'UA s'attaque aux inégalités d'accès à l'éducation numérique dans les zones dépourvues d’électricité et de connectivité fiables"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66294",
-   "title": "Lutte contre la criminalité financière : la Côte d'Ivoire bientôt retirée de la liste de l'UE",
-   "summary": "Après le GAFI, la Commission européenne a acté le retrait prochain de la Côte d'Ivoire de sa liste des juridictions à haut risque, saluant les progrès du pays en matière de conformité financière.",
-   "body": [
-    "La Commission européenne a validé, le 7 décembre 2026, la sortie de la Côte d'Ivoire de sa liste des pays présentant des risques élevés en matière de lutte contre le blanchiment de capitaux et le financement du terrorisme. Cette décision fait suite à une avancée similaire auprès du Groupe d'action financière (GAFI), qui avait retiré le pays de sa liste grise le 30 octobre 2026.",
-    "Bien que cette mesure soit actée, sa mise en application reste soumise à l'examen du Parlement européen et du Conseil de l'UE. Une fois cette étape franchie, le retrait sera effectif 20 jours après sa publication au Journal officiel de l'Union européenne. Cette évolution récompense les efforts nationaux pour corriger les défaillances stratégiques identifiées depuis l'inscription du pays sur cette liste le 5 août 2025.",
-    "L'inscription sur cette liste impose aux institutions financières et aux professions réglementées de l'UE une vigilance accrue sur les transactions liées aux pays concernés. Parallèlement à ce retrait, la Commission a intégré l'Irak, le Koweït et la Papouasie-Nouvelle-Guinée à ce dispositif de surveillance."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66294",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-11T14:30:00Z",
-   "writtenAt": "2026-12-11T14:45:23.535Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/apres-le-gafi-lue-va-retirer-la-cote-divoire-de-sa-liste-des-juridictions-a-haut-risque_66294",
-    "title": "Après le GAFI, l’UE va retirer la Côte d’Ivoire de sa liste des juridictions à haut risque"
    },
    "rewritten": true
   }
