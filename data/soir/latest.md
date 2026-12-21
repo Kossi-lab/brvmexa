@@ -1,7 +1,7 @@
-# BRVMexa Soir — vendredi 18 décembre 2026
+# BRVMexa Soir — lundi 21 décembre 2026
 
-> Script généré automatiquement le 2026-12-21 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (470 mots).
+> Script généré automatiquement le 2026-12-21 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,7 minutes (401 mots).
 
 ## 0:00 · Générique
 
@@ -9,36 +9,31 @@
 
 ## 0:10 · Les titres
 
-Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 18 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
-NEI-CEDA CI signe la meilleure performance du jour.
-Et dans l’actualité : La Bourse de Casablanca s'engage pour l'industrialisation via un pacte continental.
+Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 21 décembre 2026.
+Au programme ce soir : une BRVM quasiment stable.
+Et à la une : Trade Finance : NSIA Banque CI outille les PME pour sécuriser leurs échanges internationaux.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en hausse de 0,3 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en hausse de 0,6 %.
-Sur l’ensemble de la séance, 13 actions ont progressé, 25 ont reculé et 10 sont restées stables.
-Côté activité, environ 8,0 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 1,3 %, tandis que les Industriels ferme la marche, en baisse de 4,3 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, stable.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
+Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, NEI-CEDA CI gagne 7,3 % à 1 700 francs CFA.
-Suivent Onatel Burkina Faso, en hausse de 7,2 %, et Tractafric Motors CI, en hausse de 6,8 %.
-En bas du tableau, Unilever CI cède 7,5 %, TotalEnergies Marketing CI 7,2 % et SAFCA CI 6,8 %.
-La valeur la plus échangée du jour est Sonatel, avec 415 652 titres, à 4 000 francs CFA, en hausse de 2,6 %.
-
 ## 2:00 · L’actualité du jour
 
-Dans l’actualité du jour :
-La Bourse de Casablanca s'engage pour l'industrialisation via un pacte continental. La place financière marocaine a officialisé son adhésion au « Pacte de l'épargne africaine pour l'industrialisation » lors d'une rencontre tenue à Abidjan.
-Sénégal : une semaine décisive pour la finalisation de l'accord avec le FMI. Le Sénégal pourrait conclure cette semaine un accord crucial avec le FMI, soutenu par ses créanciers bilatéraux, afin de débloquer un programme de financement de 2,2 milliards de dollars sur trois ans.
+Notre sujet principal ce soir : Trade Finance : NSIA Banque CI outille les PME pour sécuriser leurs échanges internationaux.
+Le 10 décembre 2026, NSIA Banque Côte d'Ivoire et CI-EXPORT ont sensibilisé les dirigeants de PME aux mécanismes de sécurisation du commerce international lors d'un Business Club dédié.
+Sous la modération de la journaliste économique Lydie Mobio, les échanges ont réuni des experts de la banque, dont Emmanuela N'Game et Cédric Kouakou, ainsi que le représentant de CI-EXPORT, Loba Mobio. L'objectif était clair : offrir des clés concrètes pour naviguer dans un environnement commercial international exigeant.
+Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
+En bref :
+Trente ans de la BRVM : Aristide Medenou souligne l'enjeu de la souveraineté financière. À l'occasion du trentième anniversaire de la Bourse régionale, Aristide Medenou a rappelé que la souveraineté financière repose sur la capacité à définir ses propres modalités de financement.
 
 ## 3:15 · Le mot de la fin
 
-Le mot du jour : « épargne régulière ». C’est investir un petit montant à intervalles réguliers plutôt qu’une grosse somme d’un coup. Cela lisse le prix d’achat dans le temps. L’outil d’épargne de l’application BRVMexa permet de le simuler.
+Le mot du jour : « dividende ». C’est la part du bénéfice qu’une société verse à ses actionnaires, en général une fois par an. Elle n’est jamais garantie : elle dépend des résultats et de la décision de l’assemblée générale.
 
 ## 3:35 · BRVMexa, partout avec vous
 
