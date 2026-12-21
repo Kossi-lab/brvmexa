@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T17:01:53.635Z",
+ "updatedAt": "2026-12-21T17:15:33.014Z",
  "items": [
   {
    "id": "gn-1pyyiuq",
@@ -55,6 +55,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-21T16:20:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-zn568x",
+   "title": "«African Markets 30»: la Bourse de Casablanca parmi les membres fondateurs",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZHlEeGctY05RTFhLSW0zaldJcjdneEVmVFFOLU55TlA1Y2UwM3J1ajFxenUwbEFNYVZoNWRnZGdNNDJrMTFHMlBWcDNfXzVsaFdNbUtDWndfbVNpWW1FZFQwLVJqbDRCdnBHV0RweE9YOThrTTd1NUxTSjVhdW9FeU41bTl1b3loSHZNLXYyMTJBdXFTREZCZFd0aXZ3TzJnQjl5SWdZMG1PeGpRQUd0YnM1bVdiVkdLYlhN0gHAAUFVX3lxTE5hOG02T3JSemVQSDB0X0hURkt2VTVpUWQwcEp1RzVsaFhnNDVoaHhHQ2Y3QTFKYkRLMm9YaEhlUjNwLXh5SzI1TU5vd2xvNVlIaUJmTUNFeVdEUlhqUGRqamVONE5QUm4yRThjVWtpYVZ6U0IyYUpGU0hHbjNKallkWGluNkt4aTlhQzhSNnMyVWtWTGI4RENRdHl1cXdLdFEwQjlwSFVHN2NpUHZiZHN0aW1VODk3SUNJSVRuUDYxZg?oc=5",
+   "image": null,
+   "source": "LeSiteinfo.com",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-21T16:07:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4298,20 +4312,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-03T09:06:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66102",
-   "title": "Côte d’Ivoire : Avec 400 000 tonnes de thon en transit par an, Abidjan conforte son statut de hub halieutique régional",
-   "summary": "Dans le commerce régional du poisson, les ports ne sont pas de simples points de débarquement. Ils constituent des plat...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-avec-400-000-tonnes-de-thon-en-transit-par-an-abidjan-conforte-son-statut-de-hub-halieutique-regional_66102",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-12-03T08:36:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

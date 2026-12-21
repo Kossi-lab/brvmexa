@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 21 décembre 2026
 
-> Script généré automatiquement le 2026-12-21 à 17:01 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (583 mots).
+> Script généré automatiquement le 2026-12-21 à 17:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (575 mots).
 
 ## 0:00 · Générique
 
@@ -38,7 +38,7 @@ Sous la modération de la journaliste économique Lydie Mobio, les échanges ont
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
 Financement : la titrisation des créances publiques dynamise la trésorerie dans l'UMOA. Face aux lenteurs de remboursement des crédits de TVA, la titrisation de créances souveraines s'impose comme une solution pour débloquer la trésorerie des entreprises au sein de la zone UMOA.
-Coopération boursière renforcée entre Casablanca, Abidjan et Kigali. Les places boursières de Casablanca, d'Abidjan et de Kigali ont officialisé un partenariat stratégique visant à instaurer un mécanisme de double cotation entre leurs marchés respectifs.
+La Bourse de Casablanca intègre les membres fondateurs d'«African Markets 30». La place boursière marocaine fait partie des membres fondateurs du nouvel indice «African Markets 30».
 
 ## 3:15 · Le mot de la fin
 
