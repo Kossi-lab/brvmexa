@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T18:33:57.467Z",
+ "updatedAt": "2026-12-21T18:39:26.862Z",
  "items": [
   {
    "id": "gn-rl2lew",
@@ -12,8 +12,8 @@
    "premium": false,
    "publishedAt": "2026-12-21T18:15:54.000Z",
    "symbols": [],
-   "status": "new",
-   "tries": 0
+   "status": "skip",
+   "tries": 1
   },
   {
    "id": "gn-1pyyiuq",
@@ -114,8 +114,8 @@
    "premium": false,
    "publishedAt": "2026-12-21T14:59:00.000Z",
    "symbols": [],
-   "status": "new",
-   "tries": 0
+   "status": "done",
+   "tries": 1
   },
   {
    "id": "sika-66486",
