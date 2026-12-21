@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T04:45:24.192Z",
+ "updatedAt": "2026-12-21T05:00:54.703Z",
  "items": [
   {
    "id": "sika-66466",
@@ -706,22 +706,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1lr0nmy",
-   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-mfpk6q",
    "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
    "summary": null,
@@ -735,6 +719,22 @@
     "SGBC"
    ],
    "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "ONTBF"
+   ],
+   "status": "done",
    "tries": 1
   },
   {
