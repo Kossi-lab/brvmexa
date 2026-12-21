@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-21T14:30:22.180Z",
+ "updatedAt": "2026-12-21T14:33:46.063Z",
  "sessionDate": "2026-12-21",
- "sessionTime": "14:15",
+ "sessionTime": "14:30",
  "source": "brvm.org",
- "transactionsValue": 5131672308,
- "capitalisationActions": 18733508645681,
+ "transactionsValue": 5215607878,
+ "capitalisationActions": 18730919160026,
  "capitalisationBonds": 13512471493392,
- "advancing": 13,
- "declining": 24,
- "unchanged": 11,
- "totalVolume": 306424,
+ "advancing": 12,
+ "declining": 28,
+ "unchanged": 8,
+ "totalVolume": 322816,
  "gainers": [
   {
    "symbol": "SDSC",
    "shortName": "Africa Global Logistics CI",
    "close": 2135,
    "change": 6.22,
-   "volume": 4235
+   "volume": 4237
   },
   {
    "symbol": "ORAC",
@@ -30,14 +30,14 @@
    "shortName": "BICI Côte d’Ivoire",
    "close": 28150,
    "change": 2.36,
-   "volume": 8
+   "volume": 22
   },
   {
    "symbol": "NTLC",
    "shortName": "Nestlé CI",
    "close": 11400,
    "change": 2.24,
-   "volume": 193
+   "volume": 194
   },
   {
    "symbol": "ETIT",
@@ -63,6 +63,13 @@
    "volume": 344
   },
   {
+   "symbol": "SIVC",
+   "shortName": "Erium CI",
+   "close": 1400,
+   "change": -5.72,
+   "volume": 1141
+  },
+  {
    "symbol": "CBIBF",
    "shortName": "Coris Bank International",
    "close": 26000,
@@ -70,55 +77,48 @@
    "volume": 389
   },
   {
-   "symbol": "SIVC",
-   "shortName": "Erium CI",
-   "close": 1405,
-   "change": -5.39,
-   "volume": 1126
-  },
-  {
    "symbol": "PRSC",
    "shortName": "Tractafric Motors CI",
    "close": 3655,
    "change": -4.94,
-   "volume": 32
+   "volume": 52
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3985,
-   "change": -0.38,
-   "volume": 35381
+   "close": 3990,
+   "change": -0.25,
+   "volume": 43834
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 13800,
    "change": -1.39,
-   "volume": 4269
+   "volume": 4284
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
-   "close": 7030,
-   "change": 0.43,
-   "volume": 5925
+   "close": 7005,
+   "change": 0.07,
+   "volume": 6120
+  },
+  {
+   "symbol": "BOAM",
+   "shortName": "BOA Mali",
+   "close": 5300,
+   "change": 0.09,
+   "volume": 8076
   },
   {
    "symbol": "BOAC",
    "shortName": "BOA Côte d’Ivoire",
-   "close": 11160,
-   "change": -0.27,
-   "volume": 3239
-  },
-  {
-   "symbol": "BOAB",
-   "shortName": "BOA Bénin",
-   "close": 8000,
-   "change": -2.44,
-   "volume": 4207
+   "close": 11150,
+   "change": -0.36,
+   "volume": 3319
   }
  ]
 }
