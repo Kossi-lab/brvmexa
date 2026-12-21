@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 18 décembre 2026
 
-> Script généré automatiquement le 2026-12-18 à 23:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (561 mots).
+> Script généré automatiquement le 2026-12-21 à 00:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (476 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 18 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
 NEI-CEDA CI signe la meilleure performance du jour.
-Et à la une : Analyse de la valeur NSIA Banque CI : un point sur la dynamique du titre NSBC.
+Et dans l’actualité : Côte d'Ivoire : le plan ambitieux pour doubler la capacité électrique d'ici 2030.
 
 ## 0:30 · La séance
 
@@ -32,13 +32,9 @@ La valeur la plus échangée du jour est Sonatel, avec 415 652 titres, à 4 000 
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : Analyse de la valeur NSIA Banque CI : un point sur la dynamique du titre NSBC.
-Alors que l'année 2026 touche à sa fin, le titre NSIA Banque CI affiche une variation marquée sur le marché. Retour sur la situation boursière de cet acteur bancaire majeur de la zone UEMOA.
-Cette clôture s'inscrit dans un contexte de volatilité, le titre ayant enregistré un recul de 3,07 % au terme de la journée de transactions sur le parquet de la BRVM.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
-Coopération boursière entre Casablanca, la BRVM et le Rwanda pour l'industrie. Les places boursières de Casablanca, de la BRVM et du Rwanda unissent leurs efforts pour favoriser le financement du secteur industriel africain.
-La BRVM célèbre ses trente ans avec l'ambition d'élargir son marché financier. À l'occasion de son trentième anniversaire, la Bourse régionale des valeurs mobilières affiche sa volonté de renforcer la profondeur et l'inclusivité de ses activités.
+Dans l’actualité du jour :
+Côte d'Ivoire : le plan ambitieux pour doubler la capacité électrique d'ici 2030. La Côte d'Ivoire prévoit d'atteindre 7 869 MW de puissance installée en 2030, contre 3 360 MW en 2026, en misant sur le gaz naturel et le développement des énergies renouvelables.
+Côte d’Ivoire : 500 chantiers pour renforcer la fiabilité du réseau électrique. La Côte d'Ivoire lance un vaste programme de modernisation de ses infrastructures électriques afin de réduire les coupures et d'accompagner la croissance économique du pays d'ici 2030.
 
 ## 3:15 · Le mot de la fin
 
