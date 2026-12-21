@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T01:15:25.947Z",
+ "updatedAt": "2026-12-21T01:30:29.844Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -1109,6 +1109,32 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
     "title": "Onatel Burkina Faso (ONTBF) — BRVM"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-27sa5h",
+   "title": "Actualité de l'action Bank of Africa Burkina Faso sur le marché financier régional",
+   "summary": "La rédaction de BRVMexa fait le point sur les informations concernant la valeur Bank of Africa Burkina Faso (BOABF) cotée à la Bourse régionale des valeurs mobilières.",
+   "body": [
+    "La banque Bank of Africa Burkina Faso, identifiée sous le mnémonique BOABF, fait l'objet d'un suivi régulier sur la place boursière de l'UEMOA.",
+    "Cette note d'information, datée du 18 décembre 2026, rappelle la présence de cet établissement bancaire au sein des titres négociables sur le marché financier régional."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-27sa5h",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "writtenAt": "2026-12-21T01:30:29.841Z",
+   "symbols": [
+    "BOABF"
+   ],
+   "origin": {
+    "name": "Dabafinance",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
+    "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM"
    },
    "rewritten": true
   },
@@ -3732,31 +3758,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-avec-un-investissement-pouvant-atteindre-223-milliards-fcfa-bouake-ambitionne-de-devenir-un-hub-logistique-ouest-africain_66275",
     "title": "Côte d’Ivoire : avec un investissement pouvant atteindre 223 milliards FCFA, Bouaké ambitionne de devenir un hub logistique ouest-africain"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66273",
-   "title": "Partenariat stratégique entre le FIRCA et Deloitte pour l'IA agricole",
-   "summary": "Le FIRCA et Deloitte Côte d'Ivoire unissent leurs forces pour moderniser le secteur agricole en intégrant l'intelligence artificielle.",
-   "body": [
-    "Le mardi 8 décembre 2026 à Abidjan, le Fonds interprofessionnel pour la recherche et le conseil agricoles (FIRCA) et Deloitte Côte d'Ivoire ont officialisé un partenariat stratégique. Un mémorandum d'entente a été signé par N'Diaye Oumar, directeur exécutif du FIRCA, et Damien Jacquart, Managing Partner de Deloitte Côte d'Ivoire, afin de moderniser les filières agricoles du pays en s'appuyant sur l'intelligence artificielle.",
-    "Cette collaboration associe la maîtrise du terrain des organisations professionnelles aux compétences technologiques du cabinet. Ce projet s'inscrit dans la planification stratégique 2027-2032 du FIRCA, qui cherche à relever les défis climatiques et économiques. La Côte d'Ivoire vise notamment, à l'horizon 2030, une rentabilité supérieure à 30 % par hectare et la sortie de l'insécurité alimentaire de 6 à 7 millions de personnes.",
-    "Au cours d'une matinée de sensibilisation animée par des experts de Deloitte, les participants ont examiné les applications concrètes de l'intelligence artificielle. Les technologies présentées, telles que l'analyse d'images par algorithmes, l'utilisation de drones ou la valorisation de données satellitaires, visent à améliorer les rendements, à optimiser la gestion des ressources et à renforcer la traçabilité des produits."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66273",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-10T11:26:00Z",
-   "writtenAt": "2026-12-10T11:30:28.812Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-le-firca-et-deloitte-signent-un-partenariat-lia-agricole-en-premiere-ligne_66273",
-    "title": "Côte d’Ivoire : Le FIRCA et Deloitte signent un partenariat, l’IA agricole en première ligne"
    },
    "rewritten": true
   }
