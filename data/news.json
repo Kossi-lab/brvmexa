@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T16:15:32.812Z",
+ "updatedAt": "2026-12-21T16:30:54.611Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66488",
+   "title": "Togo : un consortium choisi pour un projet d'infrastructures numériques de 51,7 milliards FCFA",
+   "summary": "Un groupement incluant Engelvin, Teolis et Yas Togo a été sélectionné pour déployer des infrastructures numériques dans cinq villes togolaises, pour un investissement total de 51,7 milliards FCFA.",
+   "body": [
+    "Le projet, d'une valeur de 51,7 milliards FCFA (soit 78,8 millions d'euros), a été attribué à un consortium franco-togolais composé des entreprises Engelvin et Teolis, en partenariat avec Yas Togo. Cette structure est sous le contrôle du groupe Axian, dirigé par Hassanein Hiridjee. Pour remporter ce marché, le groupement a su se démarquer face à des concurrents de taille, notamment GVA et Moov Africa Togo.",
+    "Cette attribution renforce la présence du groupe Axian sur le marché togolais, où il est actif depuis 2019 suite à l'acquisition de 51 % de l'opérateur public Togocom, devenu Yas Togo. Si les détails opérationnels du projet, tels que le calendrier ou la répartition financière, restent à préciser, cette initiative s'inscrit dans la stratégie nationale de libéralisation du secteur des télécommunications visant à améliorer la connectivité pour les 9 millions d'habitants du pays."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66488",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-21T16:20:00Z",
+   "writtenAt": "2026-12-21T16:30:54.608Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/togo-engelvin-teolis-et-yas-retenus-pour-un-projet-numerique-de-51-7-milliards-fcfa_66488",
+    "title": "Togo : Engelvin, Teolis et Yas retenus pour un projet numérique de 51,7 milliards FCFA"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66487",
@@ -3725,31 +3749,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/apres-le-gafi-lue-va-retirer-la-cote-divoire-de-sa-liste-des-juridictions-a-haut-risque_66294",
     "title": "Après le GAFI, l’UE va retirer la Côte d’Ivoire de sa liste des juridictions à haut risque"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66291",
-   "title": "Le Congo crée la Société nationale des mines pour piloter son secteur extractif",
-   "summary": "Le gouvernement congolais a acté la naissance de la Société nationale des mines du Congo (SNMC), un opérateur public destiné à renforcer le contrôle étatique sur l'exploitation et la transformation des ressources minérales.",
-   "body": [
-    "Adopté lors du Conseil des ministres du 9 décembre 2026, ce projet de décret s'appuie sur le Code minier promulgué en avril dernier. La nouvelle entité, structurée en société anonyme sous le droit OHADA, disposera de prérogatives étendues. Au-delà de la simple prise de participation, la SNMC pourra mener directement des activités de recherche, d'extraction, de transformation et de commercialisation des minerais, seule ou en partenariat avec des acteurs privés.",
-    "Cette création s'inscrit dans une stratégie globale visant à accroître la maîtrise de l'État sur ses richesses, alors que le secteur minier, hors hydrocarbures, ne pesait que 0,8 % du PIB en 2022. Le nouveau cadre législatif impose désormais la transformation locale des produits avant exportation et instaure un régime de partage de production, complété par une participation gratuite de 10 % de l'État dans les sociétés en phase d'exploitation.",
-    "Le pays dispose pourtant d'un sous-sol riche, avec des réserves estimées à 25 milliards de tonnes de fer et 3,2 milliards de tonnes de potasse. Si plusieurs projets d'envergure sont identifiés, comme ceux de Zanaga Iron Ore ou Sintoukola Potash, la production industrielle reste encore limitée. La SNMC a donc pour mission de dynamiser cette chaîne de valeur tout en assurant une gestion rigoureuse des gisements nationaux."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66291",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-11T12:22:00Z",
-   "writtenAt": "2026-12-11T12:30:37.171Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/le-congo-annonce-la-creation-dune-compagnie-miniere-nationale-pour-renforcer-son-controle-sur-les-ressources-du-sous-sol_66291",
-    "title": "Le Congo annonce la création d’une compagnie minière nationale pour renforcer son contrôle sur les ressources du sous-sol"
    },
    "rewritten": true
   }

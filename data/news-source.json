@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-21T16:15:32.810Z",
+ "updatedAt": "2026-12-21T16:30:54.608Z",
  "items": [
+  {
+   "id": "sika-66488",
+   "title": "Togo : Engelvin, Teolis et Yas retenus pour un projet numérique de 51,7 milliards FCFA",
+   "summary": "Un consortium franco-togolais composé d'Engelvin et de Teolis, associé à Yas Togo (opérateur contrôlé par le grou...",
+   "url": "https://www.sikafinance.com/marches/togo-engelvin-teolis-et-yas-retenus-pour-un-projet-numerique-de-51-7-milliards-fcfa_66488",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-21T16:20:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66487",
    "title": "Appel de Seydina Limamou Lahi : Sonatel réaffirme son engagement auprès des familles religieuses et renforce son accompagnement aux fidèles",
@@ -327,22 +341,6 @@
    "premium": false,
    "publishedAt": "2026-12-19T10:31:14.000Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1gfad7o",
-   "title": "Sogb Côte d'Ivoire (SOGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZUtjYXhXV041LTR6dVZsNkFvNzVIUXFtWlBibk55VUdnOV9OcEVSQzY3N1EzMGlhbEVJRFdBaUdPZ3dXLUpSUWppRXZZT1JTU29NeVJibE5XQU9UMkdLTWMyNEhzdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-19T07:48:22.000Z",
-   "symbols": [
-    "SOGC"
-   ],
    "status": "done",
    "tries": 1
   },
@@ -769,6 +767,22 @@
    "tries": 1
   },
   {
+   "id": "gn-27sa5h",
+   "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "BOABF"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
    "id": "gn-c25ulg",
    "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
    "summary": null,
@@ -849,6 +863,22 @@
    "tries": 0
   },
   {
+   "id": "gn-1gfad7o",
+   "title": "Sogb Côte d'Ivoire (SOGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZUtjYXhXV041LTR6dVZsNkFvNzVIUXFtWlBibk55VUdnOV9OcEVSQzY3N1EzMGlhbEVJRFdBaUdPZ3dXLUpSUWppRXZZT1JTU29NeVJibE5XQU9UMkdLTWMyNEhzdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "SOGC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "gn-pfcddy",
    "title": "Bridge Bank Group (BBGC) — BRVM",
    "summary": null,
@@ -860,22 +890,6 @@
    "publishedAt": "2026-12-18T08:00:00.000Z",
    "symbols": [
     "BBGC"
-   ],
-   "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "gn-mfpk6q",
-   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "SGBC"
    ],
    "status": "skip",
    "tries": 1
@@ -895,6 +909,22 @@
    ],
    "status": "new",
    "tries": 0
+  },
+  {
+   "id": "gn-mfpk6q",
+   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "SGBC"
+   ],
+   "status": "skip",
+   "tries": 1
   },
   {
    "id": "gn-1fn8wkf",
@@ -3647,6 +3677,22 @@
    "tries": 1
   },
   {
+   "id": "gn-foxs5q",
+   "title": "Sonatel porte la BRVM, Dangote Refinery pèse sur la NGX",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXhwZHNHZ3lvblpUTjhTeDhSbEpBTks0LVMtVHQ5U1VfWVB0RG05MmlsOTN3TXZ6a1luU0dRcHViWnBLcFltZTB2MTNZQ0QtSFhkM0lxeDg4eFY1ZGxucWtobU5pQ0FRc2ZwVEVIOXYzejhhLTRBcGd0Y2t2ek9KeG1fYzVjN0N2RV8xMmNHTjI?oc=5",
+   "image": null,
+   "source": "Africtelegraph",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-07T08:00:00.000Z",
+   "symbols": [
+    "SNTS"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "sika-66165",
    "title": "SIKA COMMODITIES WEEKLY 49 : Le pétrole rebondit sous tension à Ormuz, le coton accélère",
    "summary": "Le pétrole et le coton ont dominé les marchés de matières premières cette semaine, avec des progressions respectives de...",
@@ -3730,22 +3776,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-05T09:30:09.000Z",
-   "symbols": [
-    "SNTS"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-foxs5q",
-   "title": "Sonatel porte la BRVM, Dangote Refinery pèse sur la NGX",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXhwZHNHZ3lvblpUTjhTeDhSbEpBTks0LVMtVHQ5U1VfWVB0RG05MmlsOTN3TXZ6a1luU0dRcHViWnBLcFltZTB2MTNZQ0QtSFhkM0lxeDg4eFY1ZGxucWtobU5pQ0FRc2ZwVEVIOXYzejhhLTRBcGd0Y2t2ek9KeG1fYzVjN0N2RV8xMmNHTjI?oc=5",
-   "image": null,
-   "source": "Africtelegraph",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-05T08:00:00.000Z",
    "symbols": [
     "SNTS"
    ],
@@ -4285,34 +4315,6 @@
    ],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-hzzjrw",
-   "title": "AFINHAB mobilise 40 milliards de FCFA sur le marché obligataire et renforce son accès aux investisseurs internationaux",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSW52YW42a1Q0aUhQdGlWVzRreHd1Q29MQ2JHLTRPNGstLVRLOGlsTmJXaEdRZ2VyZ1dBZXFsYWI1QlJCbm5aYzQxQ016UUdjS0Y4Q1QyNi1ucDNLbnYwZWRQM0JKQ2VERWNiSk82eGJmN1QwRTJBRFZYcFJVNVg2VFc5NDFiNGZaMUtrZFJHNU1aSExBaUdIRXdHamZfbUtGZEdMcmF4YlMzTG9Gcm12VV90UGw3dDE1eVpyLTVpa25Jc0RDUXk3ZUVDTHhlNHhRR05EUXBhZzNCVjRsOTJIYmplVUVsNDV4V1JvUnpxRGtabWM?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-02T17:21:34.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66099",
-   "title": "Sénégal : Le gouvernement et Woodside vont mener des études pour le développement d’un champ supplémentaire de Sangomar",
-   "summary": "Le gouvernement de la République du Sénégal et Woodside Energy, en sa qualité d'opérateur du champ de Sangomar,...",
-   "url": "https://www.sikafinance.com/marches/senegal-le-gouvernement-et-woodside-vont-mener-des-etudes-pour-le-developpement-dun-champ-supplementaire-de-sangomar_66099",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T16:49:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 2
   }
  ]
 }
