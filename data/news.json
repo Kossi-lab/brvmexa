@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T15:16:05.649Z",
+ "updatedAt": "2026-12-21T15:32:02.059Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66486",
+   "title": "Burkina Faso : la BAD injecte 107,2 millions de dollars pour sécuriser l'agriculture",
+   "summary": "La Banque africaine de développement accorde une enveloppe de 64,3 milliards FCFA au Burkina Faso pour atténuer les chocs extérieurs sur l'énergie et l'agriculture.",
+   "body": [
+    "Le 14 décembre, la Banque africaine de développement (BAD) a validé un appui budgétaire de 107,2 millions de dollars, soit approximativement 64,3 milliards FCFA, au profit du Burkina Faso. Déployé via la Facilité de réponse à la crise mondiale de l'énergie et des engrais, ce financement combine un prêt de 60,59 millions de dollars et un don de 2,36 millions de dollars du Fonds africain de développement, complétés par un prêt de 44,25 millions de dollars issu de la Facilité d'appui à la transition.",
+    "L'initiative a pour but d'amortir la hausse des coûts des intrants face aux tensions géopolitiques au Moyen-Orient. Le programme prévoit ainsi de faciliter l'achat de 200 000 tonnes d'engrais en 2027, notamment de l'urée et du NPK. Pour le cycle 2026-2027, l'application numérique Agri-voucher permettra d'assurer la distribution ciblée et transparente de 60 000 tonnes d'engrais subventionnés et de 12 000 tonnes de semences certifiées, en réservant au moins 20 % des allocations d'engrais aux productrices.",
+    "Sur le plan des récoltes, les autorités visent des volumes de 1,2 million de tonnes pour le riz paddy et de 2,5 millions de tonnes pour le maïs. Enfin, ce partenariat institutionnel prévoit un accompagnement pour l'adoption des textes d'application régissant le Fonds souverain minier national, dénommé « Fonds Siniyan-Sigui », dans le but d'optimiser les recettes issues des ressources minières burkinabè."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66486",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-21T14:57:00Z",
+   "writtenAt": "2026-12-21T15:32:02.055Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/burkina-plus-de-107-millions-usd-de-la-bad-pour-soutenir-la-production-agricole-et-securiser-lapprovisionnement-en-engrais_66486",
+    "title": "Burkina : Plus de 107 millions USD de la BAD pour soutenir la production agricole et sécuriser l’approvisionnement en engrais"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66481",
@@ -3722,30 +3747,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/congo-evince-du-projet-de-phosphate-de-hinda-le-britannique-kropz-menace-de-saisir-la-justice_66290",
     "title": "Congo : Evincé du projet de phosphate de Hinda, le britannique Kropz menace de saisir la justice"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66289",
-   "title": "Ouverture des frontières africaines : un niveau record atteint en 2026",
-   "summary": "L'indice d'ouverture des visas en Afrique affiche un niveau historique cette année, avec 30,5 % des trajets intercontinentaux désormais accessibles sans visa préalable.",
-   "body": [
-    "La 11e édition de l'Indice d'ouverture des visas en Afrique, publiée le 10 décembre à Abidjan, souligne une progression notable de la mobilité sur le continent. En 2026, près d'un tiers des combinaisons de voyages entre pays africains ne nécessitent plus de visa, contre 28,2 % en 2025. Le Togo se distingue particulièrement cette année en rejoignant le Bénin, la Gambie et le Rwanda au sommet du classement grâce à une politique d'exemption totale pour les ressortissants africains.",
-    "Malgré ces avancées, les formalités administratives restent un défi pour le secteur privé, 50,6 % des trajets exigeant encore un visa préalable. Les experts soulignent que ces barrières freinent la prospection commerciale et la mobilité des équipes. Pour pallier ces lenteurs, la Banque africaine de développement propose la création d'une \"Africazone\", un espace regroupant les pays volontaires pour accélérer la libre circulation et stimuler ainsi les investissements et le commerce continental."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66289",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-11T11:53:00Z",
-   "writtenAt": "2026-12-11T12:15:54.471Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/afrique-les-voyages-sans-visa-atteignent-un-record-mais-la-moitie-des-trajets-exigent-encore-un-visa-prealable_66289",
-    "title": "Afrique : Les voyages sans visa atteignent un record, mais la moitié des trajets exigent encore un visa préalable"
    },
    "rewritten": true
   }
