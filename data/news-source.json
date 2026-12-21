@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T00:15:26.030Z",
+ "updatedAt": "2026-12-21T00:30:32.515Z",
  "items": [
   {
    "id": "sika-66466",
@@ -138,6 +138,22 @@
    "premium": false,
    "publishedAt": "2026-12-19T11:37:00Z",
    "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1bkqz72",
+   "title": "Saph Côte d'Ivoire (SPHC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVWZyMmlqQ1JyNjFwRnlINzU3WEp4VDh1Ykszano4RXU1TzJSa3RTaklKVWN1UTZDNllocVY4d05fcDNXdVN1M0pyWDE1RU9zS2xLSzN0UEtuZVE5RExzR1N5amN3QQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-19T10:57:41.000Z",
+   "symbols": [
+    "SPHC"
+   ],
    "status": "done",
    "tries": 1
   },
@@ -608,22 +624,6 @@
    ],
    "status": "new",
    "tries": 0
-  },
-  {
-   "id": "gn-1bkqz72",
-   "title": "Saph Côte d'Ivoire (SPHC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVWZyMmlqQ1JyNjFwRnlINzU3WEp4VDh1Ykszano4RXU1TzJSa3RTaklKVWN1UTZDNllocVY4d05fcDNXdVN1M0pyWDE1RU9zS2xLSzN0UEtuZVE5RExzR1N5amN3QQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "SPHC"
-   ],
-   "status": "done",
-   "tries": 1
   },
   {
    "id": "gn-khm6q7",
