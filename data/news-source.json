@@ -1,6 +1,34 @@
 {
- "updatedAt": "2026-12-21T08:30:39.559Z",
+ "updatedAt": "2026-12-21T08:45:41.540Z",
  "items": [
+  {
+   "id": "gn-tzl80a",
+   "title": "Abidjan : La Bourse de Casablanca signe le « Pacte de l’épargne africaine pour l’industrialisation",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObTVDT0xHdGhLVEpER1ZBWkFrNHlTbTBuTDVsXzA2VC1SQVRiSjN5ZXpwVjZiU1JkRFE0d3h3Y2xWUVBhNTBjRXk3WC1Na3p1OUhsVWttdXZ6cmE2S0hia1FNb2tQdk1SRTlzTDJmXzMwTWJTQkdCblB2VVJhdENfTGJUVHhwVmlSZG1fU1NrTEFwT2YzN3JDQTBkQU1TQ19mWG9OWnMwYlFVb2RSMVdjbUN3TXhTVGxSVU9TTy1ZZ2xNNzdJaFNVa0REejc3dw?oc=5",
+   "image": null,
+   "source": "L'Economiste",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-21T08:41:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66472",
+   "title": "Sénégal : Une semaine décisive en vue de la mise en œuvre du nouvel accord de partenariat avec le FMI",
+   "summary": "Au Sénégal, après plus de deux années de négociations avec le FMI sanctionnées par un accord technique le 1er septembre...",
+   "url": "https://www.sikafinance.com/marches/senegal-une-semaine-decisive-en-vue-de-la-mise-en-%C5%93uvre-du-nouvel-accord-de-partenariat-avec-le-fmi_66472",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-21T08:32:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1kqn7av",
    "title": "Aristide Medenou (Bénin), aux 30 ans de la BRVM : « La souveraineté financière, c'est choisir les conditions de son financement",
@@ -4281,34 +4309,6 @@
    "publishedAt": "2026-12-02T11:58:00Z",
    "symbols": [],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "sika-66085",
-   "title": "Sénégal : Endeavour Mining découvre un gisement de 63 tonnes d’or",
-   "summary": "Le potentiel aurifère du Sénégal continue de se renforcer. Le groupe minier canadien Endeavour Mining a annoncé, ce 2 d...",
-   "url": "https://www.sikafinance.com/marches/senegal-endeavour-mining-decouvre-un-gisement-de-63-tonnes-dor_66085",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T11:52:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66083",
-   "title": "Le Congo lève 18 milliards FCFA sur le marché des titres publics, mais échoue une nouvelle fois à atteindre sa cible",
-   "summary": "Le Trésor public de la République du Congo a mobilisé 18,2 milliards FCFA sur le marché des titres publics de la Banque...",
-   "url": "https://www.sikafinance.com/marches/le-congo-leve-18-milliards-fcfa-sur-le-marche-des-titres-publics-mais-echoue-une-nouvelle-fois-a-atteindre-sa-cible_66083",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T11:46:00Z",
-   "symbols": [],
-   "status": "done",
    "tries": 1
   }
  ]

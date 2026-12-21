@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 18 décembre 2026
 
-> Script généré automatiquement le 2026-12-21 à 08:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (478 mots).
+> Script généré automatiquement le 2026-12-21 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (470 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 18 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
 NEI-CEDA CI signe la meilleure performance du jour.
-Et dans l’actualité : Trente ans de la BRVM : Aristide Medenou souligne l'enjeu de la souveraineté financière.
+Et dans l’actualité : La Bourse de Casablanca s'engage pour l'industrialisation via un pacte continental.
 
 ## 0:30 · La séance
 
@@ -33,8 +33,8 @@ La valeur la plus échangée du jour est Sonatel, avec 415 652 titres, à 4 000 
 ## 2:00 · L’actualité du jour
 
 Dans l’actualité du jour :
-Trente ans de la BRVM : Aristide Medenou souligne l'enjeu de la souveraineté financière. À l'occasion du trentième anniversaire de la Bourse régionale, Aristide Medenou a rappelé que la souveraineté financière repose sur la capacité à définir ses propres modalités de financement.
-NSIA Banque Côte d'Ivoire accompagne les PME dans le financement du commerce international. Le 10 décembre 2026, NSIA Banque Côte d'Ivoire et CI-EXPORT ont réuni des dirigeants de PME pour une session dédiée à la sécurisation et au financement des opérations d'import-export.
+La Bourse de Casablanca s'engage pour l'industrialisation via un pacte continental. La place financière marocaine a officialisé son adhésion au « Pacte de l'épargne africaine pour l'industrialisation » lors d'une rencontre tenue à Abidjan.
+Sénégal : une semaine décisive pour la finalisation de l'accord avec le FMI. Le Sénégal pourrait conclure cette semaine un accord crucial avec le FMI, soutenu par ses créanciers bilatéraux, afin de débloquer un programme de financement de 2,2 milliards de dollars sur trois ans.
 
 ## 3:15 · Le mot de la fin
 
