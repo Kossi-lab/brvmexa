@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 21 décembre 2026
 
-> Script généré automatiquement le 2026-12-21 à 14:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (587 mots).
+> Script généré automatiquement le 2026-12-21 à 15:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (590 mots).
 
 ## 0:00 · Générique
 
@@ -17,17 +17,17 @@ Et à la une : Trade Finance : NSIA Banque CI outille les PME pour sécuriser le
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en hausse de 0,2 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige en hausse de 0,5 %.
-Sur l’ensemble de la séance, 12 actions ont progressé, 28 ont reculé et 8 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en baisse de 0,07 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,1 %, et le BRVM Prestige en baisse de 0,3 %.
+Sur l’ensemble de la séance, 11 actions ont progressé, 27 ont reculé et 10 sont restées stables.
 Côté activité, environ 5,2 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Industriels, en hausse de 1,7 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 1,7 %.
+Du côté des secteurs, meilleur score pour les Industriels, en hausse de 2,6 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 1,3 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Africa Global Logistics CI gagne 6,2 % à 2 135 francs CFA.
-Suivent Orange Côte d’Ivoire, en hausse de 3,3 %, et BICI Côte d’Ivoire, en hausse de 2,4 %.
-En bas du tableau, SETAO CI cède 6,7 %, NEI-CEDA CI 5,9 % et Erium CI 5,7 %.
+Suivent Ecobank Transnational (ETI), en hausse de 4,3 %, et BICI Côte d’Ivoire, en hausse de 2,4 %.
+En bas du tableau, Erium CI cède 5,7 %, Tractafric Motors CI 4,9 % et Loterie Nationale du Bénin 4,0 %.
 La valeur la plus échangée du jour est Sonatel, avec 43 834 titres, à 3 990 francs CFA, en baisse de 0,3 %.
 
 ## 2:00 · L’actualité du jour
