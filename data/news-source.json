@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T12:45:27.221Z",
+ "updatedAt": "2026-12-21T13:00:56.201Z",
  "items": [
   {
    "id": "sika-66481",
@@ -723,22 +723,6 @@
    "tries": 1
   },
   {
-   "id": "gn-27sa5h",
-   "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "BOABF"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
    "id": "gn-c25ulg",
    "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
    "summary": null,
@@ -782,6 +766,22 @@
    "publishedAt": "2026-12-18T08:00:00.000Z",
    "symbols": [
     "BICC"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-1fn8wkf",
+   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "STAC"
    ],
    "status": "new",
    "tries": 0
@@ -851,38 +851,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1lr0nmy",
-   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
-   "id": "gn-1fn8wkf",
-   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "STAC"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
    "id": "gn-mfpk6q",
    "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
    "summary": null,
@@ -897,6 +865,22 @@
    ],
    "status": "skip",
    "tries": 1
+  },
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "ONTBF"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-myg7ng",
@@ -4315,6 +4299,20 @@
    ],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-11qcu2d",
+   "title": "BRVM : AFINHAB inaugure une double cotation historique avec la Bourse de Luxembourg",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYlN6NlE1WGVnYjRiOHFWcFFYZHVjVWZUX2x6eHRpZ0lfZFN2anc4ODRxRHI0LWxTV1lvYkFabmcwSlJlRnl4QkhDLWxlQlVqNVhqMzhoc0ZSWFU3ZWdDa3lBZlBzSDg5SjVqZURHdlRzQUNNTDZNQ094OGloS0lJZDhueU5sYS1KTnF5UjVrelNuUXV0dnFGUUxrM3NKR1JLYTB4cURRSUY2cFNvVmpwWmpYb1hCRzU0dGgzUmdKbml2UQ?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-01T08:00:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   }
  ]
 }

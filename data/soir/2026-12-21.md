@@ -1,6 +1,6 @@
 # BRVMexa Soir — lundi 21 décembre 2026
 
-> Script généré automatiquement le 2026-12-21 à 12:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-21 à 13:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (584 mots).
 
 ## 0:00 · Générique
@@ -10,18 +10,18 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 21 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
+Au programme ce soir : une BRVM en hausse, avec nettement plus de baisses que de hausses.
 Africa Global Logistics CI signe la meilleure performance du jour.
 Et à la une : Trade Finance : NSIA Banque CI outille les PME pour sécuriser leurs échanges internationaux.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 476 points, en baisse de 0,3 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,4 %, et le BRVM Prestige en baisse de 0,7 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en hausse de 0,5 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,5 %, et le BRVM Prestige en hausse de 0,3 %.
 Sur l’ensemble de la séance, 11 actions ont progressé, 23 ont reculé et 14 sont restées stables.
 Côté activité, environ 1,5 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Industriels, en hausse de 2,4 %, tandis que l’Énergie ferme la marche, en baisse de 1,0 %.
+Du côté des secteurs, meilleur score pour les Industriels, en hausse de 2,4 %, tandis que l’Énergie ferme la marche, en baisse de 1,2 %.
 
 ## 1:15 · Le palmarès
 
