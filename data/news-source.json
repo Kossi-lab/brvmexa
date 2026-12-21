@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-21T15:00:34.362Z",
+ "updatedAt": "2026-12-21T15:16:05.647Z",
  "items": [
+  {
+   "id": "sika-66486",
+   "title": "Burkina : Plus de 107 millions USD de la BAD pour soutenir la production agricole et sécuriser l’approvisionnement en engrais",
+   "summary": "Le Burkina Faso renforce ses moyens de soutien à l'agriculture face aux tensions qui affectent les chaînes d'appr...",
+   "url": "https://www.sikafinance.com/marches/burkina-plus-de-107-millions-usd-de-la-bad-pour-soutenir-la-production-agricole-et-securiser-lapprovisionnement-en-engrais_66486",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-21T14:57:00Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
+  },
   {
    "id": "sika-66481",
    "title": "Côte d’Ivoire : 1,42 milliard USD de la BADEA pour soutenir les investissements publics et privés sur la période 2027-2030",
@@ -4299,22 +4313,6 @@
    "symbols": [],
    "status": "done",
    "tries": 2
-  },
-  {
-   "id": "sika-66097",
-   "title": "BRVM : Le marché confirme son réveil, Solibra et Coris BF en vedette",
-   "summary": "La BRVM confirme son réveil en poursuivant le mouvement de reprise engagé en début de semaine. Pour cette troisième séa...",
-   "url": "https://www.sikafinance.com/marches/brvm-le-marche-confirme-son-reveil-solibra-et-coris-bf-en-vedette_66097",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T16:33:00Z",
-   "symbols": [
-    "SLBC"
-   ],
-   "status": "done",
-   "tries": 1
   }
  ]
 }
