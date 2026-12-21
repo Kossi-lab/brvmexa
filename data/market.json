@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-21T14:45:22.260Z",
+ "updatedAt": "2026-12-21T14:45:52.492Z",
  "sessionDate": "2026-12-21",
  "sessionTime": "14:30",
  "source": "brvm.org",
- "transactionsValue": 5215607878,
- "capitalisationActions": 18730919160026,
+ "transactionsValue": 5225401958,
+ "capitalisationActions": 18687773467623,
  "capitalisationBonds": 13512471493392,
- "advancing": 12,
- "declining": 28,
- "unchanged": 8,
- "totalVolume": 322816,
+ "advancing": 11,
+ "declining": 27,
+ "unchanged": 10,
+ "totalVolume": 339236,
  "gainers": [
   {
    "symbol": "SDSC",
@@ -19,11 +19,11 @@
    "volume": 4237
   },
   {
-   "symbol": "ORAC",
-   "shortName": "Orange Côte d’Ivoire",
-   "close": 20450,
-   "change": 3.28,
-   "volume": 1141
+   "symbol": "ETIT",
+   "shortName": "Ecobank Transnational (ETI)",
+   "close": 49,
+   "change": 4.26,
+   "volume": 204134
   },
   {
    "symbol": "BICC",
@@ -40,28 +40,14 @@
    "volume": 194
   },
   {
-   "symbol": "ETIT",
-   "shortName": "Ecobank Transnational (ETI)",
-   "close": 48,
-   "change": 2.13,
-   "volume": 193114
+   "symbol": "CABC",
+   "shortName": "Sicable CI",
+   "close": 2360,
+   "change": 0.43,
+   "volume": 1053
   }
  ],
  "losers": [
-  {
-   "symbol": "STAC",
-   "shortName": "SETAO CI",
-   "close": 2005,
-   "change": -6.74,
-   "volume": 273
-  },
-  {
-   "symbol": "NEIC",
-   "shortName": "NEI-CEDA CI",
-   "close": 1600,
-   "change": -5.88,
-   "volume": 344
-  },
   {
    "symbol": "SIVC",
    "shortName": "Erium CI",
@@ -70,18 +56,32 @@
    "volume": 1141
   },
   {
-   "symbol": "CBIBF",
-   "shortName": "Coris Bank International",
-   "close": 26000,
-   "change": -5.45,
-   "volume": 389
-  },
-  {
    "symbol": "PRSC",
    "shortName": "Tractafric Motors CI",
    "close": 3655,
    "change": -4.94,
    "volume": 52
+  },
+  {
+   "symbol": "LNBB",
+   "shortName": "Loterie Nationale du Bénin",
+   "close": 3505,
+   "change": -3.97,
+   "volume": 408
+  },
+  {
+   "symbol": "ONTBF",
+   "shortName": "Onatel Burkina Faso",
+   "close": 2695,
+   "change": -2.53,
+   "volume": 1118
+  },
+  {
+   "symbol": "BOAB",
+   "shortName": "BOA Bénin",
+   "close": 8000,
+   "change": -2.44,
+   "volume": 4266
   }
  ],
  "mostActive": [
