@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T09:45:53.309Z",
+ "updatedAt": "2026-12-21T10:00:45.164Z",
  "items": [
   {
    "id": "sika-66473",
@@ -12,6 +12,23 @@
    "premium": false,
    "publishedAt": "2026-12-21T09:29:00Z",
    "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66474",
+   "title": "BRVM / Semaine 51 : SERVAIR Abidjan signe un rebond, Alios Finance CI et AGL CI accusent le coup",
+   "summary": "Après un léger rebond lors de la semaine du 30 novembre, la BRVM enchaîne une deuxième semaine consécutive de bai...",
+   "url": "https://www.sikafinance.com/marches/brvm-semaine-51-servair-abidjan-signe-un-rebond-alios-finance-ci-et-agl-ci-accusent-le-coup_66474",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-21T09:11:00Z",
+   "symbols": [
+    "ABJC",
+    "SDSC"
+   ],
    "status": "done",
    "tries": 1
   },
@@ -650,22 +667,6 @@
    "tries": 1
   },
   {
-   "id": "gn-27sa5h",
-   "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "BOABF"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
    "id": "gn-c25ulg",
    "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
    "summary": null,
@@ -794,22 +795,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1lr0nmy",
-   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-mfpk6q",
    "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
    "summary": null,
@@ -823,6 +808,22 @@
     "SGBC"
    ],
    "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "ONTBF"
+   ],
+   "status": "done",
    "tries": 1
   },
   {

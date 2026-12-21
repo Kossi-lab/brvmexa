@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 21 décembre 2026
 
-> Script généré automatiquement le 2026-12-21 à 09:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,7 minutes (401 mots).
+> Script généré automatiquement le 2026-12-21 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,4 minutes (504 mots).
 
 ## 0:00 · Générique
 
@@ -10,17 +10,23 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 21 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
+Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
+Coris Bank International signe la meilleure performance du jour.
 Et à la une : Trade Finance : NSIA Banque CI outille les PME pour sécuriser leurs échanges internationaux.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, stable.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
-Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en baisse de 0,05 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,02 %, et le BRVM Prestige en baisse de 0,04 %.
+Sur l’ensemble de la séance, 1 actions ont progressé, 8 ont reculé et 39 sont restées stables.
+Du côté des secteurs, la Consommation discrétionnaire recule le plus, en baisse de 0,2 %.
 
 ## 1:15 · Le palmarès
+
+Dans le haut du tableau, Coris Bank International gagne 0,7 % à 27 700 francs CFA.
+En bas du tableau, Servair Abidjan cède 1,8 %, Bridge Bank Group CI 1,2 % et BOA Niger 1,2 %.
+La valeur la plus échangée du jour est Sonatel, avec 4 223 titres, à 3 995 francs CFA, en baisse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 
