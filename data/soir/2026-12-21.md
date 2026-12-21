@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 21 décembre 2026
 
-> Script généré automatiquement le 2026-12-21 à 13:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (585 mots).
+> Script généré automatiquement le 2026-12-21 à 13:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (584 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Trade Finance : NSIA Banque CI outille les PME pour sécuriser le
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 473 points, en baisse de 0,8 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,9 %, et le BRVM Prestige en baisse de 0,6 %.
-Sur l’ensemble de la séance, 7 actions ont progressé, 26 ont reculé et 15 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 472 points, en baisse de 1,0 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 1,1 %, et le BRVM Prestige en baisse de 0,7 %.
+Sur l’ensemble de la séance, 8 actions ont progressé, 28 ont reculé et 12 sont restées stables.
 Côté activité, environ 1,6 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Industriels, en hausse de 2,4 %, tandis que les Services publics ferme la marche, en baisse de 1,8 %.
+Du côté des secteurs, meilleur score pour les Industriels, en hausse de 2,2 %, tandis que les Services publics ferme la marche, en baisse de 1,8 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Africa Global Logistics CI gagne 6,5 % à 2 140 francs CFA.
-Suivent Sicable CI, en hausse de 6,2 %, et BICI Côte d’Ivoire, en hausse de 1,8 %.
+Dans le haut du tableau, Africa Global Logistics CI gagne 6,2 % à 2 135 francs CFA.
+Suivent Sicable CI, en hausse de 6,2 %, et Nestlé CI, en hausse de 2,2 %.
 En bas du tableau, SETAO CI cède 6,7 %, NEI-CEDA CI 5,9 % et SODECI 5,8 %.
-La valeur la plus échangée du jour est Sonatel, avec 29 783 titres, à 3 990 francs CFA, en baisse de 0,3 %.
+La valeur la plus échangée du jour est Sonatel, avec 33 773 titres, à 3 925 francs CFA, en baisse de 1,9 %.
 
 ## 2:00 · L’actualité du jour
 
