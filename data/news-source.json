@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T17:30:31.467Z",
+ "updatedAt": "2026-12-21T17:45:39.185Z",
  "items": [
   {
    "id": "gn-1pyyiuq",
@@ -99,6 +99,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-21T14:57:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1h4y7pb",
+   "title": "Les Bourses de Casablanca, de la BRVM et du Rwanda signent un pacte pour mobiliser l’épargne africaine",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa0JKN01rVzY5Ym1WNm85dTdhWUc0N3AybzM4N2JYVzdYZ1h6VG15V1BPM0NLdVlzNlM1RUFESVFSWVpsd3FzdFA1TFZaTnYtcURUcXpxWjJYOThRM2o0NzNTaGE5MkZ0Z1RTTEZEUUJES1pCeGlxVWg5UEhCc0xzcjIyNW56ODhRaUJRRlhHM2h6eGhQaDlCeUtrV1FWcDVkdHNTd1V4Vlp3MFduNWx3Y0ZoOS1PaVU?oc=5",
+   "image": null,
+   "source": "La Nouvelle Tribune",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-21T14:33:30.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -836,22 +850,6 @@
    "publishedAt": "2026-12-18T08:00:00.000Z",
    "symbols": [
     "BOABF"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
-   "id": "gn-c25ulg",
-   "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWnZodnlzMzFOTjBpZDZnTGMwcTlQcndqaF9mbWlNN053QkRMRUlZMGtHUFVaM3Q2RGNQc3RjNzBXdk5VR2Y5OFgta0lidndUdGw5X3hMNUJKaXh1ejhtNkZkUXM1QQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "NSBC"
    ],
    "status": "new",
    "tries": 0
@@ -3735,22 +3733,6 @@
    "tries": 1
   },
   {
-   "id": "gn-foxs5q",
-   "title": "Sonatel porte la BRVM, Dangote Refinery pèse sur la NGX",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXhwZHNHZ3lvblpUTjhTeDhSbEpBTks0LVMtVHQ5U1VfWVB0RG05MmlsOTN3TXZ6a1luU0dRcHViWnBLcFltZTB2MTNZQ0QtSFhkM0lxeDg4eFY1ZGxucWtobU5pQ0FRc2ZwVEVIOXYzejhhLTRBcGd0Y2t2ek9KeG1fYzVjN0N2RV8xMmNHTjI?oc=5",
-   "image": null,
-   "source": "Africtelegraph",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-07T08:00:00.000Z",
-   "symbols": [
-    "SNTS"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "sika-66165",
    "title": "SIKA COMMODITIES WEEKLY 49 : Le pétrole rebondit sous tension à Ormuz, le coton accélère",
    "summary": "Le pétrole et le coton ont dominé les marchés de matières premières cette semaine, avec des progressions respectives de...",
@@ -3834,6 +3816,22 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-05T09:30:09.000Z",
+   "symbols": [
+    "SNTS"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-foxs5q",
+   "title": "Sonatel porte la BRVM, Dangote Refinery pèse sur la NGX",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXhwZHNHZ3lvblpUTjhTeDhSbEpBTks0LVMtVHQ5U1VfWVB0RG05MmlsOTN3TXZ6a1luU0dRcHViWnBLcFltZTB2MTNZQ0QtSFhkM0lxeDg4eFY1ZGxucWtobU5pQ0FRc2ZwVEVIOXYzejhhLTRBcGd0Y2t2ek9KeG1fYzVjN0N2RV8xMmNHTjI?oc=5",
+   "image": null,
+   "source": "Africtelegraph",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-05T08:00:00.000Z",
    "symbols": [
     "SNTS"
    ],

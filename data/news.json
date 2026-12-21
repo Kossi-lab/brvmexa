@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T17:30:31.469Z",
+ "updatedAt": "2026-12-21T17:45:39.187Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -215,6 +215,30 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/burkina-plus-de-107-millions-usd-de-la-bad-pour-soutenir-la-production-agricole-et-securiser-lapprovisionnement-en-engrais_66486",
     "title": "Burkina : Plus de 107 millions USD de la BAD pour soutenir la production agricole et sécuriser l’approvisionnement en engrais"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-1h4y7pb",
+   "title": "Coopération boursière : un accord entre la BRVM, Casablanca et le Rwanda",
+   "summary": "Les places boursières de la BRVM, de Casablanca et du Rwanda ont scellé un partenariat stratégique visant à dynamiser la mobilisation de l'épargne sur le continent africain.",
+   "body": [
+    "Le 21 décembre 2026, un protocole d'accord a été officialisé entre la Bourse régionale des valeurs mobilières (BRVM), la Bourse de Casablanca et la Bourse du Rwanda. Cette alliance vise à renforcer les synergies entre ces trois marchés financiers africains.",
+    "L'objectif central de ce rapprochement est d'optimiser la collecte de l'épargne au sein de l'Afrique. En unissant leurs efforts, ces institutions entendent favoriser le développement des marchés de capitaux régionaux et améliorer l'accès aux financements sur le continent."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1h4y7pb",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-21T14:33:30.000Z",
+   "writtenAt": "2026-12-21T17:45:39.185Z",
+   "symbols": [],
+   "origin": {
+    "name": "La Nouvelle Tribune",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa0JKN01rVzY5Ym1WNm85dTdhWUc0N3AybzM4N2JYVzdYZ1h6VG15V1BPM0NLdVlzNlM1RUFESVFSWVpsd3FzdFA1TFZaTnYtcURUcXpxWjJYOThRM2o0NzNTaGE5MkZ0Z1RTTEZEUUJES1pCeGlxVWg5UEhCc0xzcjIyNW56ODhRaUJRRlhHM2h6eGhQaDlCeUtrV1FWcDVkdHNTd1V4Vlp3MFduNWx3Y0ZoOS1PaVU?oc=5",
+    "title": "Les Bourses de Casablanca, de la BRVM et du Rwanda signent un pacte pour mobiliser l’épargne africaine"
    },
    "rewritten": true
   },
@@ -3722,30 +3746,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-le-fmi-attend-le-budget-2027-et-des-garanties-de-financement-avant-dexaminer-le-programme-de-2-2-milliards-de-dollars_66299",
     "title": "Sénégal : Le FMI attend le budget 2027 et des garanties de financement avant d’examiner le programme de 2,2 milliards de dollars"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66298",
-   "title": "Développement humain en Afrique : le contraste entre les nations du continent",
-   "summary": "Le rapport IDH 2025 souligne une fracture persistante en Afrique, où seuls quelques pays parviennent à transformer efficacement leur richesse en une amélioration concrète du niveau de vie de leur population.",
-   "body": [
-    "Le rapport sur l'Indice de Développement Humain (IDH) pour l'année 2025 met en lumière une réalité contrastée sur le continent africain. Si la croissance économique est une ambition partagée, la capacité à convertir cette prospérité en bien-être social varie considérablement d'un État à l'autre.",
-    "Les Seychelles et Maurice se distinguent nettement en tant que seuls pays africains à réussir pleinement cette transition vers un niveau de vie élevé. Ces résultats illustrent les disparités structurelles qui subsistent au sein des économies africaines dans leur quête de développement humain durable."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66298",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-11T16:37:00Z",
-   "writtenAt": "2026-12-11T16:45:26.247Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/idh-2025-ces-pays-africains-qui-tirent-mieux-parti-de-leur-richesse-pour-ameliorer-le-niveau-de-vie_66298",
-    "title": "IDH 2025 : Ces pays africains qui tirent mieux parti de leur richesse pour améliorer le niveau de vie"
    },
    "rewritten": true
   }
