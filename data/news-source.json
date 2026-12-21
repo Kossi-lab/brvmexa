@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-21T18:15:28.465Z",
+ "updatedAt": "2026-12-21T18:33:57.467Z",
  "items": [
+  {
+   "id": "gn-rl2lew",
+   "title": "Bourse de Casablanca: Signature du Pacte de l’épargne africaine pour l’industrialisation",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS1VTQ05IY0FlY2ZBNzhHcERSVS1GQTdIV3gtTm9OdFNFajVNZjVWelFwdnZ0YU83NzFuRjluTk5IRXA1bjNUWDB6VWR6MzZkTDk4WVdreGZQZmcyeENlYTNkZm9ib0xHbkxDOGRoOFNXWUNrVTc2a3BqdjNXU1RRLXVnRHgtNWhPbTBhdWJJeEdRem9Cc084cVlZMWsyTEU5WW51U0NiZV9taWFvSWRVZ2c3YTd6eUk?oc=5",
+   "image": null,
+   "source": "L'Economiste",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-21T18:15:54.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
+  },
   {
    "id": "gn-1pyyiuq",
    "title": "African Markets 30: la Bourse de Casablanca lance un pacte pour financer l’industrialisation africaine",
@@ -88,6 +102,20 @@
    ],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1si3av7",
+   "title": "Les Bourses de Casablanca et du Rwanda s’allient pour financer l’industrialisation de l’Afrique",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRzVieVhseGhlekxpaFlUQ1hUUXNNUnkxZHRQay1zUmM5WUIwODN1eGgtV3BkMmo1ZVJDcjBMOG13Q3RVQmMzQm1hSW13WFdJMkFwbHBqLTdEc21ydnhCQ0lTY3hMMFRKb3o4SlFJWVR5ZWV0empnU3paRk5ucTFwTjFqSU5JUE40MzJwR3JKellJS3E3ajR0YjhpSUE1YUZFY2hCb1l2LU5pd9IBrwFBVV95cUxPWDVhUjU1QlNaS0Y5WWg5TUlHV2dYQVhQM2txaHVQUGgwMW1MMkVobTVLT1FKcXhhcGk1YUxuQ2JIRl9MY29HbHdKa3RYUGtUbzJCYkpqNUtIR1NGWk82aTkwM19PWFlfQ2NLUnBLbEVZV0dzdjBqNmJuOU1LenhBMEZQcnR0TlZQQzQ3V2FVclJsQ2pxdTFjZTFRQ2IybTB6c2RNQ0lWMmRDWmp6Z1NJ?oc=5",
+   "image": null,
+   "source": "Le Matin.ma",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-21T14:59:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "sika-66486",
@@ -4283,34 +4311,6 @@
    "symbols": [
     "SNTS"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66106",
-   "title": "Niger : Le FMI débloque 33 millions USD et prépare un nouveau programme de 203 millions USD",
-   "summary": "Le Niger tourne une page de sa coopération financière avec le Fonds monétaire international (FMI), sans pour autant des...",
-   "url": "https://www.sikafinance.com/marches/niger-le-fmi-debloque-33-millions-usd-et-prepare-un-nouveau-programme-de-203-millions-usd_66106",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-03T09:52:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66104",
-   "title": "Afrique : La BAD mobilise jusqu’à 250 millions USD pour soutenir la mobilité verte",
-   "summary": "Le financement des transports propres s'impose progressivement comme un nouveau relais d'investissement en Afrique. Fac...",
-   "url": "https://www.sikafinance.com/marches/afrique-la-bad-mobilise-jusqua-250-millions-usd-pour-soutenir-la-mobilite-verte_66104",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-03T09:06:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
