@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T23:00:38.180Z",
+ "updatedAt": "2026-12-21T23:15:25.430Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1tzn5ro",
+   "title": "La BRVM célèbre ses 30 ans avec une stratégie tournée vers le secteur privé",
+   "summary": "À l'occasion de son trentième anniversaire, la Bourse régionale des valeurs mobilières affiche sa volonté de renforcer l'implication des acteurs privés au sein du marché financier ouest-africain.",
+   "body": [
+    "La Bourse régionale des valeurs mobilières (BRVM) franchit une étape symbolique en atteignant trois décennies d'existence. Pour marquer cet anniversaire, l'institution financière a dévoilé ses ambitions pour les années à venir, plaçant l'ouverture accrue au secteur privé au cœur de sa nouvelle dynamique.",
+    "Cette orientation stratégique vise à dynamiser les échanges et à diversifier les opportunités au sein du marché boursier régional. En misant sur une plus grande participation des entreprises privées, la place financière cherche à consolider son rôle dans le développement économique de l'Afrique de l'Ouest."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1tzn5ro",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-21T23:00:00.000Z",
+   "writtenAt": "2026-12-21T23:15:25.427Z",
+   "symbols": [],
+   "origin": {
+    "name": "RFI",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaC1GcVBkTHhWQkFzS0Q1Z3J2SjFLMUZjZzJ5T2QyaGJDMG1ERHV5QWhpWFZJZ3NwajJ2T2dFQ1Z4NkVwTkdKeUZDZWFvbjQ4VjVibHdLc1hrM0d4VklCd1pmeWZsYTZiNHltN1BxYm1kS2xydndLc3F3WGZ3WkJlU1Jnd1hlOWw3NzJzTVFvTENzUi1BaWNNM1pORnZOclZ0OUpDSUlpUjk3dEgxTHpuUU1DT2p4aEhGT1FlR2tyX0NHN2VQelVFQkh1VE5CQ3BZelJWRC1Zdno?oc=5",
+    "title": "Afrique économie - Pour ses 30 ans, la Bourse ouest-africaine veut s'ouvrir davantage au privé"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1pyyiuq",
@@ -3722,30 +3746,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-la-fondation-sephis-onu-femmes-et-la-fafeca-sallient-pour-accompagner-20-000-femmes-et-jeunes-entrepreneurs-centrafricains_66301",
     "title": "Côte d’Ivoire : La Fondation SEPHIS, ONU Femmes et la FAFECA s’allient pour accompagner 20 000 femmes et jeunes entrepreneurs centrafricains"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66300",
-   "title": "GNA Assurances Côte d'Ivoire réaffirme son soutien à la création artistique",
-   "summary": "Pour la cinquième année consécutive, GNA Assurances Côte d'Ivoire a mis en lumière de jeunes artistes plasticiens lors d'un événement culturel dédié à la transmission et au patrimoine.",
-   "body": [
-    "La compagnie GNA Assurances Côte d'Ivoire a organisé, le 9 décembre dernier à Abidjan, la cinquième édition de son initiative consacrée aux arts plastiques. Sous le thème « Héritages vivants », cet événement a permis aux peintres Idrissa Dagnogo, Touré Kaffouo, Alain Zirignond et N.E.A.R. d'exposer leurs œuvres devant un public composé d'acteurs des secteurs financier, bancaire et culturel.",
-    "Romuald Kouassi, directeur général de l'assureur et président de l'Association des sociétés d'assurances de Côte d'Ivoire (ASA-CI), a souligné que cet engagement dépasse le simple mécénat. En tant que deuxième acteur majeur du marché de l'assurance dans la zone CIMA, l'entreprise souhaite favoriser l'émergence d'une jeunesse innovante tout en participant à la préservation du patrimoine, illustrée notamment par son implication dans le retour du tambour sacré Djidji Ayôkwé en 2026."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66300",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-11T16:46:00Z",
-   "writtenAt": "2026-12-11T17:15:33.763Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-gna-assurances-renforce-son-engagement-en-faveur-de-la-promotion-des-jeunes-artistes-peintres_66300",
-    "title": "Côte d’Ivoire : GNA Assurances renforce son engagement en faveur de la promotion des jeunes artistes peintres"
    },
    "rewritten": true
   }

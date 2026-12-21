@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-21T23:00:38.177Z",
+ "updatedAt": "2026-12-21T23:15:25.428Z",
  "items": [
+  {
+   "id": "gn-1tzn5ro",
+   "title": "Afrique économie - Pour ses 30 ans, la Bourse ouest-africaine veut s'ouvrir davantage au privé",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaC1GcVBkTHhWQkFzS0Q1Z3J2SjFLMUZjZzJ5T2QyaGJDMG1ERHV5QWhpWFZJZ3NwajJ2T2dFQ1Z4NkVwTkdKeUZDZWFvbjQ4VjVibHdLc1hrM0d4VklCd1pmeWZsYTZiNHltN1BxYm1kS2xydndLc3F3WGZ3WkJlU1Jnd1hlOWw3NzJzTVFvTENzUi1BaWNNM1pORnZOclZ0OUpDSUlpUjk3dEgxTHpuUU1DT2p4aEhGT1FlR2tyX0NHN2VQelVFQkh1VE5CQ3BZelJWRC1Zdno?oc=5",
+   "image": null,
+   "source": "RFI",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-21T23:00:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-rl2lew",
    "title": "Bourse de Casablanca: Signature du Pacte de l’épargne africaine pour l’industrialisation",
@@ -4295,22 +4309,6 @@
    "premium": false,
    "publishedAt": "2026-12-03T10:08:36.000Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-6nap9y",
-   "title": "BRVM : Sonatel bondit de 7,34 % et se rapproche des 4 000 FCFA",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVUd1Tk9jQjlHOWExNTFRZUZCRnNqZ1pFZVNPLWQtQWlxRGZXbXRaU0tkT3VwTlgxcy1kUkp1YURWeUhaSWpkR3B0T2NIdzZyNG5QVnNvdUZNWWdiU1BPWFh0anlLRWdyWTNZU0tNOVRWMnJOWWVIS25jX2NLVW1JSjViRkluMTZHUjFNUUxmVFhETkx5VUFtNERXelRxdEdsNVE?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-03T09:55:33.000Z",
-   "symbols": [
-    "SNTS"
-   ],
    "status": "done",
    "tries": 1
   }
