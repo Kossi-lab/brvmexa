@@ -1,6 +1,6 @@
 # BRVMexa Soir — lundi 21 décembre 2026
 
-> Script généré automatiquement le 2026-12-21 à 12:01 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-21 à 12:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (585 mots).
 
 ## 0:00 · Générique
@@ -18,17 +18,17 @@ Et à la une : Trade Finance : NSIA Banque CI outille les PME pour sécuriser le
 
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 475 points, en baisse de 0,4 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,5 %, et le BRVM Prestige en baisse de 0,7 %.
-Sur l’ensemble de la séance, 7 actions ont progressé, 24 ont reculé et 17 sont restées stables.
-Côté activité, environ 967 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Industriels, en hausse de 2,6 %, tandis que l’Énergie ferme la marche, en baisse de 1,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,5 %, et le BRVM Prestige en baisse de 0,8 %.
+Sur l’ensemble de la séance, 9 actions ont progressé, 24 ont reculé et 15 sont restées stables.
+Côté activité, environ 996 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Industriels, en hausse de 2,4 %, tandis que l’Énergie ferme la marche, en baisse de 1,2 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Africa Global Logistics CI gagne 7,0 % à 2 150 francs CFA.
+Dans le haut du tableau, Africa Global Logistics CI gagne 6,5 % à 2 140 francs CFA.
 Suivent Sicable CI, en hausse de 6,4 %, et BICI Côte d’Ivoire, en hausse de 5,5 %.
 En bas du tableau, SETAO CI cède 6,7 %, Onatel Burkina Faso 6,0 % et Erium CI 5,4 %.
-La valeur la plus échangée du jour est Sonatel, avec 12 471 titres, à 3 945 francs CFA, en baisse de 1,4 %.
+La valeur la plus échangée du jour est Sonatel, avec 13 711 titres, à 3 985 francs CFA, en baisse de 0,4 %.
 
 ## 2:00 · L’actualité du jour
 
