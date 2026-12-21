@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T10:15:28.330Z",
+ "updatedAt": "2026-12-21T10:30:35.792Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66475",
+   "title": "Le Bénin initie un programme de 3 milliards USD pour optimiser ses ressources en eau",
+   "summary": "Le Bénin a signé des lettres d'intention avec la BAD, l'AIIB et la BOAD pour financer un vaste programme hydraulique et agricole sur la période 2027-2033.",
+   "body": [
+    "Lors de la Conférence des Nations unies sur l'eau à Abu Dhabi, le gouvernement béninois a officialisé un partenariat stratégique avec la Banque africaine de développement, la Banque asiatique d'investissement dans les infrastructures et la Banque ouest-africaine de développement. Ce projet, baptisé Programme intégré de valorisation des ressources en eau pour une croissance inclusive et résiliente, nécessite un investissement global de 3 milliards de dollars, soit 1 790 milliards FCFA.",
+    "Le plan se décline en trois volets : l'accès à l'eau potable (1,43 milliard USD), le développement de l'irrigation agricole (1,48 milliard USD) et l'amélioration de la gouvernance hydrique (99 millions USD). À terme, en 2033, ces investissements visent à desservir sept millions de personnes et à irriguer 159 000 hectares de terres. L'État béninois prévoit d'apporter 206 milliards FCFA sur ses fonds propres, tout en sollicitant 1 615,4 milliards FCFA auprès de ses partenaires internationaux.",
+    "Une phase initiale de 423,1 milliards FCFA est prévue pour la période 2027-2029 afin de lancer les opérations prioritaires. Il est toutefois précisé que ces lettres d'intention ne représentent pas des engagements financiers fermes, le déblocage des fonds restant conditionné aux évaluations techniques et aux approbations des instances dirigeantes de chaque institution financière."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66475",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-21T10:12:00Z",
+   "writtenAt": "2026-12-21T10:30:35.789Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/benin-3-milliards-usd-de-la-bad-laiib-et-la-boad-pour-leau-potable-et-lirrigation_66475",
+    "title": "Bénin : 3 milliards USD de la BAD, l’AIIB et la BOAD pour l’eau potable et l’irrigation"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66473",
@@ -3726,41 +3751,6 @@
     "name": "Financial Afrik",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbHo5VGZMX0l2cERqVXQ5a1VUU1h1T2RyZWNodl9fbWRUV1JKVEp2VXV4eHhhUWtVYW40enUwM211MXZwU1JnSlRRVTRseEFMUlBnSEFGdHBFbGRiSFVranNndlRLZTZYLWV2Zmc1WjgyYjgtYXF3dWlxeVc0UEtlZ0pXRDRxR19rVDM4NHA0MXg4R1p4aTFNT28wdw?oc=5",
     "title": "La BRVM lance son Académie à l’approche de ses 30 ans"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66280",
-   "title": "La Bourse régionale plie sous l'effet de Sonatel ce 10 décembre",
-   "summary": "Ce jeudi, la BRVM a clôturé en baisse, pénalisée par le repli de Sonatel Sénégal, tandis que Coris Bank BF a dominé les échanges.",
-   "body": [
-    "La séance de cotation de ce jeudi 10 décembre s'est soldée par une légère domination des vendeurs à la Bourse régionale des valeurs mobilières. Le marché a ainsi connu un repli généralisé de ses indicateurs phares, avec 17 actions en baisse contre 14 en progression parmi les 31 valeurs ayant fluctué.",
-    "Le baromètre global, le BRVM-Composite, a reculé de 0,52 % pour s'établir à 483,73 points. Le BRVM-30 a perdu 0,55 % à 234,97 points, tandis que le BRVM-Prestige a accusé la baisse la plus prononcée de la journée en cédant 0,86 % à 181,31 points. Cette contraction de la capitalisation globale a été principalement accentuée par Sonatel Sénégal, dont la diminution de valeur a amputé le marché de 85 milliards FCFA.",
-    "Du côté des variations individuelles, Servair Abidjan CI a essuyé la perte la plus lourde en chutant de 7,34 % à 2 400 FCFA, suivie de Nestlé CI (-4,33 % à 12 150 FCFA) et de Tractafric Motors CI (-3,95 % à 3 650 FCFA). À l'opposé, SODECI a réalisé la meilleure performance en s'adjugeant 7,13 % à 11 195 FCFA, devant CFAO Motors CI (+4,60 %) et Erium CI (+3,33 %).",
-    "Les volumes d'échanges ont atteint 2,36 milliards FCFA au total. Coris Bank International BF a capté l'essentiel de l'activité avec 1,03 milliard FCFA, soit 43,75 % du montant global des transactions, en dépit d'un recul de son cours de 1,71 % à 28 505 FCFA."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66280",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-10T16:49:00Z",
-   "writtenAt": "2026-12-10T17:00:34.710Z",
-   "symbols": [
-    "ABJC",
-    "CBIBF",
-    "CFAC",
-    "NTLC",
-    "PRSC",
-    "SDCC",
-    "SIVC",
-    "SNTS"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-sonatel-pese-sur-les-indices-coris-bank-bf-concentre-pres-de-la-moitie-des-echanges_66280",
-    "title": "BRVM : Sonatel pèse sur les indices, Coris Bank BF concentre près de la moitié des échanges"
    },
    "rewritten": true
   }

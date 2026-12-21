@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 21 décembre 2026
 
-> Script généré automatiquement le 2026-12-21 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (538 mots).
+> Script généré automatiquement le 2026-12-21 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (545 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 21 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
-CIE Côte d’Ivoire signe la meilleure performance du jour.
+Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
+BICI Côte d’Ivoire signe la meilleure performance du jour.
 Et à la une : Trade Finance : NSIA Banque CI outille les PME pour sécuriser leurs échanges internationaux.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en hausse de 0,07 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,09 %, et le BRVM Prestige en baisse de 0,2 %.
-Sur l’ensemble de la séance, 11 actions ont progressé, 12 ont reculé et 25 sont restées stables.
-Côté activité, environ 92 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 4,9 %, tandis que les Télécommunications ferme la marche, en baisse de 0,7 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 476 points, en baisse de 0,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,4 %, et le BRVM Prestige en baisse de 0,2 %.
+Sur l’ensemble de la séance, 9 actions ont progressé, 17 ont reculé et 22 sont restées stables.
+Côté activité, environ 122 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 0,3 %, tandis que les Télécommunications ferme la marche, en baisse de 0,7 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, CIE Côte d’Ivoire gagne 6,9 % à 4 275 francs CFA.
-Suivent BICI Côte d’Ivoire, en hausse de 5,5 %, et Oragroup Togo, en hausse de 3,8 %.
-En bas du tableau, Coris Bank International cède 1,8 %, Servair Abidjan 1,8 % et Loterie Nationale du Bénin 1,4 %.
-La valeur la plus échangée du jour est Sonatel, avec 5 033 titres, à 3 950 francs CFA, en baisse de 1,3 %.
+Dans le haut du tableau, BICI Côte d’Ivoire gagne 5,5 % à 29 000 francs CFA.
+Suivent SAFCA CI, en hausse de 3,9 %, et Oragroup Togo, en hausse de 3,8 %.
+En bas du tableau, BOA Bénin cède 2,3 %, Loterie Nationale du Bénin 2,1 % et Coris Bank International 1,8 %.
+La valeur la plus échangée du jour est Sonatel, avec 5 282 titres, à 3 950 francs CFA, en baisse de 1,3 %.
 
 ## 2:00 · L’actualité du jour
 
