@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 21 décembre 2026
 
-> Script généré automatiquement le 2026-12-21 à 16:47 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (590 mots).
+> Script généré automatiquement le 2026-12-21 à 17:01 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (583 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Le 10 décembre 2026, NSIA Banque Côte d'Ivoire et CI-EXPORT ont sensibilisé l
 Sous la modération de la journaliste économique Lydie Mobio, les échanges ont réuni des experts de la banque, dont Emmanuela N'Game et Cédric Kouakou, ainsi que le représentant de CI-EXPORT, Loba Mobio. L'objectif était clair : offrir des clés concrètes pour naviguer dans un environnement commercial international exigeant.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Financement : la titrisation des créances publiques dynamise la trésorerie dans l'UMOA. Face aux lenteurs de remboursement des crédits de TVA, la titrisation de créances souveraines s'impose comme une solution pour débloquer la trésorerie des entreprises au sein de la zone UMOA.
 Coopération boursière renforcée entre Casablanca, Abidjan et Kigali. Les places boursières de Casablanca, d'Abidjan et de Kigali ont officialisé un partenariat stratégique visant à instaurer un mécanisme de double cotation entre leurs marchés respectifs.
-Matières premières : le pétrole et le cacao portés par les tensions géopolitiques et climatiques. Les marchés des matières premières ont connu une semaine de hausse marquée pour le pétrole et le cacao, sous l'effet conjugué d'incidents maritimes au Moyen-Orient et de conditions météorologiques défavorables en Afrique de l'Ouest.
 
 ## 3:15 · Le mot de la fin
 

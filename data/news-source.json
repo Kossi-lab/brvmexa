@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T16:47:18.640Z",
+ "updatedAt": "2026-12-21T17:01:53.635Z",
  "items": [
   {
    "id": "gn-1pyyiuq",
@@ -11,6 +11,20 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-21T16:42:32.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66491",
+   "title": "Financement en Afrique : Comment transformer des créances publiques en liquidités pour accélérer l'investissement",
+   "summary": "En Afrique, l'accès aux liquidités est un sujet vital pour le développement des entreprises. Alors que les besoins d'in...",
+   "url": "https://www.sikafinance.com/marches/financement-en-afrique-comment-transformer-des-creances-publiques-en-liquidites-pour-accelerer-l-investissement_66491",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-21T16:42:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4298,20 +4312,6 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-12-03T08:36:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-jmxko0",
-   "title": "Point Boursier : 12 valeurs affichent des mouvements notables sur la BRVM et le NGX",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTDUwY0dNelZHT3JNR2wwTlBvSTF4MEwweFU0a01MQ3hNZXVORkwwbjZRVzBNVXMwOHlQWVZNS1VQbjNmb045MnVYQTFCQjBFdDdnNU1KaEkzWGdvY0xmOXBzVHc2Xy1ORDA3THpXeVJldDZoTHBiRFg0SUlDcWFYdG5ONXY1UQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-03T08:15:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1

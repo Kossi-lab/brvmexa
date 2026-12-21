@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T16:47:18.643Z",
+ "updatedAt": "2026-12-21T17:01:53.638Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -57,6 +57,31 @@
     "name": "LesEco.ma",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWjZLTG5Vc1RiY1hnc2JQY0lGRGpONkxDVzE5ekNrZjVSTDNDV1h3S29MX19UQlZac05sNmlQc3pBTG01eXljNjM4SVpHbFpQWU1EOE5PSk5XdVh5bmV2T1JZaHdybzlycldsaHk2NTJFd0VjWUs0VUpaZVIySFpBUEdfMERrNWpwb1NWSWZ1bTJubzBUWkhrb2tCR0hBdnBaZWp4alhyOHRZYUpSUU5tU0s2S1puM3NHd0ZxY3l4WFpnYV9menhYTHlDbjI?oc=5",
     "title": "African Markets 30: la Bourse de Casablanca lance un pacte pour financer l’industrialisation africaine"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66491",
+   "title": "Financement : la titrisation des créances publiques dynamise la trésorerie dans l'UMOA",
+   "summary": "Face aux lenteurs de remboursement des crédits de TVA, la titrisation de créances souveraines s'impose comme une solution pour débloquer la trésorerie des entreprises au sein de la zone UMOA.",
+   "body": [
+    "En Afrique, les entreprises engagées dans de lourds investissements font face à des délais de règlement des créances publiques oscillant entre 80 et 120 jours en moyenne. Ces décalages administratifs, particulièrement marqués sur le reversement des crédits de TVA, immobilisent d'importantes ressources financières. Comme l'a souligné le Fonds monétaire international en octobre 2026, ces retards affectent directement les liquidités nécessaires à l'exploitation et fragilisent les réseaux de sous-traitants locaux.",
+    "Pour pallier ces difficultés, des solutions financières de marché se développent. L'opération menée au Burkina Faso pour le groupe minier Endeavour Mining illustre cette approche. Ses deux entités, Semafo Burkina Faso S.A. et Houndé Gold Operations S.A., comptaient près de 17,85 milliards de FCFA de créances fiscales en attente. Après une première conversion en Obligations Assimilables du Trésor fin 2025, une nouvelle structuration a été lancée fin 2026 via les acteurs SA2IF et Sitexco Titrisation.",
+    "Ce mécanisme transforme les arriérés d'impôts en titres souverains échelonnés sur des maturités de 5 et 7 ans. Cette cession procure des liquidités immédiates à l'industriel pour poursuivre ses activités, tout en permettant à l'État d'étaler sa dette. Dans l'espace UMOA, ce type de montage offre parallèlement aux banques, compagnies d'assurance et caisses de retraite de nouveaux supports de placement pour orienter l'épargne régionale vers l'économie réelle."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66491",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-21T16:42:00Z",
+   "writtenAt": "2026-12-21T17:01:53.633Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/financement-en-afrique-comment-transformer-des-creances-publiques-en-liquidites-pour-accelerer-l-investissement_66491",
+    "title": "Financement en Afrique : Comment transformer des créances publiques en liquidités pour accélérer l'investissement"
    },
    "rewritten": true
   },
@@ -3731,32 +3756,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-quelques-eclaircies-mais-les-indices-terminent-l-ultime-seance-en-retrait_66297",
     "title": "BRVM : Quelques éclaircies, mais les indices terminent l'ultime séance en retrait"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66296",
-   "title": "Orange Summer Challenge : le projet d'IA Adia remporte l'édition ivoirienne",
-   "summary": "L'équipe Adia a remporté la sixième édition de l'Orange Summer Challenge en Côte d'Ivoire, décrochant 4 millions FCFA et une qualification internationale grâce à son assistant interactif en agence.",
-   "body": [
-    "Organisée le 10 décembre 2026 à l'Orange Digital Center d'Abidjan, la finale locale de cette compétition technologique s'articulait autour de l'intelligence artificielle appliquée aux besoins opérationnels des entreprises. Au terme des présentations, quatre équipes finalistes se sont partagé une enveloppe globale de 10,5 millions FCFA allouée selon le vote du public.",
-    "Grand vainqueur du concours, le projet Adia a développé une borne intelligente destinée à fluidifier l'accueil physique des clients en agence. L'appareil permet de traiter des requêtes courantes, à l'oral comme à l'écrit, en français mais également en dioula et en baoulé. Cette première place lui octroie 4 millions FCFA ainsi que l'opportunité de concourir face aux lauréats de quinze autres pays.",
-    "La deuxième place a été attribuée à Cortex, récompensé à hauteur de 2,5 millions FCFA pour une plateforme de suivi du déploiement et de la maintenance de la fibre optique. Les équipes Oyo, dédiée à l'optimisation de la consommation de carburant sur les infrastructures télécoms, et Sira, intégrant des services de proximité au sein d'une application mobile, ont quant à elles reçu 2 millions FCFA chacune.",
-    "Cette démarche s'inscrit dans le renforcement des compétences numériques locales soutenu par le réseau des Orange Digital Centers. Déjà déployé à Abidjan, San Pedro et Yamoussoukro, ce dispositif d'apprentissage et d'incubation prévoit l'inauguration de deux espaces supplémentaires sur le territoire ivoirien en 2027."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66296",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-11T15:15:00Z",
-   "writtenAt": "2026-12-11T15:30:59.554Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/orange-summer-challenge-2026-sacre-a-abidjan-adia-portera-les-couleurs-de-la-cote-divoire-a-la-competition-internationale_66296",
-    "title": "Orange Summer Challenge 2026 : Sacré à Abidjan, ADIA portera les couleurs de la Côte d’Ivoire à la compétition internationale"
    },
    "rewritten": true
   }
