@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-21T09:32:17.557Z",
+ "updatedAt": "2026-12-21T09:45:53.309Z",
  "items": [
+  {
+   "id": "sika-66473",
+   "title": "Côte d’Ivoire : 182 millions d’euros de la BAD pour renforcer la sécurité alimentaire et l’accès à l’eau potable",
+   "summary": "Face aux tensions géopolitiques au Moyen-Orient et aux perturbations des échanges maritimes internationaux, la Banque a...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-182-millions-deuros-de-la-bad-pour-renforcer-la-securite-alimentaire-et-lacces-a-leau-potable_66473",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-21T09:29:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-tzl80a",
    "title": "Abidjan : La Bourse de Casablanca signe le « Pacte de l’épargne africaine pour l’industrialisation",
@@ -211,22 +225,6 @@
    "publishedAt": "2026-12-19T10:31:14.000Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1gfad7o",
-   "title": "Sogb Côte d'Ivoire (SOGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZUtjYXhXV041LTR6dVZsNkFvNzVIUXFtWlBibk55VUdnOV9OcEVSQzY3N1EzMGlhbEVJRFdBaUdPZ3dXLUpSUWppRXZZT1JTU29NeVJibE5XQU9UMkdLTWMyNEhzdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-19T07:48:22.000Z",
-   "symbols": [
-    "SOGC"
-   ],
-   "status": "skip",
    "tries": 1
   },
   {
@@ -652,6 +650,22 @@
    "tries": 1
   },
   {
+   "id": "gn-27sa5h",
+   "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "BOABF"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
    "id": "gn-c25ulg",
    "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
    "summary": null,
@@ -748,6 +762,22 @@
    "tries": 1
   },
   {
+   "id": "gn-1gfad7o",
+   "title": "Sogb Côte d'Ivoire (SOGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZUtjYXhXV041LTR6dVZsNkFvNzVIUXFtWlBibk55VUdnOV9OcEVSQzY3N1EzMGlhbEVJRFdBaUdPZ3dXLUpSUWppRXZZT1JTU29NeVJibE5XQU9UMkdLTWMyNEhzdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "SOGC"
+   ],
+   "status": "skip",
+   "tries": 1
+  },
+  {
    "id": "gn-pfcddy",
    "title": "Bridge Bank Group (BBGC) — BRVM",
    "summary": null,
@@ -759,6 +789,22 @@
    "publishedAt": "2026-12-18T08:00:00.000Z",
    "symbols": [
     "BBGC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "ONTBF"
    ],
    "status": "done",
    "tries": 1
@@ -777,22 +823,6 @@
     "SGBC"
    ],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "status": "done",
    "tries": 1
   },
   {
@@ -3530,6 +3560,22 @@
    "tries": 1
   },
   {
+   "id": "gn-foxs5q",
+   "title": "Sonatel porte la BRVM, Dangote Refinery pèse sur la NGX",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXhwZHNHZ3lvblpUTjhTeDhSbEpBTks0LVMtVHQ5U1VfWVB0RG05MmlsOTN3TXZ6a1luU0dRcHViWnBLcFltZTB2MTNZQ0QtSFhkM0lxeDg4eFY1ZGxucWtobU5pQ0FRc2ZwVEVIOXYzejhhLTRBcGd0Y2t2ek9KeG1fYzVjN0N2RV8xMmNHTjI?oc=5",
+   "image": null,
+   "source": "Africtelegraph",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-07T08:00:00.000Z",
+   "symbols": [
+    "SNTS"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "sika-66165",
    "title": "SIKA COMMODITIES WEEKLY 49 : Le pétrole rebondit sous tension à Ormuz, le coton accélère",
    "summary": "Le pétrole et le coton ont dominé les marchés de matières premières cette semaine, avec des progressions respectives de...",
@@ -3613,22 +3659,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-05T09:30:09.000Z",
-   "symbols": [
-    "SNTS"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-foxs5q",
-   "title": "Sonatel porte la BRVM, Dangote Refinery pèse sur la NGX",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXhwZHNHZ3lvblpUTjhTeDhSbEpBTks0LVMtVHQ5U1VfWVB0RG05MmlsOTN3TXZ6a1luU0dRcHViWnBLcFltZTB2MTNZQ0QtSFhkM0lxeDg4eFY1ZGxucWtobU5pQ0FRc2ZwVEVIOXYzejhhLTRBcGd0Y2t2ek9KeG1fYzVjN0N2RV8xMmNHTjI?oc=5",
-   "image": null,
-   "source": "Africtelegraph",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-05T08:00:00.000Z",
    "symbols": [
     "SNTS"
    ],
@@ -4281,34 +4311,6 @@
    "publishedAt": "2026-12-02T12:52:00Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66086",
-   "title": "Mali : La montée au capital de l’AGEFAU dans la BMS-SA actée en marge d’un budget de 58,7 milliards FCFA",
-   "summary": "L'augmentation de la participation publique au capital de la Banque malienne de solidarité (BMS-SA) et le déploiement d...",
-   "url": "https://www.sikafinance.com/marches/mali-la-montee-au-capital-de-lagefau-dans-la-bms-sa-actee-en-marge-dun-budget-de-58-7-milliards-fcfa_66086",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T12:50:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66084",
-   "title": "Afrique : Ces pays où les bénéfices des entreprises sont les plus taxés",
-   "summary": "Du Tchad à la Tunisie, l'écart atteint 20 points entre les pays africains les plus taxés et ceux qui affichent les taux ...",
-   "url": "https://www.sikafinance.com/marches/afrique-ces-pays-ou-les-benefices-des-entreprises-sont-les-plus-taxes_66084",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-12-02T11:58:00Z",
-   "symbols": [],
-   "status": "skip",
    "tries": 1
   }
  ]

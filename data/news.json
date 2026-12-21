@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T09:32:17.559Z",
+ "updatedAt": "2026-12-21T09:45:53.312Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66473",
+   "title": "La BAD soutient la Côte d'Ivoire avec 182 millions d'euros pour l'agriculture et l'eau",
+   "summary": "La Banque africaine de développement alloue 182,08 millions d'euros à la Côte d'Ivoire pour renforcer la sécurité alimentaire et l'accès à l'eau potable face aux crises internationales.",
+   "body": [
+    "La Banque africaine de développement (BAD) a débloqué une enveloppe de 182,08 millions d'euros, soit environ 119,4 milliards de FCFA, en faveur de la Côte d'Ivoire. Ce financement, issu de la Facilité de réponse à la crise mondiale de l'énergie et des engrais, vise à atténuer les répercussions des tensions géopolitiques et des perturbations logistiques mondiales sur l'économie ivoirienne.",
+    "Le volet agricole ciblera 185 000 producteurs, notamment dans les filières du riz, du maïs, du manioc et de la banane plantain, en facilitant l'accès aux semences et en réformant le marché des engrais. Parallèlement, le secteur de l'eau bénéficiera d'investissements pour réaliser 35 000 branchements sociaux, permettant à 500 000 personnes supplémentaires d'accéder à l'eau potable, principalement à Abidjan et dans plusieurs localités de l'intérieur du pays."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66473",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-21T09:29:00Z",
+   "writtenAt": "2026-12-21T09:45:53.307Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-182-millions-deuros-de-la-bad-pour-renforcer-la-securite-alimentaire-et-lacces-a-leau-potable_66473",
+    "title": "Côte d’Ivoire : 182 millions d’euros de la BAD pour renforcer la sécurité alimentaire et l’accès à l’eau potable"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-tzl80a",
@@ -3735,31 +3759,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-le-firca-et-deloitte-signent-un-partenariat-lia-agricole-en-premiere-ligne_66279",
     "title": "Côte d’Ivoire : Le FIRCA et Deloitte signent un partenariat, l’IA agricole en première ligne"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66278",
-   "title": "Côte d'Ivoire : La BAD valide un prêt de 78,5 milliards FCFA pour la gouvernance et l'énergie",
-   "summary": "Le Conseil d'administration de la BAD a validé un prêt de 78,5 milliards FCFA en faveur d'Abidjan. Ce fonds appuiera la gouvernance financière, les transports et l'énergie.",
-   "body": [
-    "Le 10 décembre 2026, la Banque africaine de développement a octroyé une enveloppe de 119,75 millions d'euros, soit 78,5 milliards FCFA, au gouvernement ivoirien. Ce montant s'inscrit dans la seconde phase du Programme d'appui à la transformation économique et à la gouvernance inclusive (PATEGI-II). Il servira en priorité à améliorer le recouvrement fiscal en digitalisant la douane, en généralisant la facture électronique et en limitant les exonérations du Code des investissements.",
-    "Les ressources allouées toucheront aussi la modernisation des infrastructures. Dans les transports, la création d'une plateforme numérique pour la Bourse de fret vise à réduire les frais logistiques et améliorer le suivi du fret. Sur le volet énergétique, un cadre normatif fixera le fonctionnement des bornes de recharge pour véhicules électriques afin de stimuler l'investissement privé.",
-    "D'après Joseph Ribeiro, directeur général adjoint de l'institution pour l'Afrique de l'Ouest, cet appui fortifiera la résilience économique du pays face aux chocs extérieurs. Il permettra également d'intégrer des critères de durabilité environnementale et de genre dans la gestion des dépenses publiques."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66278",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-10T16:00:00Z",
-   "writtenAt": "2026-12-10T16:16:32.003Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-la-bad-approuve-un-pret-de-79-milliards-fcfa-pour-soutenir-les-reformes-economiques_66278",
-    "title": "Côte d’Ivoire : La BAD approuve un prêt de 79 milliards FCFA pour soutenir les réformes économiques"
    },
    "rewritten": true
   }
