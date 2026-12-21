@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-21T11:45:19.165Z",
+ "updatedAt": "2026-12-21T11:45:42.313Z",
  "sessionDate": "2026-12-21",
  "sessionTime": "11:30",
  "source": "brvm.org",
  "transactionsValue": 966795141,
  "capitalisationActions": 18629544494396,
  "capitalisationBonds": 13508631348192,
- "advancing": 9,
- "declining": 28,
- "unchanged": 11,
- "totalVolume": 149278,
+ "advancing": 7,
+ "declining": 24,
+ "unchanged": 17,
+ "totalVolume": 171114,
  "gainers": [
   {
    "symbol": "SDSC",
@@ -37,14 +37,14 @@
    "shortName": "Sucrivoire CI",
    "close": 1325,
    "change": 2.32,
-   "volume": 1756
+   "volume": 1766
   },
   {
    "symbol": "ETIT",
    "shortName": "Ecobank Transnational (ETI)",
    "close": 48,
    "change": 2.13,
-   "volume": 99740
+   "volume": 117010
   }
  ],
  "losers": [
@@ -67,24 +67,31 @@
    "shortName": "Erium CI",
    "close": 1405,
    "change": -5.39,
-   "volume": 1044
+   "volume": 1094
   },
   {
    "symbol": "BOAS",
    "shortName": "BOA Sénégal",
-   "close": 7505,
-   "change": -4.33,
-   "volume": 1396
+   "close": 7600,
+   "change": -3.12,
+   "volume": 1405
   },
   {
-   "symbol": "LNBB",
-   "shortName": "Loterie Nationale du Bénin",
-   "close": 3575,
-   "change": -2.05,
-   "volume": 37
+   "symbol": "BOAC",
+   "shortName": "BOA Côte d’Ivoire",
+   "close": 10920,
+   "change": -2.41,
+   "volume": 1707
   }
  ],
  "mostActive": [
+  {
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 3945,
+   "change": -1.38,
+   "volume": 12471
+  },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
@@ -93,32 +100,25 @@
    "volume": 3379
   },
   {
-   "symbol": "SNTS",
-   "shortName": "Sonatel",
-   "close": 3950,
-   "change": -1.25,
-   "volume": 10208
-  },
-  {
    "symbol": "ORAC",
    "shortName": "Orange Côte d’Ivoire",
    "close": 19800,
    "change": 0,
-   "volume": 1063
+   "volume": 1080
   },
   {
    "symbol": "BOAC",
    "shortName": "BOA Côte d’Ivoire",
-   "close": 11000,
-   "change": -1.7,
-   "volume": 1613
+   "close": 10920,
+   "change": -2.41,
+   "volume": 1707
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
-   "close": 7030,
-   "change": 0.43,
-   "volume": 2108
+   "close": 7000,
+   "change": 0,
+   "volume": 2472
   }
  ]
 }
