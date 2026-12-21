@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T16:00:35.933Z",
+ "updatedAt": "2026-12-21T16:15:32.812Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,33 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66487",
+   "title": "Sonatel renouvelle son appui à la communauté layenne pour la 147e édition de l'Appel",
+   "summary": "Sonatel s'associe à la 147e édition de l'Appel de Seydina Limamou Lahi en apportant un appui matériel, technique et logistique.",
+   "body": [
+    "À l'approche de la 147e édition de l'Appel de Seydina Limamou Lahi, programmée les 9 et 10 janvier 2027 dans les localités de Cambérène, Ngor et Yoff, le Directeur général de Sonatel s'est rendu le dimanche 20 décembre auprès du Khalife général des Layènes. Cette visite a permis de consolider les liens unissant l'opérateur à cette communauté religieuse.",
+    "Pour contribuer à l'organisation de ce grand rassemblement, l'entreprise a fourni un lot de matériel comprenant 2 000 bouteilles d'eau Kirène, des nattes, des seaux, des bassines et des dispositifs de lave-mains. Sur le plan technique, un renforcement du réseau mobile est prévu pour absorber la forte hausse du trafic de voix, de SMS, d'internet et d'Orange Money sur les lieux de célébration, aux côtés d'un accès Wi-Fi gratuit et de liaisons spécialisées.",
+    "Enfin, l'intervention de l'opérateur englobe un soutien aux professionnels des médias et aux comités d'organisation. Celui-ci se traduit par la mise en place d'une maison de la presse équipée, de connexions à haut débit pour les diffusions en direct, de forfaits de communication ainsi que par l'installation de points de vente Orange."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66487",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-21T15:56:00Z",
+   "writtenAt": "2026-12-21T16:15:32.809Z",
+   "symbols": [
+    "SNTS"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/appel-de-seydina-limamou-lahi-sonatel-reaffirme-son-engagement-aupres-des-familles-religieuses-et-renforce-son-accompagnement-aux-fideles_66487",
+    "title": "Appel de Seydina Limamou Lahi : Sonatel réaffirme son engagement auprès des familles religieuses et renforce son accompagnement aux fidèles"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66486",
@@ -3723,30 +3750,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/le-congo-annonce-la-creation-dune-compagnie-miniere-nationale-pour-renforcer-son-controle-sur-les-ressources-du-sous-sol_66291",
     "title": "Le Congo annonce la création d’une compagnie minière nationale pour renforcer son contrôle sur les ressources du sous-sol"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66290",
-   "title": "Congo : Kropz conteste le retrait de son permis d'exploitation minière à Hinda",
-   "summary": "Le groupe britannique Kropz plc s'oppose à la décision du gouvernement congolais de lui retirer son permis d'exploitation du gisement de phosphate de Hinda, invoquant une procédure juridique incomplète.",
-   "body": [
-    "Le 9 décembre 2026, le Conseil des ministres congolais a acté le retrait du titre minier détenu par Cominco S.A., filiale de Kropz plc, pour le projet de phosphate de Hinda. Le gouvernement justifie cette décision par un manque de progression dans les travaux de développement du site, malgré une mise en demeure adressée à l'opérateur le 21 juillet 2026. De son côté, Kropz conteste la validité de cette mesure, affirmant qu'aucun décret présidentiel n'a été publié ou notifié à ce jour, et annonce son intention d'engager des poursuites judiciaires pour protéger ses intérêts.",
-    "Le différend porte sur le non-respect des engagements industriels prévus dans la convention signée en 2018, notamment la construction d'une usine de transformation locale. Le projet Hinda, situé près de Pointe-Noire, dispose pourtant d'un potentiel significatif avec des réserves estimées à 404,9 millions de tonnes. Kropz, qui a investi environ 47 millions de dollars dans les études et forages, prévoyait une exploitation sur plus de 25 ans avec une capacité de production pouvant atteindre 2 millions de tonnes par an."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66290",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-11T12:08:00Z",
-   "writtenAt": "2026-12-11T12:15:31.227Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/congo-evince-du-projet-de-phosphate-de-hinda-le-britannique-kropz-menace-de-saisir-la-justice_66290",
-    "title": "Congo : Evincé du projet de phosphate de Hinda, le britannique Kropz menace de saisir la justice"
    },
    "rewritten": true
   }

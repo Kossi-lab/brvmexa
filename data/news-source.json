@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-21T16:00:35.930Z",
+ "updatedAt": "2026-12-21T16:15:32.810Z",
  "items": [
+  {
+   "id": "sika-66487",
+   "title": "Appel de Seydina Limamou Lahi : Sonatel réaffirme son engagement auprès des familles religieuses et renforce son accompagnement aux fidèles",
+   "summary": "Fidèle à son engagement historique aux côtés des familles religieuses du Sénégal, Sonatel renouvelle son soutien ...",
+   "url": "https://www.sikafinance.com/marches/appel-de-seydina-limamou-lahi-sonatel-reaffirme-son-engagement-aupres-des-familles-religieuses-et-renforce-son-accompagnement-aux-fideles_66487",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-21T15:56:00Z",
+   "symbols": [
+    "SNTS"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66486",
    "title": "Burkina : Plus de 107 millions USD de la BAD pour soutenir la production agricole et sécuriser l’approvisionnement en engrais",
@@ -4297,20 +4313,6 @@
    "symbols": [],
    "status": "done",
    "tries": 2
-  },
-  {
-   "id": "gn-11qcu2d",
-   "title": "BRVM : AFINHAB inaugure une double cotation historique avec la Bourse de Luxembourg",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYlN6NlE1WGVnYjRiOHFWcFFYZHVjVWZUX2x6eHRpZ0lfZFN2anc4ODRxRHI0LWxTV1lvYkFabmcwSlJlRnl4QkhDLWxlQlVqNVhqMzhoc0ZSWFU3ZWdDa3lBZlBzSDg5SjVqZURHdlRzQUNNTDZNQ094OGloS0lJZDhueU5sYS1KTnF5UjVrelNuUXV0dnFGUUxrM3NKR1JLYTB4cURRSUY2cFNvVmpwWmpYb1hCRzU0dGgzUmdKbml2UQ?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-01T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
