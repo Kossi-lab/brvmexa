@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T11:45:26.857Z",
+ "updatedAt": "2026-12-21T12:01:08.546Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66481",
+   "title": "La BADEA alloue 1,42 milliard USD pour soutenir le développement de la Côte d'Ivoire",
+   "summary": "La Côte d'Ivoire et la BADEA ont scellé un accord de coopération pluriannuel de 1,42 milliard USD pour la période 2027-2030, privilégiant le financement du secteur privé et des infrastructures.",
+   "body": [
+    "Le ministre ivoirien du Plan et du Développement, Dr Souleymane Diarrassouba, et le président de la BADEA, Abdullah Kh. Almusaibeeh, ont officialisé un partenariat stratégique visant à appuyer le Plan national de développement (PND) 2026-2030. Cette enveloppe de 1,42 milliard de dollars, soit environ 850 milliards FCFA, marque une transition vers une programmation concertée sur quatre ans, remplaçant les financements isolés par une approche coordonnée.",
+    "La répartition des fonds accorde une place prépondérante au secteur privé, qui bénéficiera de 920 millions de dollars (environ 552 milliards FCFA) pour stimuler la transformation productive et le commerce. Le guichet public recevra quant à lui 500 millions de dollars (environ 300 milliards FCFA) destinés aux infrastructures logistiques, à l'agriculture, ainsi qu'aux secteurs de la santé et de l'éducation.",
+    "En complément de ce protocole, la BADEA a annoncé des financements additionnels de 250 millions d'euros, soit près de 164 milliards FCFA. Ces fonds sont spécifiquement alloués à la Société ivoirienne de raffinage (SIR) à hauteur de 150 millions d'euros et à l'importation de produits stratégiques pour 100 millions d'euros, renforçant ainsi la sécurité des approvisionnements du pays."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66481",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-21T11:46:00Z",
+   "writtenAt": "2026-12-21T12:00:37.493Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-1-42-milliard-usd-de-la-badea-pour-soutenir-les-investissements-publics-et-prives-sur-la-periode-2027-2030_66481",
+    "title": "Côte d’Ivoire : 1,42 milliard USD de la BADEA pour soutenir les investissements publics et privés sur la période 2027-2030"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-u1q06z",
@@ -961,6 +986,30 @@
    "rewritten": true
   },
   {
+   "id": "gn-1c5msm9",
+   "title": "Trente ans d'existence pour la BRVM : un pilier pour l'épargne en Afrique de l'Ouest",
+   "summary": "La Bourse régionale des valeurs mobilières célèbre ses trois décennies d'activité, marquant une étape clé pour le développement du marché financier au sein de l'espace ouest-africain.",
+   "body": [
+    "Ce 18 décembre 2026, la place boursière régionale franchit le cap symbolique de ses trente ans. Depuis sa création, l'institution joue un rôle central dans la structuration et la dynamisation des investissements au sein de l'Union économique et monétaire ouest-africaine.",
+    "Cet anniversaire souligne l'évolution de la plateforme dans sa mission de mobilisation de l'épargne locale. En trois décennies, l'organisation s'est imposée comme un outil essentiel pour le financement des entreprises et des États de la zone, ouvrant de nouvelles perspectives pour les investisseurs régionaux."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1c5msm9",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T16:42:52.000Z",
+   "writtenAt": "2026-12-21T12:00:45.692Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTHM2cExzLUJKT2xYdGtaRUVLdV95aXJzckFMTDFLYjY1MHZFQUhQVGJKaTBuMERtZFNXMnY1UWgwdmVKRXA2eFF2UzR2SHFuMUlsYUF4M1l5akFDSWdlSlJQbTcxWHd5WnJ6cW1KalZSYmZ3dDM1dlhaRzEzei1fMHlOQ2MtS0Y2ci1iQllvTl9vaHl2N3djZXdBeXpfWWlYRTIteGpKQnhBMS1iOWdnS2w2cGR1UzB0RmRmUEN0NA?oc=5",
+    "title": "La BRVM à 30 ans : Une Bourse commune, un nouveau cap pour l’épargne ouest-africaine"
+   },
+   "rewritten": true
+  },
+  {
    "id": "sika-66454",
    "title": "La BRVM termine en hausse grâce à la performance notable de Sonatel",
    "summary": "Malgré une majorité de titres en baisse, les indices de la BRVM ont progressé ce 18 décembre 2026, portés par le poids boursier de l'opérateur télécom Sonatel.",
@@ -1359,6 +1408,32 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
     "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-1gfad7o",
+   "title": "Actualité de la société SOGB Côte d'Ivoire sur le marché de la BRVM",
+   "summary": "La société SOGB Côte d'Ivoire fait l'objet d'une actualité sur la Bourse régionale des valeurs mobilières en ce jeudi 18 décembre 2026.",
+   "body": [
+    "La place boursière régionale a mis à jour les informations relatives à la valeur SOGB Côte d'Ivoire ce 18 décembre 2026. Cette communication s'inscrit dans le suivi régulier des sociétés cotées au sein du marché financier de l'UEMOA.",
+    "Les investisseurs et les observateurs du marché peuvent désormais consulter les données actualisées concernant cette entreprise sur le portail de la BRVM."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1gfad7o",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "writtenAt": "2026-12-21T12:00:53.690Z",
+   "symbols": [
+    "SOGC"
+   ],
+   "origin": {
+    "name": "Dabafinance",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZUtjYXhXV041LTR6dVZsNkFvNzVIUXFtWlBibk55VUdnOV9OcEVSQzY3N1EzMGlhbEVJRFdBaUdPZ3dXLUpSUWppRXZZT1JTU29NeVJibE5XQU9UMkdLTWMyNEhzdw?oc=5",
+    "title": "Sogb Côte d'Ivoire (SOGC) — BRVM"
    },
    "rewritten": true
   },
@@ -3671,87 +3746,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/afrique-les-voyages-sans-visa-atteignent-un-record-mais-la-moitie-des-trajets-exigent-encore-un-visa-prealable_66289",
     "title": "Afrique : Les voyages sans visa atteignent un record, mais la moitié des trajets exigent encore un visa préalable"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66287",
-   "title": "La SIB réaffirme son soutien aux acteurs économiques de San-Pédro",
-   "summary": "Les 7 et 8 décembre 2026, la SIB a tenu ses Journées Portes Ouvertes à San-Pédro afin de renforcer son partenariat avec les entrepreneurs locaux.",
-   "body": [
-    "Les 7 et 8 décembre 2026, la Société Ivoirienne de Banque (SIB) a tenu ses Journées Portes Ouvertes à San-Pédro. Cet événement a réuni les autorités locales, administratives, des entrepreneurs ainsi que des opérateurs économiques pour discuter du potentiel de développement de la région.",
-    "L'ouverture officielle a été prononcée par Ousmane Coulibaly, Préfet de la région, en présence de représentants de la municipalité et du Conseil régional. Les discussions ont notamment mis en avant les besoins de financement des PME, des coopératives, et la promotion de l'entrepreneuriat des jeunes et des femmes.",
-    "Mohamed El Ghazi, Directeur Général de l'établissement, a souligné la volonté de la banque de s'impliquer dans l'avenir économique du territoire. L'offre présentée couvre divers secteurs, allant du financement des campagnes agricoles au soutien des investissements et des unités de transformation.",
-    "Le programme a également inclus un atelier thématique animé par des experts venus d'Abidjan, des visites d'unités de production le 8 décembre, ainsi qu'un dîner officiel présidé par le Sous-préfet central Koné Soumahila.",
-    "Établie en 1962 et filiale du groupe Attijariwafa bank depuis 2009, la banque dispose d'un réseau de 71 agences et s'appuie sur plus de 900 collaborateurs pour accompagner particuliers et entreprises."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66287",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-11T10:28:00Z",
-   "writtenAt": "2026-12-11T10:45:24.632Z",
-   "symbols": [
-    "SIBC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-a-san-pedro-la-sib-reaffirme-son-engagement-aux-cotes-des-acteurs-economiques_66287",
-    "title": "Côte d’Ivoire : À San-Pédro, la SIB réaffirme son engagement aux côtés des acteurs économiques"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66286",
-   "title": "Côte d'Ivoire : le gouvernement rassure après le recul des livraisons d'électricité du Ghana",
-   "summary": "Le ministre Mamadou Sangafowa-Coulibaly a assuré que la baisse des exportations d'électricité ghanéennes ne menacera pas l'approvisionnement ivoirien, grâce à des capacités nationales suffisantes.",
-   "body": [
-    "Interrogé le 10 décembre 2026 à Yamoussoukro par la Commission des affaires économiques et financières du Sénat, le ministre des Mines, du Pétrole et de l'Énergie, Mamadou Sangafowa-Coulibaly, s'est voulu rassurant. Il a affirmé que le recul des livraisons en provenance du Ghana n'aurait pas d'impact négatif sur la distribution d'électricité en Côte d'Ivoire.",
-    "Pour appuyer ces propos, le membre du gouvernement a mis en avant le potentiel énergétique national. La capacité installée dépasse actuellement les 3 000 mégawatts (MW), un volume supérieur aux besoins du pays, évalués à un peu plus de 2 000 MW, et qui continuera de croître pour accompagner la demande.",
-    "Le ministre a également rappelé la nature bilatérale des relations énergétiques avec le Ghana, qui compte parmi les six nations approvisionnées par la Côte d'Ivoire tout en étant capable de lui fournir de l'énergie. La Compagnie ivoirienne d'électricité (CIE) a pour sa part confirmé, dans un communiqué, que ces variations de volumes s'inscrivent dans le cadre normal du Système d'échanges d'énergie électrique ouest-africain et que la continuité du service est garantie sur le territoire."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66286",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-11T10:14:00Z",
-   "writtenAt": "2026-12-11T10:30:28.106Z",
-   "symbols": [
-    "CIEC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/baisse-des-exportations-d-electricite-du-ghana-vers-la-cote-d-ivoire-le-ministre-sangafowa-coulibaly-rassure-sur-la-capacite-de-production-nationale_66286",
-    "title": "Baisse des exportations d'électricité du Ghana vers la Côte d'Ivoire : Le ministre Sangafowa-Coulibaly rassure sur la capacité de production nationale"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66285",
-   "title": "Le DC/BR de l'UMOA intègre le réseau SWIFT pour se connecter à l'international",
-   "summary": "Le Dépositaire Central/Banque de Règlement de l'UMOA a officialisé son entrée dans le réseau SWIFT, modernisant ainsi son infrastructure post-marché selon les normes mondiales.",
-   "body": [
-    "Le Dépositaire Central/Banque de Règlement (DC/BR) de l'UMOA a officiellement intégré le réseau de messagerie financière sécurisée SWIFT le 10 décembre 2026. Cette connexion permet à l'infrastructure post-marché régionale de se conformer aux standards internationaux en utilisant le langage commun des marchés de capitaux mondiaux.",
-    "Grâce à cette adhésion, le DC/BR peut désormais communiquer de façon normalisée et sécurisée avec plus de 11 000 institutions financières à travers le globe, incluant les banques, les conservateurs globaux et les dépositaires centraux internationaux de titres (ICSD). D'après le Directeur Général Birahim Diouf, ce projet de longue haleine vise à soutenir les adhérents et l'écosystème régional dans leurs activités mondiales.",
-    "Concrètement, les membres du DC/BR profitent de services améliorés tels que la confirmation de transactions, la gestion des opérations sur titres, les nantissements et les opérations de refinancement, tout en préparant l'ouverture du marché régional aux investisseurs étrangers. Cette évolution s'inscrit dans le Plan stratégique 2026-2030 de l'institution basée à Abidjan."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66285",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-11T09:57:00Z",
-   "writtenAt": "2026-12-11T10:15:24.306Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/le-dcbr-de-lumoa-rejoint-le-reseau-swift-et-souvre-aux-depositaires-internationaux_66285",
-    "title": "Le DC/BR de l’UMOA rejoint le réseau SWIFT et s’ouvre aux dépositaires internationaux"
    },
    "rewritten": true
   }
