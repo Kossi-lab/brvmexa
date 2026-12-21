@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 21 décembre 2026
 
-> Script généré automatiquement le 2026-12-21 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (545 mots).
+> Script généré automatiquement le 2026-12-21 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (585 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Trade Finance : NSIA Banque CI outille les PME pour sécuriser le
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 476 points, en baisse de 0,2 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,4 %, et le BRVM Prestige en baisse de 0,2 %.
-Sur l’ensemble de la séance, 9 actions ont progressé, 17 ont reculé et 22 sont restées stables.
-Côté activité, environ 122 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 0,3 %, tandis que les Télécommunications ferme la marche, en baisse de 0,7 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en hausse de 0,3 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige en hausse de 0,4 %.
+Sur l’ensemble de la séance, 9 actions ont progressé, 24 ont reculé et 15 sont restées stables.
+Côté activité, environ 149 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,8 %, tandis que les Industriels ferme la marche, en baisse de 4,9 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, BICI Côte d’Ivoire gagne 5,5 % à 29 000 francs CFA.
-Suivent SAFCA CI, en hausse de 3,9 %, et Oragroup Togo, en hausse de 3,8 %.
-En bas du tableau, BOA Bénin cède 2,3 %, Loterie Nationale du Bénin 2,1 % et Coris Bank International 1,8 %.
-La valeur la plus échangée du jour est Sonatel, avec 5 282 titres, à 3 950 francs CFA, en baisse de 1,3 %.
+Suivent Orange Côte d’Ivoire, en hausse de 3,5 %, et Nestlé CI, en hausse de 3,1 %.
+En bas du tableau, Africa Global Logistics CI cède 7,5 %, SETAO CI 7,0 % et Erium CI 5,4 %.
+La valeur la plus échangée du jour est Sonatel, avec 6 219 titres, à 3 950 francs CFA, en baisse de 1,3 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,7 +37,8 @@ Le 10 décembre 2026, NSIA Banque Côte d'Ivoire et CI-EXPORT ont sensibilisé l
 Sous la modération de la journaliste économique Lydie Mobio, les échanges ont réuni des experts de la banque, dont Emmanuela N'Game et Cédric Kouakou, ainsi que le représentant de CI-EXPORT, Loba Mobio. L'objectif était clair : offrir des clés concrètes pour naviguer dans un environnement commercial international exigeant.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-Trente ans de la BRVM : Aristide Medenou souligne l'enjeu de la souveraineté financière. À l'occasion du trentième anniversaire de la Bourse régionale, Aristide Medenou a rappelé que la souveraineté financière repose sur la capacité à définir ses propres modalités de financement.
+Coopération boursière renforcée entre Casablanca, Abidjan et Kigali. Les places boursières de Casablanca, d'Abidjan et de Kigali ont officialisé un partenariat stratégique visant à instaurer un mécanisme de double cotation entre leurs marchés respectifs.
+Matières premières : le pétrole et le cacao portés par les tensions géopolitiques et climatiques. Les marchés des matières premières ont connu une semaine de hausse marquée pour le pétrole et le cacao, sous l'effet conjugué d'incidents maritimes au Moyen-Orient et de conditions météorologiques défavorables en Afrique de l'Ouest.
 
 ## 3:15 · Le mot de la fin
 

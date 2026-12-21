@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T10:30:35.792Z",
+ "updatedAt": "2026-12-21T10:45:36.682Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,55 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-u1q06z",
+   "title": "Coopération boursière renforcée entre Casablanca, Abidjan et Kigali",
+   "summary": "Les places boursières de Casablanca, d'Abidjan et de Kigali ont officialisé un partenariat stratégique visant à instaurer un mécanisme de double cotation entre leurs marchés respectifs.",
+   "body": [
+    "Un nouveau dispositif de double cotation voit le jour grâce à une alliance entre les bourses de Casablanca, d'Abidjan et de Kigali. Cette initiative, annoncée ce 21 décembre 2026, marque une étape importante dans la collaboration entre ces places financières africaines.",
+    "Ce mécanisme permettra aux entreprises de ces trois marchés d'être cotées simultanément sur plusieurs plateformes. L'objectif est de favoriser les échanges et de renforcer les liens opérationnels entre ces places boursières régionales."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-u1q06z",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-21T10:37:36.000Z",
+   "writtenAt": "2026-12-21T10:45:27.887Z",
+   "symbols": [],
+   "origin": {
+    "name": "Financial Afrik",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYms5TGN6LWdyNnphUU5QOHp6R2cxckVZTVpaMGJ1aUJOd3dWRm4tbmZDNHB5eVFvU2MtaUdLZVd2ZUJkV2FSLU5sZGg0Wndsc19fLWdYQnJzZE9ab3ZDVURhNGtQdlRhZjU4UjJ2c2R3SFJIcVhoMnh1dDB4VXNpVzF3UVEtdWNMTFJLNXMwYW0zanpHZTNzSW1ZcjlwQXFrV2xMZlN4RTlWdDdpbHBQYmhhRTN4T1puOUl6dG1BQ3lFLWZUVmRZSHN6aXdmRUdQUG55X0p2UDViZw?oc=5",
+    "title": "Les bourses de Casablanca, d’Abidjan et de Kigali s'associent autour d'un dispositif de double cotation"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66476",
+   "title": "Matières premières : le pétrole et le cacao portés par les tensions géopolitiques et climatiques",
+   "summary": "Les marchés des matières premières ont connu une semaine de hausse marquée pour le pétrole et le cacao, sous l'effet conjugué d'incidents maritimes au Moyen-Orient et de conditions météorologiques défavorables en Afrique de l'Ouest.",
+   "body": [
+    "Le cours du pétrole Brent a progressé de 5,9 %, atteignant 87,80 dollars le baril. Cette remontée fait suite à une série d'attaques contre des navires au Moyen-Orient, notamment près du port de Bassora, dans le détroit d'Ormuz et au large de Djibouti. Parallèlement, la baisse des stocks américains de brut, évaluée à 2,1 millions de barils, a soutenu les prix, bien que le marché reste attentif aux prévisions d'un excédent mondial potentiel de 2,5 millions de barils par jour.",
+    "Sur le marché du cacao, la tonne a grimpé de 5 134 à 5 575 dollars. Cette hausse de 8,6 % s'explique par les craintes liées à l'harmattan en Côte d'Ivoire et au Ghana, dont les vents secs menacent les récoltes à venir. Cette inquiétude sur l'offre future l'emporte actuellement sur le niveau des stocks suivis par l'ICE, qui atteignent pourtant leur plus haut point depuis trois ans.",
+    "Les autres matières premières affichent des résultats variés : le café arabica et le robusta progressent respectivement de 6,6 % et 4,8 %. L'huile de palme enregistre une hausse de 7,4 %, tandis que le sucre recule de 1,4 %. Enfin, le coton affiche une quasi-stabilité à 91,81 cents la livre, tout comme le caoutchouc TSR20, qui termine la semaine à 259,7 cents le kilogramme."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66476",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-21T10:31:00Z",
+   "writtenAt": "2026-12-21T10:45:36.679Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/sika-commodities-weekly-51-le-petrole-et-le-cacao-repartent-a-la-hausse-sous-l-effet-des-tensions-geopolitiques-et-climatiques_66476",
+    "title": "SIKA COMMODITIES WEEKLY 51 : Le pétrole et le cacao repartent à la hausse sous l'effet des tensions géopolitiques et climatiques"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66475",
@@ -3703,54 +3752,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/le-dcbr-de-lumoa-rejoint-le-reseau-swift-et-souvre-aux-depositaires-internationaux_66285",
     "title": "Le DC/BR de l’UMOA rejoint le réseau SWIFT et s’ouvre aux dépositaires internationaux"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1hoar9h",
-   "title": "La BRVM annonce le lancement officiel d'une académie des marchés financiers",
-   "summary": "La Bourse régionale des valeurs mobilières enrichit son offre avec la création d'une structure de formation spécialisée.",
-   "body": [
-    "Une nouvelle structure dédiée à la formation fait son apparition sur la place boursière régionale. En date du 11 décembre 2026, la Bourse régionale des valeurs mobilières (BRVM) a officialisé l'ouverture d'une académie orientée vers les métiers des marchés financiers.",
-    "Cette initiative vise à renforcer les compétences et l'expertise au sein de l'écosystème financier de l'Afrique de l'Ouest, en proposant un apprentissage adapté aux exigences de la bourse régionale."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1hoar9h",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-11T07:16:03.000Z",
-   "writtenAt": "2026-12-11T08:45:24.220Z",
-   "symbols": [],
-   "origin": {
-    "name": "Le Nouveau Reporter",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRHhGTHdNTFkxdEJkaklNTnVTdHhzek95S2NFUUVQWEM5THVOU1FRRnhCZ3lBcnBab2Ytank4V3ItczB2NE04UHkyQ2VmZzhhbEFseTdVSHJWS1hEa2hIdS1OR3JKODBvWllnbG5KSGQ0UVRlZC1heEF0MGRvRFpvbnl3SERBaWoyUndqMkU0djRsTHVqWThKVjFaajQzSzZnLVY0?oc=5",
-    "title": "BRVM : lancement d’une académie dédiée aux métiers des marchés financiers"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1q0qbcn",
-   "title": "La BRVM inaugure son Académie en amont de son trentième anniversaire",
-   "summary": "À l'approche de son trentième anniversaire, la Bourse régionale des valeurs mobilières officialise le lancement de sa nouvelle structure de formation, l'Académie.",
-   "body": [
-    "Dans le cadre des préparatifs de ses trois décennies d'existence, la Bourse régionale des valeurs mobilières (BRVM) vient de franchir une étape stratégique avec la création de l'Académie.",
-    "Cette nouvelle entité, dont le lancement a été annoncé ce 10 décembre 2026, marque une volonté de renforcer l'expertise et la connaissance des mécanismes boursiers au sein de l'espace régional."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1q0qbcn",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-10T23:26:50.000Z",
-   "writtenAt": "2026-12-10T23:30:24.063Z",
-   "symbols": [],
-   "origin": {
-    "name": "Financial Afrik",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbHo5VGZMX0l2cERqVXQ5a1VUU1h1T2RyZWNodl9fbWRUV1JKVEp2VXV4eHhhUWtVYW40enUwM211MXZwU1JnSlRRVTRseEFMUlBnSEFGdHBFbGRiSFVranNndlRLZTZYLWV2Zmc1WjgyYjgtYXF3dWlxeVc0UEtlZ0pXRDRxR19rVDM4NHA0MXg4R1p4aTFNT28wdw?oc=5",
-    "title": "La BRVM lance son Académie à l’approche de ses 30 ans"
    },
    "rewritten": true
   }

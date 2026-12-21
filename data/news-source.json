@@ -1,6 +1,34 @@
 {
- "updatedAt": "2026-12-21T10:30:35.789Z",
+ "updatedAt": "2026-12-21T10:45:36.679Z",
  "items": [
+  {
+   "id": "gn-u1q06z",
+   "title": "Les bourses de Casablanca, d’Abidjan et de Kigali s'associent autour d'un dispositif de double cotation",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYms5TGN6LWdyNnphUU5QOHp6R2cxckVZTVpaMGJ1aUJOd3dWRm4tbmZDNHB5eVFvU2MtaUdLZVd2ZUJkV2FSLU5sZGg0Wndsc19fLWdYQnJzZE9ab3ZDVURhNGtQdlRhZjU4UjJ2c2R3SFJIcVhoMnh1dDB4VXNpVzF3UVEtdWNMTFJLNXMwYW0zanpHZTNzSW1ZcjlwQXFrV2xMZlN4RTlWdDdpbHBQYmhhRTN4T1puOUl6dG1BQ3lFLWZUVmRZSHN6aXdmRUdQUG55X0p2UDViZw?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-21T10:37:36.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66476",
+   "title": "SIKA COMMODITIES WEEKLY 51 : Le pétrole et le cacao repartent à la hausse sous l'effet des tensions géopolitiques et climatiques",
+   "summary": "Le pétrole et le cacao dominent les marchés cette semaine, après des replis marqués lors de la précédente. De nouvelles...",
+   "url": "https://www.sikafinance.com/marches/sika-commodities-weekly-51-le-petrole-et-le-cacao-repartent-a-la-hausse-sous-l-effet-des-tensions-geopolitiques-et-climatiques_66476",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-21T10:31:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66475",
    "title": "Bénin : 3 milliards USD de la BAD, l’AIIB et la BOAD pour l’eau potable et l’irrigation",
@@ -681,6 +709,22 @@
    "tries": 1
   },
   {
+   "id": "gn-27sa5h",
+   "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "BOABF"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
    "id": "gn-c25ulg",
    "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
    "summary": null,
@@ -809,22 +853,6 @@
    "tries": 1
   },
   {
-   "id": "gn-mfpk6q",
-   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "SGBC"
-   ],
-   "status": "skip",
-   "tries": 1
-  },
-  {
    "id": "gn-1lr0nmy",
    "title": "Onatel Burkina Faso (ONTBF) — BRVM",
    "summary": null,
@@ -838,6 +866,22 @@
     "ONTBF"
    ],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-mfpk6q",
+   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "SGBC"
+   ],
+   "status": "skip",
    "tries": 1
   },
   {
@@ -4268,48 +4312,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-02T16:18:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66095",
-   "title": "Neuf entreprises africaines sur 10 prévoient d’augmenter leurs dépenses de cybersécurité en 2027",
-   "summary": "Les entreprises africaines prévoient d'augmenter leurs budgets consacrés à la cybersécurité en 2027. Selon une étude in...",
-   "url": "https://www.sikafinance.com/marches/neuf-entreprises-africaines-sur-10-prevoient-daugmenter-leurs-depenses-de-cybersecurite-en-2027_66095",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T16:09:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66092",
-   "title": "Côte d’Ivoire : 2 869 milliards FCFA prévus pour financer le Programme Jeunesse sur la période 2026-2030",
-   "summary": "Le gouvernement ivoirien prévoit de consacrer 2 869,4 milliards FCFA au Programme Jeunesse du Gouvernement (PJGouv) sur...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-2-869-milliards-fcfa-prevus-pour-financer-le-programme-jeunesse-sur-la-periode-2026-2030_66092",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T15:09:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66090",
-   "title": "Berkshire Hathaway, l’empire de Warren Buffett, détient un trésor de guerre de 377 milliards USD",
-   "summary": "La disparition de Warren Buffett ouvre une nouvelle page dans l'histoire de Berkshire Hathaway, mais le conglomérat amér...",
-   "url": "https://www.sikafinance.com/marches/berkshire-hathaway-lempire-de-warren-buffett-detient-un-tresor-de-guerre-de-377-milliards-usd_66090",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-02T15:00:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
