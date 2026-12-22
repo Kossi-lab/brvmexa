@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 21 décembre 2026
 
-> Script généré automatiquement le 2026-12-22 à 07:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (590 mots).
+> Script généré automatiquement le 2026-12-22 à 07:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (585 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Le 10 décembre 2026, NSIA Banque Côte d'Ivoire et CI-EXPORT ont sensibilisé l
 Sous la modération de la journaliste économique Lydie Mobio, les échanges ont réuni des experts de la banque, dont Emmanuela N'Game et Cédric Kouakou, ainsi que le représentant de CI-EXPORT, Loba Mobio. L'objectif était clair : offrir des clés concrètes pour naviguer dans un environnement commercial international exigeant.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Bilan boursier 2026 : les entreprises en vue sur les places d'Abidjan et de Casablanca. L'année 2026 a été marquée par la performance de plusieurs sociétés cotées sur les marchés financiers africains, notamment Coris, Dangote et Managem.
 La BRVM célèbre ses 30 ans avec une stratégie tournée vers le secteur privé. À l'occasion de son trentième anniversaire, la Bourse régionale des valeurs mobilières affiche sa volonté de renforcer l'implication des acteurs privés au sein du marché financier ouest-africain.
-Financement : la titrisation des créances publiques dynamise la trésorerie dans l'UMOA. Face aux lenteurs de remboursement des crédits de TVA, la titrisation de créances souveraines s'impose comme une solution pour débloquer la trésorerie des entreprises au sein de la zone UMOA.
 
 ## 3:15 · Le mot de la fin
 
