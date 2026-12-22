@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T10:30:34.355Z",
+ "updatedAt": "2026-12-22T10:45:32.301Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66500",
+   "title": "Le Togo mobilise 70 milliards FCFA via un mécanisme innovant de refinancement de sa dette",
+   "summary": "Le Togo a obtenu un financement de 70,2 milliards FCFA de la Banque mondiale, couplé à un mécanisme de conversion de dette pour stimuler l'accès à l'électricité et alléger les charges financières publiques.",
+   "body": [
+    "Le Groupe de la Banque mondiale a validé une opération de 107,1 millions d'euros, soit environ 70,2 milliards FCFA, en faveur du Togo. Ce dispositif repose sur un mécanisme inédit d'échange de dette contre investissements, soutenu par les garanties de l'IDA et de la MIGA. L'objectif est de mobiliser jusqu'à 180 millions d'euros de capitaux privés tout en réduisant le coût de la dette publique grâce à un refinancement à des conditions plus avantageuses.",
+    "Ce reprofilage financier devrait générer près de 50 millions d'euros d'économies, soit environ 32,8 milliards FCFA. Le gouvernement togolais prévoit d'allouer plus de la moitié de ces ressources à des projets prioritaires, principalement dans le secteur de l'énergie. Le programme ambitionne notamment de réaliser 121 800 raccordements au réseau électrique et de distribuer 52 000 kits solaires, s'inscrivant ainsi dans la feuille de route nationale 2026-2031."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66500",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-22T10:26:00Z",
+   "writtenAt": "2026-12-22T10:45:32.298Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/togo-70-milliards-fcfa-de-la-banque-mondiale-et-un-mecanisme-innovant-pour-reduire-le-cout-de-la-dette-et-financer-lelectricite_66500",
+    "title": "Togo : 70 milliards FCFA de la Banque mondiale et un mécanisme innovant pour réduire le coût de la dette et financer l’électricité"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66498",
@@ -3722,31 +3746,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/ghana-avec-une-croissance-de-6-4-sur-9-mois-le-pays-pourrait-depasser-son-objectif-de-5-7-a-fin-2026_66311",
     "title": "Ghana : Avec une croissance de 6,4% sur 9 mois, le pays pourrait dépasser son objectif de 5,7% à fin 2026"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66309",
-   "title": "Togo : La Banque mondiale prévoit un ralentissement de la croissance en 2026",
-   "summary": "Après quatre années de forte progression, l'économie togolaise devrait marquer une pause en 2026. L'institution appelle à des réformes structurelles pour transformer cette dynamique en emplois productifs.",
-   "body": [
-    "Selon les dernières projections de la Banque mondiale, le produit intérieur brut du Togo devrait croître de 5,2 % en 2026, marquant un repli après quatre exercices consécutifs au-delà de 6 %. Ce ralentissement s'explique par la montée des coûts énergétiques mondiaux et une baisse d'activité dans le commerce extérieur. Toutefois, les prévisions pour la période 2027-2028 tablent sur un rebond avec une croissance moyenne attendue à 6 %.",
-    "L'institution souligne que la priorité doit désormais porter sur la création d'emplois qualifiés et la réduction de la pauvreté. Pour y parvenir, le rapport préconise une accélération des réformes visant à améliorer l'environnement des affaires, la gouvernance publique et le secteur énergétique. Le développement de l'agro-industrie, de la logistique et du numérique est identifié comme un levier clé pour stimuler l'investissement privé.",
-    "Le capital humain demeure un enjeu central, alors que près de 60 % de la population a moins de 25 ans. La Banque mondiale recommande une meilleure adéquation entre les formations dispensées et les besoins réels des entreprises. L'objectif est de convertir ce potentiel démographique en productivité accrue, tout en favorisant une meilleure intégration économique des jeunes et des femmes pour soutenir la vision de développement à l'horizon 2040."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66309",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-12T13:39:00Z",
-   "writtenAt": "2026-12-12T14:00:25.906Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/togo-apres-quatre-annees-de-croissance-superieure-a-6--la-banque-mondiale-appelle-a-accelerer-les-reformes_66309",
-    "title": "Togo : Après quatre années de croissance supérieure à 6 %, la Banque mondiale appelle à accélérer les réformes"
    },
    "rewritten": true
   }

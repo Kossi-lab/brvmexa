@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-22T10:30:34.353Z",
+ "updatedAt": "2026-12-22T10:45:32.298Z",
  "items": [
+  {
+   "id": "sika-66500",
+   "title": "Togo : 70 milliards FCFA de la Banque mondiale et un mécanisme innovant pour réduire le coût de la dette et financer l’électricité",
+   "summary": "Le groupe de la Banque mondiale a approuvé une nouvelle opération de financement de 107,1 millions d'euros, soit enviro...",
+   "url": "https://www.sikafinance.com/marches/togo-70-milliards-fcfa-de-la-banque-mondiale-et-un-mecanisme-innovant-pour-reduire-le-cout-de-la-dette-et-financer-lelectricite_66500",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-22T10:26:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66498",
    "title": "Sénégal : Le partenariat avec le FMI validé avec un premier décaissement de 371 millions de dollars",
@@ -4295,20 +4309,6 @@
    "symbols": [
     "SNTS"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66120",
-   "title": "Nigeria : Un projet de 1,6 milliard USD pour étendre le réseau de fibre optique à 120 000 km",
-   "summary": "Le Nigeria accélère ses investissements dans les infrastructures numériques. Le pays le plus peuplé d'Afrique entend mo...",
-   "url": "https://www.sikafinance.com/marches/nigeria-un-projet-de-1-6-milliard-usd-pour-etendre-le-reseau-de-fibre-optique-a-120-000-km_66120",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-03T16:17:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
