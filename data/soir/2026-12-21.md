@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 21 décembre 2026
 
-> Script généré automatiquement le 2026-12-22 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (585 mots).
+> Script généré automatiquement le 2026-12-22 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (484 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 21 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
 Africa Global Logistics CI signe la meilleure performance du jour.
-Et à la une : Trade Finance : NSIA Banque CI outille les PME pour sécuriser leurs échanges internationaux.
+Et dans l’actualité : Côte d’Ivoire : la filière cacao innove avec le mécanisme de financement climatique de la BAD.
 
 ## 0:30 · La séance
 
@@ -32,13 +32,9 @@ La valeur la plus échangée du jour est Sonatel, avec 43 834 titres, à 3 990 f
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : Trade Finance : NSIA Banque CI outille les PME pour sécuriser leurs échanges internationaux.
-Le 10 décembre 2026, NSIA Banque Côte d'Ivoire et CI-EXPORT ont sensibilisé les dirigeants de PME aux mécanismes de sécurisation du commerce international lors d'un Business Club dédié.
-Sous la modération de la journaliste économique Lydie Mobio, les échanges ont réuni des experts de la banque, dont Emmanuela N'Game et Cédric Kouakou, ainsi que le représentant de CI-EXPORT, Loba Mobio. L'objectif était clair : offrir des clés concrètes pour naviguer dans un environnement commercial international exigeant.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
+Côte d’Ivoire : la filière cacao innove avec le mécanisme de financement climatique de la BAD. Le projet « Cocoa Livelihood Resilience » devient la première initiative ivoirienne enregistrée au sein du mécanisme de la BAD pour financer l'adaptation climatique via des certificats vérifiés.
 Bilan boursier 2026 : les entreprises en vue sur les places d'Abidjan et de Casablanca. L'année 2026 a été marquée par la performance de plusieurs sociétés cotées sur les marchés financiers africains, notamment Coris, Dangote et Managem.
-La BRVM célèbre ses 30 ans avec une stratégie tournée vers le secteur privé. À l'occasion de son trentième anniversaire, la Bourse régionale des valeurs mobilières affiche sa volonté de renforcer l'implication des acteurs privés au sein du marché financier ouest-africain.
 
 ## 3:15 · Le mot de la fin
 
