@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T00:15:27.597Z",
+ "updatedAt": "2026-12-22T00:25:05.444Z",
  "items": [
   {
    "id": "gn-1tzn5ro",
@@ -945,6 +945,22 @@
    "tries": 0
   },
   {
+   "id": "gn-cs5w6o",
+   "title": "Ecobank Transnational Inc (ETIT) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BalBJM2VTZWRpMEI5ZTJpRnFHTkJCXzhRQjFGZVhlY2lUcGFSbjhjbC1WUTB3ZWUwNDVhZ09CellTVnpUWk5lcGdTRmRWT2g1ejRucTBrSjFUMUtqMWlkY3ctc2x1QQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "ETIT"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
    "id": "gn-1gfad7o",
    "title": "Sogb Côte d'Ivoire (SOGC) — BRVM",
    "summary": null,
@@ -988,22 +1004,6 @@
    "publishedAt": "2026-12-18T08:00:00.000Z",
    "symbols": [
     "ONTBF"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
-   "id": "gn-cs5w6o",
-   "title": "Ecobank Transnational Inc (ETIT) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BalBJM2VTZWRpMEI5ZTJpRnFHTkJCXzhRQjFGZVhlY2lUcGFSbjhjbC1WUTB3ZWUwNDVhZ09CellTVnpUWk5lcGdTRmRWT2g1ejRucTBrSjFUMUtqMWlkY3ctc2x1QQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "ETIT"
    ],
    "status": "new",
    "tries": 0
