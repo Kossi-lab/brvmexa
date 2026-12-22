@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 22 décembre 2026
 
-> Script généré automatiquement le 2026-12-22 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (554 mots).
+> Script généré automatiquement le 2026-12-22 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (557 mots).
 
 ## 0:00 · Générique
 
@@ -11,24 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 22 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
-SMB CI signe la meilleure performance du jour.
+BOA Mali signe la meilleure performance du jour.
 Et à la une : BRVM : Servair Abidjan résiste à la correction du marché en fin d'année.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en hausse de 0,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige en hausse de 0,3 %.
-Sur l’ensemble de la séance, 9 actions ont progressé, 6 ont reculé et 33 sont restées stables.
-Côté activité, environ 56 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 0,9 %, tandis que les Industriels ferme la marche, en baisse de 0,1 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en hausse de 0,04 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,04 %, et le BRVM Prestige en hausse de 0,3 %.
+Sur l’ensemble de la séance, 11 actions ont progressé, 8 ont reculé et 29 sont restées stables.
+Côté activité, environ 294 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,4 %, tandis que les Industriels ferme la marche, en baisse de 1,0 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, SMB CI gagne 1,7 % à 17 500 francs CFA.
-Suivent Ecobank Côte d’Ivoire, en hausse de 1,5 %, et BIIC Bénin, en hausse de 1,4 %.
-En bas du tableau, Filtisac CI cède 1,4 %, NEI-CEDA CI 0,6 % et BOA Côte d’Ivoire 0,5 %.
-La valeur la plus échangée du jour est Sonatel, avec 3 727 titres, à 3 990 francs CFA, stable.
+Dans le haut du tableau, BOA Mali gagne 2,8 % à 5 450 francs CFA.
+Suivent Sucrivoire CI, en hausse de 2,3 %, et SAFCA CI, en hausse de 2,0 %.
+En bas du tableau, SETAO CI cède 7,0 %, Oragroup Togo 4,6 % et SITAB CI 1,9 %.
+La valeur la plus échangée du jour est Société Ivoirienne de Banque, avec 10 281 titres, à 7 050 francs CFA, en hausse de 0,6 %.
 
 ## 2:00 · L’actualité du jour
 
