@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T18:45:31.088Z",
+ "updatedAt": "2026-12-22T19:00:33.825Z",
  "items": [
   {
    "id": "sika-66506",
@@ -171,6 +171,20 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-21T23:00:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-zshjzt",
+   "title": "BRVM, Casablanca et Kigali scellent le « Pacte de l’épargne africaine » pour ouvrir les marchés aux entreprises",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLTJjUmFUekF4aFFXMkp1SG9KbnhKTGZ3U21sUE5IMUY2Ui1HY3UtdUpNUUY4Z1FyWDZIam84b1BOYm9hV1U2ZzM1cmYwUHhYa0NmNHJ5Skt5b2RYZU0wMm9tdUxwNTFNU2pVMWF4UTNua1VRQ0lid0x3ZUZaUlFTbUJwWW9JNDA2TmxHT1JNYnZ5ak9KVDNVTlA3T21iQ2k4YlpnaVBvZ3BWZXlFODJSUV83MmN4V1BCeXcwanMzMnFsMU5SN05KUEhlYXFKR3ZoeWc?oc=5",
+   "image": null,
+   "source": "Capmad",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-21T22:39:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -461,20 +475,6 @@
    "symbols": [
     "NSBC"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-zshjzt",
-   "title": "BRVM, Casablanca et Kigali scellent le « Pacte de l’épargne africaine » pour ouvrir les marchés aux entreprises",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLTJjUmFUekF4aFFXMkp1SG9KbnhKTGZ3U21sUE5IMUY2Ui1HY3UtdUpNUUY4Z1FyWDZIam84b1BOYm9hV1U2ZzM1cmYwUHhYa0NmNHJ5Skt5b2RYZU0wMm9tdUxwNTFNU2pVMWF4UTNua1VRQ0lid0x3ZUZaUlFTbUJwWW9JNDA2TmxHT1JNYnZ5ak9KVDNVTlA3T21iQ2k4YlpnaVBvZ3BWZXlFODJSUV83MmN4V1BCeXcwanMzMnFsMU5SN05KUEhlYXFKR3ZoeWc?oc=5",
-   "image": null,
-   "source": "Capmad",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-21T01:27:00.000Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   },
