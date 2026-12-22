@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T16:00:39.129Z",
+ "updatedAt": "2026-12-22T16:15:37.685Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,40 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66505",
+   "title": "La BRVM termine en hausse ce mardi portée par la performance d'Orange CI",
+   "summary": "La Bourse régionale des valeurs mobilières a clôturé la séance du 22 décembre dans le vert, soutenue par la progression des grandes capitalisations malgré un marché globalement partagé.",
+   "body": [
+    "Ce mardi 22 décembre, la BRVM a enregistré une progression de ses principaux indicateurs. Le BRVM-Composite a grimpé de 0,59 % à 479,35 points, le BRVM-30 a pris 0,57 % pour atteindre 232,85 points, tandis que le BRVM-Prestige a progressé de 1,39 % à 181,87 points. Cette tendance haussière s'est manifestée malgré un équilibre entre les valeurs en hausse (19) et celles en repli (20).",
+    "La dynamique du marché a été largement impulsée par Orange CI, dont l'action a gagné 2,03 % à 20 100 FCFA, générant un gain de 60,26 milliards FCFA de capitalisation boursière. Parmi les autres performances notables, Unilever CI a bondi de 7,50 %, suivie par Africa Global Logistics CI (+6,32 %) et Ecobank CI (+4,71 %). À l'opposé, NEI-CEDA CI, Filtisac CI et Sucrivoire CI ont enregistré les reculs les plus marqués.",
+    "Le volume total des échanges s'est élevé à 1,35 milliard FCFA. Société Générale Côte d'Ivoire a concentré la majorité des transactions avec 241,08 millions FCFA, soit près de 17,88 % du montant total, illustrant une activité répartie sur plusieurs titres de la cote."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66505",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-22T15:57:00Z",
+   "writtenAt": "2026-12-22T16:15:37.682Z",
+   "symbols": [
+    "ECOC",
+    "FTSC",
+    "NEIC",
+    "ORAC",
+    "SCRC",
+    "SDSC",
+    "SGBC",
+    "UNLC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-orange-ci-soutient-le-marche-dans-une-seance-equilibree_66505",
+    "title": "BRVM : Orange CI soutient le marché dans une séance équilibrée"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66504",
@@ -3725,30 +3759,6 @@
     "name": "Afrimag",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCcjZjd3BmT3RIT0NlMnkwX1NFOGJxRGpZcFlhUkd1Z05oMFlxVXBsT3hTa2JpQnpsTDRJLTA5SnFUNGFPT0dEU2xJNVBLXzV5UlhMUmE0YXVidExQdUdmaWF1dzJZWVFxWDBUam5Qa0s4R0o4?oc=5",
     "title": "BRVM Academy : la Bourse régionale mise sur la formation"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1h9h90y",
-   "title": "BRVM : Brice Kouao décrypte les facteurs de la baisse du marché",
-   "summary": "Dans le podcast Entrepreneur State Of Africa, l'analyste Brice Kouao revient sur les causes du repli observé sur la Bourse régionale des valeurs mobilières.",
-   "body": [
-    "Le 13 décembre 2026, l'expert Brice Kouao a pris la parole au sein du podcast Entrepreneur State Of Africa. Son intervention était consacrée à une analyse détaillée de la tendance baissière qui touche actuellement la BRVM.",
-    "Cette émission permet aux investisseurs de mieux comprendre les dynamiques à l'œuvre sur le marché financier régional à travers l'expertise de M. Kouao."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1h9h90y",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-13T21:08:10.000Z",
-   "writtenAt": "2026-12-13T23:00:22.295Z",
-   "symbols": [],
-   "origin": {
-    "name": "Socialnetlink",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUndBUWRWZUJsSEJVVGZsY0wwYmdadnFTUmJFdlN3dWYyb1pvMUliU1RqaU1keGFTQ3R6cmdVUXgzV0ZjRW5hdzFtaE1qblFRRk8zc0tpbmhzVzhpazVNTFdZNUxsVGhEREwwX1JNc1QwM05tZE5udmV3Q09UNlNwREllaEd0TUNXbVpDMw?oc=5",
-    "title": "BRVM : Brice Kouao analyse la baisse du marché dans le podcast Entrepreneur State Of Africa"
    },
    "rewritten": true
   }

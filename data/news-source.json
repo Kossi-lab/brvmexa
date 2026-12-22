@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-22T16:00:39.127Z",
+ "updatedAt": "2026-12-22T16:15:37.682Z",
  "items": [
+  {
+   "id": "sika-66505",
+   "title": "BRVM : Orange CI soutient le marché dans une séance équilibrée",
+   "summary": "La BRVM a renoué avec la hausse ce mardi 22 décembre, au terme d'une séance où acheteurs et vendeurs se sont pre...",
+   "url": "https://www.sikafinance.com/marches/brvm-orange-ci-soutient-le-marche-dans-une-seance-equilibree_66505",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-22T15:57:00Z",
+   "symbols": [
+    "ORAC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66504",
    "title": "Côte d’Ivoire : Énergie, agriculture, logement et numérique, les nouveaux secteurs ciblés par les financements saoudiens",
@@ -4292,20 +4308,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-04T08:38:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66128",
-   "title": "Loftyinc Capital lève 60 millions USD pour financer l’innovation africaine dans la mobilité, la logistique et la cybersécurité",
-   "summary": "D'ici 2029, au moins 20 startups africaines prometteuses bénéficieront d'un soutien financier décisif afin d'accélérer ...",
-   "url": "https://www.sikafinance.com/marches/loftyinc-capital-leve-60-millions-usd-pour-financer-linnovation-africaine-dans-la-mobilite-la-logistique-et-la-cybersecurite_66128",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-03T17:34:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
