@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T16:45:51.922Z",
+ "updatedAt": "2026-12-22T17:00:35.261Z",
  "items": [
   {
    "id": "sika-66505",
@@ -18,6 +18,22 @@
    "tries": 1
   },
   {
+   "id": "gn-1kmodvn",
+   "title": "BRVM : Orange Côte d’Ivoire affiche une performance de plus de 100 % depuis son introduction en Bourse",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkNPODViYXFLaExldm5JVkxGV1hGcjdkQ21kRTdHeXFmRzAxbXdaTUtWbTJyN016a0pOeGpiSktYQTMxeHlKVHJUMHNaWUd3QUFiY3NHQkFvUW9EaVU1V2hUWlFNY3RlQWpZWWxVbzQtZ2dqMmEzMEZUc0xhdVB4ZDZPd2RVSk1udE1panJEakgySkhhSTVYZXkwOEJibnNiQ2FlbkZhNGZuQW5EXzBhWUlvdTVPZw?oc=5",
+   "image": null,
+   "source": "RTI info",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-22T14:54:30.000Z",
+   "symbols": [
+    "ORAC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "sika-66504",
    "title": "Côte d’Ivoire : Énergie, agriculture, logement et numérique, les nouveaux secteurs ciblés par les financements saoudiens",
    "summary": "La Côte d'Ivoire entend renforcer sa coopération financière avec le Fonds saoudien de développement (FSD), en vue...",
@@ -28,22 +44,6 @@
    "premium": false,
    "publishedAt": "2026-12-22T14:48:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1kmodvn",
-   "title": "BRVM : Orange Côte d’Ivoire affiche une performance de plus de 100 % depuis son introduction en Bourse",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkNPODViYXFLaExldm5JVkxGV1hGcjdkQ21kRTdHeXFmRzAxbXdaTUtWbTJyN016a0pOeGpiSktYQTMxeHlKVHJUMHNaWUd3QUFiY3NHQkFvUW9EaVU1V2hUWlFNY3RlQWpZWWxVbzQtZ2dqMmEzMEZUc0xhdVB4ZDZPd2RVSk1udE1panJEakgySkhhSTVYZXkwOEJibnNiQ2FlbkZhNGZuQW5EXzBhWUlvdTVPZw?oc=5",
-   "image": null,
-   "source": "RTI info",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-22T14:47:28.000Z",
-   "symbols": [
-    "ORAC"
-   ],
    "status": "done",
    "tries": 1
   },
