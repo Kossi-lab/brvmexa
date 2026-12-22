@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-22T11:30:32.608Z",
+ "updatedAt": "2026-12-22T11:45:37.423Z",
  "items": [
+  {
+   "id": "sika-66501",
+   "title": "Transferts d'argent à l'international : Près de 17% de frais au Bénin, environ 4,5% en Côte d'Ivoire et au Sénégal",
+   "summary": "Le coût d'un envoi d'argent à l'international correspond à la part de la somme envoyée qui sert à payer l'opérati...",
+   "url": "https://www.sikafinance.com/marches/transferts-d-argent-a-l-international-pres-de-17-de-frais-au-benin-environ-4-5-en-cote-d-ivoire-et-au-senegal_66501",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-22T11:21:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66500",
    "title": "Togo : 70 milliards FCFA de la Banque mondiale et un mécanisme innovant pour réduire le coût de la dette et financer l’électricité",
@@ -99,20 +113,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-21T23:00:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-zshjzt",
-   "title": "BRVM, Casablanca et Kigali scellent le « Pacte de l’épargne africaine » pour ouvrir les marchés aux entreprises",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLTJjUmFUekF4aFFXMkp1SG9KbnhKTGZ3U21sUE5IMUY2Ui1HY3UtdUpNUUY4Z1FyWDZIam84b1BOYm9hV1U2ZzM1cmYwUHhYa0NmNHJ5Skt5b2RYZU0wMm9tdUxwNTFNU2pVMWF4UTNua1VRQ0lid0x3ZUZaUlFTbUJwWW9JNDA2TmxHT1JNYnZ5ak9KVDNVTlA3T21iQ2k4YlpnaVBvZ3BWZXlFODJSUV83MmN4V1BCeXcwanMzMnFsMU5SN05KUEhlYXFKR3ZoeWc?oc=5",
-   "image": null,
-   "source": "Capmad",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-21T22:39:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -403,6 +403,20 @@
    "symbols": [
     "NSBC"
    ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-zshjzt",
+   "title": "BRVM, Casablanca et Kigali scellent le « Pacte de l’épargne africaine » pour ouvrir les marchés aux entreprises",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLTJjUmFUekF4aFFXMkp1SG9KbnhKTGZ3U21sUE5IMUY2Ui1HY3UtdUpNUUY4Z1FyWDZIam84b1BOYm9hV1U2ZzM1cmYwUHhYa0NmNHJ5Skt5b2RYZU0wMm9tdUxwNTFNU2pVMWF4UTNua1VRQ0lid0x3ZUZaUlFTbUJwWW9JNDA2TmxHT1JNYnZ5ak9KVDNVTlA3T21iQ2k4YlpnaVBvZ3BWZXlFODJSUV83MmN4V1BCeXcwanMzMnFsMU5SN05KUEhlYXFKR3ZoeWc?oc=5",
+   "image": null,
+   "source": "Capmad",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-21T01:27:00.000Z",
+   "symbols": [],
    "status": "done",
    "tries": 1
   },
@@ -4294,20 +4308,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-03T16:51:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66123",
-   "title": "L'industrie du cacao ivoirien vaut 1 660 milliards FCFA : Qui contrôle les usines ?",
-   "summary": "La Côte d'Ivoire ne veut plus seulement être le premier producteur mondial de fèves de cacao. Elle entend égaleme...",
-   "url": "https://www.sikafinance.com/marches/l-industrie-du-cacao-ivoirien-vaut-1-660-milliards-fcfa-qui-controle-les-usines-_66123",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-12-03T16:42:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
