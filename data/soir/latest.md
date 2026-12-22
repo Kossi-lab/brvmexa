@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 22 décembre 2026
 
-> Script généré automatiquement le 2026-12-22 à 09:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (429 mots).
+> Script généré automatiquement le 2026-12-22 à 09:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (425 mots).
 
 ## 0:00 · Générique
 
@@ -29,8 +29,8 @@ La 51e semaine de cotation à la BRVM confirme une tendance baissière globale. 
 Cette tendance baissière touche également l'indice BRVM-30, qui suit une trajectoire similaire. Ce mouvement de repli reflète une prudence accrue des investisseurs sur le marché financier de l'UEMOA en cette fin d'année.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Sénégal : Le FMI valide un programme de 2,2 milliards de dollars. Le Sénégal a officialisé un partenariat triennal avec le FMI, incluant un premier décaissement immédiat de 371 millions de dollars pour soutenir ses finances publiques.
 Côte d’Ivoire : la filière cacao innove avec le mécanisme de financement climatique de la BAD. Le projet « Cocoa Livelihood Resilience » devient la première initiative ivoirienne enregistrée au sein du mécanisme de la BAD pour financer l'adaptation climatique via des certificats vérifiés.
-La BRVM célèbre ses 30 ans avec une stratégie tournée vers le secteur privé. À l'occasion de son trentième anniversaire, la Bourse régionale des valeurs mobilières affiche sa volonté de renforcer l'implication des acteurs privés au sein du marché financier ouest-africain.
 
 ## 3:15 · Le mot de la fin
 

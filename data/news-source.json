@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-22T09:30:29.022Z",
+ "updatedAt": "2026-12-22T09:45:36.280Z",
  "items": [
+  {
+   "id": "sika-66498",
+   "title": "Sénégal : Le partenariat avec le FMI validé avec un premier décaissement de 371 millions de dollars",
+   "summary": "Au terme de quatre heures de travaux ce lundi, 21 décembre 2026, le Sénégal et le Fonds monétaire international ont obt...",
+   "url": "https://www.sikafinance.com/marches/senegal-le-partenariat-avec-le-fmi-valide-avec-un-premier-decaissement-de-371-millions-de-dollars_66498",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-22T08:56:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66496",
    "title": "Côte d’Ivoire : La BAD ouvre une nouvelle voie de financement pour renforcer la résilience climatique de la filière cacao",
@@ -14,6 +28,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-wlw5cj",
+   "title": "Coris Bank International (CBIBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-22T07:23:24.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-xspwmg",
@@ -966,22 +996,6 @@
    "publishedAt": "2026-12-18T08:00:00.000Z",
    "symbols": [
     "BICC"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
-   "id": "gn-wlw5cj",
-   "title": "Coris Bank International (CBIBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "CBIBF"
    ],
    "status": "new",
    "tries": 0
@@ -4294,20 +4308,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-03T16:17:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-ydlc8p",
-   "title": "AFINHAB réussit la double cotation de son deuxième Social Bond à la BRVM et à la Bourse de Luxembourg, une première en Afrique de l’Ouest",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVUtJSDVGSE5rQ2lVS0ZUQlg5cUl4SWNsY0NrVGZhLS1fTDNHSkF0T1hRaXhIMmFBenZZa2RrUDNNVUd4OFEwaUoxTy1VemVJZHkybERsWENJd1ZxamRrTW94UDV6QTB2ZVAxLVMzNWJwNTE4YnBVQkJ5d3ZGcEctMkFNanFlVVNHVFlITFhmWktwbDR6T1lEQTI3TkZmRm5KWmpHRERvVWd3aWgtRXNSNHNuZmhFZUhMVWhMMmFTUlRXSkloTkxoSE9NcmY0bF9qamVVSmZBN3N2YW11OGFEY3BBVUZTUTJIOFhlcllOazJOT25pRWpQSzBjTk9xaW1KWWd4SmFpTUdYZw?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-03T15:08:07.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1

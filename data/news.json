@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T09:30:29.024Z",
+ "updatedAt": "2026-12-22T09:45:36.380Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66498",
+   "title": "Sénégal : Le FMI valide un programme de 2,2 milliards de dollars",
+   "summary": "Le Sénégal a officialisé un partenariat triennal avec le FMI, incluant un premier décaissement immédiat de 371 millions de dollars pour soutenir ses finances publiques.",
+   "body": [
+    "À l'issue de discussions tenues le 21 décembre 2026, le Sénégal a obtenu l'approbation du Fonds monétaire international pour un programme d'aide financière de 2,2 milliards de dollars sur trois ans. Ce partenariat, dans le cadre de la Facilité élargie de crédit, prévoit un premier versement de 371 millions de dollars avant la clôture de l'année, ainsi qu'un appui budgétaire global estimé à 3 milliards de dollars sur la période.",
+    "Cet accord fait suite à un processus de révision des comptes publics, marqué par une réévaluation de la dette de l'administration centrale, passée à 118,8 % du PIB fin 2024. Pour répondre aux exigences de transparence, Dakar a mis en place des réformes structurelles, notamment la centralisation de la gestion de la dette, le renforcement des contrôles budgétaires et l'adoption de la loi de finances rectificative 2026, qui porte le déficit à 7,6 % du PIB.",
+    "Le programme s'articule autour de quatre axes majeurs : l'assainissement des finances publiques, la transparence de la gestion, la promotion d'une croissance inclusive portée par le secteur privé et le rétablissement de la viabilité de la dette. Par ailleurs, le pays a initié un plan de traitement de sa dette impliquant ses différents créanciers, incluant les prêteurs bilatéraux, les banques commerciales et les détenteurs d'euro-obligations."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66498",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-22T08:56:00Z",
+   "writtenAt": "2026-12-22T09:45:36.279Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/senegal-le-partenariat-avec-le-fmi-valide-avec-un-premier-decaissement-de-371-millions-de-dollars_66498",
+    "title": "Sénégal : Le partenariat avec le FMI validé avec un premier décaissement de 371 millions de dollars"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66496",
@@ -3722,30 +3747,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/togo-apres-quatre-annees-de-croissance-superieure-a-6--la-banque-mondiale-appelle-a-accelerer-les-reformes_66309",
     "title": "Togo : Après quatre années de croissance supérieure à 6 %, la Banque mondiale appelle à accélérer les réformes"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66308",
-   "title": "Le Niger inaugure sa première exploitation aurifère industrielle à Dargol avec la Turquie",
-   "summary": "Le Niger a officiellement lancé l'exploitation industrielle du site aurifère de Dargol. Ce projet en partenariat avec la Turquie prévoit 100 millions de dollars de recettes pour l'État sur quatre ans.",
-   "body": [
-    "Le 10 décembre 2026, le Niger a franchi une étape majeure avec le lancement de sa première production industrielle d'or à Dargol, dans la région de Tillabéri. Piloté par la Niger Türkiye Mining Company (NTMC), ce projet repose sur une structure actionnariale composée à 70 % par la société turque MTA-IC et à 30 % par l'État nigérien. Le gisement dispose d'un potentiel estimé à 4,08 tonnes d'or extractible.",
-    "Ce partenariat stratégique ambitionne de générer près de 100 millions de dollars de revenus pour les finances publiques au cours des quatre premières années d'exploitation, via des taxes, redevances et dividendes. Sur le plan social, l'initiative prévoit la création de 450 emplois directs, dont 90 % sont destinés à la main-d'œuvre locale, marquant ainsi une transition significative vers une exploitation industrielle plus structurée par rapport à l'orpaillage traditionnel."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66308",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-12T11:20:00Z",
-   "writtenAt": "2026-12-12T12:45:19.590Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/niger-avec-la-turquie-le-pays-lance-sa-1ere-production-industrielle-dor-a-dargol-et-vise-pres-de-100-millions-usd-de-retombees_66308",
-    "title": "Niger : Avec la Turquie, le pays lance sa 1ère production industrielle d’or à Dargol et vise près de 100 millions USD de retombées"
    },
    "rewritten": true
   }
