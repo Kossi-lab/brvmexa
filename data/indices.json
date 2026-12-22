@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-22T11:45:23.265Z",
+ "updatedAt": "2026-12-22T11:48:15.443Z",
  "sessionDate": "2026-12-22",
- "sessionTime": "11:30",
+ "sessionTime": "11:45",
  "source": "brvm.org",
  "items": [
   {
@@ -9,8 +9,8 @@
    "name": "BRVM 30",
    "group": "main",
    "prevClose": 231.54,
-   "close": 233.01,
-   "change": 0.63,
+   "close": 232.06,
+   "change": 0.22,
    "ytd": 1.97
   },
   {
@@ -18,8 +18,8 @@
    "name": "BRVM Composite",
    "group": "main",
    "prevClose": 476.55,
-   "close": 479.05,
-   "change": 0.52,
+   "close": 477.19,
+   "change": 0.13,
    "ytd": 1.7
   },
   {
@@ -27,8 +27,8 @@
    "name": "BRVM Prestige",
    "group": "main",
    "prevClose": 179.38,
-   "close": 181.99,
-   "change": 1.46,
+   "close": 180.85,
+   "change": 0.82,
    "ytd": 1.47
   },
   {
@@ -36,8 +36,8 @@
    "name": "BRVM Principal",
    "group": "main",
    "prevClose": 323.37,
-   "close": 320.91,
-   "change": -0.76,
+   "close": 320.77,
+   "change": -0.8,
    "ytd": 0.78
   },
   {
@@ -45,8 +45,8 @@
    "name": "BRVM Consommation de Base",
    "group": "main",
    "prevClose": 245.13,
-   "close": 244.11,
-   "change": -0.42,
+   "close": 243.36,
+   "change": -0.72,
    "ytd": 1.51
   },
   {
@@ -54,8 +54,8 @@
    "name": "BRVM Consommation Discrétionnaire",
    "group": "main",
    "prevClose": 155.39,
-   "close": 154.21,
-   "change": -0.76,
+   "close": 154.67,
+   "change": -0.46,
    "ytd": -0.87
   },
   {
@@ -63,8 +63,8 @@
    "name": "BRVM Énergie",
    "group": "main",
    "prevClose": 150.44,
-   "close": 150.9,
-   "change": 0.31,
+   "close": 151.01,
+   "change": 0.38,
    "ytd": -0.11
   },
   {
@@ -72,8 +72,8 @@
    "name": "BRVM Industriels",
    "group": "main",
    "prevClose": 171.75,
-   "close": 164.54,
-   "change": -4.2,
+   "close": 164.66,
+   "change": -4.13,
    "ytd": 0.12
   },
   {
@@ -81,8 +81,8 @@
    "name": "BRVM Services Financiers",
    "group": "main",
    "prevClose": 209.37,
-   "close": 209.51,
-   "change": 0.07,
+   "close": 209.12,
+   "change": -0.12,
    "ytd": 0.56
   },
   {
@@ -99,8 +99,8 @@
    "name": "BRVM Télécommunications",
    "group": "main",
    "prevClose": 137.53,
-   "close": 139.81,
-   "change": 1.66,
+   "close": 138.78,
+   "change": 0.91,
    "ytd": 3.44
   },
   {
@@ -108,8 +108,8 @@
    "name": "BRVM Composite Total Return",
    "group": "total_return",
    "prevClose": 192.04,
-   "close": 193.05,
-   "change": 0.53,
+   "close": 192.3,
+   "change": 0.14,
    "ytd": 1.7
   }
  ]
