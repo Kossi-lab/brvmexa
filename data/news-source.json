@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T10:45:32.298Z",
+ "updatedAt": "2026-12-22T11:02:02.183Z",
  "items": [
   {
    "id": "sika-66500",
@@ -12,6 +12,22 @@
    "premium": false,
    "publishedAt": "2026-12-22T10:26:00Z",
    "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1kmodvn",
+   "title": "BRVM : Orange Côte d’Ivoire affiche une performance de plus de 100 % depuis son introduction en Bourse",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkNPODViYXFLaExldm5JVkxGV1hGcjdkQ21kRTdHeXFmRzAxbXdaTUtWbTJyN016a0pOeGpiSktYQTMxeHlKVHJUMHNaWUd3QUFiY3NHQkFvUW9EaVU1V2hUWlFNY3RlQWpZWWxVbzQtZ2dqMmEzMEZUc0xhdVB4ZDZPd2RVSk1udE1panJEakgySkhhSTVYZXkwOEJibnNiQ2FlbkZhNGZuQW5EXzBhWUlvdTVPZw?oc=5",
+   "image": null,
+   "source": "RTI info",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-22T09:54:16.000Z",
+   "symbols": [
+    "ORAC"
+   ],
    "status": "done",
    "tries": 1
   },
@@ -4293,22 +4309,6 @@
    "premium": true,
    "publishedAt": "2026-12-03T16:42:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66122",
-   "title": "BRVM : L'élan haussier se prolonge sous l'impulsion de Sonatel",
-   "summary": "Le courant acheteur reste porteur à la BRVM ce jeudi 3 décembre, inscrivant la séance dans le sillage de l'embellie obs...",
-   "url": "https://www.sikafinance.com/marches/brvm-l-elan-haussier-se-prolonge-sous-l-impulsion-de-sonatel_66122",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-03T16:32:00Z",
-   "symbols": [
-    "SNTS"
-   ],
    "status": "done",
    "tries": 1
   }

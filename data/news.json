@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T10:45:32.301Z",
+ "updatedAt": "2026-12-22T11:02:02.186Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -57,6 +57,32 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/togo-70-milliards-fcfa-de-la-banque-mondiale-et-un-mecanisme-innovant-pour-reduire-le-cout-de-la-dette-et-financer-lelectricite_66500",
     "title": "Togo : 70 milliards FCFA de la Banque mondiale et un mécanisme innovant pour réduire le coût de la dette et financer l’électricité"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-1kmodvn",
+   "title": "Orange Côte d'Ivoire double sa valeur boursière depuis son introduction",
+   "summary": "L'action Orange Côte d'Ivoire franchit le cap des 100 % de progression depuis son arrivée sur le marché financier régional.",
+   "body": [
+    "Depuis son premier jour de cotation à la Bourse Régionale des Valeurs Mobilières, le titre Orange Côte d'Ivoire a vu sa valeur croître de manière spectaculaire.",
+    "Cette progression remarquable, enregistrée ce 22 décembre 2026, illustre la solide trajectoire de l'entreprise sur le marché financier de l'UEMOA."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1kmodvn",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-22T09:54:16.000Z",
+   "writtenAt": "2026-12-22T11:02:02.181Z",
+   "symbols": [
+    "ORAC"
+   ],
+   "origin": {
+    "name": "RTI info",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkNPODViYXFLaExldm5JVkxGV1hGcjdkQ21kRTdHeXFmRzAxbXdaTUtWbTJyN016a0pOeGpiSktYQTMxeHlKVHJUMHNaWUd3QUFiY3NHQkFvUW9EaVU1V2hUWlFNY3RlQWpZWWxVbzQtZ2dqMmEzMEZUc0xhdVB4ZDZPd2RVSk1udE1panJEakgySkhhSTVYZXkwOEJibnNiQ2FlbkZhNGZuQW5EXzBhWUlvdTVPZw?oc=5",
+    "title": "BRVM : Orange Côte d’Ivoire affiche une performance de plus de 100 % depuis son introduction en Bourse"
    },
    "rewritten": true
   },
@@ -3722,30 +3748,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/e-commerce-ivoirien-un-marche-de-248-milliards-fcfa-face-au-defi-de-la-maturite_66313",
     "title": "E-commerce ivoirien : un marché de 248 milliards FCFA face au défi de la maturité"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66311",
-   "title": "Ghana : Une croissance économique robuste qui dépasse les prévisions gouvernementales",
-   "summary": "Avec une progression de 6,4% sur les neuf premiers mois de 2026, le Ghana est en bonne voie pour surpasser son objectif annuel de 5,7%, soutenu par les secteurs des services et de l'industrie.",
-   "body": [
-    "L'économie ghanéenne a enregistré une accélération notable au troisième trimestre 2026, avec une hausse du PIB de 6,9% en glissement annuel. Cette dynamique, portée par les services (+9%) et l'industrie (+5,7%), porte la croissance moyenne à 6,4% sur les trois premiers trimestres. Ces chiffres, communiqués le 9 décembre par le statisticien Alhassan Iddrisu, placent le pays dans une position favorable pour excéder l'objectif budgétaire initial de 5,7%.",
-    "Pour soutenir cette tendance et viser une croissance de 8%, le gouvernement a lancé le « Programme pour la nouvelle économie ». Ce plan quadriennal prévoit de mobiliser 10 milliards de dollars d'investissements dans des secteurs clés tels que l'agroalimentaire, les infrastructures, le textile et l'industrie pharmaceutique. L'enjeu pour Accra est désormais de transformer ces ressources naturelles et ces investissements en une croissance durable, créatrice d'emplois et axée sur la transformation locale."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66311",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-12T17:44:00Z",
-   "writtenAt": "2026-12-12T18:00:21.231Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/ghana-avec-une-croissance-de-6-4-sur-9-mois-le-pays-pourrait-depasser-son-objectif-de-5-7-a-fin-2026_66311",
-    "title": "Ghana : Avec une croissance de 6,4% sur 9 mois, le pays pourrait dépasser son objectif de 5,7% à fin 2026"
    },
    "rewritten": true
   }
