@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-22T14:45:28.653Z",
+ "updatedAt": "2026-12-22T14:46:09.677Z",
  "sessionDate": "2026-12-22",
  "sessionTime": "14:30",
  "source": "brvm.org",
  "transactionsValue": 1876231025,
  "capitalisationActions": 18797892616556,
  "capitalisationBonds": 13568232862892,
- "advancing": 20,
- "declining": 19,
+ "advancing": 19,
+ "declining": 20,
  "unchanged": 9,
- "totalVolume": 1515218,
+ "totalVolume": 1517172,
  "gainers": [
   {
    "symbol": "UNLC",
@@ -63,6 +63,13 @@
    "volume": 2830
   },
   {
+   "symbol": "SCRC",
+   "shortName": "Sucrivoire CI",
+   "close": 1260,
+   "change": -3.08,
+   "volume": 9065
+  },
+  {
    "symbol": "BNBC",
    "shortName": "Bernabé CI",
    "close": 1700,
@@ -75,13 +82,6 @@
    "close": 27500,
    "change": -2.31,
    "volume": 161
-  },
-  {
-   "symbol": "ETIT",
-   "shortName": "Ecobank Transnational (ETI)",
-   "close": 48,
-   "change": -2.04,
-   "volume": 1304294
   }
  ],
  "mostActive": [
