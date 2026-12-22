@@ -1,22 +1,29 @@
 {
- "updatedAt": "2026-12-22T12:00:26.239Z",
+ "updatedAt": "2026-12-22T12:03:46.806Z",
  "sessionDate": "2026-12-22",
- "sessionTime": "11:45",
+ "sessionTime": "12:01",
  "source": "brvm.org",
- "transactionsValue": 1208753318,
- "capitalisationActions": 18712868698288,
+ "transactionsValue": 1488149780,
+ "capitalisationActions": 18662168131594,
  "capitalisationBonds": 13567295795492,
- "advancing": 14,
- "declining": 19,
+ "advancing": 12,
+ "declining": 21,
  "unchanged": 15,
- "totalVolume": 200950,
+ "totalVolume": 1028115,
  "gainers": [
+  {
+   "symbol": "BOAM",
+   "shortName": "BOA Mali",
+   "close": 5450,
+   "change": 2.83,
+   "volume": 6606
+  },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
    "close": 7200,
    "change": 2.78,
-   "volume": 16731
+   "volume": 16961
   },
   {
    "symbol": "LNBB",
@@ -37,23 +44,16 @@
    "shortName": "Orange Côte d’Ivoire",
    "close": 20100,
    "change": 2.03,
-   "volume": 629
-  },
-  {
-   "symbol": "BOAM",
-   "shortName": "BOA Mali",
-   "close": 5405,
-   "change": 1.98,
-   "volume": 6433
+   "volume": 637
   }
  ],
  "losers": [
   {
-   "symbol": "FTSC",
-   "shortName": "Filtisac CI",
-   "close": 1365,
-   "change": -7.14,
-   "volume": 1120
+   "symbol": "PRSC",
+   "shortName": "Tractafric Motors CI",
+   "close": 3385,
+   "change": -7.39,
+   "volume": 16
   },
   {
    "symbol": "STAC",
@@ -63,6 +63,13 @@
    "volume": 228
   },
   {
+   "symbol": "SDSC",
+   "shortName": "Africa Global Logistics CI",
+   "close": 2000,
+   "change": -6.32,
+   "volume": 4294
+  },
+  {
    "symbol": "NEIC",
    "shortName": "NEI-CEDA CI",
    "close": 1600,
@@ -70,55 +77,48 @@
    "volume": 397
   },
   {
-   "symbol": "SDCC",
-   "shortName": "SODECI",
-   "close": 10605,
-   "change": -5.31,
-   "volume": 43
-  },
-  {
-   "symbol": "SDSC",
-   "shortName": "Africa Global Logistics CI",
-   "close": 2025,
-   "change": -5.15,
-   "volume": 894
+   "symbol": "FTSC",
+   "shortName": "Filtisac CI",
+   "close": 1400,
+   "change": -4.76,
+   "volume": 1133
   }
  ],
  "mostActive": [
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 37000,
-   "change": -0.24,
-   "volume": 5867
+   "close": 36990,
+   "change": -0.27,
+   "volume": 5904
+  },
+  {
+   "symbol": "BICB",
+   "shortName": "BIIC Bénin",
+   "close": 7000,
+   "change": 0.07,
+   "volume": 30917
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
    "close": 7200,
    "change": 2.78,
-   "volume": 16731
+   "volume": 16961
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3995,
-   "change": 0.13,
-   "volume": 20304
+   "close": 3985,
+   "change": -0.13,
+   "volume": 21317
   },
   {
-   "symbol": "BOAM",
-   "shortName": "BOA Mali",
-   "close": 5405,
-   "change": 1.98,
-   "volume": 6433
-  },
-  {
-   "symbol": "CIEC",
-   "shortName": "CIE Côte d’Ivoire",
-   "close": 4000,
-   "change": 0,
-   "volume": 7327
+   "symbol": "ETIT",
+   "shortName": "Ecobank Transnational (ETI)",
+   "close": 47,
+   "change": -4.08,
+   "volume": 885933
   }
  ]
 }
