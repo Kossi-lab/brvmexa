@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T14:45:37.429Z",
+ "updatedAt": "2026-12-22T15:01:08.385Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66504",
+   "title": "La Côte d'Ivoire élargit sa coopération financière avec le Fonds saoudien",
+   "summary": "Abidjan souhaite diversifier ses partenariats avec le Fonds saoudien de développement pour financer des secteurs clés comme l'énergie et l'agriculture.",
+   "body": [
+    "Le ministre du Plan et du Développement, Dr Souleymane Diarrassouba, s'est entretenu avec Sultan bin Abdulrahman Al-Marshad, directeur général du Fonds saoudien de développement (FSD), afin d'accroître l'accès aux ressources concessionnelles. Ces échanges visaient à optimiser l'exécution des projets inscrits dans le Plan national de développement.",
+    "À cette occasion, le responsable du FSD a confirmé l'extension des domaines d'intervention de son institution en Côte d'Ivoire. Les investissements saoudiens pourront désormais se porter vers des secteurs porteurs tels que l'agriculture, l'énergie, le logement et le numérique.",
+    "Les deux personnalités ont également discuté des leviers permettant d'attirer davantage capitaux du monde arabe. Le climat des affaires, la sécurisation des investissements et le recours aux partenariats public-privé ont constitué les axes majeurs de cette rencontre, qui fait suite à de précédentes discussions tenues à Washington le 15 avril 2026."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66504",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-22T14:48:00Z",
+   "writtenAt": "2026-12-22T15:01:08.382Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-energie-agriculture-logement-et-numerique-les-nouveaux-secteurs-cibles-par-les-financements-saoudiens_66504",
+    "title": "Côte d’Ivoire : Énergie, agriculture, logement et numérique, les nouveaux secteurs ciblés par les financements saoudiens"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66503",
@@ -3724,30 +3749,6 @@
     "name": "Socialnetlink",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUndBUWRWZUJsSEJVVGZsY0wwYmdadnFTUmJFdlN3dWYyb1pvMUliU1RqaU1keGFTQ3R6cmdVUXgzV0ZjRW5hdzFtaE1qblFRRk8zc0tpbmhzVzhpazVNTFdZNUxsVGhEREwwX1JNc1QwM05tZE5udmV3Q09UNlNwREllaEd0TUNXbVpDMw?oc=5",
     "title": "BRVM : Brice Kouao analyse la baisse du marché dans le podcast Entrepreneur State Of Africa"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66317",
-   "title": "Le Bénin voit sa note souveraine relevée à BB- par l'agence Fitch Ratings",
-   "summary": "Fitch Ratings a rehaussé la note souveraine du Bénin à « BB- » avec une perspective stable, saluant la discipline budgétaire et les perspectives de croissance soutenues du pays.",
-   "body": [
-    "L'agence de notation Fitch Ratings a officiellement relevé la note souveraine à long terme du Bénin, passant de « B+ » à « BB- ». Cette décision, assortie d'une perspective stable, vient confirmer la trajectoire positive entamée en janvier dernier. Le pays intègre ainsi un cercle restreint d'États d'Afrique subsaharienne classés dans la catégorie « BB » par les trois agences de notation majeures, renforçant par la même occasion sa crédibilité financière et son attractivité auprès des investisseurs internationaux.",
-    "Cette amélioration repose sur des fondamentaux solides, notamment une croissance du PIB réel anticipée au-delà de 7 % jusqu'en 2028, portée par la diversification agricole, l'industrialisation et le secteur des services. Parallèlement, le Bénin maintient une discipline budgétaire rigoureuse, avec des déficits de 2,3 % du PIB en 2024 et 2,5 % en 2025, soit en dessous du plafond de 3 % de l'UEMOA. Enfin, la gestion de la dette publique, qui représentait 50 % du PIB fin 2025 avec une maturité moyenne supérieure à neuf ans, ainsi que l'amélioration prévue des comptes extérieurs, ont été des facteurs déterminants dans cette revalorisation."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66317",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-13T09:35:00Z",
-   "writtenAt": "2026-12-13T09:45:21.920Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/benin-fitch-ratings-releve-la-note-souveraine-du-pays-a-bb--une-consecration-des-performances-economiques_66317",
-    "title": "Bénin : Fitch Ratings relève la note souveraine du pays à ‘’BB-‘’, une consécration des performances économiques"
    },
    "rewritten": true
   }
