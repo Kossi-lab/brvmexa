@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 22 décembre 2026
 
-> Script généré automatiquement le 2026-12-22 à 12:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (579 mots).
+> Script généré automatiquement le 2026-12-22 à 13:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (569 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 22 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
-Société Ivoirienne de Banque signe la meilleure performance du jour.
+Au programme ce soir : une BRVM quasiment stable.
+TotalEnergies Marketing CI signe la meilleure performance du jour.
 Et à la une : BRVM : Servair Abidjan résiste à la correction du marché en fin d'année.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 476 points, en baisse de 0,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,04 %, et le BRVM Prestige en hausse de 0,8 %.
-Sur l’ensemble de la séance, 13 actions ont progressé, 23 ont reculé et 12 sont restées stables.
-Côté activité, environ 1,5 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,8 %, tandis que les Industriels ferme la marche, en baisse de 3,3 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 476 points, en baisse de 0,03 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,09 %, et le BRVM Prestige en hausse de 0,9 %.
+Sur l’ensemble de la séance, 15 actions ont progressé, 21 ont reculé et 12 sont restées stables.
+Côté activité, environ 1,6 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 1,3 %, tandis que les Services publics ferme la marche, en baisse de 3,0 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Société Ivoirienne de Banque gagne 2,8 % à 7 200 francs CFA.
-Suivent BOA Mali, en hausse de 2,0 %, et Servair Abidjan, en hausse de 1,8 %.
-En bas du tableau, Tractafric Motors CI cède 7,4 %, SETAO CI 7,0 % et NEI-CEDA CI 5,6 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 5 922 titres, à 36 990 francs CFA, en baisse de 0,3 %.
+Dans le haut du tableau, TotalEnergies Marketing CI gagne 4,9 % à 2 770 francs CFA.
+Suivent Société Ivoirienne de Banque, en hausse de 2,9 %, et BOA Mali, en hausse de 2,0 %.
+En bas du tableau, SETAO CI cède 7,0 %, SODECI 5,2 % et Filtisac CI 4,8 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 5 932 titres, à 36 995 francs CFA, en baisse de 0,3 %.
 
 ## 2:00 · L’actualité du jour
 
