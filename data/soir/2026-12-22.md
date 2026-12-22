@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 22 décembre 2026
 
-> Script généré automatiquement le 2026-12-22 à 13:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (567 mots).
+> Script généré automatiquement le 2026-12-22 à 13:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (570 mots).
 
 ## 0:00 · Générique
 
@@ -17,11 +17,11 @@ Et à la une : BRVM : Servair Abidjan résiste à la correction du marché en fi
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en hausse de 0,01 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,1 %, et le BRVM Prestige en hausse de 0,9 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en hausse de 0,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,04 %, et le BRVM Prestige en hausse de 0,8 %.
 Sur l’ensemble de la séance, 15 actions ont progressé, 20 ont reculé et 13 sont restées stables.
-Côté activité, environ 1,6 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,9 %, tandis que les Services publics ferme la marche, en baisse de 3,0 %.
+Côté activité, environ 1,7 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 1,0 %, tandis que les Services publics ferme la marche, en baisse de 2,7 %.
 
 ## 1:15 · Le palmarès
 
