@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T06:45:32.341Z",
+ "updatedAt": "2026-12-22T07:00:36.486Z",
  "items": [
   {
    "id": "gn-1tzn5ro",
@@ -301,6 +301,20 @@
    "symbols": [
     "NSBC"
    ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-zshjzt",
+   "title": "BRVM, Casablanca et Kigali scellent le « Pacte de l’épargne africaine » pour ouvrir les marchés aux entreprises",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLTJjUmFUekF4aFFXMkp1SG9KbnhKTGZ3U21sUE5IMUY2Ui1HY3UtdUpNUUY4Z1FyWDZIam84b1BOYm9hV1U2ZzM1cmYwUHhYa0NmNHJ5Skt5b2RYZU0wMm9tdUxwNTFNU2pVMWF4UTNua1VRQ0lid0x3ZUZaUlFTbUJwWW9JNDA2TmxHT1JNYnZ5ak9KVDNVTlA3T21iQ2k4YlpnaVBvZ3BWZXlFODJSUV83MmN4V1BCeXcwanMzMnFsMU5SN05KUEhlYXFKR3ZoeWc?oc=5",
+   "image": null,
+   "source": "Capmad",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-21T01:27:00.000Z",
+   "symbols": [],
    "status": "done",
    "tries": 1
   },
@@ -4294,20 +4308,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-03T10:59:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-oyz9ex",
-   "title": "9 infos des Bourses africaines : l'action Dangote Refinery perd 10% au lendemain de son introduction",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYnFocnNGbUwtMm80MG1ONWhfTW0yOGMwVzkzcTEySzdoVjg5WTBudlhILTZPS0JHemR2dDRNbVRiM1czVHBFMS15YVZWRExHWG42dEFyckFHa1N5bzl5bUJoY0VmUU1fZVFnS2JQWFJ2UkNxZFAxd3RwUFJXOEVReTFEX0kxNW9XZ2JVcDJRSzVuWlkyYzByOTdLQW1HMU5jVXdocHYyc1phdTJfQ1BBc2t5V0pHZ3hUcXQ3OVpnd0d1TTVzby1vY2NMcWJMZ21QbzN2Y1JR?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-03T10:08:36.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1

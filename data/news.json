@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T06:45:32.343Z",
+ "updatedAt": "2026-12-22T07:00:36.489Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -536,6 +536,30 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/trade-finance-nsia-banque-cote-d-ivoire-et-ci-export-sensibilisent-les-pme-aux-enjeux-de-la-securisation-du-commerce-international_66469",
     "title": "Trade Finance : NSIA Banque Côte d'Ivoire et CI-EXPORT sensibilisent les PME aux enjeux de la sécurisation du commerce international"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-zshjzt",
+   "title": "La BRVM, Casablanca et Kigali lancent le Pacte de l’épargne africaine",
+   "summary": "La Bourse régionale des valeurs mobilières s'associe aux places financières de Casablanca et de Kigali pour faciliter l'accès des entreprises aux marchés de capitaux.",
+   "body": [
+    "Le 21 décembre 2026, une alliance stratégique a été officialisée entre la BRVM, la Bourse de Casablanca et la Bourse de Kigali. Ce rapprochement, baptisé « Pacte de l’épargne africaine », vise à dynamiser l'écosystème financier du continent.",
+    "L'objectif principal de cette initiative est de simplifier les mécanismes permettant aux entreprises africaines de solliciter les marchés financiers pour financer leur développement. Ce partenariat marque une étape importante dans l'intégration des places boursières régionales."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-zshjzt",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-21T01:27:00.000Z",
+   "writtenAt": "2026-12-22T07:00:36.486Z",
+   "symbols": [],
+   "origin": {
+    "name": "Capmad",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLTJjUmFUekF4aFFXMkp1SG9KbnhKTGZ3U21sUE5IMUY2Ui1HY3UtdUpNUUY4Z1FyWDZIam84b1BOYm9hV1U2ZzM1cmYwUHhYa0NmNHJ5Skt5b2RYZU0wMm9tdUxwNTFNU2pVMWF4UTNua1VRQ0lid0x3ZUZaUlFTbUJwWW9JNDA2TmxHT1JNYnZ5ak9KVDNVTlA3T21iQ2k4YlpnaVBvZ3BWZXlFODJSUV83MmN4V1BCeXcwanMzMnFsMU5SN05KUEhlYXFKR3ZoeWc?oc=5",
+    "title": "BRVM, Casablanca et Kigali scellent le « Pacte de l’épargne africaine » pour ouvrir les marchés aux entreprises"
    },
    "rewritten": true
   },
@@ -3722,30 +3746,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-le-budget-2027-de-18-466-milliards-fcfa-obtient-le-quitus-du-senat_66304",
     "title": "Côte d’Ivoire : Le budget 2027 de 18 466 milliards FCFA obtient le quitus du Sénat"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66301",
-   "title": "Lancement du programme WALI & MASSEKA BAMARA pour soutenir l'entrepreneuriat en Centrafrique",
-   "summary": "Le gouvernement centrafricain et ses partenaires lancent une initiative de 65 millions de dollars pour accompagner 20 000 entrepreneurs et financer 2 000 entreprises sur cinq ans.",
-   "body": [
-    "En marge de la 7e édition du Forum international du leadership féminin à Abidjan, un partenariat stratégique a été scellé le 10 décembre. Le gouvernement centrafricain, la Fondation SEPHIS, ONU Femmes et la FAFECA ont officialisé le programme « WALI & MASSEKA BAMARA ». Ce projet quinquennal vise à soutenir 20 000 femmes et jeunes entrepreneurs, dont 60 % de femmes, avec pour objectif la création de 80 000 emplois directs et indirects.",
-    "Doté d'une enveloppe prévisionnelle de 65 millions de dollars, ce dispositif ambitionne de lever les freins au développement des PME locales. Il prévoit la création d'un fonds d'investissement, des services d'incubation, ainsi que des infrastructures de conditionnement pour renforcer la compétitivité des filières agricoles. La réussite de cette initiative reposera sur la mobilisation conjointe de fonds publics, privés et de partenaires techniques pour concrétiser ces ambitions économiques."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66301",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-11T17:03:00Z",
-   "writtenAt": "2026-12-11T17:15:25.078Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-la-fondation-sephis-onu-femmes-et-la-fafeca-sallient-pour-accompagner-20-000-femmes-et-jeunes-entrepreneurs-centrafricains_66301",
-    "title": "Côte d’Ivoire : La Fondation SEPHIS, ONU Femmes et la FAFECA s’allient pour accompagner 20 000 femmes et jeunes entrepreneurs centrafricains"
    },
    "rewritten": true
   }
