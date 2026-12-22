@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 22 décembre 2026
 
-> Script généré automatiquement le 2026-12-22 à 09:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (425 mots).
+> Script généré automatiquement le 2026-12-22 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (554 mots).
 
 ## 0:00 · Générique
 
@@ -11,16 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 22 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
+SMB CI signe la meilleure performance du jour.
 Et à la une : BRVM : Servair Abidjan résiste à la correction du marché en fin d'année.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, stable.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
-Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en hausse de 0,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige en hausse de 0,3 %.
+Sur l’ensemble de la séance, 9 actions ont progressé, 6 ont reculé et 33 sont restées stables.
+Côté activité, environ 56 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 0,9 %, tandis que les Industriels ferme la marche, en baisse de 0,1 %.
 
 ## 1:15 · Le palmarès
+
+Dans le haut du tableau, SMB CI gagne 1,7 % à 17 500 francs CFA.
+Suivent Ecobank Côte d’Ivoire, en hausse de 1,5 %, et BIIC Bénin, en hausse de 1,4 %.
+En bas du tableau, Filtisac CI cède 1,4 %, NEI-CEDA CI 0,6 % et BOA Côte d’Ivoire 0,5 %.
+La valeur la plus échangée du jour est Sonatel, avec 3 727 titres, à 3 990 francs CFA, stable.
 
 ## 2:00 · L’actualité du jour
 
