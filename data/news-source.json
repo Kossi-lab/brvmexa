@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-22T14:00:39.004Z",
+ "updatedAt": "2026-12-22T14:15:29.661Z",
  "items": [
+  {
+   "id": "sika-66503",
+   "title": "Nigeria : Deux opérateurs télécoms héritent de fréquences dormantes pour désengorger la 4G",
+   "summary": "Face à une consommation de données en hausse de 35,7% en un an, le régulateur nigérian autorise, à titre provisoire, le...",
+   "url": "https://www.sikafinance.com/marches/nigeria-deux-operateurs-telecoms-heritent-de-frequences-dormantes-pour-desengorger-la-4g_66503",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-22T14:04:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66501",
    "title": "Transferts d'argent à l'international : Près de 17% de frais au Bénin, environ 4,5% en Côte d'Ivoire et au Sénégal",
@@ -4295,20 +4309,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-xziv2a",
-   "title": "AFINHAB réussit la double cotation de son 2e Social Bond à la BRVM et à la Bourse de Luxembourg",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX1pYUmxEQWFQT3N2cXBlQWF1SG9rZVZqS2JjeGtPN05SczFrMGpvTkxCWHRZQWJjR0tuR09icDVtWXNHeHVCTExXaFhPem80MWM2Mi1qWXozZ3F4c0taUDVqR2tSYmdnSmdqbzdxV0ZJZGtxalZLYTlEbXF6SzBKREZuNXRzOHlWT3Vla2lNZUJ3bmFTeTR4dmtDSXgtcTAwc19FMHhIT0VyX2ZIRnFpM0xIWlFoMmxuSXg5SXB6UnRTNkx6TTJ5amlncnZ4dzRnUDJfZVlzVDRXSUE5TW1wNUdaQ3dkckxmWEhv?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-01T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }

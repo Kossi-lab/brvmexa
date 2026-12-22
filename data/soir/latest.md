@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 22 décembre 2026
 
-> Script généré automatiquement le 2026-12-22 à 14:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (571 mots).
+> Script généré automatiquement le 2026-12-22 à 14:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (564 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : BRVM : Servair Abidjan résiste à la correction du marché en fi
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en hausse de 0,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,5 %, et le BRVM Prestige en hausse de 1,3 %.
-Sur l’ensemble de la séance, 18 actions ont progressé, 18 ont reculé et 12 sont restées stables.
-Côté activité, environ 1,7 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 1,0 %, tandis que les Services publics ferme la marche, en baisse de 2,7 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en hausse de 0,4 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,4 %, et le BRVM Prestige en hausse de 1,1 %.
+Sur l’ensemble de la séance, 19 actions ont progressé, 18 ont reculé et 11 sont restées stables.
+Côté activité, environ 1,8 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Industriels, en hausse de 2,3 %, tandis que les Services publics ferme la marche, en baisse de 1,1 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Unilever CI gagne 7,5 % à 44 745 francs CFA.
-Suivent Ecobank Côte d’Ivoire, en hausse de 5,0 %, et Société Ivoirienne de Banque, en hausse de 2,7 %.
-En bas du tableau, SETAO CI cède 7,0 %, NEI-CEDA CI 5,6 % et SODECI 5,2 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 6 352 titres, à 37 145 francs CFA, en hausse de 0,2 %.
+Suivent Africa Global Logistics CI, en hausse de 5,4 %, et Ecobank Côte d’Ivoire, en hausse de 5,0 %.
+En bas du tableau, NEI-CEDA CI cède 5,6 %, Filtisac CI 4,8 % et Bernabé CI 2,6 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 6 394 titres, à 37 145 francs CFA, en hausse de 0,2 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ La 51e semaine de cotation à la BRVM confirme une tendance baissière globale. 
 Cette tendance baissière touche également l'indice BRVM-30, qui suit une trajectoire similaire. Ce mouvement de repli reflète une prudence accrue des investisseurs sur le marché financier de l'UEMOA en cette fin d'année.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Nigeria : réattribution de fréquences télécoms pour soutenir la demande en données. Le régulateur nigérian autorise le transfert temporaire de fréquences inutilisées vers Airtel et MTN afin de désengorger les réseaux 4G face à une forte croissance de la consommation de données.
 Disparités des coûts de transfert d'argent en Afrique de l'Ouest. Une étude du FMI souligne des écarts significatifs dans les frais de transfert d'argent à l'international au sein de l'espace ouest-africain, allant de 4,5 % au Sénégal à 17 % au Bénin.
-Le Togo mobilise 70 milliards FCFA via un mécanisme innovant de refinancement de sa dette. Le Togo a obtenu un financement de 70,2 milliards FCFA de la Banque mondiale, couplé à un mécanisme de conversion de dette pour stimuler l'accès à l'électricité et alléger les charges financières publiques.
 
 ## 3:15 · Le mot de la fin
 

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T14:00:39.007Z",
+ "updatedAt": "2026-12-22T14:15:29.663Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66503",
+   "title": "Nigeria : réattribution de fréquences télécoms pour soutenir la demande en données",
+   "summary": "Le régulateur nigérian autorise le transfert temporaire de fréquences inutilisées vers Airtel et MTN afin de désengorger les réseaux 4G face à une forte croissance de la consommation de données.",
+   "body": [
+    "La Commission nigériane des communications (NCC) a validé, ce lundi, le transfert provisoire de droits de fréquences inexploitées. Dans le cadre de cette opération, Airtel Nigeria récupère les droits de NATCOM, tandis que MTN Nigeria obtient ceux de Mafab Communications, pour la durée restante de leurs baux respectifs. Cette décision vise à optimiser l'utilisation des ressources radio pour améliorer la qualité des services de téléphonie et d'Internet.",
+    "Cette mesure répond à une hausse de 35,7 % de la consommation de données sur un an, atteignant 13,25 millions de téraoctets en 2025. Avec une saturation des fréquences 4G, le régulateur souhaite éviter que ces ressources ne restent inutilisées. Si cette réaffectation s'inscrit dans le plan 2026-2030, la NCC souligne que des investissements accrus dans la 5G et la fibre optique demeurent nécessaires pour accompagner la demande future, tout en veillant au maintien de la concurrence sur le marché."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66503",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-22T14:04:00Z",
+   "writtenAt": "2026-12-22T14:15:29.660Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/nigeria-deux-operateurs-telecoms-heritent-de-frequences-dormantes-pour-desengorger-la-4g_66503",
+    "title": "Nigeria : Deux opérateurs télécoms héritent de fréquences dormantes pour désengorger la 4G"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66501",
@@ -3724,30 +3748,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/benin-fitch-ratings-releve-la-note-souveraine-du-pays-a-bb--une-consecration-des-performances-economiques_66317",
     "title": "Bénin : Fitch Ratings relève la note souveraine du pays à ‘’BB-‘’, une consécration des performances économiques"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66314",
-   "title": "Nigeria : La SFI appelle à mobiliser les capitaux privés pour soutenir les PME",
-   "summary": "Face à un déficit de financement de 100 milliards de dollars pour les PME nigérianes, la Société financière internationale préconise une implication accrue du secteur privé pour stimuler l'emploi et la croissance.",
-   "body": [
-    "Le Nigeria fait face à un besoin de financement massif de 100 milliards de dollars (environ 58 076 milliards FCFA) pour ses petites et moyennes entreprises. Alors que ces structures génèrent près de 80% des emplois du pays, seulement 5% d'entre elles parviennent à obtenir un crédit commercial. Le 10 décembre dernier, Olivier Buyoya, responsable de la SFI pour le Nigeria et l'Afrique centrale, a souligné l'urgence de mobiliser les investissements privés, notamment via les fonds de pension, pour répondre aux besoins d'une population active en forte croissance.",
-    "Pour pallier ces carences, la SFI mise sur des initiatives ciblées comme « Mission 300 » et le programme DARES, visant à améliorer l'accès à l'énergie, ainsi que sur la plateforme AgriConnect pour dynamiser le secteur agricole. Depuis 2021, le Groupe de la Banque mondiale a déjà injecté 14 milliards de dollars dans l'économie nigériane. Ces investissements, tels que ceux réalisés dans InfraCredit ou IHS Towers, illustrent une stratégie visant à attirer des financements complémentaires pour renforcer les infrastructures et la compétitivité des entreprises locales."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66314",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-12T18:44:00Z",
-   "writtenAt": "2026-12-12T19:00:29.442Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/nigeria-face-a-un-deficit-de-financement-de-100-milliards-usd-des-pme-la-sfi-appelle-a-une-mobilisation-accrue-des-capitaux-prives_66314",
-    "title": "Nigeria : Face à un déficit de financement de 100 milliards USD des PME, la SFI appelle à une mobilisation accrue des capitaux privés"
    },
    "rewritten": true
   }
