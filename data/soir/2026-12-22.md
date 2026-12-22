@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 22 décembre 2026
 
-> Script généré automatiquement le 2026-12-22 à 17:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (540 mots).
+> Script généré automatiquement le 2026-12-22 à 17:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (533 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La 51e semaine de cotation à la BRVM confirme une tendance baissière globale. 
 Cette tendance baissière touche également l'indice BRVM-30, qui suit une trajectoire similaire. Ce mouvement de repli reflète une prudence accrue des investisseurs sur le marché financier de l'UEMOA en cette fin d'année.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Le Burkina Faso obtient 130 millions d'euros pour sécuriser ses importations pétrolières. La SONABHY bénéficie d'un financement de 130 millions d'euros de l'ITFC pour garantir l'approvisionnement énergétique du pays et soutenir ses secteurs économiques clés.
 La Côte d'Ivoire élargit sa coopération financière avec le Fonds saoudien. Abidjan souhaite diversifier ses partenariats avec le Fonds saoudien de développement pour financer des secteurs clés comme l'énergie et l'agriculture.
-Nigeria : réattribution de fréquences télécoms pour soutenir la demande en données. Le régulateur nigérian autorise le transfert temporaire de fréquences inutilisées vers Airtel et MTN afin de désengorger les réseaux 4G face à une forte croissance de la consommation de données.
 
 ## 3:15 · Le mot de la fin
 

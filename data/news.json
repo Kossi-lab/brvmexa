@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T17:00:35.263Z",
+ "updatedAt": "2026-12-22T17:15:32.967Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66506",
+   "title": "Le Burkina Faso obtient 130 millions d'euros pour sécuriser ses importations pétrolières",
+   "summary": "La SONABHY bénéficie d'un financement de 130 millions d'euros de l'ITFC pour garantir l'approvisionnement énergétique du pays et soutenir ses secteurs économiques clés.",
+   "body": [
+    "La Société internationale islamique de financement du commerce (ITFC) a validé une enveloppe de 130 millions d'euros en faveur du Burkina Faso. Cette ressource, gérée par la Société nationale burkinabè d'hydrocarbures (SONABHY), est dédiée à l'importation de produits pétroliers raffinés. L'objectif est de stabiliser l'accès à l'énergie pour l'industrie, les transports, l'agriculture et la production d'électricité, tout en renforçant la résilience du pays face aux aléas des circuits d'approvisionnement.",
+    "Cette opération s'inscrit dans un accord quinquennal de un milliard de dollars signé en juin 2026 entre l'État burkinabè et l'ITFC pour la période 2026-2030. En plus de soutenir l'économie nationale, ce projet favorise les échanges régionaux via les corridors du Togo et de la Côte d'Ivoire. Avec ce nouvel apport, le montant total des financements accordés par l'institution au Burkina Faso atteint désormais 3,7 milliards de dollars."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66506",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-22T16:47:00Z",
+   "writtenAt": "2026-12-22T17:15:32.965Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/burkina-faso-litfc-accorde-130-millions-deuros-pour-securiser-lapprovisionnement-en-produits-petroliers_66506",
+    "title": "Burkina Faso : L’ITFC accorde 130 millions d’euros pour sécuriser l’approvisionnement en produits pétroliers"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66505",
@@ -3735,30 +3759,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-avec-un-investissement-pouvant-atteindre-223-milliards-fcfa-bouake-ambitionne-de-devenir-un-hub-logistique-ouest-africain_66320",
     "title": "Côte d’Ivoire : Avec un investissement pouvant atteindre 223 milliards FCFA, Bouaké ambitionne de devenir un hub logistique ouest-africain"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1e8bphq",
-   "title": "BRVM Academy : la Bourse régionale renforce son engagement dans la formation",
-   "summary": "La Bourse régionale des valeurs mobilières lance une initiative pédagogique baptisée BRVM Academy pour favoriser l'apprentissage des mécanismes boursiers.",
-   "body": [
-    "Dans une démarche visant à accroître les compétences sur le marché financier, la Bourse régionale des valeurs mobilières a officiellement inauguré son programme BRVM Academy.",
-    "Ce projet, rendu public le 14 décembre 2026, illustre la volonté de l'institution de miser sur l'éducation financière pour accompagner le développement de ses activités."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1e8bphq",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-14T00:05:08.000Z",
-   "writtenAt": "2026-12-14T00:15:23.696Z",
-   "symbols": [],
-   "origin": {
-    "name": "Afrimag",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCcjZjd3BmT3RIT0NlMnkwX1NFOGJxRGpZcFlhUkd1Z05oMFlxVXBsT3hTa2JpQnpsTDRJLTA5SnFUNGFPT0dEU2xJNVBLXzV5UlhMUmE0YXVidExQdUdmaWF1dzJZWVFxWDBUam5Qa0s4R0o4?oc=5",
-    "title": "BRVM Academy : la Bourse régionale mise sur la formation"
    },
    "rewritten": true
   }
