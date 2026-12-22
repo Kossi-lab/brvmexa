@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 22 décembre 2026
 
-> Script généré automatiquement le 2026-12-22 à 11:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (569 mots).
+> Script généré automatiquement le 2026-12-22 à 12:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (572 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 22 décembre 2026.
-Au programme ce soir : une BRVM en hausse.
-Orange Côte d’Ivoire signe la meilleure performance du jour.
+Au programme ce soir : une BRVM quasiment stable.
+Société Ivoirienne de Banque signe la meilleure performance du jour.
 Et à la une : BRVM : Servair Abidjan résiste à la correction du marché en fin d'année.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en hausse de 0,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,6 %, et le BRVM Prestige en hausse de 1,5 %.
-Sur l’ensemble de la séance, 12 actions ont progressé, 18 ont reculé et 18 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en hausse de 0,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige en hausse de 0,8 %.
+Sur l’ensemble de la séance, 14 actions ont progressé, 19 ont reculé et 15 sont restées stables.
 Côté activité, environ 1,2 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 1,7 %, tandis que les Industriels ferme la marche, en baisse de 4,2 %.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,9 %, tandis que les Industriels ferme la marche, en baisse de 4,1 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Orange Côte d’Ivoire gagne 4,0 % à 20 490 francs CFA.
-Suivent Ecobank Côte d’Ivoire, en hausse de 3,3 %, et BOA Niger, en hausse de 2,4 %.
+Dans le haut du tableau, Société Ivoirienne de Banque gagne 2,8 % à 7 200 francs CFA.
+Suivent Loterie Nationale du Bénin, en hausse de 2,7 %, et SMB CI, en hausse de 2,6 %.
 En bas du tableau, Filtisac CI cède 7,1 %, SETAO CI 7,0 % et NEI-CEDA CI 5,6 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 5 295 titres, à 37 145 francs CFA, en hausse de 0,2 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 5 867 titres, à 37 000 francs CFA, en baisse de 0,2 %.
 
 ## 2:00 · L’actualité du jour
 
