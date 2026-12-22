@@ -1,7 +1,7 @@
-# BRVMexa Soir — lundi 21 décembre 2026
+# BRVMexa Soir — mardi 22 décembre 2026
 
-> Script généré automatiquement le 2026-12-22 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (484 mots).
+> Script généré automatiquement le 2026-12-22 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (429 mots).
 
 ## 0:00 · Générique
 
@@ -9,36 +9,32 @@
 
 ## 0:10 · Les titres
 
-Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 21 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
-Africa Global Logistics CI signe la meilleure performance du jour.
-Et dans l’actualité : Côte d’Ivoire : la filière cacao innove avec le mécanisme de financement climatique de la BAD.
+Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 22 décembre 2026.
+Au programme ce soir : une BRVM quasiment stable.
+Et à la une : BRVM : Servair Abidjan résiste à la correction du marché en fin d'année.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en baisse de 0,07 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,1 %, et le BRVM Prestige en baisse de 0,3 %.
-Sur l’ensemble de la séance, 11 actions ont progressé, 27 ont reculé et 10 sont restées stables.
-Côté activité, environ 5,2 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Industriels, en hausse de 2,6 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 1,3 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, stable.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
+Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Africa Global Logistics CI gagne 6,2 % à 2 135 francs CFA.
-Suivent Ecobank Transnational (ETI), en hausse de 4,3 %, et BICI Côte d’Ivoire, en hausse de 2,4 %.
-En bas du tableau, Erium CI cède 5,7 %, Tractafric Motors CI 4,9 % et Loterie Nationale du Bénin 4,0 %.
-La valeur la plus échangée du jour est Sonatel, avec 43 834 titres, à 3 990 francs CFA, en baisse de 0,3 %.
-
 ## 2:00 · L’actualité du jour
 
-Dans l’actualité du jour :
+Notre sujet principal ce soir : BRVM : Servair Abidjan résiste à la correction du marché en fin d'année.
+La 51e semaine de cotation à la BRVM confirme une tendance baissière globale. Dans ce climat de repli, Servair Abidjan se distingue par une dynamique positive, tandis qu'Alios Finance CI et AGL CI subissent la pression des investisseurs.
+Cette tendance baissière touche également l'indice BRVM-30, qui suit une trajectoire similaire. Ce mouvement de repli reflète une prudence accrue des investisseurs sur le marché financier de l'UEMOA en cette fin d'année.
+Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
+En bref :
 Côte d’Ivoire : la filière cacao innove avec le mécanisme de financement climatique de la BAD. Le projet « Cocoa Livelihood Resilience » devient la première initiative ivoirienne enregistrée au sein du mécanisme de la BAD pour financer l'adaptation climatique via des certificats vérifiés.
-Bilan boursier 2026 : les entreprises en vue sur les places d'Abidjan et de Casablanca. L'année 2026 a été marquée par la performance de plusieurs sociétés cotées sur les marchés financiers africains, notamment Coris, Dangote et Managem.
+La BRVM célèbre ses 30 ans avec une stratégie tournée vers le secteur privé. À l'occasion de son trentième anniversaire, la Bourse régionale des valeurs mobilières affiche sa volonté de renforcer l'implication des acteurs privés au sein du marché financier ouest-africain.
 
 ## 3:15 · Le mot de la fin
 
-Le mot du jour : « dividende ». C’est la part du bénéfice qu’une société verse à ses actionnaires, en général une fois par an. Elle n’est jamais garantie : elle dépend des résultats et de la décision de l’assemblée générale.
+Le mot du jour : « indice boursier ». C’est un thermomètre du marché : il suit l’évolution d’un groupe d’actions. Le BRVM Composite, par exemple, regroupe toutes les actions cotées à la BRVM.
 
 ## 3:35 · BRVMexa, partout avec vous
 
