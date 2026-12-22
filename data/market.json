@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-22T14:30:28.825Z",
+ "updatedAt": "2026-12-22T14:33:45.629Z",
  "sessionDate": "2026-12-22",
- "sessionTime": "14:15",
+ "sessionTime": "14:30",
  "source": "brvm.org",
  "transactionsValue": 1871914110,
  "capitalisationActions": 18799166616556,
  "capitalisationBonds": 13568232862892,
  "advancing": 20,
- "declining": 18,
- "unchanged": 10,
- "totalVolume": 1495610,
+ "declining": 19,
+ "unchanged": 9,
+ "totalVolume": 1515218,
  "gainers": [
   {
    "symbol": "UNLC",
@@ -21,30 +21,30 @@
   {
    "symbol": "SDSC",
    "shortName": "Africa Global Logistics CI",
-   "close": 2250,
-   "change": 5.39,
-   "volume": 7426
+   "close": 2270,
+   "change": 6.32,
+   "volume": 8306
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
-   "close": 14485,
-   "change": 4.96,
-   "volume": 2167
+   "close": 14450,
+   "change": 4.71,
+   "volume": 2210
   },
   {
    "symbol": "TTLC",
    "shortName": "TotalEnergies Marketing CI",
-   "close": 2750,
-   "change": 4.17,
-   "volume": 10232
+   "close": 2745,
+   "change": 3.98,
+   "volume": 10295
   },
   {
    "symbol": "BOAN",
    "shortName": "BOA Niger",
-   "close": 4405,
-   "change": 3.65,
-   "volume": 3462
+   "close": 4385,
+   "change": 3.18,
+   "volume": 4472
   }
  ],
  "losers": [
@@ -60,7 +60,7 @@
    "shortName": "Filtisac CI",
    "close": 1400,
    "change": -4.76,
-   "volume": 2518
+   "volume": 2830
   },
   {
    "symbol": "BNBC",
@@ -81,7 +81,7 @@
    "shortName": "Ecobank Transnational (ETI)",
    "close": 48,
    "change": -2.04,
-   "volume": 1297036
+   "volume": 1304294
   }
  ],
  "mostActive": [
@@ -90,35 +90,35 @@
    "shortName": "Société Générale CI",
    "close": 37145,
    "change": 0.15,
-   "volume": 6394
+   "volume": 6496
   },
   {
    "symbol": "BICB",
    "shortName": "BIIC Bénin",
-   "close": 7015,
-   "change": 0.29,
-   "volume": 31094
+   "close": 7005,
+   "change": 0.14,
+   "volume": 31194
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
-   "close": 7205,
-   "change": 2.86,
-   "volume": 18096
+   "close": 7200,
+   "change": 2.78,
+   "volume": 18182
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
    "close": 3995,
    "change": 0.13,
-   "volume": 29777
+   "volume": 32276
   },
   {
    "symbol": "CIEC",
    "shortName": "CIE Côte d’Ivoire",
-   "close": 3935,
-   "change": -1.62,
-   "volume": 18348
+   "close": 4000,
+   "change": 0,
+   "volume": 18437
   }
  ]
 }
