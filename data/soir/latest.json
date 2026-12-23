@@ -1,8 +1,8 @@
 {
  "v": 1,
  "date": "2026-12-23",
- "generatedAt": "2026-12-23T10:00:38.287Z",
- "words": 446,
+ "generatedAt": "2026-12-23T10:15:28.919Z",
+ "words": 582,
  "sections": [
   {
    "h": "Générique",
@@ -16,7 +16,8 @@
    "t": "0:10",
    "lines": [
     "Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 23 décembre 2026.",
-    "Au programme ce soir : une BRVM quasiment stable.",
+    "Au programme ce soir : une BRVM en repli.",
+    "Sucrivoire CI signe la meilleure performance du jour.",
     "Et à la une : Orange Côte d’Ivoire : une ascension boursière historique à la BRVM."
    ]
   },
@@ -25,15 +26,22 @@
    "t": "0:30",
    "lines": [
     "Commençons par le marché.",
-    "L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, stable.",
-    "Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.",
-    "Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables."
+    "L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en baisse de 0,5 %.",
+    "Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,7 %, et le BRVM Prestige en baisse de 1,3 %.",
+    "Sur l’ensemble de la séance, 11 actions ont progressé, 13 ont reculé et 24 sont restées stables.",
+    "Côté activité, environ 622 millions de francs CFA ont été échangés aujourd’hui.",
+    "Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,3 %, tandis que les Industriels ferme la marche, en baisse de 1,6 %."
    ]
   },
   {
    "h": "Le palmarès",
    "t": "1:15",
-   "lines": []
+   "lines": [
+    "Dans le haut du tableau, Sucrivoire CI gagne 3,2 % à 1 300 francs CFA.",
+    "Suivent Ecobank Transnational (ETI), en hausse de 2,1 %, et SMB CI, en hausse de 2,0 %.",
+    "En bas du tableau, Société Générale CI cède 4,8 %, Ecobank Côte d’Ivoire 4,8 % et Africa Global Logistics CI 3,1 %.",
+    "La valeur la plus échangée du jour est BOA Côte d’Ivoire, avec 25 137 titres, à 11 050 francs CFA, en baisse de 0,8 %."
+   ]
   },
   {
    "h": "L’actualité du jour",

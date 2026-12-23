@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 23 décembre 2026
 
-> Script généré automatiquement le 2026-12-23 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (446 mots).
+> Script généré automatiquement le 2026-12-23 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (582 mots).
 
 ## 0:00 · Générique
 
@@ -10,17 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 23 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
+Au programme ce soir : une BRVM en repli.
+Sucrivoire CI signe la meilleure performance du jour.
 Et à la une : Orange Côte d’Ivoire : une ascension boursière historique à la BRVM.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, stable.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
-Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en baisse de 0,5 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,7 %, et le BRVM Prestige en baisse de 1,3 %.
+Sur l’ensemble de la séance, 11 actions ont progressé, 13 ont reculé et 24 sont restées stables.
+Côté activité, environ 622 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,3 %, tandis que les Industriels ferme la marche, en baisse de 1,6 %.
 
 ## 1:15 · Le palmarès
+
+Dans le haut du tableau, Sucrivoire CI gagne 3,2 % à 1 300 francs CFA.
+Suivent Ecobank Transnational (ETI), en hausse de 2,1 %, et SMB CI, en hausse de 2,0 %.
+En bas du tableau, Société Générale CI cède 4,8 %, Ecobank Côte d’Ivoire 4,8 % et Africa Global Logistics CI 3,1 %.
+La valeur la plus échangée du jour est BOA Côte d’Ivoire, avec 25 137 titres, à 11 050 francs CFA, en baisse de 0,8 %.
 
 ## 2:00 · L’actualité du jour
 
