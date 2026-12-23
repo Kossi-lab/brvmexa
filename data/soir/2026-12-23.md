@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 23 décembre 2026
 
-> Script généré automatiquement le 2026-12-23 à 16:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (580 mots).
+> Script généré automatiquement le 2026-12-23 à 16:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (576 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Le titre Orange Côte d’Ivoire vient de franchir le seuil symbolique des 100 %
 Lors de la séance de cotation du jour, le titre a confirmé cette dynamique haussière en clôturant à 20 100 FCFA, enregistrant une progression journalière de 2,03 %. Cette évolution souligne l'intérêt soutenu des investisseurs pour cette valeur phare de la place abidjanaise.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Le Ghana finance l'extension de la raffinerie Sentuo avec 50 millions USD. La BIDC a approuvé un financement de 50 millions de dollars pour accroître la capacité de traitement de la raffinerie ghanéenne Sentuo Oil Refinery, située à Tema.
 La BIDC investit près de 10 milliards FCFA dans la transformation du cajou en Côte d'Ivoire. La Banque d'investissement et de développement de la CEDEAO finance un projet agro-industriel de POMACI SA à Sinématiali pour transformer les pommes de cajou et stimuler l'emploi local.
-La CDC Côte d'Ivoire rejoint le fonds de capital-investissement d'Enko Capital. La Caisse des Dépôts et Consignations de Côte d'Ivoire a officialisé le 18 décembre son entrée au capital de la stratégie PME dédiée à l'Afrique de l'Ouest francophone gérée par Enko Capital.
 
 ## 3:15 · Le mot de la fin
 

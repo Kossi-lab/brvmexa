@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-23T16:30:51.361Z",
+ "updatedAt": "2026-12-23T16:45:29.822Z",
  "items": [
+  {
+   "id": "sika-66535",
+   "title": "Le Ghana obtient 50 millions USD pour accroître la capacité de raffinage de Sentuo Oil Refinery",
+   "summary": "Le secteur du raffinage pétrolier ghanéen devrait bénéficier d'un nouvel apport financier de la Banque d'Investissement...",
+   "url": "https://www.sikafinance.com/marches/le-ghana-obtient-50-millions-usd-pour-accroitre-la-capacite-de-raffinage-de-sentuo-oil-refinery_66535",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T16:37:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66533",
    "title": "BRVM : Une séance quasi stable, Bernabé CI et Erium CI se distinguent",
@@ -4289,20 +4303,6 @@
    "publishedAt": "2026-12-04T19:08:00Z",
    "symbols": [],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "sika-66157",
-   "title": "Avec un IDH de 0,590, la Côte d’Ivoire signe sa meilleure performance historique depuis 1990",
-   "summary": "La Côte d'Ivoire franchit un nouveau palier dans sa trajectoire de développement humain. Dans un communiqué du mi...",
-   "url": "https://www.sikafinance.com/marches/avec-un-idh-de-0-590-la-cote-divoire-signe-sa-meilleure-performance-historique-depuis-1990_66157",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T19:04:00Z",
-   "symbols": [],
-   "status": "done",
    "tries": 1
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T16:30:51.386Z",
+ "updatedAt": "2026-12-23T16:45:29.824Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66535",
+   "title": "Le Ghana finance l'extension de la raffinerie Sentuo avec 50 millions USD",
+   "summary": "La BIDC a approuvé un financement de 50 millions de dollars pour accroître la capacité de traitement de la raffinerie ghanéenne Sentuo Oil Refinery, située à Tema.",
+   "body": [
+    "Lors de sa 102e session ordinaire, la Banque d'Investissement et de Développement de la CEDEAO (BIDC) a validé une enveloppe de 50 millions de dollars, équivalant à près de 29 milliards FCFA. Ces fonds sont alloués à l'agrandissement de l'infrastructure pétrolière Sentuo Oil Refinery, basée à Tema au Ghana.",
+    "Ce projet industriel vise à faire passer la production quotidienne de 40 000 à 100 000 barils, soit une hausse de 150 %. En renforçant ses capacités locales de transformation, le pays cherche à limiter sa dépendance aux importations de produits raffinés, tout en consolidant sa sécurité énergétique et son autonomie au sein de la sous-région ouest-africaine."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66535",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T16:37:00Z",
+   "writtenAt": "2026-12-23T16:45:29.822Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/le-ghana-obtient-50-millions-usd-pour-accroitre-la-capacite-de-raffinage-de-sentuo-oil-refinery_66535",
+    "title": "Le Ghana obtient 50 millions USD pour accroître la capacité de raffinage de Sentuo Oil Refinery"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66533",
@@ -3731,32 +3755,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
     "title": "Coris Bank International (CBIBF) — BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-eggoqc",
-   "title": "Le régulateur de la BRVM ouvre une enquête sur les activités de Coris Bank",
-   "summary": "L'autorité de régulation du marché financier régional a lancé des investigations concernant les opérations de placement rapide effectuées par l'établissement bancaire Coris Bank.",
-   "body": [
-    "Le régulateur de la BRVM s'intéresse de près aux pratiques de Coris Bank. Une enquête a été officiellement ouverte ce 14 décembre 2026 pour examiner les conditions de réalisation de ses placements dits « éclair ».",
-    "Cette procédure vise à faire la lumière sur ces transactions spécifiques menées par l'institution bancaire. Le marché financier régional reste attentif aux conclusions que livrera l'autorité de contrôle à l'issue de ses investigations."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-eggoqc",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-14T17:27:31.000Z",
-   "writtenAt": "2026-12-14T18:45:28.406Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Jeune Afrique",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUHFGX1hwc0x2ZjFpTWRhd2lhN2k4SmQ1VzdLTEFHSVpWZ3BXWTlsSGlRMWdXWTEtYnhyd0Z1dVJLYUF4ekZkZkI4ZUJnWkY0NDRDQVBPY2lRdlQzRkw1b3hGbkNfc3VSSEMtVEJ4SFQwYmwwOGN4b25VZllzWkpneVRsLVlVdHViQUx2UzBSRkRYU2M3QndVaVNuVElSaWZ4VEJxdEZRc1BpTTNmbEQxNUd3bkQ5SE1hd20xLVp1YWtCVVdZX3ZJa2hUX0U1aVk?oc=5",
-    "title": "BRVM : pourquoi le régulateur enquête sur les placements éclair de Coris Bank"
    },
    "rewritten": true
   }
