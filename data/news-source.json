@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-23T14:00:53.769Z",
+ "updatedAt": "2026-12-23T14:17:32.423Z",
  "items": [
+  {
+   "id": "sika-66524",
+   "title": "Sénégal : La BAD décaisse 300 millions d’euros pour les secteurs de l’énergie et l’agriculture",
+   "summary": "Le Groupe de la Banque africaine de développement a accordé un appui budgétaire de 300 millions d'euros (191 mil...",
+   "url": "https://www.sikafinance.com/marches/senegal-la-bad-decaisse-300-millions-deuros-pour-les-secteurs-de-lenergie-et-lagriculture_66524",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T14:05:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66523",
    "title": "Nigeria : 70% des adultes connectés espèrent que l’IA augmentera leurs revenus",
@@ -12,8 +26,8 @@
    "premium": false,
    "publishedAt": "2026-12-23T13:32:00Z",
    "symbols": [],
-   "status": "new",
-   "tries": 2
+   "status": "done",
+   "tries": 3
   },
   {
    "id": "sika-66521",
@@ -158,6 +172,20 @@
    "symbols": [
     "ORAC"
    ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-kdkwe5",
+   "title": "Côte d'Ivoire : démenti relatif à la participation de la SGI HUDSON & Cie à l'offre « NEXORA SMART GROWTH FUND SERIES II ».",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOR3VMMDd4aDIzUmN1Mk02NUV6b2JObGo0RzBXUXpyUmJwbE1xRlVUbUdWYnlPRHctWjRNWHdwbl9DSjdWeUR0YS13OVhCdnM0enEyb2lxRDNtZkRjSF9KNGZGeUVUWlpVWFlEVXJMa05hZWdKcGwwOHFTMEhzeWNLS3FrWWFHajRaRTU3RHpJdjh4emdKeFllT0JQLWRPc0pucTFBdEVNNFpIdWtZNkt1Skg3LUlhclgzZ0ZfUXZiakI5azNCSmNmNURrT1BmRk85bnFuUWZTNnFyWjVXSUswY0kwckRHaUJDNm1oSG4yaGdUSHpQSmFDVlFwM1c3Q1M5a1J4WjVRWmJWQ2J1TkJZY2E2TkN3QQ?oc=5",
+   "image": null,
+   "source": "Koaci",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-22T14:55:09.000Z",
+   "symbols": [],
    "status": "done",
    "tries": 1
   },
@@ -4277,36 +4305,6 @@
    "premium": false,
    "publishedAt": "2026-12-04T15:22:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66148",
-   "title": "Marché de Gesco : Avec 27 milliards FCFA d’investissement, Yopougon attend l’ouverture de son nouveau pôle commercial en février 2027",
-   "summary": "Le marché de Gesco, à Abidjan-Yopougon, est désormais à quelques semaines de sa mise en exploitation. Avec un taux d'av...",
-   "url": "https://www.sikafinance.com/marches/marche-de-gesco-avec-27-milliards-fcfa-dinvestissement-yopougon-attend-louverture-de-son-nouveau-pole-commercial-en-fevrier-2027_66148",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T15:09:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-hiog97",
-   "title": "Marché financier régional : Coris Bank International CI attire 27 641 investisseurs",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTXVxNEJLczUySDliY2ViZVFtLUxIQ010cFRoc0pOTEdWMkNtTmZUR3VOX0RHSjdfT3JPWEg3Qmw0V2YzZ1k5VTdkYUhaaWVPTDNWcjZORjJ3QUlkMDRHSmxZT2VaTHVMcHlFdlU3TC1PSUhISmxiRWlXSGVxeTRXMmxXWmJ2aWVRWk1YUmFWWDlINDFVdlhya2RwWUtPNXk1NmllVDVhZ3pzd3hvb1FXSmxsUWR5Zw?oc=5",
-   "image": null,
-   "source": "Burkina24.com",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-04T14:46:21.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
    "status": "done",
    "tries": 1
   }
