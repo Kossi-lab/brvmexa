@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T15:00:36.149Z",
+ "updatedAt": "2026-12-23T15:15:34.358Z",
  "items": [
   {
    "id": "sika-66528",
@@ -11,6 +11,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-23T14:38:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-qxmymo",
+   "title": "Azalaï prépare l’introduction en Bourse de l’une de ses filiales",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZmM1MFB1eVFYWWxfaWRUV1BCbWs5bUF2U2o0OGlEV0Izd2c3eUF4dWhvWlpqT1lUQnNYejBIVmota2FYQk5YOHZXU05ieENKbVF6QXo5dTd0SW5GekxiUUN1Y2lxbjZmb0JvdVBBN3ZFdVZpSFd3T1diN0xjeEpLMjg1ZEtjWUVNbGQ2ZTBmd2VzbTk0SUY4Q3B2RDZtc0NaTkxBS0ZtMW10MEkt?oc=5",
+   "image": null,
+   "source": "africabusinessplus.com",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-23T14:09:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4289,20 +4303,6 @@
    "symbols": [
     "SIVC"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66152",
-   "title": "Young Leaders 2027 : La French-African Foundation à la recherche de 30 nouveaux talents",
-   "summary": "Jusqu'au 16 décembre 2026, les talents issus du continent africain et de France sont invités à candidater à l'édition 2...",
-   "url": "https://www.sikafinance.com/marches/young-leaders-2027-la-french-african-foundation-a-la-recherche-de-30-nouveaux-talents_66152",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T16:17:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }

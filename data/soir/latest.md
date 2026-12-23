@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 23 décembre 2026
 
-> Script généré automatiquement le 2026-12-23 à 15:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (560 mots).
+> Script généré automatiquement le 2026-12-23 à 15:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (561 mots).
 
 ## 0:00 · Générique
 
@@ -38,7 +38,7 @@ Lors de la séance de cotation du jour, le titre a confirmé cette dynamique hau
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
 Sénégal : les défis financiers du nouvel accord avec le Fonds monétaire international. Le Sénégal a conclu un accord avec le FMI, marquant le début d'un cycle de redressement macroéconomique exigeant qui s'étendra jusqu'en 2029.
-Sénégal : un financement de 300 millions d'euros validé par la BAD. La BAD a octroyé un soutien financier de 300 millions d'euros au Sénégal pour amortir les chocs énergétiques et agricoles.
+Le groupe hôtelier Azalaï envisage une introduction en Bourse pour l'une de ses filiales. Le groupe Azalaï a annoncé le 23 décembre 2026 son intention d'introduire en Bourse l'une de ses entités opérationnelles.
 
 ## 3:15 · Le mot de la fin
 

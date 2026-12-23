@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T15:00:36.152Z",
+ "updatedAt": "2026-12-23T15:15:34.360Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -58,6 +58,30 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-fmi-laccord-qui-ouvre-le-coffre-et-devoile-la-facture-cachee_66528",
     "title": "Sénégal-FMI : L’accord qui ouvre le coffre… et dévoile la facture cachée"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-qxmymo",
+   "title": "Le groupe hôtelier Azalaï envisage une introduction en Bourse pour l'une de ses filiales",
+   "summary": "Le groupe Azalaï a annoncé le 23 décembre 2026 son intention d'introduire en Bourse l'une de ses entités opérationnelles.",
+   "body": [
+    "Le groupe hôtelier Azalaï a fait part, ce mercredi 23 décembre 2026, de son projet d'ouverture du capital de l'une de ses filiales sur le marché financier. Cette opération stratégique marque une nouvelle étape dans le développement de l'entreprise.",
+    "Les détails concernant le calendrier précis ou les modalités techniques de cette future cotation n'ont pas encore été communiqués. Le marché reste en attente d'informations complémentaires sur cette opération annoncée par le groupe."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-qxmymo",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-23T14:09:00.000Z",
+   "writtenAt": "2026-12-23T15:15:34.358Z",
+   "symbols": [],
+   "origin": {
+    "name": "africabusinessplus.com",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZmM1MFB1eVFYWWxfaWRUV1BCbWs5bUF2U2o0OGlEV0Izd2c3eUF4dWhvWlpqT1lUQnNYejBIVmota2FYQk5YOHZXU05ieENKbVF6QXo5dTd0SW5GekxiUUN1Y2lxbjZmb0JvdVBBN3ZFdVZpSFd3T1diN0xjeEpLMjg1ZEtjWUVNbGQ2ZTBmd2VzbTk0SUY4Q3B2RDZtc0NaTkxBS0ZtMW10MEkt?oc=5",
+    "title": "Azalaï prépare l’introduction en Bourse de l’une de ses filiales"
    },
    "rewritten": true
   },
@@ -3734,30 +3758,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-la-semaine-demarre-dans-le-vert-sonatel-concentre-1-4-milliard-fcfa-des-echanges_66352",
     "title": "BRVM : La semaine démarre dans le vert, Sonatel concentre 1,4 milliard FCFA des échanges"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66349",
-   "title": "Dangote Petroleum Refinery étend son actionnariat à la Bourse du Botswana",
-   "summary": "Après une introduction historique au Nigeria, le groupe Dangote poursuit son expansion financière en levant 10 millions de dollars sur le marché boursier botswanais via des certificats de dépôt.",
-   "body": [
-    "Le 14 décembre 2026, Dangote Petroleum Refinery and Petrochemicals FZE a franchi une étape clé en s'introduisant à la Bourse du Botswana. L'opération a porté sur l'émission de 25,94 millions de certificats de dépôt, valorisés à 5,85 pulas l'unité, soit un total d'environ 10 millions de dollars. Cette initiative, soutenue par la filiale locale d'Access Bank Plc, a attiré plus de 3 200 souscripteurs désireux d'investir dans cet actif industriel majeur.",
-    "Cette démarche fait suite à une levée de fonds record réalisée le 1er décembre dernier à Lagos, où la raffinerie a mobilisé 2,04 milliards de dollars, dépassant son objectif initial de 1,6 milliard. En diversifiant ses points d'accès boursiers, le groupe nigérian facilite l'investissement pour les acteurs d'Afrique australe. Cette stratégie vise à mobiliser l'épargne continentale tout en renforçant la présence de l'entreprise sur les places financières régionales."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66349",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-14T15:24:00Z",
-   "writtenAt": "2026-12-14T15:31:15.817Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/apres-lagos-dangote-debarque-a-la-bourse-du-botswana-avec-une-operation-de-10-millions-usd_66349",
-    "title": "Après Lagos, Dangote débarque à la bourse du Botswana avec une opération de 10 millions USD"
    },
    "rewritten": true
   }
