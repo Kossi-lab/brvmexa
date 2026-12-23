@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T17:15:29.759Z",
+ "updatedAt": "2026-12-23T17:30:28.901Z",
  "items": [
   {
    "id": "sika-66535",
@@ -145,6 +145,20 @@
    "tries": 3
   },
   {
+   "id": "gn-5lwxoi",
+   "title": "La BRVM et la Bourse du Rwanda (RSE) signent un protocole d'accord pour développer la finance durable et rapprocher leurs marchés",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOZG9DbkZtOFczdTc3NGxjQV9KQzlYQ1JOVnpTQ2FMRTJ1YnNlR092QTdUX3NXcFFad25DUmhJcTF0MnZ5T2tsNzhFenQwOHhmNllacGtNbE5FbGk4bkFtLVNEU1c4OVB4NkloVWQ4VWUyaEZaN0U4Qm8tZTZJbGxNXzJISXRpNlg3eUJ0Nnc4QlpMYS1IcFFwaEVtSlJGXzd3TUlqcS1YZTMweWRZNC04MEZnMTZ5Y25aUjZRWnNuYzQyem1CenFGSFg0NGRJd1J2SFZ3eDE2bl9ZM1pyMTlPSC1aSXhsRzVoZ09hNlNZdGl0RkNsRWh1LXVIWTE4ZjJYMndZQnpBSFZFU0R0aF9WQzdoUFVnZHVxal9UYWpNTGpWNzBfcldQYUUya2FZUExVbWstRHFB?oc=5",
+   "image": null,
+   "source": "Koaci",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-23T13:26:46.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
+  },
+  {
    "id": "sika-66521",
    "title": "Nigeria : La SFI investit 2 millions USD dans ThriveAgric pour financer 600 000 petits exploitants agricoles",
    "summary": "La Société financière internationale (SFI), bras financier du Groupe de la Banque mondiale dédié au secteur privé, renf...",
@@ -154,20 +168,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-23T12:02:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-4lmq8z",
-   "title": "La BRVM et la Bourse du Rwanda (RSE) signent un protocole d'accord pour développer la finance durable et rapprocher leurs marchés",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOYVN1cmkxT1dqN3hUTkFtUWNUeThiMHhuc2pZZjJ5NXhxSzFNZDlYa3huLUcxd2doS25CWkY5d2hDOTNmeXlDMjBjSUZGSFRuSkNZdzB3Qmt5X0syNl8ycDhLMzJQMXFwUHFlRXowR0E0WEE2b3dLQ2otT2pPYjJGenBnLV9KblA0WHZxU3ZCcmlGSm9TbXV3UExYU1k2cWxpdEJ6ZGNib1U0V0FCMnl1OTVrVlNzR2FDZHdzeHgzTVh1UzY3UE1Md2RPNEJzVHp4dzk1azFCVGxSZUhnT0ZLVnhJb2hvci1HRFJ4LTByMWtsdFFGcFlydEZ4QVVESVpaUUJIZk5uYUZFSkgxcE5iM1dYeFVFQjNuVEt1NFRWci1sWVp6Rno1eA?oc=5",
-   "image": null,
-   "source": "Koaci",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-23T11:25:47.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
