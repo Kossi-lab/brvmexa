@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-23T16:00:40.197Z",
+ "updatedAt": "2026-12-23T16:15:29.409Z",
  "items": [
+  {
+   "id": "sika-66532",
+   "title": "Côte d’Ivoire : Près de 10 milliards FCFA mobilisés par la BIDC pour la transformation locale des pommes de cajou",
+   "summary": "La transformation locale des produits agricoles continue de susciter l'intérêt des institutions financières régionales ...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-pres-de-10-milliards-fcfa-mobilises-par-la-bidc-pour-la-transformation-locale-des-pommes-de-cajou_66532",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T16:03:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66530",
    "title": "AFG Bank Cameroun lève 65 millions d’euros pour financer les PME camerounaises",
@@ -4285,22 +4299,6 @@
    "premium": false,
    "publishedAt": "2026-12-04T17:59:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66154",
-   "title": "NSIA Banque Côte d'Ivoire accompagne les PME dans la sécurisation de leurs opérations de commerce international",
-   "summary": "Dans un contexte où les entreprises ivoiriennes développent de plus en plus leurs activités à l'international, l...",
-   "url": "https://www.sikafinance.com/marches/nsia-banque-cote-d-ivoire-accompagne-les-pme-dans-la-securisation-de-leurs-operations-de-commerce-international_66154",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T16:37:00Z",
-   "symbols": [
-    "NSBC"
-   ],
    "status": "done",
    "tries": 1
   }

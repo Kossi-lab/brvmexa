@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T16:00:40.199Z",
+ "updatedAt": "2026-12-23T16:15:29.411Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66532",
+   "title": "La BIDC investit près de 10 milliards FCFA dans la transformation du cajou en Côte d'Ivoire",
+   "summary": "La Banque d'investissement et de développement de la CEDEAO finance un projet agro-industriel de POMACI SA à Sinématiali pour transformer les pommes de cajou et stimuler l'emploi local.",
+   "body": [
+    "Lors de sa 102e session ordinaire organisée à Lomé, le conseil d'administration de la Banque d'investissement et de développement de la CEDEAO (BIDC) a validé un financement de 9,731 milliards FCFA. Ces fonds sont alloués à la société ivoirienne POMACI SA pour l'implantation d'une unité industrielle à Sinématiali, dans le nord de la Côte d'Ivoire, dédiée à la transformation des pommes de cajou.",
+    "Ce projet agro-industriel ambitionne de diversifier la filière anacarde en allant au-delà de l'exportation de noix brutes. Outre la création de valeur ajoutée locale, l'initiative devrait générer 3 000 emplois directs et indirects, renforçant ainsi le tissu économique de la région et favorisant l'émergence de nouvelles opportunités pour les populations locales."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66532",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T16:03:00Z",
+   "writtenAt": "2026-12-23T16:15:29.408Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-pres-de-10-milliards-fcfa-mobilises-par-la-bidc-pour-la-transformation-locale-des-pommes-de-cajou_66532",
+    "title": "Côte d’Ivoire : Près de 10 milliards FCFA mobilisés par la BIDC pour la transformation locale des pommes de cajou"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66530",
@@ -3724,32 +3748,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/le-nigeria-affirme-avoir-bloque-72-millions-de-tentatives-de-cyberattaques-apres-une-fuite-de-donnees_66354",
     "title": "Le Nigeria affirme avoir bloqué 72 millions de tentatives de cyberattaques après une fuite de données"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66351",
-   "title": "Bloomfield confirme la notation financière de la Loterie nationale du Bénin",
-   "summary": "L'agence Bloomfield maintient les notes « A+ » et « A1- » de la Loterie nationale du Bénin, saluant la solidité de sa trésorerie et son faible niveau d'endettement.",
-   "body": [
-    "L'agence Bloomfield Investment Corporation a renouvelé sa confiance envers la Loterie nationale du Bénin (LNB S.A.). La société, cotée à la BRVM, conserve ses notes de crédit « A+ » à long terme et « A1- » à court terme, assorties d'une perspective stable pour la période allant d'août 2026 à juillet 2027. Cette évaluation souligne la robustesse des liquidités de l'entreprise ainsi qu'un endettement financier limité.",
-    "Le bilan au 31 décembre 2025 illustre cette santé financière, avec des disponibilités atteignant 7,98 milliards FCFA, contre 5,70 milliards FCFA l'année précédente, tandis que les dettes financières se sont maintenues à 562 millions FCFA. Malgré un résultat net en retrait à 4,62 milliards FCFA contre 7,18 milliards FCFA en 2024, le résultat d'exploitation a progressé, passant de 4,56 milliards à 6,38 milliards FCFA. Ces indicateurs, couplés à une réorganisation du recouvrement des mises, confortent la capacité de l'opérateur à respecter ses engagements financiers."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66351",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-14T16:09:00Z",
-   "writtenAt": "2026-12-14T16:15:28.952Z",
-   "symbols": [
-    "LNBB"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/bloomfield-maintient-les-notes-a-et-a1%E2%88%92-de-la-loterie-nationale-du-benin-portee-par-une-tresorerie-solide_66351",
-    "title": "Bloomfield maintient les notes ‘’A+’’ et ‘’A1−‘’ de la Loterie nationale du Bénin, portée par une trésorerie solide"
    },
    "rewritten": true
   }
