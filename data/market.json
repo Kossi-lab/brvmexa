@@ -1,43 +1,29 @@
 {
- "updatedAt": "2026-12-23T13:15:19.306Z",
+ "updatedAt": "2026-12-23T13:18:20.781Z",
  "sessionDate": "2026-12-23",
- "sessionTime": "13:01",
+ "sessionTime": "13:15",
  "source": "brvm.org",
- "transactionsValue": 3851243300,
- "capitalisationActions": 18765392722143,
+ "transactionsValue": 3865550675,
+ "capitalisationActions": 18734212831896,
  "capitalisationBonds": 13549977742392,
- "advancing": 13,
+ "advancing": 12,
  "declining": 24,
- "unchanged": 11,
- "totalVolume": 580426,
+ "unchanged": 12,
+ "totalVolume": 590796,
  "gainers": [
   {
    "symbol": "BNBC",
    "shortName": "Bernabé CI",
    "close": 1820,
    "change": 7.06,
-   "volume": 113
-  },
-  {
-   "symbol": "CABC",
-   "shortName": "Sicable CI",
-   "close": 2495,
-   "change": 4.83,
-   "volume": 173
-  },
-  {
-   "symbol": "ONTBF",
-   "shortName": "Onatel Burkina Faso",
-   "close": 2795,
-   "change": 3.71,
-   "volume": 10943
+   "volume": 143
   },
   {
    "symbol": "SCRC",
    "shortName": "Sucrivoire CI",
    "close": 1300,
    "change": 3.17,
-   "volume": 4783
+   "volume": 4796
   },
   {
    "symbol": "STAC",
@@ -45,6 +31,20 @@
    "close": 2200,
    "change": 2.56,
    "volume": 870
+  },
+  {
+   "symbol": "SHEC",
+   "shortName": "Vivo Energy CI",
+   "close": 1945,
+   "change": 2.37,
+   "volume": 172
+  },
+  {
+   "symbol": "BICC",
+   "shortName": "BICI Côte d’Ivoire",
+   "close": 28130,
+   "change": 2.29,
+   "volume": 178
   }
  ],
  "losers": [
@@ -53,21 +53,21 @@
    "shortName": "SODECI",
    "close": 10360,
    "change": -7.5,
-   "volume": 4066
+   "volume": 4233
   },
   {
    "symbol": "PRSC",
    "shortName": "Tractafric Motors CI",
-   "close": 3360,
-   "change": -6.67,
-   "volume": 91
+   "close": 3365,
+   "change": -6.53,
+   "volume": 96
   },
   {
    "symbol": "NEIC",
    "shortName": "NEI-CEDA CI",
-   "close": 1495,
-   "change": -6.56,
-   "volume": 399
+   "close": 1500,
+   "change": -6.25,
+   "volume": 412
   },
   {
    "symbol": "ECOC",
@@ -90,28 +90,28 @@
    "shortName": "Société Générale CI",
    "close": 37100,
    "change": -0.12,
-   "volume": 16294
+   "volume": 16362
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
    "close": 3995,
    "change": 0,
-   "volume": 93430
+   "volume": 94187
   },
   {
    "symbol": "BOAC",
    "shortName": "BOA Côte d’Ivoire",
-   "close": 10995,
-   "change": -1.26,
-   "volume": 27368
+   "close": 11000,
+   "change": -1.21,
+   "volume": 27590
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
-   "close": 7245,
-   "change": 0.62,
-   "volume": 30225
+   "close": 7215,
+   "change": 0.21,
+   "volume": 30311
   },
   {
    "symbol": "ECOC",
