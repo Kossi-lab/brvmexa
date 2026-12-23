@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T14:45:22.758Z",
+ "updatedAt": "2026-12-23T14:45:39.281Z",
  "sessionDate": "2026-12-23",
  "sessionTime": "14:30",
  "source": "brvm.org",
@@ -7,9 +7,9 @@
  "capitalisationActions": 18790603458123,
  "capitalisationBonds": 13549977742392,
  "advancing": 14,
- "declining": 19,
- "unchanged": 15,
- "totalVolume": 664080,
+ "declining": 18,
+ "unchanged": 16,
+ "totalVolume": 664290,
  "gainers": [
   {
    "symbol": "BNBC",
@@ -33,18 +33,18 @@
    "volume": 12065
   },
   {
+   "symbol": "SOGC",
+   "shortName": "SOGB CI",
+   "close": 7800,
+   "change": 3.38,
+   "volume": 3467
+  },
+  {
    "symbol": "SCRC",
    "shortName": "Sucrivoire CI",
    "close": 1300,
    "change": 3.17,
    "volume": 5081
-  },
-  {
-   "symbol": "STAC",
-   "shortName": "SETAO CI",
-   "close": 2200,
-   "change": 2.56,
-   "volume": 1144
   }
  ],
  "losers": [
@@ -53,7 +53,7 @@
    "shortName": "SODECI",
    "close": 10360,
    "change": -7.5,
-   "volume": 5192
+   "volume": 5194
   },
   {
    "symbol": "PRSC",
