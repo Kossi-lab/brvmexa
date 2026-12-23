@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-23T11:15:22.021Z",
+ "updatedAt": "2026-12-23T11:18:46.474Z",
  "sessionDate": "2026-12-23",
- "sessionTime": "11:01",
+ "sessionTime": "11:15",
  "source": "brvm.org",
  "transactionsValue": 2006707297,
  "capitalisationActions": 18721428505096,
  "capitalisationBonds": 13553114812392,
- "advancing": 8,
- "declining": 24,
- "unchanged": 16,
- "totalVolume": 265760,
+ "advancing": 11,
+ "declining": 25,
+ "unchanged": 12,
+ "totalVolume": 270781,
  "gainers": [
   {
    "symbol": "BNBC",
@@ -21,9 +21,9 @@
   {
    "symbol": "STAC",
    "shortName": "SETAO CI",
-   "close": 2225,
-   "change": 3.73,
-   "volume": 735
+   "close": 2200,
+   "change": 2.56,
+   "volume": 738
   },
   {
    "symbol": "BICC",
@@ -33,27 +33,34 @@
    "volume": 119
   },
   {
-   "symbol": "SOGC",
-   "shortName": "SOGB CI",
-   "close": 7600,
-   "change": 0.73,
-   "volume": 3303
+   "symbol": "SCRC",
+   "shortName": "Sucrivoire CI",
+   "close": 1285,
+   "change": 1.98,
+   "volume": 2310
   },
   {
-   "symbol": "SIVC",
-   "shortName": "Erium CI",
-   "close": 1410,
-   "change": 0.71,
-   "volume": 534
+   "symbol": "NTLC",
+   "shortName": "Nestlé CI",
+   "close": 11400,
+   "change": 0.88,
+   "volume": 49
   }
  ],
  "losers": [
+  {
+   "symbol": "PRSC",
+   "shortName": "Tractafric Motors CI",
+   "close": 3335,
+   "change": -7.36,
+   "volume": 61
+  },
   {
    "symbol": "NEIC",
    "shortName": "NEI-CEDA CI",
    "close": 1500,
    "change": -6.25,
-   "volume": 77
+   "volume": 262
   },
   {
    "symbol": "SDSC",
@@ -63,25 +70,18 @@
    "volume": 812
   },
   {
-   "symbol": "ECOC",
-   "shortName": "Ecobank Côte d’Ivoire",
-   "close": 13760,
-   "change": -4.78,
-   "volume": 15230
+   "symbol": "ONTBF",
+   "shortName": "Onatel Burkina Faso",
+   "close": 2600,
+   "change": -3.53,
+   "volume": 2000
   },
   {
    "symbol": "ORGT",
    "shortName": "Oragroup Togo",
    "close": 2520,
    "change": -3.08,
-   "volume": 420
-  },
-  {
-   "symbol": "FTSC",
-   "shortName": "Filtisac CI",
-   "close": 1365,
-   "change": -2.5,
-   "volume": 411
+   "volume": 564
   }
  ],
  "mostActive": [
@@ -95,30 +95,30 @@
   {
    "symbol": "BOAC",
    "shortName": "BOA Côte d’Ivoire",
-   "close": 10950,
-   "change": -1.66,
-   "volume": 25677
+   "close": 11000,
+   "change": -1.21,
+   "volume": 25767
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
-   "close": 13760,
-   "change": -4.78,
-   "volume": 15230
+   "close": 14445,
+   "change": -0.03,
+   "volume": 15231
   },
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
    "close": 3995,
    "change": 0,
-   "volume": 21950
+   "volume": 22562
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
-   "close": 7150,
-   "change": -0.69,
-   "volume": 9637
+   "close": 7200,
+   "change": 0,
+   "volume": 9788
   }
  ]
 }
