@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T12:00:37.067Z",
+ "updatedAt": "2026-12-23T12:15:47.784Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66521",
+   "title": "La SFI injecte 2 millions USD dans ThriveAgric pour soutenir les agriculteurs nigérians",
+   "summary": "La Société financière internationale s'associe à la firme nigériane ThriveAgric pour financer et moderniser les activités de 600 000 petits exploitants agricoles.",
+   "body": [
+    "La Société financière internationale (SFI), entité du Groupe de la Banque mondiale, a annoncé un investissement de 2 millions de dollars, équivalant à 1,19 milliard FCFA, en faveur de l'entreprise nigériane ThriveAgric. Ce partenariat vise à fournir des ressources financières, des intrants et un accès aux marchés à 600 000 petits exploitants agricoles, couvrant une superficie totale de 360 000 hectares.",
+    "En plus de cet apport en capital, l'accord prévoit une assistance technique pour renforcer les capacités technologiques et opérationnelles de ThriveAgric. L'initiative ambitionne d'améliorer les rendements agricoles et de favoriser l'inclusion financière des producteurs, tout en aidant l'entreprise à consolider son modèle économique et à renforcer ses liens avec le secteur bancaire et les acteurs de l'agroalimentaire.",
+    "Ce projet s'inscrit dans une volonté de transformer le secteur agricole nigérian en misant sur l'innovation et la résilience. En facilitant l'accès à la mécanisation et aux conseils agronomiques basés sur les données, les deux partenaires espèrent stimuler la production locale et améliorer les revenus en milieu rural, contribuant ainsi à renforcer la sécurité alimentaire dans la région."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66521",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T12:02:00Z",
+   "writtenAt": "2026-12-23T12:15:47.781Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/nigeria-la-sfi-investit-2-millions-usd-dans-thriveagric-pour-financer-600-000-petits-exploitants-agricoles_66521",
+    "title": "Nigeria : La SFI investit 2 millions USD dans ThriveAgric pour financer 600 000 petits exploitants agricoles"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-5lwxoi",
@@ -3732,30 +3757,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/caoutchouc-naturel-une-offre-sous-pression-propulse-les-prix-a-des-sommets-pluriannuels-en-octobre-2026_66333",
     "title": "Caoutchouc naturel : Une offre sous pression propulse les prix à des sommets pluriannuels en octobre 2026"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66336",
-   "title": "Sénégal : le déficit commercial se creuse à 248,4 milliards FCFA en octobre 2026",
-   "summary": "Le Sénégal enregistre un creusement de son déficit commercial en octobre 2026, sous l'effet conjugué d'une baisse des exportations et d'une hausse des importations de biens.",
-   "body": [
-    "En octobre 2026, les exportations sénégalaises ont reculé de 21,5 % par rapport au mois précédent, s'établissant à 444,6 milliards FCFA. Ce repli est principalement imputable à la diminution des ventes de pétrole brut, de produits pétroliers raffinés et d'or non monétaire. Malgré cette tendance, les exportations cumulées sur les dix premiers mois de l'année affichent une progression de 15,9 % par rapport à 2025, atteignant 5 548,1 milliards FCFA.",
-    "Parallèlement, les importations ont progressé de 16,4 % en octobre, atteignant 693,1 milliards FCFA, portées par une hausse des achats de produits pétroliers raffinés, de matières plastiques et de produits pharmaceutiques. Cette dynamique a conduit à un solde commercial déficitaire de 248,4 milliards FCFA sur le mois. La Suisse, l'Italie et le Mali figurent parmi les principaux clients, tandis que la Chine, le Nigéria et les États-Unis demeurent les fournisseurs majeurs du pays."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66336",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-14T11:26:00Z",
-   "writtenAt": "2026-12-14T12:00:52.200Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/senegal-creusement-prononce-du-solde-de-la-balance-commerciale-de-284-milliards-fcfa-en-octobre-2026_66336",
-    "title": "Sénégal : Creusement prononcé du solde de la balance commerciale de 284 milliards FCFA en octobre 2026"
    },
    "rewritten": true
   }

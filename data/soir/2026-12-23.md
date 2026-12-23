@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 23 décembre 2026
 
-> Script généré automatiquement le 2026-12-23 à 12:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (580 mots).
+> Script généré automatiquement le 2026-12-23 à 12:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (572 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Orange Côte d’Ivoire : une ascension boursière historique à 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en hausse de 0,04 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,03 %, et le BRVM Prestige en baisse de 0,2 %.
-Sur l’ensemble de la séance, 12 actions ont progressé, 26 ont reculé et 10 sont restées stables.
-Côté activité, environ 3,1 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,5 %, tandis que les Industriels ferme la marche, en baisse de 1,3 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en hausse de 0,05 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,05 %, et le BRVM Prestige en baisse de 0,05 %.
+Sur l’ensemble de la séance, 12 actions ont progressé, 24 ont reculé et 12 sont restées stables.
+Côté activité, environ 3,2 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,5 %, tandis que les Services publics ferme la marche, en baisse de 2,3 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Bernabé CI gagne 7,4 % à 1 825 francs CFA.
+Dans le haut du tableau, Bernabé CI gagne 7,1 % à 1 820 francs CFA.
 Suivent Sicable CI, en hausse de 4,8 %, et Sucrivoire CI, en hausse de 3,2 %.
-En bas du tableau, Tractafric Motors CI cède 6,7 %, NEI-CEDA CI 6,3 % et Onatel Burkina Faso 3,5 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 15 755 titres, à 36 500 francs CFA, en baisse de 1,7 %.
+En bas du tableau, SODECI cède 7,5 %, Tractafric Motors CI 6,7 % et NEI-CEDA CI 6,3 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 16 058 titres, à 36 610 francs CFA, en baisse de 1,4 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ Le titre Orange Côte d’Ivoire vient de franchir le seuil symbolique des 100 %
 Lors de la séance de cotation du jour, le titre a confirmé cette dynamique haussière en clôturant à 20 100 FCFA, enregistrant une progression journalière de 2,03 %. Cette évolution souligne l'intérêt soutenu des investisseurs pour cette valeur phare de la place abidjanaise.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+La SFI injecte 2 millions USD dans ThriveAgric pour soutenir les agriculteurs nigérians. La Société financière internationale s'associe à la firme nigériane ThriveAgric pour financer et moderniser les activités de 600 000 petits exploitants agricoles.
 Coopération stratégique entre la BRVM et la Bourse du Rwanda pour la finance durable. La BRVM et la Bourse du Rwanda (RSE) ont officialisé un partenariat visant à renforcer leurs liens et à promouvoir les instruments de finance durable.
-Partenariat stratégique entre la BRVM et la Bourse du Rwanda pour la finance durable. La Bourse régionale des valeurs mobilières et la Bourse du Rwanda ont officialisé un protocole d'accord visant à renforcer leurs liens et à promouvoir les instruments financiers durables.
 
 ## 3:15 · Le mot de la fin
 

@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-23T12:00:37.064Z",
+ "updatedAt": "2026-12-23T12:15:47.782Z",
  "items": [
+  {
+   "id": "sika-66521",
+   "title": "Nigeria : La SFI investit 2 millions USD dans ThriveAgric pour financer 600 000 petits exploitants agricoles",
+   "summary": "La Société financière internationale (SFI), bras financier du Groupe de la Banque mondiale dédié au secteur privé, renf...",
+   "url": "https://www.sikafinance.com/marches/nigeria-la-sfi-investit-2-millions-usd-dans-thriveagric-pour-financer-600-000-petits-exploitants-agricoles_66521",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T12:02:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-4lmq8z",
    "title": "La BRVM et la Bourse du Rwanda (RSE) signent un protocole d'accord pour développer la finance durable et rapprocher leurs marchés",
@@ -4296,20 +4310,6 @@
     "CBIBF"
    ],
    "status": "new",
-   "tries": 3
-  },
-  {
-   "id": "gn-15lsqwl",
-   "title": "Coris International Bank Côte d’Ivoire : 149 milliards FCFA mobilisés auprès de 27 641 investisseurs lors de l’OPV",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMkZGdU5SZHJDSmN5a212QjFKX3ZBd1c5d3NyVHB2WXJ4WmJ1TTVSQ1FzM3BOM1RDNkxCQnZwN29rZThSVTlTaVFVejNhMk8yd2dfQTlBX0NQNnFLelI0QnFBR1ZDYmZ6VXZsUlU5b3FNbU9vQ2ZsSjR4OVpQckpvWk0waDdxZ2tqbEwxX1diMmd3NFZUMjI1VVhubDZHTzRuY3B3cmhUbFJYbkwtS1Z4OGJxTzh5MldobDNZVzhQbUlGRm8wT3Mza0VFSHU1R0NBQ1JycHVZeThsamlSZDNsMWs5WUZLbmc?oc=5",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-04T11:53:52.000Z",
-   "symbols": [],
-   "status": "done",
    "tries": 3
   }
  ]
