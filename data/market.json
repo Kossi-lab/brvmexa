@@ -1,16 +1,124 @@
 {
- "updatedAt": "2026-12-23T10:00:27.892Z",
+ "updatedAt": "2026-12-23T10:03:17.124Z",
  "sessionDate": "2026-12-23",
- "sessionTime": "09:45",
+ "sessionTime": "10:01",
  "source": "brvm.org",
  "transactionsValue": 0,
  "capitalisationActions": 18797892616556,
  "capitalisationBonds": 13568232862892,
- "advancing": 0,
- "declining": 0,
- "unchanged": 48,
- "totalVolume": 0,
- "gainers": [],
- "losers": [],
- "mostActive": []
+ "advancing": 11,
+ "declining": 13,
+ "unchanged": 24,
+ "totalVolume": 108497,
+ "gainers": [
+  {
+   "symbol": "SCRC",
+   "shortName": "Sucrivoire CI",
+   "close": 1300,
+   "change": 3.17,
+   "volume": 111
+  },
+  {
+   "symbol": "ETIT",
+   "shortName": "Ecobank Transnational (ETI)",
+   "close": 49,
+   "change": 2.08,
+   "volume": 61039
+  },
+  {
+   "symbol": "SMBC",
+   "shortName": "SMB CI",
+   "close": 18000,
+   "change": 1.98,
+   "volume": 1
+  },
+  {
+   "symbol": "BICC",
+   "shortName": "BICI Côte d’Ivoire",
+   "close": 28000,
+   "change": 1.82,
+   "volume": 116
+  },
+  {
+   "symbol": "NTLC",
+   "shortName": "Nestlé CI",
+   "close": 11400,
+   "change": 0.88,
+   "volume": 2
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "SGBC",
+   "shortName": "Société Générale CI",
+   "close": 35350,
+   "change": -4.83,
+   "volume": 7195
+  },
+  {
+   "symbol": "ECOC",
+   "shortName": "Ecobank Côte d’Ivoire",
+   "close": 13760,
+   "change": -4.78,
+   "volume": 1014
+  },
+  {
+   "symbol": "SDSC",
+   "shortName": "Africa Global Logistics CI",
+   "close": 2200,
+   "change": -3.08,
+   "volume": 276
+  },
+  {
+   "symbol": "CBIBF",
+   "shortName": "Coris Bank International",
+   "close": 26305,
+   "change": -2.57,
+   "volume": 1426
+  },
+  {
+   "symbol": "BOAN",
+   "shortName": "BOA Niger",
+   "close": 4300,
+   "change": -1.94,
+   "volume": 41
+  }
+ ],
+ "mostActive": [
+  {
+   "symbol": "BOAC",
+   "shortName": "BOA Côte d’Ivoire",
+   "close": 11050,
+   "change": -0.76,
+   "volume": 25137
+  },
+  {
+   "symbol": "SGBC",
+   "shortName": "Société Générale CI",
+   "close": 35350,
+   "change": -4.83,
+   "volume": 7195
+  },
+  {
+   "symbol": "CBIBF",
+   "shortName": "Coris Bank International",
+   "close": 26305,
+   "change": -2.57,
+   "volume": 1426
+  },
+  {
+   "symbol": "BOAM",
+   "shortName": "BOA Mali",
+   "close": 5400,
+   "change": 0,
+   "volume": 3515
+  },
+  {
+   "symbol": "ECOC",
+   "shortName": "Ecobank Côte d’Ivoire",
+   "close": 13760,
+   "change": -4.78,
+   "volume": 1014
+  }
+ ]
 }
