@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 23 décembre 2026
 
-> Script généré automatiquement le 2026-12-23 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (438 mots).
+> Script généré automatiquement le 2026-12-23 à 09:31 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (446 mots).
 
 ## 0:00 · Générique
 
@@ -29,8 +29,8 @@ Le titre Orange Côte d’Ivoire vient de franchir le seuil symbolique des 100 %
 Lors de la séance de cotation du jour, le titre a confirmé cette dynamique haussière en clôturant à 20 100 FCFA, enregistrant une progression journalière de 2,03 %. Cette évolution souligne l'intérêt soutenu des investisseurs pour cette valeur phare de la place abidjanaise.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Sénégal : Cheikh Diba détaille la stratégie économique post-accord avec le FMI. Au lendemain de la validation d'un accord avec le FMI, le ministre sénégalais de l'Économie a présenté les axes de sa politique, privilégiant l'investissement public et la protection du marché local.
 Sénégal : La Banque mondiale débloque 400 millions de dollars pour soutenir les réformes. Le Sénégal bénéficie d'un appui budgétaire de 400 millions de dollars de la Banque mondiale, marquant le début d'un programme de financement triennal visant à stimuler l'économie et assainir les finances publiques.
-Le Burkina Faso obtient 130 millions d'euros pour sécuriser ses importations pétrolières. La SONABHY bénéficie d'un financement de 130 millions d'euros de l'ITFC pour garantir l'approvisionnement énergétique du pays et soutenir ses secteurs économiques clés.
 
 ## 3:15 · Le mot de la fin
 

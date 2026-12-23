@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T09:15:46.253Z",
+ "updatedAt": "2026-12-23T09:31:05.099Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66514",
+   "title": "Sénégal : Cheikh Diba détaille la stratégie économique post-accord avec le FMI",
+   "summary": "Au lendemain de la validation d'un accord avec le FMI, le ministre sénégalais de l'Économie a présenté les axes de sa politique, privilégiant l'investissement public et la protection du marché local.",
+   "body": [
+    "Le ministre de l'Économie, des Finances et du Plan, Cheikh Diba, a affirmé que l'accord conclu avec le FMI s'inscrit pleinement dans l'Agenda national de transformation Sénégal 2050. Il a précisé que le gouvernement rejette toute politique d'austérité classique, préférant maintenir l'investissement public à 7,5 % du PIB, avec une hausse prévue dès 2027 pour stimuler la création d'emplois.",
+    "Pour assainir les finances publiques, l'État mise sur la rationalisation du train de vie administratif, incluant la restructuration de dix-neuf agences, et sur l'élargissement de l'assiette fiscale via la numérisation. Concernant la dette, qui avoisine 110 % du PIB, le ministre a garanti que la dette libellée en FCFA est exclue de la restructuration afin de préserver les investisseurs et le marché régional.",
+    "Enfin, Cheikh Diba a réitéré l'engagement de l'État à apurer les dettes dues aux fournisseurs et prestataires locaux. Cette priorité vise à soutenir la trésorerie des petites et moyennes entreprises et à renforcer la stabilité du secteur bancaire national."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66514",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T08:56:00Z",
+   "writtenAt": "2026-12-23T09:31:05.096Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/senegal-cheikh-diba-devoile-les-orientations-economiques-apres-la-validation-de-laccord-avec-le-fmi_66514",
+    "title": "Sénégal : Cheikh Diba dévoile les orientations économiques après la validation de l’accord avec le FMI"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66513",
@@ -3735,30 +3760,6 @@
     "name": "Financial Afrik",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDlSQ01fdkFNSWpSZEc1MXRvM25nNXJadEVrSXl1ODg5MjN2bG8ydVlFbkdrUGZYSFBIZ28xZEVyQmt4LUo4Qkw4MTZHNWZCblJ1UXJsTlg1WnlFV240eUFBRjlfNmtIb29mTU00MUpwanVwTXpHaWI3c1NEMEdMYU56LWZOYlloZE5TbGdJaW43RmdETDk3eVVpOURFaktKNktDTUtfRG02VWRZ?oc=5",
     "title": "Côte d’Ivoire : Solibra dope ses ventes mais voit ses marges s’éroder"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66322",
-   "title": "Marchés des matières premières : le pétrole et le robusta sous pression",
-   "summary": "Le marché des matières premières a connu une semaine contrastée, marquée par une chute du pétrole et du robusta, tandis que le coton a poursuivi sa progression.",
-   "body": [
-    "Le cours du pétrole Brent a reculé de 7,6 % pour s'établir à 84,77 dollars le baril. Cette baisse, accentuée par une chute de près de 6 % le 11 décembre, reflète un apaisement des tensions géopolitiques au Moyen-Orient suite à des évolutions politiques aux États-Unis et en Israël. Parallèlement, le robusta a atteint son niveau le plus bas en trois ans, chutant à 2 636 dollars la tonne, sous l'effet des prévisions de récoltes record au Vietnam et au Brésil.",
-    "Le cacao a également marqué le pas avec une baisse de 5,7 %, retombant à 5 164 dollars la tonne après quatre semaines de hausse, malgré des inquiétudes persistantes liées aux conditions climatiques. À l'inverse, le coton s'est distingué par une progression de 5,8 %, atteignant 92,23 cents la livre, soutenu par la vigueur des exportations américaines. Enfin, le sucre a poursuivi son repli à 17,57 cents la livre, tandis que l'huile de palme et le caoutchouc TSR20 ont affiché des trajectoires divergentes."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66322",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-14T07:54:00Z",
-   "writtenAt": "2026-12-14T08:15:37.830Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/sika-commodities-weekly-50-le-petrole-corrige-le-robusta-tombe-a-son-plus-bas-niveau-en-trois-ans_66322",
-    "title": "SIKA COMMODITIES WEEKLY 50 : Le pétrole corrige, le robusta tombe à son plus bas niveau en trois ans"
    },
    "rewritten": true
   }
