@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 23 décembre 2026
 
-> Script généré automatiquement le 2026-12-23 à 14:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (557 mots).
+> Script généré automatiquement le 2026-12-23 à 15:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (560 mots).
 
 ## 0:00 · Générique
 
@@ -17,11 +17,11 @@ Et à la une : Orange Côte d’Ivoire : une ascension boursière historique à 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en baisse de 0,04 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,01 %, et le BRVM Prestige en hausse de 0,03 %.
-Sur l’ensemble de la séance, 14 actions ont progressé, 19 ont reculé et 15 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en baisse de 0,01 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,03 %, et le BRVM Prestige en hausse de 0,03 %.
+Sur l’ensemble de la séance, 14 actions ont progressé, 18 ont reculé et 16 sont restées stables.
 Côté activité, environ 4,1 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,6 %, tandis que les Services publics ferme la marche, en baisse de 2,4 %.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,5 %, tandis que les Services publics ferme la marche, en baisse de 2,4 %.
 
 ## 1:15 · Le palmarès
 

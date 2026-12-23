@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T14:45:31.888Z",
+ "updatedAt": "2026-12-23T15:00:36.149Z",
  "items": [
   {
    "id": "sika-66528",
@@ -25,6 +25,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-23T14:05:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66529",
+   "title": "Côte d’Ivoire : Le gouvernement prévoit de nouveaux aménagements pour le port de San Pedro",
+   "summary": "Le gouvernement ivoirien a annoncé, le 21 décembre 2026, de nouvelles perspectives d'aménagement pour le port autonome ...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-le-gouvernement-prevoit-de-nouveaux-amenagements-pour-le-port-de-san-pedro_66529",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T13:55:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4289,22 +4303,6 @@
    "premium": false,
    "publishedAt": "2026-12-04T16:17:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66151",
-   "title": "SIREXE 2026 : ‘’Nous ne faisons pas de prêts, mais nous investissons en equity’’, Franck DIAGOU, Directeur Général de NSIA Asset Management",
-   "summary": "Face aux besoins de financement de l'industrie extractive, les sociétés de gestion d'actifs peuvent jouer un rôle ...",
-   "url": "https://www.sikafinance.com/marches/sirexe-2026-nous-ne-faisons-pas-de-prets-mais-nous-investissons-en-equity-franck-diagou-directeur-general-de-nsia-asset-management_66151",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T16:02:00Z",
-   "symbols": [
-    "NSBC"
-   ],
    "status": "done",
    "tries": 1
   }

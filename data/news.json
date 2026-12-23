@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T14:45:31.891Z",
+ "updatedAt": "2026-12-23T15:00:36.152Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -83,6 +83,30 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-la-bad-decaisse-300-millions-deuros-pour-les-secteurs-de-lenergie-et-lagriculture_66524",
     "title": "Sénégal : La BAD décaisse 300 millions d’euros pour les secteurs de l’énergie et l’agriculture"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66529",
+   "title": "Extension du port de San Pedro : le gouvernement ivoirien affine son projet",
+   "summary": "Le gouvernement ivoirien planifie une extension majeure du port de San Pedro. Les discussions avec China Harbour Engineering Company portent sur le financement et la structuration technique des futurs aménagements.",
+   "body": [
+    "Le 21 décembre 2026, les autorités ivoiriennes ont dévoilé un vaste programme d'agrandissement pour le port autonome de San Pedro. Ce projet prévoit la création d'un nouveau terminal, d'une voie d'accès dédiée et d'un quai de 800 mètres. L'objectif est de renforcer la compétitivité logistique du pays face à l'essor des secteurs minier et commercial.",
+    "Le ministre des Infrastructures et de l'Entretien routier, Yacouba Hien Sié, a entamé des pourparlers avec la société chinoise China Harbour Engineering Company (CHEC). Les échanges portent sur la sécurisation des financements internationaux, les garanties chinoises et la contribution de l'État. Parallèlement, le gouvernement réévalue la conception technique du terminal pour optimiser l'espace et assurer une meilleure coordination entre les installations publiques et privées."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66529",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T13:55:00Z",
+   "writtenAt": "2026-12-23T15:00:36.149Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-le-gouvernement-prevoit-de-nouveaux-amenagements-pour-le-port-de-san-pedro_66529",
+    "title": "Côte d’Ivoire : Le gouvernement prévoit de nouveaux aménagements pour le port de San Pedro"
    },
    "rewritten": true
   },
@@ -3734,31 +3758,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/apres-lagos-dangote-debarque-a-la-bourse-du-botswana-avec-une-operation-de-10-millions-usd_66349",
     "title": "Après Lagos, Dangote débarque à la bourse du Botswana avec une opération de 10 millions USD"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66347",
-   "title": "Le Niger obtient un financement de 120 milliards FCFA du FMI pour ses réformes économiques",
-   "summary": "Le FMI a validé un programme de 38 mois en faveur du Niger, doté d'une enveloppe de 119,8 milliards FCFA pour soutenir la stabilité macroéconomique et les réformes structurelles du pays.",
-   "body": [
-    "Le conseil d'administration du Fonds monétaire international a entériné, le 8 décembre, un accord au titre de la facilité élargie de crédit. Ce soutien financier, équivalent à 119,8 milliards FCFA, s'étendra sur une durée de 38 mois. Un premier versement de 3 millions de dollars est programmé sans délai pour accompagner le programme de développement national.",
-    "Ce dispositif succède au programme clôturé le 4 décembre 2026. L'objectif est de consolider la stabilité macroéconomique tout en modernisant l'administration fiscale par le numérique. Le programme met également l'accent sur une gestion prudente de la dette publique, le renforcement du système bancaire et la restructuration du secteur de la microfinance.",
-    "En parallèle, le FMI insiste sur l'amélioration de la gouvernance et la lutte contre la corruption. Malgré certains risques, l'institution anticipe une croissance soutenue du PIB, stimulée par les investissements dans les industries extractives, le développement de l'agriculture irriguée et l'essor de l'investissement privé."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66347",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-14T14:05:00Z",
-   "writtenAt": "2026-12-14T14:30:30.226Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/niger-le-fmi-approuve-un-nouveau-financement-de-120-milliards-fcfa-sur-38-mois_66347",
-    "title": "Niger : Le FMI approuve un nouveau financement de 120 milliards FCFA sur 38 mois"
    },
    "rewritten": true
   }
