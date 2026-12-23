@@ -1,87 +1,87 @@
 {
- "updatedAt": "2026-12-23T10:30:24.012Z",
+ "updatedAt": "2026-12-23T10:33:15.847Z",
  "sessionDate": "2026-12-23",
- "sessionTime": "10:15",
+ "sessionTime": "10:30",
  "source": "brvm.org",
- "transactionsValue": 805258868,
- "capitalisationActions": 18664586111866,
- "capitalisationBonds": 13568232862892,
- "advancing": 7,
- "declining": 13,
- "unchanged": 28,
- "totalVolume": 133913,
+ "transactionsValue": 983762834,
+ "capitalisationActions": 18678634486518,
+ "capitalisationBonds": 13552664812392,
+ "advancing": 8,
+ "declining": 19,
+ "unchanged": 21,
+ "totalVolume": 184551,
  "gainers": [
   {
-   "symbol": "SCRC",
-   "shortName": "Sucrivoire CI",
-   "close": 1290,
-   "change": 2.38,
-   "volume": 112
+   "symbol": "BNBC",
+   "shortName": "Bernabé CI",
+   "close": 1770,
+   "change": 4.12,
+   "volume": 28
+  },
+  {
+   "symbol": "STAC",
+   "shortName": "SETAO CI",
+   "close": 2200,
+   "change": 2.56,
+   "volume": 278
   },
   {
    "symbol": "BICC",
    "shortName": "BICI Côte d’Ivoire",
-   "close": 28000,
-   "change": 1.82,
-   "volume": 116
+   "close": 28145,
+   "change": 2.35,
+   "volume": 119
+  },
+  {
+   "symbol": "ETIT",
+   "shortName": "Ecobank Transnational (ETI)",
+   "close": 49,
+   "change": 2.08,
+   "volume": 97313
   },
   {
    "symbol": "NTLC",
    "shortName": "Nestlé CI",
    "close": 11400,
    "change": 0.88,
-   "volume": 4
-  },
-  {
-   "symbol": "UNXC",
-   "shortName": "Uniwax CI",
-   "close": 1705,
-   "change": 0.29,
-   "volume": 1072
-  },
-  {
-   "symbol": "SIBC",
-   "shortName": "Société Ivoirienne de Banque",
-   "close": 7215,
-   "change": 0.21,
-   "volume": 99
+   "volume": 5
   }
  ],
  "losers": [
   {
    "symbol": "SDSC",
    "shortName": "Africa Global Logistics CI",
-   "close": 2135,
-   "change": -5.95,
-   "volume": 314
+   "close": 2150,
+   "change": -5.29,
+   "volume": 451
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
    "close": 35350,
    "change": -4.83,
-   "volume": 9995
+   "volume": 12787
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 13760,
    "change": -4.78,
-   "volume": 1520
+   "volume": 1805
   },
   {
-   "symbol": "BOAN",
-   "shortName": "BOA Niger",
-   "close": 4200,
-   "change": -4.22,
-   "volume": 10641
+   "symbol": "BOABF",
+   "shortName": "BOA Burkina Faso",
+   "close": 7200,
+   "change": -4.13,
+   "volume": 333
   },
   {
    "symbol": "ONTBF",
    "shortName": "Onatel Burkina Faso",
    "close": 2600,
    "change": -3.53,
-   "volume": 1537
+   "volume": 1595
   }
  ],
  "mostActive": [
@@ -90,35 +90,35 @@
    "shortName": "Société Générale CI",
    "close": 35350,
    "change": -4.83,
-   "volume": 9995
+   "volume": 12787
   },
   {
    "symbol": "BOAC",
    "shortName": "BOA Côte d’Ivoire",
-   "close": 11000,
-   "change": -1.21,
-   "volume": 25199
+   "close": 11050,
+   "change": -0.76,
+   "volume": 25240
   },
   {
    "symbol": "BOAN",
    "shortName": "BOA Niger",
-   "close": 4200,
-   "change": -4.22,
-   "volume": 10641
+   "close": 4350,
+   "change": -0.8,
+   "volume": 10704
   },
   {
    "symbol": "CBIBF",
    "shortName": "Coris Bank International",
-   "close": 26305,
-   "change": -2.57,
-   "volume": 1558
+   "close": 26990,
+   "change": -0.04,
+   "volume": 1576
   },
   {
-   "symbol": "BOAM",
-   "shortName": "BOA Mali",
-   "close": 5300,
-   "change": -1.85,
-   "volume": 5915
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 3995,
+   "change": 0,
+   "volume": 8448
   }
  ]
 }
