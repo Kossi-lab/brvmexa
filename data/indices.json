@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T13:48:21.751Z",
+ "updatedAt": "2026-12-23T14:00:28.384Z",
  "sessionDate": "2026-12-23",
  "sessionTime": "13:45",
  "source": "brvm.org",
@@ -9,8 +9,8 @@
    "name": "BRVM 30",
    "group": "main",
    "prevClose": 232.85,
-   "close": 231.85,
-   "change": -0.43,
+   "close": 232.24,
+   "change": -0.26,
    "ytd": 1.97
   },
   {
@@ -18,8 +18,8 @@
    "name": "BRVM Composite",
    "group": "main",
    "prevClose": 479.35,
-   "close": 477.54,
-   "change": -0.38,
+   "close": 478.19,
+   "change": -0.24,
    "ytd": 1.7
   },
   {
@@ -27,7 +27,7 @@
    "name": "BRVM Prestige",
    "group": "main",
    "prevClose": 181.87,
-   "close": 180.82,
+   "close": 180.81,
    "change": -0.58,
    "ytd": 1.47
   },
@@ -36,8 +36,8 @@
    "name": "BRVM Principal",
    "group": "main",
    "prevClose": 322.59,
-   "close": 321.24,
-   "change": -0.42,
+   "close": 322.29,
+   "change": -0.09,
    "ytd": 0.78
   },
   {
@@ -45,7 +45,7 @@
    "name": "BRVM Consommation de Base",
    "group": "main",
    "prevClose": 246.84,
-   "close": 246.38,
+   "close": 246.36,
    "change": -0.19,
    "ytd": 1.51
   },
@@ -54,8 +54,8 @@
    "name": "BRVM Consommation Discrétionnaire",
    "group": "main",
    "prevClose": 155.43,
-   "close": 154.5,
-   "change": -0.6,
+   "close": 154.58,
+   "change": -0.55,
    "ytd": -0.87
   },
   {
@@ -63,8 +63,8 @@
    "name": "BRVM Énergie",
    "group": "main",
    "prevClose": 152.42,
-   "close": 152.53,
-   "change": 0.07,
+   "close": 152.17,
+   "change": -0.16,
    "ytd": -0.11
   },
   {
@@ -81,8 +81,8 @@
    "name": "BRVM Services Financiers",
    "group": "main",
    "prevClose": 209.81,
-   "close": 208.39,
-   "change": -0.68,
+   "close": 209.03,
+   "change": -0.37,
    "ytd": 0.56
   },
   {
@@ -90,8 +90,8 @@
    "name": "BRVM Services Publics",
    "group": "main",
    "prevClose": 186.58,
-   "close": 180.62,
-   "change": -3.19,
+   "close": 182.23,
+   "change": -2.33,
    "ytd": 3.3
   },
   {
@@ -108,8 +108,8 @@
    "name": "BRVM Composite Total Return",
    "group": "total_return",
    "prevClose": 193.17,
-   "close": 192.44,
-   "change": -0.38,
+   "close": 192.7,
+   "change": -0.24,
    "ytd": 1.7
   }
  ]
