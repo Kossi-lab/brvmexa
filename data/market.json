@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-23T13:45:18.299Z",
+ "updatedAt": "2026-12-23T13:46:21.149Z",
  "sessionDate": "2026-12-23",
  "sessionTime": "13:30",
  "source": "brvm.org",
  "transactionsValue": 3976895748,
  "capitalisationActions": 18752079692888,
  "capitalisationBonds": 13549977742392,
- "advancing": 12,
- "declining": 25,
+ "advancing": 14,
+ "declining": 23,
  "unchanged": 11,
- "totalVolume": 605634,
+ "totalVolume": 631262,
  "gainers": [
   {
    "symbol": "BNBC",
@@ -40,11 +40,11 @@
    "volume": 172
   },
   {
-   "symbol": "BICC",
-   "shortName": "BICI Côte d’Ivoire",
-   "close": 28000,
-   "change": 1.82,
-   "volume": 185
+   "symbol": "ETIT",
+   "shortName": "Ecobank Transnational (ETI)",
+   "close": 49,
+   "change": 2.08,
+   "volume": 304390
   }
  ],
  "losers": [
@@ -104,7 +104,7 @@
    "shortName": "BOA Côte d’Ivoire",
    "close": 10995,
    "change": -1.26,
-   "volume": 27750
+   "volume": 27855
   },
   {
    "symbol": "SIBC",
