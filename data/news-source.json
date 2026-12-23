@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T17:45:43.043Z",
+ "updatedAt": "2026-12-23T18:00:44.696Z",
  "items": [
   {
    "id": "sika-66535",
@@ -415,8 +415,8 @@
    "symbols": [
     "CBIBF"
    ],
-   "status": "new",
-   "tries": 0
+   "status": "skip",
+   "tries": 1
   },
   {
    "id": "gn-xspwmg",
