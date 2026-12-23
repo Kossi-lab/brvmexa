@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 23 décembre 2026
 
-> Script généré automatiquement le 2026-12-23 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (582 mots).
+> Script généré automatiquement le 2026-12-23 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (593 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 23 décembre 2026.
-Au programme ce soir : une BRVM en repli.
+Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
 Sucrivoire CI signe la meilleure performance du jour.
 Et à la une : Orange Côte d’Ivoire : une ascension boursière historique à la BRVM.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en baisse de 0,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,7 %, et le BRVM Prestige en baisse de 1,3 %.
-Sur l’ensemble de la séance, 11 actions ont progressé, 13 ont reculé et 24 sont restées stables.
-Côté activité, environ 622 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,3 %, tandis que les Industriels ferme la marche, en baisse de 1,6 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 476 points, en baisse de 0,7 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,9 %, et le BRVM Prestige en baisse de 1,4 %.
+Sur l’ensemble de la séance, 7 actions ont progressé, 13 ont reculé et 28 sont restées stables.
+Côté activité, environ 805 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,07 %, tandis que les Industriels ferme la marche, en baisse de 3,1 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Sucrivoire CI gagne 3,2 % à 1 300 francs CFA.
-Suivent Ecobank Transnational (ETI), en hausse de 2,1 %, et SMB CI, en hausse de 2,0 %.
-En bas du tableau, Société Générale CI cède 4,8 %, Ecobank Côte d’Ivoire 4,8 % et Africa Global Logistics CI 3,1 %.
-La valeur la plus échangée du jour est BOA Côte d’Ivoire, avec 25 137 titres, à 11 050 francs CFA, en baisse de 0,8 %.
+Dans le haut du tableau, Sucrivoire CI gagne 2,4 % à 1 290 francs CFA.
+Suivent BICI Côte d’Ivoire, en hausse de 1,8 %, et Nestlé CI, en hausse de 0,9 %.
+En bas du tableau, Africa Global Logistics CI cède 6,0 %, Société Générale CI 4,8 % et Ecobank Côte d’Ivoire 4,8 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 9 995 titres, à 35 350 francs CFA, en baisse de 4,8 %.
 
 ## 2:00 · L’actualité du jour
 
