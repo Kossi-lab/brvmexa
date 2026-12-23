@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-23T14:03:23.436Z",
+ "updatedAt": "2026-12-23T14:15:52.996Z",
  "sessionDate": "2026-12-23",
  "sessionTime": "14:01",
  "source": "brvm.org",
  "transactionsValue": 4092315613,
  "capitalisationActions": 18789543066738,
  "capitalisationBonds": 13549791487392,
- "advancing": 12,
- "declining": 21,
- "unchanged": 15,
- "totalVolume": 651675,
+ "advancing": 13,
+ "declining": 19,
+ "unchanged": 16,
+ "totalVolume": 652669,
  "gainers": [
   {
    "symbol": "BNBC",
@@ -26,6 +26,13 @@
    "volume": 556
   },
   {
+   "symbol": "ONTBF",
+   "shortName": "Onatel Burkina Faso",
+   "close": 2790,
+   "change": 3.53,
+   "volume": 11909
+  },
+  {
    "symbol": "SCRC",
    "shortName": "Sucrivoire CI",
    "close": 1300,
@@ -38,13 +45,6 @@
    "close": 2200,
    "change": 2.56,
    "volume": 1144
-  },
-  {
-   "symbol": "SHEC",
-   "shortName": "Vivo Energy CI",
-   "close": 1945,
-   "change": 2.37,
-   "volume": 200
   }
  ],
  "losers": [
@@ -70,18 +70,18 @@
    "volume": 639
   },
   {
-   "symbol": "BOAN",
-   "shortName": "BOA Niger",
-   "close": 4200,
-   "change": -4.22,
-   "volume": 22668
-  },
-  {
    "symbol": "ORGT",
    "shortName": "Oragroup Togo",
    "close": 2520,
    "change": -3.08,
    "volume": 564
+  },
+  {
+   "symbol": "FTSC",
+   "shortName": "Filtisac CI",
+   "close": 1380,
+   "change": -1.43,
+   "volume": 1315
   }
  ],
  "mostActive": [
