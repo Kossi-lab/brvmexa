@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-23T12:30:23.402Z",
+ "updatedAt": "2026-12-23T12:31:19.738Z",
  "sessionDate": "2026-12-23",
  "sessionTime": "12:15",
  "source": "brvm.org",
  "transactionsValue": 3210739277,
  "capitalisationActions": 18790507010266,
  "capitalisationBonds": 13553114812392,
- "advancing": 12,
+ "advancing": 13,
  "declining": 22,
- "unchanged": 14,
- "totalVolume": 382471,
+ "unchanged": 13,
+ "totalVolume": 409683,
  "gainers": [
   {
    "symbol": "BNBC",
@@ -26,25 +26,25 @@
    "volume": 135
   },
   {
-   "symbol": "SCRC",
-   "shortName": "Sucrivoire CI",
-   "close": 1300,
-   "change": 3.17,
-   "volume": 4655
+   "symbol": "ONTBF",
+   "shortName": "Onatel Burkina Faso",
+   "close": 2795,
+   "change": 3.71,
+   "volume": 10943
   },
   {
    "symbol": "STAC",
    "shortName": "SETAO CI",
-   "close": 2200,
-   "change": 2.56,
-   "volume": 858
+   "close": 2220,
+   "change": 3.5,
+   "volume": 869
   },
   {
-   "symbol": "SHEC",
-   "shortName": "Vivo Energy CI",
-   "close": 1945,
-   "change": 2.37,
-   "volume": 172
+   "symbol": "SCRC",
+   "shortName": "Sucrivoire CI",
+   "close": 1300,
+   "change": 3.17,
+   "volume": 4735
   }
  ],
  "losers": [
@@ -53,7 +53,7 @@
    "shortName": "SODECI",
    "close": 10360,
    "change": -7.5,
-   "volume": 2985
+   "volume": 3270
   },
   {
    "symbol": "PRSC",
@@ -72,9 +72,9 @@
   {
    "symbol": "SDSC",
    "shortName": "Africa Global Logistics CI",
-   "close": 2150,
-   "change": -5.29,
-   "volume": 1364
+   "close": 2200,
+   "change": -3.08,
+   "volume": 3381
   },
   {
    "symbol": "ORGT",
@@ -88,16 +88,16 @@
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
-   "close": 36610,
-   "change": -1.44,
-   "volume": 16058
+   "close": 36900,
+   "change": -0.66,
+   "volume": 16069
   },
   {
    "symbol": "BOAC",
    "shortName": "BOA Côte d’Ivoire",
-   "close": 10995,
-   "change": -1.26,
-   "volume": 27084
+   "close": 10960,
+   "change": -1.57,
+   "volume": 27133
   },
   {
    "symbol": "ECOC",
@@ -109,16 +109,16 @@
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3995,
-   "change": 0,
-   "volume": 40072
+   "close": 3990,
+   "change": -0.13,
+   "volume": 41585
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
-   "close": 7195,
-   "change": -0.07,
-   "volume": 10224
+   "close": 7185,
+   "change": -0.21,
+   "volume": 10307
   }
  ]
 }
