@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-23T12:15:39.640Z",
+ "updatedAt": "2026-12-23T12:18:49.217Z",
  "sessionDate": "2026-12-23",
- "sessionTime": "12:01",
+ "sessionTime": "12:15",
  "source": "brvm.org",
- "transactionsValue": 3159031066,
- "capitalisationActions": 18806763045238,
+ "transactionsValue": 3210739277,
+ "capitalisationActions": 18790507010266,
  "capitalisationBonds": 13553114812392,
  "advancing": 12,
- "declining": 24,
- "unchanged": 12,
- "totalVolume": 358057,
+ "declining": 22,
+ "unchanged": 14,
+ "totalVolume": 382471,
  "gainers": [
   {
    "symbol": "BNBC",
@@ -30,7 +30,7 @@
    "shortName": "Sucrivoire CI",
    "close": 1300,
    "change": 3.17,
-   "volume": 4640
+   "volume": 4655
   },
   {
    "symbol": "STAC",
@@ -53,7 +53,7 @@
    "shortName": "SODECI",
    "close": 10360,
    "change": -7.5,
-   "volume": 2740
+   "volume": 2985
   },
   {
    "symbol": "PRSC",
@@ -67,21 +67,21 @@
    "shortName": "NEI-CEDA CI",
    "close": 1500,
    "change": -6.25,
-   "volume": 390
-  },
-  {
-   "symbol": "ONTBF",
-   "shortName": "Onatel Burkina Faso",
-   "close": 2600,
-   "change": -3.53,
-   "volume": 2141
+   "volume": 396
   },
   {
    "symbol": "SDSC",
    "shortName": "Africa Global Logistics CI",
-   "close": 2195,
-   "change": -3.3,
-   "volume": 1328
+   "close": 2150,
+   "change": -5.29,
+   "volume": 1364
+  },
+  {
+   "symbol": "ORGT",
+   "shortName": "Oragroup Togo",
+   "close": 2520,
+   "change": -3.08,
+   "volume": 564
   }
  ],
  "mostActive": [
@@ -97,7 +97,7 @@
    "shortName": "BOA Côte d’Ivoire",
    "close": 10995,
    "change": -1.26,
-   "volume": 26979
+   "volume": 27084
   },
   {
    "symbol": "ECOC",
@@ -111,7 +111,7 @@
    "shortName": "Sonatel",
    "close": 3995,
    "change": 0,
-   "volume": 29741
+   "volume": 40072
   },
   {
    "symbol": "SIBC",
