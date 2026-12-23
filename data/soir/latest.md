@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 23 décembre 2026
 
-> Script généré automatiquement le 2026-12-23 à 16:19 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (577 mots).
+> Script généré automatiquement le 2026-12-23 à 16:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (580 mots).
 
 ## 0:00 · Générique
 
@@ -38,7 +38,7 @@ Lors de la séance de cotation du jour, le titre a confirmé cette dynamique hau
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
 La BIDC investit près de 10 milliards FCFA dans la transformation du cajou en Côte d'Ivoire. La Banque d'investissement et de développement de la CEDEAO finance un projet agro-industriel de POMACI SA à Sinématiali pour transformer les pommes de cajou et stimuler l'emploi local.
-AFG Bank Cameroun mobilise 65 millions d'euros pour soutenir les PME locales. AFG Bank Cameroun a sécurisé un prêt syndiqué de 65 millions d'euros auprès d'institutions européennes pour renforcer le financement des PME, avec un accent particulier sur l'entrepreneuriat féminin.
+La CDC Côte d'Ivoire rejoint le fonds de capital-investissement d'Enko Capital. La Caisse des Dépôts et Consignations de Côte d'Ivoire a officialisé le 18 décembre son entrée au capital de la stratégie PME dédiée à l'Afrique de l'Ouest francophone gérée par Enko Capital.
 
 ## 3:15 · Le mot de la fin
 

@@ -1,6 +1,23 @@
 {
- "updatedAt": "2026-12-23T16:19:09.319Z",
+ "updatedAt": "2026-12-23T16:30:51.361Z",
  "items": [
+  {
+   "id": "sika-66533",
+   "title": "BRVM : Une séance quasi stable, Bernabé CI et Erium CI se distinguent",
+   "summary": "La BRVM a clôturé la séance sur un équilibre mesuré, sans véritable impulsion directionnelle. Les indices ont évo...",
+   "url": "https://www.sikafinance.com/marches/brvm-une-seance-quasi-stable-bernabe-ci-et-erium-ci-se-distinguent_66533",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T16:11:00Z",
+   "symbols": [
+    "BNBC",
+    "SIVC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66532",
    "title": "Côte d’Ivoire : Près de 10 milliards FCFA mobilisés par la BIDC pour la transformation locale des pommes de cajou",
@@ -11,6 +28,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-23T16:03:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66534",
+   "title": "La Caisse des Dépôts et Consignations de Côte d'Ivoire (CDC CI) devient investisseur dans la Stratégie PME d'Enko Capital",
+   "summary": "Enko Capital a le plaisir d'annoncer ce 18decembre, la souscription, en qualité d'investisseur institutionnel, de la Ca...",
+   "url": "https://www.sikafinance.com/marches/la-caisse-des-depots-et-consignations-de-cote-d-ivoire-cdc-ci-devient-investisseur-dans-la-strategie-pme-d-enko-capital_66534",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T15:27:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4270,34 +4301,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-04T19:04:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66156",
-   "title": "Paiements Afrique-Asie : Une fintech nigériane lève 2,4 millions USD pour réduire les délais et les frais",
-   "summary": "Pour une entreprise nigériane, payer un fournisseur à l'étranger est un parcours du combattant. Il faut d'abord changer...",
-   "url": "https://www.sikafinance.com/marches/paiements-afrique-asie-une-fintech-nigeriane-leve-2-4-millions-usd-pour-reduire-les-delais-et-les-frais_66156",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T18:06:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66155",
-   "title": "Robotique : La Chine creuse son avance avec 22 nouvelles licornes en 2026",
-   "summary": "La Chine consolide sa position de leader dans la robotique mondiale. Selon une étude du secteur publiée en décembre 202...",
-   "url": "https://www.sikafinance.com/marches/robotique-la-chine-creuse-son-avance-avec-22-nouvelles-licornes-en-2026_66155",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T17:59:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

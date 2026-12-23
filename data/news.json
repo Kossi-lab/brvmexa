@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T16:19:09.321Z",
+ "updatedAt": "2026-12-23T16:30:51.386Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -37,6 +37,39 @@
    "pinned": true
   },
   {
+   "id": "sika-66533",
+   "title": "Stagnation à la BRVM : les titres Bernabé CI et Erium CI tirent leur épingle du jeu",
+   "summary": "La séance du 23 décembre 2026 s'est soldée par une stabilité des indices boursiers, malgré une activité marquée sur certaines valeurs.",
+   "body": [
+    "Les indicateurs de la Bourse régionale des valeurs mobilières ont terminé la journée dans une quasi-stagnation. Le BRVM-Composite a reculé de 0,01 % pour s'établir à 479,29 points, alors que les indices BRVM-30 et BRVM-Prestige ont chacun gagné 0,03 %, atteignant respectivement 232,93 et 181,93 points. Au total, 18 titres ont terminé en baisse contre 14 en progression.",
+    "Le repli a été marqué pour SODECI (-7,50 % à 10 360 FCFA), Tractafric Motors CI (-6,53 % à 3 365 FCFA) et NEI-CEDA CI (-6,25 % à 1 500 FCFA). À l'inverse, Bernabé CI a bondi de 7,06 % à 1 820 FCFA, suivi par Erium CI (+6,79 % à 1 495 FCFA) et Onatel Burkina Faso (+3,53 % à 2 790 FCFA).",
+    "Le volume global des transactions s'est élevé à 2,53 milliards FCFA. Société Générale Côte d'Ivoire a dominé les échanges avec 590,26 millions FCFA, représentant près du quart du montant total de la séance, témoignant d'une stratégie d'ajustement prudente de la part des investisseurs."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66533",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T16:11:00Z",
+   "writtenAt": "2026-12-23T16:30:42.837Z",
+   "symbols": [
+    "BNBC",
+    "NEIC",
+    "ONTBF",
+    "PRSC",
+    "SDCC",
+    "SGBC",
+    "SIVC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-une-seance-quasi-stable-bernabe-ci-et-erium-ci-se-distinguent_66533",
+    "title": "BRVM : Une séance quasi stable, Bernabé CI et Erium CI se distinguent"
+   },
+   "rewritten": true
+  },
+  {
    "id": "sika-66532",
    "title": "La BIDC investit près de 10 milliards FCFA dans la transformation du cajou en Côte d'Ivoire",
    "summary": "La Banque d'investissement et de développement de la CEDEAO finance un projet agro-industriel de POMACI SA à Sinématiali pour transformer les pommes de cajou et stimuler l'emploi local.",
@@ -57,6 +90,30 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-pres-de-10-milliards-fcfa-mobilises-par-la-bidc-pour-la-transformation-locale-des-pommes-de-cajou_66532",
     "title": "Côte d’Ivoire : Près de 10 milliards FCFA mobilisés par la BIDC pour la transformation locale des pommes de cajou"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66534",
+   "title": "La CDC Côte d'Ivoire rejoint le fonds de capital-investissement d'Enko Capital",
+   "summary": "La Caisse des Dépôts et Consignations de Côte d'Ivoire a officialisé le 18 décembre son entrée au capital de la stratégie PME dédiée à l'Afrique de l'Ouest francophone gérée par Enko Capital.",
+   "body": [
+    "Cet investissement institutionnel vise à soutenir le développement des petites et moyennes entreprises de la zone UEMOA. Pour la CDC-CI, cette opération s'inscrit dans sa mission de financement de l'économie réelle et de renforcement des fonds propres des entreprises locales, une démarche facilitée par l'assistance technique de la Banque Africaine de Développement.",
+    "Le fonds, agréé par l'AMF-UMOA en décembre 2025, cible des PME à fort potentiel dans divers secteurs. Avec environ 1,83 milliard de dollars d'actifs sous gestion, Enko Capital voit dans cet engagement de la première économie régionale un signal fort de la confiance accordée au capital-investissement comme levier de croissance et de création d'emplois."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66534",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T15:27:00Z",
+   "writtenAt": "2026-12-23T16:30:51.361Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/la-caisse-des-depots-et-consignations-de-cote-d-ivoire-cdc-ci-devient-investisseur-dans-la-strategie-pme-d-enko-capital_66534",
+    "title": "La Caisse des Dépôts et Consignations de Côte d'Ivoire (CDC CI) devient investisseur dans la Stratégie PME d'Enko Capital"
    },
    "rewritten": true
   },
@@ -3700,54 +3757,6 @@
     "name": "Jeune Afrique",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUHFGX1hwc0x2ZjFpTWRhd2lhN2k4SmQ1VzdLTEFHSVpWZ3BXWTlsSGlRMWdXWTEtYnhyd0Z1dVJLYUF4ekZkZkI4ZUJnWkY0NDRDQVBPY2lRdlQzRkw1b3hGbkNfc3VSSEMtVEJ4SFQwYmwwOGN4b25VZllzWkpneVRsLVlVdHViQUx2UzBSRkRYU2M3QndVaVNuVElSaWZ4VEJxdEZRc1BpTTNmbEQxNUd3bkQ5SE1hd20xLVp1YWtCVVdZX3ZJa2hUX0U1aVk?oc=5",
     "title": "BRVM : pourquoi le régulateur enquête sur les placements éclair de Coris Bank"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66355",
-   "title": "Assurance cyber : comment bien protéger son entreprise contre les risques numériques",
-   "summary": "Arnold Yao, expert chez GNA Côte d'Ivoire, met en garde les entreprises sur les limites des contrats d'hébergement et l'importance cruciale de vérifier les garanties liées aux pertes d'exploitation.",
-   "body": [
-    "Dans un environnement numérique où les interruptions de service peuvent coûter des centaines de millions de FCFA, Arnold Yao, chef de département chez GNA Côte d'Ivoire, souligne une confusion fréquente : l'assurance de l'hébergeur protège ce dernier et non ses clients. Les contrats d'hébergement limitent souvent la responsabilité du prestataire à de simples crédits de service, laissant les pertes d'activité à la charge de l'entreprise cliente.",
-    "Pour se prémunir, l'expert insiste sur l'importance de l'extension « carence de fournisseurs », indispensable pour couvrir les pertes d'exploitation survenant chez un prestataire externe. Il recommande aux dirigeants de collaborer étroitement avec leur courtier pour décrypter les clauses techniques et les délais de carence, tout en vérifiant scrupuleusement le fait générateur de leur garantie, souvent conditionné à un dommage matériel direct dans leurs propres locaux."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66355",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-14T17:02:00Z",
-   "writtenAt": "2026-12-14T17:30:35.066Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/arnold-yao-chef-de-departement-chez-gna-cote-divoirecyber-risques-l-element-n%C2%B01-a-verifier-dans-son-contrat-d-assurance_66355",
-    "title": "Arnold Yao, Chef de Département chez GNA Côte d’Ivoire/Cyber-risques : ‘’L'élément n°1 à vérifier dans son contrat d'assurance’’"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66354",
-   "title": "Cybersécurité : le Nigeria renforce ses systèmes après une fuite de données",
-   "summary": "Le gouvernement nigérian a annoncé avoir repoussé des millions de cyberattaques en 2026, suite à la révélation de vulnérabilités dans ses systèmes de gestion des passeports et visas.",
-   "body": [
-    "Le ministre nigérian de l'Intérieur, Olubunmi Tunji-Ojo, a indiqué le 11 décembre 2026 que les services d'immigration ont neutralisé plus de 72 millions de tentatives d'intrusion informatique cette année. Cette déclaration intervient après la conférence Black Hat Europe, où le chercheur Eaton Zveare a exposé des failles de sécurité affectant les systèmes d'immigration de six pays, dont le Nigeria.",
-    "Si le ministre a reconnu une violation de données survenue en 2025 durant une opération de maintenance, il assure que les dispositifs de protection ont été intégralement refondus. Depuis mars 2026, un Centre d'opérations intégré assure une surveillance constante des réseaux, complété par un centre de commandement installé au sein du ministère en novembre dernier pour optimiser la réactivité des équipes."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66354",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-14T16:47:00Z",
-   "writtenAt": "2026-12-14T17:00:41.744Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/le-nigeria-affirme-avoir-bloque-72-millions-de-tentatives-de-cyberattaques-apres-une-fuite-de-donnees_66354",
-    "title": "Le Nigeria affirme avoir bloqué 72 millions de tentatives de cyberattaques après une fuite de données"
    },
    "rewritten": true
   }
