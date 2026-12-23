@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T21:30:35.905Z",
+ "updatedAt": "2026-12-23T21:45:36.342Z",
  "items": [
   {
    "id": "sika-66535",
@@ -42,6 +42,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-23T16:03:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1qm2fwl",
+   "title": "Développement de la finance durable : La Brvm et la Bourse du Rwanda signent un protocole d’accord",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWFhkb3dVWG43QzFITHBJUTlfUlU5Z2R5YzZteExlT0kwSFExbmJ5UHBZVTEtUk93S2ttSlI5WUpYb3hQRW9aQ0pJbnpwY2d1UDRYTi1EQTRBeXY4c0NJZzZrYUhpVXA3UXFYNl9vUDRiZVl6MWdDR2ZZekpwN09ReHFQa1dTMTFxNXF2UzM1Zi1KVVNRaV9xVW8wQmJEOURwNzVuSTNvN1RUVW9qNWRrLUtPSlpMeUo3Vk9la1FXU1k3ck1LYXo0bE96NkRRaTQ5YThLbUhZRkRRMzd6c0E?oc=5",
+   "image": null,
+   "source": "FratMat",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-23T15:35:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4287,20 +4301,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-04T22:07:07.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1os8mbb",
-   "title": "Burkina Faso : La SA2IF mise sur les journalistes pour démocratiser l’investissement en Bourse",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQk5iWl91RDNFTW9vSUxVNXp5ZWp6YkdGQ1dvTTJUenhLQnh4LXczWXB0N29OMGFna29TNi1JeExrVGVaZ0hTU05pQUEtU0NqM3ZlOEUwTU5xNmRKSTBxQnpCM3dSWkg0UGRTRWp1ZFQwQ3lWWlFjU25jNmRSWDl5ZXMwcUdvc3ROemxNMFA1SHFMR1B4UFRMcUI3ZkczUjVGVkpucE03bGZBOGFBTTZNS0JmUEdKejhPZnlRbTNhdWttTVE?oc=5",
-   "image": null,
-   "source": "Burkina24.com",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-04T21:07:47.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
