@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T17:30:28.915Z",
+ "updatedAt": "2026-12-23T17:45:43.045Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -285,6 +285,30 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/nigeria-70-des-adultes-connectes-esperent-que-lia-augmentera-leurs-revenus_66523",
     "title": "Nigeria : 70% des adultes connectés espèrent que l’IA augmentera leurs revenus"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-lj4uo5",
+   "title": "La BRVM célèbre ses 30 ans en officialisant deux nouveaux partenariats stratégiques",
+   "summary": "À l'occasion de son trentième anniversaire, la Bourse régionale des valeurs mobilières a conclu deux accords de coopération majeurs pour renforcer son développement.",
+   "body": [
+    "La Bourse régionale des valeurs mobilières (BRVM) a marqué son trentième anniversaire, ce 23 décembre 2026, par la signature de deux partenariats stratégiques. Ces accords visent à soutenir la dynamique de croissance de l'institution financière.",
+    "Ces alliances s'inscrivent dans la continuité des activités de la place boursière, qui franchit une étape symbolique importante après trois décennies d'existence au service du marché financier régional."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-lj4uo5",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-23T12:36:00.000Z",
+   "writtenAt": "2026-12-23T17:45:43.043Z",
+   "symbols": [],
+   "origin": {
+    "name": "FratMat",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObDk0cU5jbDhxZ2I5WVhmbnBmWWNlQWNNTXI3OF82cDZrSjdEZWlIemFxV2JEcFkwcnYzcVBaWTBCSjNvVUh6REFNaFVuRkdJRGI0VEN3WlFQcjZaQWh5ZE5OWXo5a0trSE9yaG81RWRxSTZBUlFfbVJldlNQZnhuemhPcW5EOFVUQkZCTmhhaklHNVRUWENtVWZrTktJOW9NMXV5OGRxM3Uxb1RIbHR4bktLRmxRX3JNNEcyd1dDSHBHV2xFZGc?oc=5",
+    "title": "30 ans de la Brvm : L’institution signe deux accords de partenariat stratégiques"
    },
    "rewritten": true
   },
@@ -3729,32 +3753,6 @@
     "name": "Financial Afrik",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONUdfSjlIMVhDczBZbTR5WFRWbW03dF9kT3M2N3V0ZHVnUzRneENjWnMwSDJHRGdTODBPOGkzU25vbGdmaDV2cUFUcGNXRUQ3X0VWRF9TSEVDTkpjUkJndmpOTm14WFNmbEtSUTZreGRmYjBwSWJQMFpFS05IdEtZMVotQzVEcndVVW5BRGFObnNRU1IzRnM1aEYwbmY3dUtyS0RycWFIQnN5RS1FdVAxTXRKSDlYcVRIa0RtLVE1SnhQRlNGM25kUHdlMnd5ZUFZMXBTb0RwdVVjcDdNb09DZGVROA?oc=5",
     "title": "L’ECO à l’horizon 2030 : vers une recomposition de l’architecture monétaire et financière de l’Afrique de l’Ouest"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-wlw5cj",
-   "title": "Actualité de l'action Coris Bank International sur le marché de la BRVM",
-   "summary": "La rédaction fait le point sur la situation boursière de l'institution financière Coris Bank International au 15 décembre 2026.",
-   "body": [
-    "La valeur Coris Bank International, identifiée sous le mnémonique CBIBF, fait l'objet d'un suivi particulier sur la Bourse régionale des valeurs mobilières en ce mardi 15 décembre 2026.",
-    "Les investisseurs et observateurs du marché financier régional peuvent consulter les dernières données relatives à ce titre bancaire pour analyser son évolution au sein de la cote."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-wlw5cj",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-15T00:08:40.000Z",
-   "writtenAt": "2026-12-15T04:00:27.275Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Dabafinance",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
-    "title": "Coris Bank International (CBIBF) — BRVM"
    },
    "rewritten": true
   }

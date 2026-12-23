@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T17:30:28.901Z",
+ "updatedAt": "2026-12-23T17:45:43.043Z",
  "items": [
   {
    "id": "sika-66535",
@@ -157,6 +157,20 @@
    "symbols": [],
    "status": "new",
    "tries": 0
+  },
+  {
+   "id": "gn-lj4uo5",
+   "title": "30 ans de la Brvm : L’institution signe deux accords de partenariat stratégiques",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObDk0cU5jbDhxZ2I5WVhmbnBmWWNlQWNNTXI3OF82cDZrSjdEZWlIemFxV2JEcFkwcnYzcVBaWTBCSjNvVUh6REFNaFVuRkdJRGI0VEN3WlFQcjZaQWh5ZE5OWXo5a0trSE9yaG81RWRxSTZBUlFfbVJldlNQZnhuemhPcW5EOFVUQkZCTmhhaklHNVRUWENtVWZrTktJOW9NMXV5OGRxM3Uxb1RIbHR4bktLRmxRX3JNNEcyd1dDSHBHV2xFZGc?oc=5",
+   "image": null,
+   "source": "FratMat",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-23T12:36:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
   },
   {
    "id": "sika-66521",
@@ -4289,20 +4303,6 @@
    "publishedAt": "2026-12-04T21:07:47.000Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66158",
-   "title": "Qui recrute le plus en Côte d’Ivoire ? Le classement des plus gros employeurs",
-   "summary": "Le secteur privé continue de jouer un rôle déterminant dans la dynamique de l'emploi en Côte d'Ivoire. En r...",
-   "url": "https://www.sikafinance.com/marches/qui-recrute-le-plus-en-cote-divoire-le-classement-des-plus-gros-employeurs_66158",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-12-04T19:08:00Z",
-   "symbols": [],
-   "status": "skip",
    "tries": 1
   }
  ]
