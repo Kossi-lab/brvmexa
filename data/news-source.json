@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-23T10:45:28.264Z",
+ "updatedAt": "2026-12-23T11:00:43.682Z",
  "items": [
+  {
+   "id": "sika-66518",
+   "title": "Escroqueries en ligne : Meta désactive plus de 230 000 comptes",
+   "summary": "Meta a désactivé plus de 222 000 comptes d'utilisateurs et 11 000 comptes publicitaires dans le cadre de l'opération HA...",
+   "url": "https://www.sikafinance.com/marches/escroqueries-en-ligne-meta-desactive-plus-de-230-000-comptes_66518",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T10:48:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66514",
    "title": "Sénégal : Cheikh Diba dévoile les orientations économiques après la validation de l’accord avec le FMI",
@@ -4294,20 +4308,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-04T11:18:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66136",
-   "title": "Un jury d'exception à la recherche des futurs leaders africains",
-   "summary": "La deuxième saison du programme panafricain Les Nouveaux Boss sera diffusée sur TV5MONDE dès le vendredi 4 décembre 202...",
-   "url": "https://www.sikafinance.com/marches/un-jury-d-exception-a-la-recherche-des-futurs-leaders-africains_66136",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T10:01:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

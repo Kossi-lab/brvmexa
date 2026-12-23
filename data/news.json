@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T10:45:28.274Z",
+ "updatedAt": "2026-12-23T11:00:43.685Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66518",
+   "title": "Opération HAECHI VII : Meta et Interpol démantèlent des réseaux de cybercriminalité",
+   "summary": "Une vaste opération internationale coordonnée par Interpol a conduit à la désactivation de plus de 230 000 comptes Meta et à la saisie de 142 millions USD d'actifs liés à des fraudes en ligne.",
+   "body": [
+    "Entre juillet et novembre 2026, l'opération HAECHI VII a mobilisé 48 juridictions, dont plusieurs pays africains comme le Nigéria, le Ghana et l'Afrique du Sud, pour contrer sept types de criminalité financière numérique. Dans ce cadre, Meta a supprimé plus de 222 000 comptes d'utilisateurs et 11 000 comptes publicitaires utilisés pour diffuser des contenus illicites ou soutenir des infrastructures frauduleuses.",
+    "L'intervention a permis d'identifier 5 760 suspects et de saisir environ 142 millions USD, incluant des fonds fiduciaires, des actifs virtuels et des biens immobiliers. Le succès de cette mission repose sur une collaboration étroite entre les forces de l'ordre, le soutien technique d'Uppsala Security pour le traçage des cryptomonnaies et les mesures de blocage prises par les plateformes numériques."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66518",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T10:48:00Z",
+   "writtenAt": "2026-12-23T11:00:43.681Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/escroqueries-en-ligne-meta-desactive-plus-de-230-000-comptes_66518",
+    "title": "Escroqueries en ligne : Meta désactive plus de 230 000 comptes"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66514",
@@ -3734,32 +3758,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cybersecurite-le-togo-lance-le-premier-centre-de-reponse-aux-incidents-informatiques-specifiques-a-la-microfinance_66326",
     "title": "Cybersécurité : Le Togo lance le premier centre de réponse aux incidents informatiques spécifiques à la microfinance"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1etsfgf",
-   "title": "Solibra affiche une progression de son chiffre d'affaires malgré une baisse de rentabilité",
-   "summary": "L'entreprise ivoirienne Solibra enregistre une hausse de ses revenus commerciaux, toutefois tempérée par une contraction de ses marges bénéficiaires.",
-   "body": [
-    "Le brasseur ivoirien Solibra a publié ses résultats financiers ce 14 décembre 2026. Si l'activité commerciale dynamique a permis de doper le volume des ventes, la performance globale est marquée par une érosion de la rentabilité de la société.",
-    "Cette situation met en lumière les défis opérationnels auxquels fait face l'entreprise, dont la croissance du chiffre d'affaires ne se traduit pas mécaniquement par une amélioration des marges sur la période analysée."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1etsfgf",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-14T08:03:41.000Z",
-   "writtenAt": "2026-12-14T08:15:27.838Z",
-   "symbols": [
-    "SLBC"
-   ],
-   "origin": {
-    "name": "Financial Afrik",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDlSQ01fdkFNSWpSZEc1MXRvM25nNXJadEVrSXl1ODg5MjN2bG8ydVlFbkdrUGZYSFBIZ28xZEVyQmt4LUo4Qkw4MTZHNWZCblJ1UXJsTlg1WnlFV240eUFBRjlfNmtIb29mTU00MUpwanVwTXpHaWI3c1NEMEdMYU56LWZOYlloZE5TbGdJaW43RmdETDk3eVVpOURFaktKNktDTUtfRG02VWRZ?oc=5",
-    "title": "Côte d’Ivoire : Solibra dope ses ventes mais voit ses marges s’éroder"
    },
    "rewritten": true
   }
