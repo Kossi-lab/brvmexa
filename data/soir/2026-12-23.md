@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 23 décembre 2026
 
-> Script généré automatiquement le 2026-12-23 à 11:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (581 mots).
+> Script généré automatiquement le 2026-12-23 à 11:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (580 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Orange Côte d’Ivoire : une ascension boursière historique à 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en baisse de 0,2 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,3 %, et le BRVM Prestige en baisse de 0,3 %.
-Sur l’ensemble de la séance, 11 actions ont progressé, 25 ont reculé et 12 sont restées stables.
-Côté activité, environ 2,0 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,06 %, tandis que les Industriels ferme la marche, en baisse de 2,8 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en baisse de 0,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,2 %, et le BRVM Prestige en baisse de 0,4 %.
+Sur l’ensemble de la séance, 12 actions ont progressé, 26 ont reculé et 10 sont restées stables.
+Côté activité, environ 3,1 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,02 %, tandis que les Industriels ferme la marche, en baisse de 2,1 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Bernabé CI gagne 4,1 % à 1 770 francs CFA.
-Suivent SETAO CI, en hausse de 2,6 %, et BICI Côte d’Ivoire, en hausse de 2,4 %.
-En bas du tableau, Tractafric Motors CI cède 7,4 %, NEI-CEDA CI 6,3 % et Africa Global Logistics CI 6,0 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 15 104 titres, à 36 605 francs CFA, en baisse de 1,5 %.
+Dans le haut du tableau, Bernabé CI gagne 7,4 % à 1 825 francs CFA.
+Suivent Sicable CI, en hausse de 4,8 %, et Sucrivoire CI, en hausse de 3,2 %.
+En bas du tableau, Tractafric Motors CI cède 6,7 %, NEI-CEDA CI 6,3 % et Onatel Burkina Faso 3,5 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 15 755 titres, à 36 500 francs CFA, en baisse de 1,7 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -38,7 +38,7 @@ Lors de la séance de cotation du jour, le titre a confirmé cette dynamique hau
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
 Coopération stratégique entre la BRVM et la Bourse du Rwanda pour la finance durable. La BRVM et la Bourse du Rwanda (RSE) ont officialisé un partenariat visant à renforcer leurs liens et à promouvoir les instruments de finance durable.
-Glencore projette une nouvelle unité de production de cobalt en RDC. Le géant suisse Glencore prévoit de transformer une installation de cuivre à Mutanda pour accroître sa capacité de production de cobalt à 28 000 tonnes annuelles d'ici 2028.
+Partenariat stratégique entre la BRVM et la Bourse du Rwanda pour la finance durable. La Bourse régionale des valeurs mobilières et la Bourse du Rwanda ont officialisé un protocole d'accord visant à renforcer leurs liens et à promouvoir les instruments financiers durables.
 
 ## 3:15 · Le mot de la fin
 
