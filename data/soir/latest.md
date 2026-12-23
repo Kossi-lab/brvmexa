@@ -1,7 +1,7 @@
-# BRVMexa Soir — mardi 22 décembre 2026
+# BRVMexa Soir — mercredi 23 décembre 2026
 
-> Script généré automatiquement le 2026-12-23 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (450 mots).
+> Script généré automatiquement le 2026-12-23 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (438 mots).
 
 ## 0:00 · Générique
 
@@ -9,36 +9,32 @@
 
 ## 0:10 · Les titres
 
-Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 22 décembre 2026.
-Au programme ce soir : une BRVM en hausse.
-Unilever CI signe la meilleure performance du jour.
-Et dans l’actualité : Sénégal : La Banque mondiale débloque 400 millions de dollars pour soutenir les réformes.
+Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 23 décembre 2026.
+Au programme ce soir : une BRVM quasiment stable.
+Et à la une : Orange Côte d’Ivoire : une ascension boursière historique à la BRVM.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en hausse de 0,6 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,6 %, et le BRVM Prestige en hausse de 1,4 %.
-Sur l’ensemble de la séance, 19 actions ont progressé, 20 ont reculé et 9 sont restées stables.
-Côté activité, environ 1,9 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Industriels, en hausse de 2,8 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, stable.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
+Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Unilever CI gagne 7,5 % à 44 745 francs CFA.
-Suivent Africa Global Logistics CI, en hausse de 6,3 %, et Ecobank Côte d’Ivoire, en hausse de 4,7 %.
-En bas du tableau, NEI-CEDA CI cède 5,6 %, Filtisac CI 4,8 % et Sucrivoire CI 3,1 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 6 496 titres, à 37 145 francs CFA, en hausse de 0,2 %.
-
 ## 2:00 · L’actualité du jour
 
-Dans l’actualité du jour :
+Notre sujet principal ce soir : Orange Côte d’Ivoire : une ascension boursière historique à la BRVM.
+Le titre Orange Côte d’Ivoire vient de franchir le seuil symbolique des 100 % de progression depuis son introduction en Bourse. Cette performance marque une étape clé pour l'un des poids lourds du marché financier régional.
+Lors de la séance de cotation du jour, le titre a confirmé cette dynamique haussière en clôturant à 20 100 FCFA, enregistrant une progression journalière de 2,03 %. Cette évolution souligne l'intérêt soutenu des investisseurs pour cette valeur phare de la place abidjanaise.
+Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
+En bref :
 Sénégal : La Banque mondiale débloque 400 millions de dollars pour soutenir les réformes. Le Sénégal bénéficie d'un appui budgétaire de 400 millions de dollars de la Banque mondiale, marquant le début d'un programme de financement triennal visant à stimuler l'économie et assainir les finances publiques.
 Le Burkina Faso obtient 130 millions d'euros pour sécuriser ses importations pétrolières. La SONABHY bénéficie d'un financement de 130 millions d'euros de l'ITFC pour garantir l'approvisionnement énergétique du pays et soutenir ses secteurs économiques clés.
 
 ## 3:15 · Le mot de la fin
 
-Le mot du jour : « indice boursier ». C’est un thermomètre du marché : il suit l’évolution d’un groupe d’actions. Le BRVM Composite, par exemple, regroupe toutes les actions cotées à la BRVM.
+Le mot du jour : « SGI ». La société de gestion et d’intermédiation est l’intermédiaire agréé qui ouvre votre compte titres et passe vos ordres en bourse. On ne peut pas acheter d’actions à la BRVM sans passer par une SGI.
 
 ## 3:35 · BRVMexa, partout avec vous
 
