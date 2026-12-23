@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-23T11:15:41.275Z",
+ "updatedAt": "2026-12-23T11:30:33.960Z",
  "items": [
+  {
+   "id": "gn-5lwxoi",
+   "title": "La BRVM et la Bourse du Rwanda (RSE) signent un protocole d'accord pour développer la finance durable et rapprocher leurs marchés",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOZG9DbkZtOFczdTc3NGxjQV9KQzlYQ1JOVnpTQ2FMRTJ1YnNlR092QTdUX3NXcFFad25DUmhJcTF0MnZ5T2tsNzhFenQwOHhmNllacGtNbE5FbGk4bkFtLVNEU1c4OVB4NkloVWQ4VWUyaEZaN0U4Qm8tZTZJbGxNXzJISXRpNlg3eUJ0Nnc4QlpMYS1IcFFwaEVtSlJGXzd3TUlqcS1YZTMweWRZNC04MEZnMTZ5Y25aUjZRWnNuYzQyem1CenFGSFg0NGRJd1J2SFZ3eDE2bl9ZM1pyMTlPSC1aSXhsRzVoZ09hNlNZdGl0RkNsRWh1LXVIWTE4ZjJYMndZQnpBSFZFU0R0aF9WQzdoUFVnZHVxal9UYWpNTGpWNzBfcldQYUUya2FZUExVbWstRHFB?oc=5",
+   "image": null,
+   "source": "Koaci",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-23T11:26:57.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66519",
    "title": "RDC : Le Suisse Glencore envisage la construction d’une usine de cobalt métal de 28 000 tonnes*",
@@ -1954,6 +1968,22 @@
    "tries": 1
   },
   {
+   "id": "gn-eggoqc",
+   "title": "BRVM : pourquoi le régulateur enquête sur les placements éclair de Coris Bank",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUHFGX1hwc0x2ZjFpTWRhd2lhN2k4SmQ1VzdLTEFHSVpWZ3BXWTlsSGlRMWdXWTEtYnhyd0Z1dVJLYUF4ekZkZkI4ZUJnWkY0NDRDQVBPY2lRdlQzRkw1b3hGbkNfc3VSSEMtVEJ4SFQwYmwwOGN4b25VZllzWkpneVRsLVlVdHViQUx2UzBSRkRYU2M3QndVaVNuVElSaWZ4VEJxdEZRc1BpTTNmbEQxNUd3bkQ5SE1hd20xLVp1YWtCVVdZX3ZJa2hUX0U1aVk?oc=5",
+   "image": null,
+   "source": "Jeune Afrique",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-15T08:00:00.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "sika-66357",
    "title": "La BRVM est-elle devenue trop chère ?",
    "summary": "La BRVM affiche une hausse de près de 40 % depuis janvier 2026. Les bénéfices des sociétés cotées, eux, n'ont progressé...",
@@ -1978,22 +2008,6 @@
    "premium": false,
    "publishedAt": "2026-12-15T03:20:36.000Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-eggoqc",
-   "title": "BRVM : pourquoi le régulateur enquête sur les placements éclair de Coris Bank",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUHFGX1hwc0x2ZjFpTWRhd2lhN2k4SmQ1VzdLTEFHSVpWZ3BXWTlsSGlRMWdXWTEtYnhyd0Z1dVJLYUF4ekZkZkI4ZUJnWkY0NDRDQVBPY2lRdlQzRkw1b3hGbkNfc3VSSEMtVEJ4SFQwYmwwOGN4b25VZllzWkpneVRsLVlVdHViQUx2UzBSRkRYU2M3QndVaVNuVElSaWZ4VEJxdEZRc1BpTTNmbEQxNUd3bkQ5SE1hd20xLVp1YWtCVVdZX3ZJa2hUX0U1aVk?oc=5",
-   "image": null,
-   "source": "Jeune Afrique",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-15T02:27:00.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
    "status": "done",
    "tries": 1
   },
@@ -4297,20 +4311,6 @@
    "symbols": [],
    "status": "done",
    "tries": 3
-  },
-  {
-   "id": "sika-66138",
-   "title": "Côte d’Ivoire : L’abonnement à Claude AI d’Anthropic taxé à 18%",
-   "summary": "Les utilisateurs professionnels et particuliers résidant en Côte d'Ivoire constatent une hausse directe du co&uci...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-labonnement-a-claude-ai-danthropic-taxe-a-18_66138",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-12-04T11:47:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
   }
  ]
 }

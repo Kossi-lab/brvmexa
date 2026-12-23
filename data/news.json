@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T11:15:41.278Z",
+ "updatedAt": "2026-12-23T11:30:33.962Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-5lwxoi",
+   "title": "Coopération stratégique entre la BRVM et la Bourse du Rwanda pour la finance durable",
+   "summary": "La BRVM et la Bourse du Rwanda (RSE) ont officialisé un partenariat visant à renforcer leurs liens et à promouvoir les instruments de finance durable.",
+   "body": [
+    "Un protocole d'accord a été signé ce 23 décembre 2026 entre la Bourse régionale des valeurs mobilières et la Bourse du Rwanda. Cet engagement marque une étape importante dans la collaboration entre les deux places boursières africaines.",
+    "L'objectif principal de ce rapprochement est de favoriser le développement de la finance durable tout en renforçant les synergies entre les marchés financiers respectifs des deux institutions."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-5lwxoi",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-23T11:26:57.000Z",
+   "writtenAt": "2026-12-23T11:30:33.959Z",
+   "symbols": [],
+   "origin": {
+    "name": "Koaci",
+    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOZG9DbkZtOFczdTc3NGxjQV9KQzlYQ1JOVnpTQ2FMRTJ1YnNlR092QTdUX3NXcFFad25DUmhJcTF0MnZ5T2tsNzhFenQwOHhmNllacGtNbE5FbGk4bkFtLVNEU1c4OVB4NkloVWQ4VWUyaEZaN0U4Qm8tZTZJbGxNXzJISXRpNlg3eUJ0Nnc4QlpMYS1IcFFwaEVtSlJGXzd3TUlqcS1YZTMweWRZNC04MEZnMTZ5Y25aUjZRWnNuYzQyem1CenFGSFg0NGRJd1J2SFZ3eDE2bl9ZM1pyMTlPSC1aSXhsRzVoZ09hNlNZdGl0RkNsRWh1LXVIWTE4ZjJYMndZQnpBSFZFU0R0aF9WQzdoUFVnZHVxal9UYWpNTGpWNzBfcldQYUUya2FZUExVbWstRHFB?oc=5",
+    "title": "La BRVM et la Bourse du Rwanda (RSE) signent un protocole d'accord pour développer la finance durable et rapprocher leurs marchés"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66519",
@@ -3732,32 +3756,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/eco-la-cedeao-reaffirme-le-cap-dun-lancement-progressif-de-sa-monnaie-unique-entre-2027-et-2030_66328",
     "title": "ECO : La CEDEAO réaffirme le cap d’un lancement progressif de sa monnaie unique entre 2027 et 2030"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66327",
-   "title": "BRVM : Essoufflement du rebond boursier et performance notable de FILTISAC",
-   "summary": "Après une dynamique positive, le marché financier régional marque un temps d'arrêt. Dans ce contexte de repli général, le titre FILTISAC parvient à se démarquer.",
-   "body": [
-    "La Bourse régionale des valeurs mobilières (BRVM) connaît un ralentissement ce 14 décembre 2026. Après avoir enregistré une série de séances fructueuses, l'indice principal subit une correction et perd une partie des gains accumulés au cours de la semaine écoulée.",
-    "Malgré cette tendance baissière globale, l'action FILTISAC réussit à tirer son épingle du jeu. La valeur évolue à contre-courant du marché, affichant une résistance face à la pression vendeuse qui touche actuellement la place boursière ouest-africaine."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66327",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-14T09:34:00Z",
-   "writtenAt": "2026-12-14T10:15:29.175Z",
-   "symbols": [
-    "FTSC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-le-rebond-fait-face-a-ses-premieres-resistances-filtisac-se-distingue-a-contre-courant_66327",
-    "title": "BRVM : Le rebond fait face à ses premières résistances, FILTISAC se distingue à contre-courant"
    },
    "rewritten": true
   }
