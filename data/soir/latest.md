@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 23 décembre 2026
 
-> Script généré automatiquement le 2026-12-23 à 14:17 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (562 mots).
+> Script généré automatiquement le 2026-12-23 à 14:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (555 mots).
 
 ## 0:00 · Générique
 
@@ -10,23 +10,23 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 23 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
+Au programme ce soir : une BRVM quasiment stable.
 Bernabé CI signe la meilleure performance du jour.
 Et à la une : Orange Côte d’Ivoire : une ascension boursière historique à la BRVM.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en baisse de 0,04 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,01 %, et le BRVM Prestige en baisse de 0,07 %.
-Sur l’ensemble de la séance, 12 actions ont progressé, 21 ont reculé et 15 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en hausse de 0,04 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,1 %, et le BRVM Prestige en hausse de 0,09 %.
+Sur l’ensemble de la séance, 13 actions ont progressé, 19 ont reculé et 16 sont restées stables.
 Côté activité, environ 4,1 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,06 %, tandis que les Services publics ferme la marche, en baisse de 2,3 %.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,2 %, tandis que les Services publics ferme la marche, en baisse de 2,3 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Bernabé CI gagne 7,1 % à 1 820 francs CFA.
-Suivent Erium CI, en hausse de 6,8 %, et Sucrivoire CI, en hausse de 3,2 %.
+Suivent Erium CI, en hausse de 6,8 %, et Onatel Burkina Faso, en hausse de 3,5 %.
 En bas du tableau, SODECI cède 7,5 %, Tractafric Motors CI 6,5 % et NEI-CEDA CI 6,3 %.
 La valeur la plus échangée du jour est Société Générale CI, avec 16 570 titres, à 37 000 francs CFA, en baisse de 0,4 %.
 
