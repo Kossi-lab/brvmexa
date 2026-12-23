@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 23 décembre 2026
 
-> Script généré automatiquement le 2026-12-23 à 15:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (561 mots).
+> Script généré automatiquement le 2026-12-23 à 15:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (568 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Le titre Orange Côte d’Ivoire vient de franchir le seuil symbolique des 100 %
 Lors de la séance de cotation du jour, le titre a confirmé cette dynamique haussière en clôturant à 20 100 FCFA, enregistrant une progression journalière de 2,03 %. Cette évolution souligne l'intérêt soutenu des investisseurs pour cette valeur phare de la place abidjanaise.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+AFG Bank Cameroun mobilise 65 millions d'euros pour soutenir les PME locales. AFG Bank Cameroun a sécurisé un prêt syndiqué de 65 millions d'euros auprès d'institutions européennes pour renforcer le financement des PME, avec un accent particulier sur l'entrepreneuriat féminin.
 Sénégal : les défis financiers du nouvel accord avec le Fonds monétaire international. Le Sénégal a conclu un accord avec le FMI, marquant le début d'un cycle de redressement macroéconomique exigeant qui s'étendra jusqu'en 2029.
-Le groupe hôtelier Azalaï envisage une introduction en Bourse pour l'une de ses filiales. Le groupe Azalaï a annoncé le 23 décembre 2026 son intention d'introduire en Bourse l'une de ses entités opérationnelles.
 
 ## 3:15 · Le mot de la fin
 

@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-23T15:15:34.358Z",
+ "updatedAt": "2026-12-23T15:30:38.753Z",
  "items": [
+  {
+   "id": "sika-66530",
+   "title": "AFG Bank Cameroun lève 65 millions d’euros pour financer les PME camerounaises",
+   "summary": "AFG Bank Cameroun a signé, le 18 décembre 2026, un prêt à terme syndiqué sur cinq ans de 65 millions d'euros (env...",
+   "url": "https://www.sikafinance.com/marches/afg-bank-cameroun-leve-65-millions-deuros-pour-financer-les-pme-camerounaises_66530",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T15:16:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66528",
    "title": "Sénégal-FMI : L’accord qui ouvre le coffre… et dévoile la facture cachée",
@@ -4286,22 +4300,6 @@
    "publishedAt": "2026-12-04T16:37:00Z",
    "symbols": [
     "NSBC"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66153",
-   "title": "BRVM : 5ème séance consécutive dans le vert, ERIUM CI rebondit",
-   "summary": "La BRVM achève cette dernière séance de la semaine sur une note bien orientée, confirmant la dynamique positive install...",
-   "url": "https://www.sikafinance.com/marches/brvm-5eme-seance-consecutive-dans-le-vert-erium-ci-rebondit_66153",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T16:26:00Z",
-   "symbols": [
-    "SIVC"
    ],
    "status": "done",
    "tries": 1

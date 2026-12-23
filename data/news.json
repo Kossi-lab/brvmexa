@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T15:15:34.360Z",
+ "updatedAt": "2026-12-23T15:30:38.756Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66530",
+   "title": "AFG Bank Cameroun mobilise 65 millions d'euros pour soutenir les PME locales",
+   "summary": "AFG Bank Cameroun a sécurisé un prêt syndiqué de 65 millions d'euros auprès d'institutions européennes pour renforcer le financement des PME, avec un accent particulier sur l'entrepreneuriat féminin.",
+   "body": [
+    "Le 18 décembre 2026, AFG Bank Cameroun a conclu un accord de financement syndiqué d'une durée de cinq ans, totalisant 65 millions d'euros, soit environ 42,6 milliards de FCFA. Ce prêt a été contracté auprès de trois organismes européens de financement du développement : la FMO néerlandaise, la suédoise Swedfund et la belge BIO. L'opération, arrangée par la FMO et Swedfund, bénéficie du soutien du Fonds européen pour le développement durable Plus (FEDD+) et de la garantie d'AFG Holding SA.",
+    "Ces ressources sont exclusivement destinées au développement des petites et moyennes entreprises camerounaises. Une part minimale de 30 % de cette enveloppe est réservée aux structures dirigées par des femmes ou dont le capital est majoritairement détenu par celles-ci. Pour Eric Valéry ZOA, Directeur Général de la banque, cette initiative confirme la solidité de l'institution et son engagement en faveur d'une économie inclusive, créatrice d'emplois et de richesse."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66530",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T15:16:00Z",
+   "writtenAt": "2026-12-23T15:30:38.752Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/afg-bank-cameroun-leve-65-millions-deuros-pour-financer-les-pme-camerounaises_66530",
+    "title": "AFG Bank Cameroun lève 65 millions d’euros pour financer les PME camerounaises"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66528",
@@ -3726,38 +3750,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/bloomfield-maintient-les-notes-a-et-a1%E2%88%92-de-la-loterie-nationale-du-benin-portee-par-une-tresorerie-solide_66351",
     "title": "Bloomfield maintient les notes ‘’A+’’ et ‘’A1−‘’ de la Loterie nationale du Bénin, portée par une trésorerie solide"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66352",
-   "title": "La BRVM entame la semaine en hausse malgré une activité dominée par Sonatel",
-   "summary": "La Bourse régionale clôture la séance du 14 décembre 2026 en territoire positif, portée par les indices principaux, bien que la majorité des titres cotés aient enregistré un repli.",
-   "body": [
-    "La séance du 14 décembre 2026 s'est soldée par une progression des indices boursiers, le BRVM-Composite s'appréciant de 0,17 % à 483,90 points. Cette tendance haussière est également observée sur le BRVM-30 (+0,34 %) et le BRVM-Prestige (+0,70 %). Toutefois, cette dynamique reste sélective, puisque 26 valeurs ont terminé en baisse contre seulement 13 en hausse sur les 39 titres ayant fait l'objet de transactions.",
-    "Au niveau des performances individuelles, Servair Abidjan CI mène la marche avec une hausse de 4,85 %, suivie par Orange Côte d'Ivoire et SAPH. À l'inverse, Vivo Energy, BICICI et Bernabé ont subi les corrections les plus marquées. Le volume total des échanges s'est élevé à 1,95 milliard de FCFA, dont une large part, soit 1,4 milliard de FCFA, a été générée par le titre Sonatel Sénégal."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66352",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-14T15:55:00Z",
-   "writtenAt": "2026-12-14T16:30:35.582Z",
-   "symbols": [
-    "ABJC",
-    "BICC",
-    "BNBC",
-    "ORAC",
-    "SHEC",
-    "SNTS",
-    "SPHC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-la-semaine-demarre-dans-le-vert-sonatel-concentre-1-4-milliard-fcfa-des-echanges_66352",
-    "title": "BRVM : La semaine démarre dans le vert, Sonatel concentre 1,4 milliard FCFA des échanges"
    },
    "rewritten": true
   }
