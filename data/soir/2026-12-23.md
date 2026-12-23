@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 23 décembre 2026
 
-> Script généré automatiquement le 2026-12-23 à 11:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (592 mots).
+> Script généré automatiquement le 2026-12-23 à 11:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (586 mots).
 
 ## 0:00 · Générique
 
@@ -17,19 +17,18 @@ Et à la une : Orange Côte d’Ivoire : une ascension boursière historique à 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 476 points, en baisse de 0,7 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,9 %, et le BRVM Prestige en baisse de 1,4 %.
-Sur l’ensemble de la séance, 8 actions ont progressé, 20 ont reculé et 20 sont restées stables.
-Côté activité, environ 1,8 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, les Industriels recule le plus, en baisse de 2,7 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en baisse de 0,4 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,5 %, et le BRVM Prestige en baisse de 0,9 %.
+Sur l’ensemble de la séance, 8 actions ont progressé, 24 ont reculé et 16 sont restées stables.
+Côté activité, environ 2,0 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,1 %, tandis que les Industriels ferme la marche, en baisse de 2,8 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Bernabé CI gagne 4,1 % à 1 770 francs CFA.
-Suivent SETAO CI, en hausse de 2,6 %, et BICI Côte d’Ivoire, en hausse de 2,4 %.
-En bas du tableau, Africa Global Logistics CI cède 5,7 %, Ecobank Côte d’Ivoire 5,2 % et Société Générale CI 4,8 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 15 054 titres, à 35 350 francs CFA, en baisse de 4,8 %.
-À noter aussi : Ecobank Côte d’Ivoire, très échangée, recule de 5,2 %.
+Suivent SETAO CI, en hausse de 3,7 %, et BICI Côte d’Ivoire, en hausse de 2,4 %.
+En bas du tableau, NEI-CEDA CI cède 6,3 %, Africa Global Logistics CI 6,0 % et Ecobank Côte d’Ivoire 4,8 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 15 104 titres, à 36 605 francs CFA, en baisse de 1,5 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -38,8 +37,8 @@ Le titre Orange Côte d’Ivoire vient de franchir le seuil symbolique des 100 %
 Lors de la séance de cotation du jour, le titre a confirmé cette dynamique haussière en clôturant à 20 100 FCFA, enregistrant une progression journalière de 2,03 %. Cette évolution souligne l'intérêt soutenu des investisseurs pour cette valeur phare de la place abidjanaise.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Glencore projette une nouvelle unité de production de cobalt en RDC. Le géant suisse Glencore prévoit de transformer une installation de cuivre à Mutanda pour accroître sa capacité de production de cobalt à 28 000 tonnes annuelles d'ici 2028.
 Opération HAECHI VII : Meta et Interpol démantèlent des réseaux de cybercriminalité. Une vaste opération internationale coordonnée par Interpol a conduit à la désactivation de plus de 230 000 comptes Meta et à la saisie de 142 millions USD d'actifs liés à des fraudes en ligne.
-Sénégal : Cheikh Diba détaille la stratégie économique post-accord avec le FMI. Au lendemain de la validation d'un accord avec le FMI, le ministre sénégalais de l'Économie a présenté les axes de sa politique, privilégiant l'investissement public et la protection du marché local.
 
 ## 3:15 · Le mot de la fin
 

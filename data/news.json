@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T11:00:43.685Z",
+ "updatedAt": "2026-12-23T11:15:41.278Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66519",
+   "title": "Glencore projette une nouvelle unité de production de cobalt en RDC",
+   "summary": "Le géant suisse Glencore prévoit de transformer une installation de cuivre à Mutanda pour accroître sa capacité de production de cobalt à 28 000 tonnes annuelles d'ici 2028.",
+   "body": [
+    "Le groupe minier Glencore étudie la transformation d'une unité de traitement du cuivre située sur son site de Mutanda, en République démocratique du Congo, en une usine dédiée au cobalt métal. Ce projet, dont les études de faisabilité sont en cours, vise une capacité de production annuelle de 28 000 tonnes à l'horizon 2028. Le déploiement industriel pourrait débuter dès 2027, bien que les détails financiers et le calendrier précis restent à définir.",
+    "Cette initiative survient dans un contexte de régulation accrue du secteur par les autorités congolaises, qui ont instauré des quotas d'exportation pour le cobalt. Cette politique a pesé sur les activités de Mutanda, où aucune production de cobalt n'a été déclarée sur les neuf premiers mois de 2026, contrastant avec la hausse de l'extraction de cuivre. Le site de Mutanda est contrôlé à 95 % par Glencore, le solde appartenant à l'État congolais."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66519",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T10:58:00Z",
+   "writtenAt": "2026-12-23T11:15:41.275Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/rdc-le-suisse-glencore-envisage-la-construction-dune-usine-de-cobalt-metal-de-28-000-tonnes_66519",
+    "title": "RDC : Le Suisse Glencore envisage la construction d’une usine de cobalt métal de 28 000 tonnes*"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66518",
@@ -3734,30 +3758,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-le-rebond-fait-face-a-ses-premieres-resistances-filtisac-se-distingue-a-contre-courant_66327",
     "title": "BRVM : Le rebond fait face à ses premières résistances, FILTISAC se distingue à contre-courant"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66326",
-   "title": "Le Togo inaugure le premier centre de cybersécurité dédié à la microfinance",
-   "summary": "L'Agence nationale de la cybersécurité et Cyber Defense Africa ont inauguré le mFIN-CERT, une structure inédite visant à renforcer la protection numérique des institutions de microfinance au Togo.",
-   "body": [
-    "Lancé le 10 décembre à Lomé, le mFIN-CERT est le premier centre de réponse aux incidents informatiques spécifiquement conçu pour les institutions de microfinance en Afrique. Ce dispositif a pour mission de centraliser les alertes et de coordonner la défense contre les menaces numériques, afin de sécuriser les opérations de ces établissements et de protéger les épargnants.",
-    "Cette initiative répond à une nécessité de protection accrue dans un secteur souvent plus vulnérable que les banques commerciales. À fin 2025, le marché togolais de la microfinance comptait 63 institutions, gérant 517 milliards FCFA de dépôts et 355 milliards FCFA d'encours de crédits pour environ 5 millions de clients, dans un contexte où 55 % des cyberattaques en Afrique intègrent désormais l'intelligence artificielle."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66326",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-14T09:22:00Z",
-   "writtenAt": "2026-12-14T09:30:38.308Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cybersecurite-le-togo-lance-le-premier-centre-de-reponse-aux-incidents-informatiques-specifiques-a-la-microfinance_66326",
-    "title": "Cybersécurité : Le Togo lance le premier centre de réponse aux incidents informatiques spécifiques à la microfinance"
    },
    "rewritten": true
   }

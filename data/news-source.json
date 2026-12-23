@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-23T11:00:43.682Z",
+ "updatedAt": "2026-12-23T11:15:41.275Z",
  "items": [
+  {
+   "id": "sika-66519",
+   "title": "RDC : Le Suisse Glencore envisage la construction d’une usine de cobalt métal de 28 000 tonnes*",
+   "summary": "Le groupe suisse Glencore envisage de construire une usine de production de cobalt métal sur son site minier de Mutanda...",
+   "url": "https://www.sikafinance.com/marches/rdc-le-suisse-glencore-envisage-la-construction-dune-usine-de-cobalt-metal-de-28-000-tonnes_66519",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T10:58:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66518",
    "title": "Escroqueries en ligne : Meta désactive plus de 230 000 comptes",
@@ -4294,20 +4308,6 @@
    "category": "Marchés",
    "premium": true,
    "publishedAt": "2026-12-04T11:47:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66137",
-   "title": "Sénégal : Le kilogramme d’arachide fixé à 305 FCFA pour la campagne de commercialisation 2026-2027",
-   "summary": "Au Sénégal, la campagne de commercialisation de l'arachide 2026-2027, s'est ouverte ce 3 décembre 2026. Selon un...",
-   "url": "https://www.sikafinance.com/marches/senegal-le-kilogramme-darachide-fixe-a-305-fcfa-pour-la-campagne-de-commercialisation-2026-2027_66137",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T11:18:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
