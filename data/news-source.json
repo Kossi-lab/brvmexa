@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-23T13:30:33.155Z",
+ "updatedAt": "2026-12-23T13:45:38.122Z",
  "items": [
+  {
+   "id": "sika-66523",
+   "title": "Nigeria : 70% des adultes connectés espèrent que l’IA augmentera leurs revenus",
+   "summary": "Loin du pessimisme ambiant qui fracture l'Amérique et l'Occident autour de l'avenir de l'intelligence artificielle (IA)...",
+   "url": "https://www.sikafinance.com/marches/nigeria-70-des-adultes-connectes-esperent-que-lia-augmentera-leurs-revenus_66523",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T13:32:00Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 1
+  },
   {
    "id": "sika-66521",
    "title": "Nigeria : La SFI investit 2 millions USD dans ThriveAgric pour financer 600 000 petits exploitants agricoles",
@@ -4295,22 +4309,6 @@
    ],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1d1qb7l",
-   "title": "Coris Bank International Côte d’Ivoire : Une offre sursouscrite à 237,64% par 27 641 investisseurs lors de l’OPV",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNV2wwSnp5U0Q3Z19zSElTU1UzdGN0eGtLeGtkd2tZcVhaMFp6TnotMVZCMVQ4d0NSeS1LeEI1dFlpOU94dHRhQkE1SDhrbkRIc1VGd3hUT09iTFdfOWE5SlNGdmxFLS1YbjJzdEp5bU43ZHBVamR2WkNUcXBkQjh5aERGZU5xamxWSFh3NU94cWRRUmpKYVYxNzVlZ3k4WlhlTUhlU2tQc0JhSXBDS3IzUGJJdE9HV1BHV1RWTy1jNkhHNVhoTHpabmFjWXF4NklETElIODNSQzVpdW9pWTh2dkJ6cw?oc=5",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-04T11:53:52.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "new",
-   "tries": 3
   }
  ]
 }

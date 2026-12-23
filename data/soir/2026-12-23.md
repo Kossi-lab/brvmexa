@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 23 décembre 2026
 
-> Script généré automatiquement le 2026-12-23 à 13:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (572 mots).
+> Script généré automatiquement le 2026-12-23 à 13:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (571 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Orange Côte d’Ivoire : une ascension boursière historique à 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en baisse de 0,3 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,4 %, et le BRVM Prestige en baisse de 0,5 %.
-Sur l’ensemble de la séance, 12 actions ont progressé, 24 ont reculé et 12 sont restées stables.
-Côté activité, environ 3,9 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,03 %, tandis que les Services publics ferme la marche, en baisse de 3,2 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en baisse de 0,4 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,4 %, et le BRVM Prestige en baisse de 0,6 %.
+Sur l’ensemble de la séance, 12 actions ont progressé, 25 ont reculé et 11 sont restées stables.
+Côté activité, environ 4,0 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,07 %, tandis que les Services publics ferme la marche, en baisse de 3,2 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Bernabé CI gagne 7,1 % à 1 820 francs CFA.
 Suivent Sucrivoire CI, en hausse de 3,2 %, et SETAO CI, en hausse de 2,6 %.
 En bas du tableau, SODECI cède 7,5 %, Tractafric Motors CI 6,5 % et NEI-CEDA CI 6,3 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 16 362 titres, à 37 100 francs CFA, en baisse de 0,1 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 16 438 titres, à 37 000 francs CFA, en baisse de 0,4 %.
 
 ## 2:00 · L’actualité du jour
 
