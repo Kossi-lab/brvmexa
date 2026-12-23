@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-23T10:45:20.728Z",
+ "updatedAt": "2026-12-23T10:48:46.840Z",
  "sessionDate": "2026-12-23",
- "sessionTime": "10:30",
+ "sessionTime": "10:45",
  "source": "brvm.org",
  "items": [
   {
@@ -9,8 +9,8 @@
    "name": "BRVM 30",
    "group": "main",
    "prevClose": 232.85,
-   "close": 230.96,
-   "change": -0.81,
+   "close": 230.77,
+   "change": -0.89,
    "ytd": 1.97
   },
   {
@@ -18,8 +18,8 @@
    "name": "BRVM Composite",
    "group": "main",
    "prevClose": 479.35,
-   "close": 476.31,
-   "change": -0.63,
+   "close": 475.94,
+   "change": -0.71,
    "ytd": 1.7
   },
   {
@@ -27,8 +27,8 @@
    "name": "BRVM Prestige",
    "group": "main",
    "prevClose": 181.87,
-   "close": 179.37,
-   "change": -1.37,
+   "close": 179.27,
+   "change": -1.43,
    "ytd": 1.47
   },
   {
@@ -36,8 +36,8 @@
    "name": "BRVM Principal",
    "group": "main",
    "prevClose": 322.59,
-   "close": 321.75,
-   "change": -0.26,
+   "close": 321.32,
+   "change": -0.39,
    "ytd": 0.78
   },
   {
@@ -63,8 +63,8 @@
    "name": "BRVM Énergie",
    "group": "main",
    "prevClose": 152.42,
-   "close": 152.16,
-   "change": -0.17,
+   "close": 152.07,
+   "change": -0.23,
    "ytd": -0.11
   },
   {
@@ -72,8 +72,8 @@
    "name": "BRVM Industriels",
    "group": "main",
    "prevClose": 176.54,
-   "close": 172.21,
-   "change": -2.45,
+   "close": 171.87,
+   "change": -2.65,
    "ytd": 0.12
   },
   {
@@ -81,8 +81,8 @@
    "name": "BRVM Services Financiers",
    "group": "main",
    "prevClose": 209.81,
-   "close": 207.36,
-   "change": -1.17,
+   "close": 206.86,
+   "change": -1.41,
    "ytd": 0.56
   },
   {
@@ -90,8 +90,8 @@
    "name": "BRVM Services Publics",
    "group": "main",
    "prevClose": 186.58,
-   "close": 183.49,
-   "change": -1.66,
+   "close": 186.55,
+   "change": -0.02,
    "ytd": 3.3
   },
   {
@@ -108,8 +108,8 @@
    "name": "BRVM Composite Total Return",
    "group": "total_return",
    "prevClose": 193.17,
-   "close": 191.95,
-   "change": -0.63,
+   "close": 191.8,
+   "change": -0.71,
    "ytd": 1.7
   }
  ]
