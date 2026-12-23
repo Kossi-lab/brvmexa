@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-23T14:30:36.653Z",
+ "updatedAt": "2026-12-23T14:45:31.888Z",
  "items": [
+  {
+   "id": "sika-66528",
+   "title": "Sénégal-FMI : L’accord qui ouvre le coffre… et dévoile la facture cachée",
+   "summary": "Après plus de deux années de discussions intenses, Dakar tient enfin son accord avec le Fonds monétaire international. ...",
+   "url": "https://www.sikafinance.com/marches/senegal-fmi-laccord-qui-ouvre-le-coffre-et-devoile-la-facture-cachee_66528",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T14:38:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66524",
    "title": "Sénégal : La BAD décaisse 300 millions d’euros pour les secteurs de l’énergie et l’agriculture",
@@ -4291,20 +4305,6 @@
    "symbols": [
     "NSBC"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66149",
-   "title": "UMOA : Les établissements financiers ont 18 mois, dès janvier 2027, pour créer une fonction cybersécurité et nommer un RSSI",
-   "summary": "La Commission bancaire de l'Union monétaire ouest-africaine (UMOA) a adopté à Abidjan, le 1er décembre 2026, la Circula...",
-   "url": "https://www.sikafinance.com/marches/umoa-les-etablissements-financiers-ont-18-mois-des-janvier-2027-pour-creer-une-fonction-cybersecurite-et-nommer-un-rssi_66149",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-04T15:22:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }

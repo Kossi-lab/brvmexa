@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T14:30:36.655Z",
+ "updatedAt": "2026-12-23T14:45:31.891Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66528",
+   "title": "Sénégal : les défis financiers du nouvel accord avec le Fonds monétaire international",
+   "summary": "Le Sénégal a conclu un accord avec le FMI, marquant le début d'un cycle de redressement macroéconomique exigeant qui s'étendra jusqu'en 2029.",
+   "body": [
+    "Cet accord, fruit de deux années de négociations, ne constitue pas une solution immédiate mais le lancement d'un test de résistance financière. À court terme, le pays fait face à une pression de trésorerie importante : d'ici fin mars 2027, le service de la dette mensuel est estimé à 630 milliards de FCFA, dépassant largement les 387 milliards de FCFA de recettes fiscales mensuelles moyennes, tandis que 900 milliards de FCFA d'échéances sur le marché régional arrivent à maturité.",
+    "Le besoin de financement global pour la période 2026-2029 s'élève à 11 296 millions de dollars. Si les institutions internationales, dont le FMI (2 152 millions) et la Banque mondiale (1 268 millions), apportent un soutien crucial, l'équilibre dépendra surtout d'un traitement de la dette extérieure représentant 6 553 millions de dollars. La crédibilité du programme repose également sur l'apurement des arriérés domestiques, totalisant 2 500 milliards de FCFA à fin 2024, et sur une réforme structurelle des subventions énergétiques.",
+    "Sur le plan économique, les projections tablent sur une croissance modérée de 3 % par an, avec un déclin attendu de 33 % de la production d'hydrocarbures sur trois ans. La réussite de ce plan dépendra de la discipline budgétaire, de la gestion des arriérés et de la capacité à préserver la liquidité du système bancaire régional, sollicité pour soutenir le financement souverain sans pour autant évincer le secteur privé."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66528",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T14:38:00Z",
+   "writtenAt": "2026-12-23T14:45:31.887Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/senegal-fmi-laccord-qui-ouvre-le-coffre-et-devoile-la-facture-cachee_66528",
+    "title": "Sénégal-FMI : L’accord qui ouvre le coffre… et dévoile la facture cachée"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66524",
@@ -3734,30 +3759,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/niger-le-fmi-approuve-un-nouveau-financement-de-120-milliards-fcfa-sur-38-mois_66347",
     "title": "Niger : Le FMI approuve un nouveau financement de 120 milliards FCFA sur 38 mois"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66344",
-   "title": "BGFIBank déploie son école de management à Kinshasa pour renforcer le capital humain",
-   "summary": "Le groupe BGFIBank inaugure à Kinshasa le premier campus international de sa BGFI Business School, marquant une étape clé de son expansion régionale et de sa stratégie de formation.",
-   "body": [
-    "Le président-directeur général du groupe, Henri-Claude Oyima, a officialisé le 10 décembre 2026 l'ouverture d'un campus de la BGFI Business School (BBS) à Kinshasa, dans le quartier Binza-Pigeon. Cet établissement, le premier hors du Gabon depuis sa création en 2008, proposera dès janvier 2027 des formations en présentiel en Banque-Assurance, accessibles via un concours d'entrée dont les candidatures sont attendues jusqu'au 17 décembre 2026.",
-    "Cette initiative s'aligne sur les objectifs du plan stratégique « BGFI 2030 », visant à soutenir la croissance de la filiale congolaise. En 2025, BGFIBank RDC a affiché une santé financière solide avec un résultat net en hausse de 96,8 % à 28,4 milliards CDF et un total de bilan atteignant 1 360 milliards CDF. Parallèlement à ses activités bancaires et de financement du secteur minier, la banque ambitionne désormais de former entre 800 et 1 000 jeunes par an sur son nouveau site kinois."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66344",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-14T13:23:00Z",
-   "writtenAt": "2026-12-14T13:30:35.746Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/bgfibank-exporte-son-ecole-de-management-en-rdc_66344",
-    "title": "BGFIBank exporte son école de management en RDC"
    },
    "rewritten": true
   }

@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 23 décembre 2026
 
-> Script généré automatiquement le 2026-12-23 à 14:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (555 mots).
+> Script généré automatiquement le 2026-12-23 à 14:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (557 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Orange Côte d’Ivoire : une ascension boursière historique à 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en hausse de 0,04 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,1 %, et le BRVM Prestige en hausse de 0,09 %.
-Sur l’ensemble de la séance, 13 actions ont progressé, 19 ont reculé et 16 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en baisse de 0,04 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,01 %, et le BRVM Prestige en hausse de 0,03 %.
+Sur l’ensemble de la séance, 14 actions ont progressé, 19 ont reculé et 15 sont restées stables.
 Côté activité, environ 4,1 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,2 %, tandis que les Services publics ferme la marche, en baisse de 2,3 %.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,6 %, tandis que les Services publics ferme la marche, en baisse de 2,4 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Bernabé CI gagne 7,1 % à 1 820 francs CFA.
 Suivent Erium CI, en hausse de 6,8 %, et Onatel Burkina Faso, en hausse de 3,5 %.
 En bas du tableau, SODECI cède 7,5 %, Tractafric Motors CI 6,5 % et NEI-CEDA CI 6,3 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 16 570 titres, à 37 000 francs CFA, en baisse de 0,4 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 16 635 titres, à 36 900 francs CFA, en baisse de 0,7 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ Le titre Orange Côte d’Ivoire vient de franchir le seuil symbolique des 100 %
 Lors de la séance de cotation du jour, le titre a confirmé cette dynamique haussière en clôturant à 20 100 FCFA, enregistrant une progression journalière de 2,03 %. Cette évolution souligne l'intérêt soutenu des investisseurs pour cette valeur phare de la place abidjanaise.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Sénégal : les défis financiers du nouvel accord avec le Fonds monétaire international. Le Sénégal a conclu un accord avec le FMI, marquant le début d'un cycle de redressement macroéconomique exigeant qui s'étendra jusqu'en 2029.
 Sénégal : un financement de 300 millions d'euros validé par la BAD. La BAD a octroyé un soutien financier de 300 millions d'euros au Sénégal pour amortir les chocs énergétiques et agricoles.
-Au Nigeria, les utilisateurs connectés parient sur l'intelligence artificielle. Une étude menée en 2026 indique qu'une large majorité d'adultes connectés au Nigeria anticipe un impact positif de l'intelligence artificielle sur ses revenus.
 
 ## 3:15 · Le mot de la fin
 
