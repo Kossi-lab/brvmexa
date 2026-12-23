@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T08:45:25.898Z",
+ "updatedAt": "2026-12-23T09:00:33.934Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66513",
+   "title": "Sénégal : La Banque mondiale débloque 400 millions de dollars pour soutenir les réformes",
+   "summary": "Le Sénégal bénéficie d'un appui budgétaire de 400 millions de dollars de la Banque mondiale, marquant le début d'un programme de financement triennal visant à stimuler l'économie et assainir les finances publiques.",
+   "body": [
+    "Le 22 décembre 2026, la Banque mondiale a validé une enveloppe de 400 millions de dollars, équivalant à 245,1 milliards FCFA, au profit du Sénégal. Ce soutien financier inaugure une série de trois opérations prévues jusqu'en 2028, pour un montant total cumulé de 1,1 milliard de dollars, soit environ 674 milliards FCFA.",
+    "Ces fonds sont destinés à accompagner l'Agenda national de Transformation Sénégal 2050. Ils permettront de financer le budget de l'État, d'accélérer les investissements dans les infrastructures et les secteurs sociaux, tout en facilitant le règlement des arriérés dus au secteur privé. Cette initiative s'inscrit dans un programme de réformes visant à renforcer la transparence budgétaire, à optimiser la gestion de la dette et à dynamiser la création d'emplois."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66513",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-23T08:46:00Z",
+   "writtenAt": "2026-12-23T09:00:33.930Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/senegal-la-banque-mondiale-approuve-un-financement-de-400-millions-de-dollars_66513",
+    "title": "Sénégal : La Banque mondiale approuve un financement de 400 millions de dollars"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66506",
@@ -3735,30 +3759,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/sika-commodities-weekly-50-le-petrole-corrige-le-robusta-tombe-a-son-plus-bas-niveau-en-trois-ans_66322",
     "title": "SIKA COMMODITIES WEEKLY 50 : Le pétrole corrige, le robusta tombe à son plus bas niveau en trois ans"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66320",
-   "title": "Bouaké ambitionne de devenir un hub logistique majeur avec un projet jusqu'à 223 milliards FCFA",
-   "summary": "La Côte d'Ivoire prévoit de construire une plateforme logistique de 549,5 hectares à Bouaké. Cet investissement structurant, estimé entre 185,9 et 222,9 milliards FCFA, vise à dynamiser l'économie nationale et régionale.",
-   "body": [
-    "Le projet, dont l'avant-projet sommaire a été validé le 4 décembre 2026, prévoit deux options de développement. La première, axée sur le réseau routier, nécessite 185,9 milliards FCFA. La seconde, incluant un raccordement ferroviaire de 11 kilomètres au corridor Abidjan-Ouagadougou, porte l'enveloppe globale à 222,9 milliards FCFA. Cette infrastructure stratégique, située à l'ouest de Bouaké, bénéficiera d'une proximité immédiate avec l'autoroute et les axes de transport majeurs.",
-    "L'initiative répond à une forte croissance des flux de marchandises en Côte d'Ivoire, le trafic portuaire ayant progressé significativement ces dernières années. En centralisant les activités de transit, de stockage et de manutention sur un site dédié, les autorités visent à réduire les pertes logistiques et les coûts d'exploitation des entreprises. Parallèlement, la municipalité de Bouaké envisage de solliciter le marché obligataire régional pour financer ses futurs projets économiques."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66320",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-14T06:24:00Z",
-   "writtenAt": "2026-12-14T06:45:25.497Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-avec-un-investissement-pouvant-atteindre-223-milliards-fcfa-bouake-ambitionne-de-devenir-un-hub-logistique-ouest-africain_66320",
-    "title": "Côte d’Ivoire : Avec un investissement pouvant atteindre 223 milliards FCFA, Bouaké ambitionne de devenir un hub logistique ouest-africain"
    },
    "rewritten": true
   }
