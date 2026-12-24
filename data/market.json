@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-24T12:00:24.771Z",
+ "updatedAt": "2026-12-24T12:03:35.205Z",
  "sessionDate": "2026-12-24",
  "sessionTime": "11:45",
  "source": "brvm.org",
- "transactionsValue": 4768916265,
+ "transactionsValue": 4774742105,
  "capitalisationActions": 18664635006250,
  "capitalisationBonds": 13578255194937,
  "advancing": 21,
  "declining": 16,
  "unchanged": 11,
- "totalVolume": 520134,
+ "totalVolume": 521742,
  "gainers": [
   {
    "symbol": "SDSC",
@@ -67,7 +67,7 @@
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 13700,
    "change": -5.12,
-   "volume": 11052
+   "volume": 11061
   },
   {
    "symbol": "SGBC",
@@ -97,7 +97,7 @@
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 13700,
    "change": -5.12,
-   "volume": 11052
+   "volume": 11061
   },
   {
    "symbol": "SNTS",
@@ -111,14 +111,14 @@
    "shortName": "Bridge Bank Group CI",
    "close": 7980,
    "change": 0.38,
-   "volume": 9736
+   "volume": 9749
   },
   {
-   "symbol": "ORAC",
-   "shortName": "Orange Côte d’Ivoire",
-   "close": 20000,
-   "change": -0.5,
-   "volume": 3672
+   "symbol": "BOAM",
+   "shortName": "BOA Mali",
+   "close": 5300,
+   "change": -1.85,
+   "volume": 14327
   }
  ]
 }

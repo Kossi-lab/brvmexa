@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T12:00:24.771Z",
+ "updatedAt": "2026-12-24T12:03:35.205Z",
  "sessionDate": "2026-12-24",
  "sessionTime": "11:45",
  "source": "brvm.org",
@@ -22,7 +22,7 @@
   {
    "symbol": "BBGC",
    "name": "BRIDGE BANK GROUP COTE D'IVOIRE",
-   "volume": 9736,
+   "volume": 9749,
    "prevClose": 7950,
    "refPrice": 7950,
    "open": 7900,
@@ -52,7 +52,7 @@
   {
    "symbol": "BICC",
    "name": "BICI COTE D'IVOIRE",
-   "volume": 275,
+   "volume": 285,
    "prevClose": 27530,
    "refPrice": 27000,
    "open": 26625,
@@ -127,7 +127,7 @@
   {
    "symbol": "BOAM",
    "name": "BANK OF AFRICA MALI",
-   "volume": 13327,
+   "volume": 14327,
    "prevClose": 5400,
    "refPrice": 5255,
    "open": 5400,
@@ -232,7 +232,7 @@
   {
    "symbol": "ECOC",
    "name": "ECOBANK COTE D'IVOIRE",
-   "volume": 11052,
+   "volume": 11061,
    "prevClose": 14440,
    "refPrice": 13700,
    "open": 13760,
@@ -247,7 +247,7 @@
   {
    "symbol": "ETIT",
    "name": "Ecobank Transnational Incorporated TOGO",
-   "volume": 360015,
+   "volume": 360591,
    "prevClose": 49,
    "refPrice": 49,
    "open": 49,
