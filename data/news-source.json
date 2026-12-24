@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-24T09:45:31.124Z",
+ "updatedAt": "2026-12-24T10:01:21.903Z",
  "items": [
+  {
+   "id": "sika-66547",
+   "title": "Sénégal : La Corée du Sud va injecter 9 milliards FCFA dans un centre d'IA à Diamniadio",
+   "summary": "La Corée du Sud, par l'entremise de son Agence de coopération internationale (KOICA), va financer la création d'un cent...",
+   "url": "https://www.sikafinance.com/marches/senegal-la-coree-du-sud-va-injecter-9-milliards-fcfa-dans-un-centre-d-ia-a-diamniadio_66547",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-24T09:55:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-12h3won",
+   "title": "[Vidéo] BRVM : 30 ans et 32 208 milliards FCFA de capitalisation",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRnZvSlJUU2hPcVlOMlhVTkQwQkxOalczYnpKLVlDLWE0SjdLR3pkdkJ3X3MxRzFxc0FpTTBBSG0wRzJYaVNVaXdNNlJ4clA1bzF2ZFVfbFh0dXdDN2lrVTJJWGdIbEZOT2Jpa0ZnNkQyOUxWTk8xR0RqLU1zSkZWdWNPcWc0QzFr?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T09:53:08.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66546",
+   "title": "Nigeria : La NNPC et Indorama signent un accord de 1,65 milliard USD pour la construction d’une usine de méthanol",
+   "summary": "Le Nigeria accélère ses ambitions dans la transformation industrielle de ses importantes ressources en gaz naturel. La ...",
+   "url": "https://www.sikafinance.com/marches/nigeria-la-nnpc-et-indorama-signent-un-accord-de-1-65-milliard-usd-pour-la-construction-dune-usine-de-methanol_66546",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-24T09:51:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66545",
    "title": "Inclusion financière : La CDC-CI renforce son soutien aux SFD avec une enveloppe de 7 milliards de FCFA",
@@ -85,6 +127,20 @@
     "BBGC"
    ],
    "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "gn-1jvwupc",
+   "title": "Bourses africaines le 23 décembre : Dar es Salaam et Lusaka en tête",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONS1vZ1lFUXowZFUzaGR2ell5djNhMjY2VnFyUnJQelZtZGJZTG11UXRHRG1pYzhzZ21NY2VWQmtVZ1BlRjVLMnZxQ3VyRHphWGx3U2ZwSXF2dGJVNGRVWDNfbms0Zy1YMWI5cWx0Q3Fnd0xKV01lcERPanFjcUd6eXh4QUlCaGZVajNEVGMwVzE5WWFjRzNfbXI2X3A3Sm1OcFoyNw?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-23T23:49:56.000Z",
+   "symbols": [],
+   "status": "done",
    "tries": 1
   },
   {
@@ -1424,6 +1480,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-27sa5h",
+   "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "BOABF"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-khm6q7",
@@ -4219,80 +4291,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-07T09:07:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66165",
-   "title": "SIKA COMMODITIES WEEKLY 49 : Le pétrole rebondit sous tension à Ormuz, le coton accélère",
-   "summary": "Le pétrole et le coton ont dominé les marchés de matières premières cette semaine, avec des progressions respectives de...",
-   "url": "https://www.sikafinance.com/marches/sika-commodities-weekly-49-le-petrole-rebondit-sous-tension-a-ormuz-le-coton-accelere_66165",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T07:39:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1ltcelr",
-   "title": "L'introduction en bourse de Coris Bank Bénin s'est clôturée en moins de deux heures, établissant un nouveau record à la BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORzdlTUZrWmtHUWdBQ0lSaTY3YWFKVzNqTDBqaGZjQW1rX0xhMGVuMTU1UG9SQ1RNTE4xT0FzSHY5SkFKdEpVWVFFeVY4NzdLMy1RclNZSnlaaUVsS0MzemVZdzJKVG1XcFhrTGVsLS1ZcXMyQTVtTGV2SEdFdkRRbmRmWm95UDZPckh1VmxnMzFyTlhUYXlzZURjNmNYQU9NSGY2cmVIMmExb3ZFaGs3RGl5TU1femdEZmNkc0NWLUg0QVgycDdMN05OTmxuU1lGa2kzOEkzOHpjN3hxWjRYV0xDVU9Cak1HbXJhWkJB?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-07T02:16:00.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 3
-  },
-  {
-   "id": "gn-10nfkv1",
-   "title": "Marché financier régional : l’offre publique de vente de Coris Bank Côte d’Ivoire bouclée en 2 h 30, pour une demande de 149,1 milliards FCFA",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUGtxcW43RHdlaVpySVdYVlRValNkUU9QU3gxZnl4VEVUN25LOVlfRVZiS0ljS1E1aXducC1QSHU2cTBmUXptQTEzVVZCRkgxUUwzRFZaRi1HMmdaZHVkT2ZZWV9UeGlxODJfamxPaDExUkFqczBfUWExVmRRSmpRRTd4dTg3Q2xLQmxNUEtkOFBzNDZKVHhZNEQ1SzAtSXkwc2tOUnVPdmhoaXpfWjVTTVdxZnNYN3YySzVzUXdBOVNjWE92OTgwejFrbHg3T1NBNUo1TC1WMjktSFBJMnRqOWtnRXloeTlhS3EwLXFvTXBjd08xdllPZF80VFpvTjNVN3JvOA?oc=5",
-   "image": null,
-   "source": "Pressecotedivoire",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-07T00:37:20.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-u8sf2t",
-   "title": "Point Boursier Hebdomadaire : La BRVM progresse de +7.76% soutenue par de fortes dynamiques",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY1hxTXdUNlBYQTJwd2lQVHpnakMxdE9pT2tjaVY1cnhHYWwydTdqUG5ZNWFVelVUTlV0M2RVUG9OQWREdmRLZ0tjZ2UxUUtlTXdzT18zNE1mbWFQNTBuVnNZdjZoQ0Fqb211Z0xkT1g0T1pXVXllT3ZGN1RNRjg4XzJtd0xZVzVZMHZPRzNjby1PRWkz?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-06T15:59:00.000Z",
-   "symbols": [],
-   "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "sika-66163",
-   "title": "PI-SPI : Plus de 13 milliards FCFA transférés par jour selon la BCEAO",
-   "summary": "Un mois après l'entrée en vigueur de l'Avis n°19 du 2 novembre 2026, la PI-SPI, Plateforme d'interopérabilité des s...",
-   "url": "https://www.sikafinance.com/marches/pi-spi-plus-de-13-milliards-fcfa-transferes-par-jour-selon-la-bceao_66163",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-06T13:37:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

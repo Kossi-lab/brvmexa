@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 24 décembre 2026
 
-> Script généré automatiquement le 2026-12-24 à 09:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (563 mots).
+> Script généré automatiquement le 2026-12-24 à 10:01 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (572 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 24 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
-NSIA Banque CI signe la meilleure performance du jour.
+Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
+Erium CI signe la meilleure performance du jour.
 Et à la une : Stabilité à la BRVM : Bernabé CI et Erium CI animent une séance contrastée.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, stable.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,01 %, et le BRVM Prestige en baisse de 0,04 %.
-Sur l’ensemble de la séance, 7 actions ont progressé, 6 ont reculé et 35 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 476 points, en baisse de 0,7 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,7 %, et le BRVM Prestige en baisse de 1,2 %.
+Sur l’ensemble de la séance, 11 actions ont progressé, 17 ont reculé et 20 sont restées stables.
 Côté activité, environ 2,3 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 0,05 %, tandis que l’Énergie ferme la marche, en baisse de 0,5 %.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,07 %, tandis que les Industriels ferme la marche, en baisse de 2,0 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, NSIA Banque CI gagne 1,3 % à 16 000 francs CFA.
-Suivent Bridge Bank Group CI, en hausse de 0,5 %, et Filtisac CI, en hausse de 0,4 %.
-En bas du tableau, TotalEnergies Marketing CI cède 1,8 %, SODECI 1,5 % et BOA Bénin 1,2 %.
-La valeur la plus échangée du jour est Sonatel, avec 4 547 titres, à 3 995 francs CFA, stable.
+Dans le haut du tableau, Erium CI gagne 3,0 % à 1 540 francs CFA.
+Suivent Solibra CI, en hausse de 2,1 %, et NSIA Banque CI, en hausse de 1,3 %.
+En bas du tableau, Sucrivoire CI cède 7,3 %, Ecobank Côte d’Ivoire 4,8 % et Oragroup Togo 4,6 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 3 780 titres, à 35 350 francs CFA, en baisse de 4,2 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ La séance du 23 décembre 2026 s'est soldée par une quasi-stagnation des indic
 Cette stabilité globale masque une réalité plus contrastée sur le terrain. Sur les 32 valeurs ayant fait l'objet de transactions, le nombre de titres en baisse (18) a légèrement surpassé celui des valeurs en progression (14), illustrant une pression vendeuse persistante sur une partie de la cote.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-La CDC-CI injecte 7 milliards FCFA pour soutenir les systèmes financiers décentralisés. La Caisse des Dépôts et Consignations de Côte d'Ivoire a alloué 7 milliards de FCFA à cinq institutions de microfinance pour stimuler l'inclusion financière et le financement de l'économie réelle.
-RDC : Un partenariat public-privé pour digitaliser le secteur des jeux de hasard. Le ministère des Finances de la RDC s'associe à PAYMETRUST pour déployer une plateforme numérique centralisée destinée à moderniser et sécuriser la gestion des flux financiers des jeux de hasard.
+Sénégal : un investissement de 9 milliards FCFA pour un centre d'IA à Diamniadio. La Corée du Sud octroie 9 milliards FCFA pour bâtir d'ici 2033 un centre national d'intelligence artificielle à Diamniadio, visant à former des milliers de talents locaux.
+La BRVM célèbre ses trente ans avec une capitalisation de 32 208 milliards FCFA. La Bourse régionale des valeurs mobilières marque son trentième anniversaire en affichant une capitalisation boursière totale de 32 208 milliards de francs CFA.
 
 ## 3:15 · Le mot de la fin
 
