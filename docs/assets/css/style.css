@@ -3439,3 +3439,10 @@ html[data-theme="light"] .lc-bonus svg { color: #0E9F67; } html[data-theme="ligh
 .ep-dlg-cta:disabled { opacity: .7; cursor: wait; }
 .px-toast { max-width: min(560px, calc(100vw - 30px)); line-height: 1.45; }
 html[data-theme="light"] .ep-dlg-msg { color: #D63B54; }
+/* Vidéo privée de formation */
+.px-video--own { background: #000; }
+.px-video--own video { position: absolute; inset: 0; width: 100%; height: 100%; background: #000; object-fit: contain; }
+.px-pv-msg { position: absolute; left: 50%; top: 18px; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 8px; margin: 0; padding: 8px 14px; border-radius: 999px; background: rgba(5, 8, 13, .78); color: #fff; font-size: .84rem; pointer-events: none; }
+.px-pv-msg svg { width: 15px; height: 15px; color: #5BE3A8; }
+.px-pv-msg.is-err { background: rgba(240, 82, 107, .9); }
+.px-pv-msg.is-err svg { color: #fff; }

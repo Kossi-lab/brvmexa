@@ -51,7 +51,8 @@
   var all = [];
   mods.forEach(function (m, k) { m.k = k; m.lessons.forEach(function (l) { l.m = k; all.push(l); }); });
   var TOTAL = all.length + mods.length;
-  var nVid = all.filter(function (l) { return l.video; }).length;
+  var hasV = function (l) { return !!(l && (l.video || l.pvideo)); };
+  var nVid = all.filter(hasV).length;
 
   var done = function (slug) { return lus.indexOf(slug) > -1; };
   var tk = function (k) { return mods[k].key; };
@@ -115,7 +116,7 @@
   var cur = null;
 
   function tile(l) {
-    return '<span class="px-tile' + (l.video ? '' : ' px-tile--t') + '"><i class="px-tile-bar"></i><b>' + esc(l.tile).replace('|', '<br>') + '</b>' + (l.video ? '<em>' + ic('play') + '</em>' : '') + '</span>';
+    return '<span class="px-tile' + (hasV(l) ? '' : ' px-tile--t') + '"><i class="px-tile-bar"></i><b>' + esc(l.tile).replace('|', '<br>') + '</b>' + (hasV(l) ? '<em>' + ic('play') + '</em>' : '') + '</span>';
   }
   function renderNav() {
     var n = count(), pct = Math.round(n / TOTAL * 100);
@@ -125,7 +126,7 @@
       mods.forEach(function (m) {
         h0 += '<div class="px-mod is-guest"><div class="px-mod-h"><small>Module ' + (m.k + 1) + '</small><b>' + esc(m.title) + '</b><span>' + m.lessons.length + ' leçons · 1 test</span></div>';
         m.lessons.forEach(function (l) {
-          h0 += '<a class="px-row' + (cur && cur.t === 'l' && cur.l === l ? ' is-cur' : '') + '" href="#' + l.slug + '">' + tile(l) + '<span class="px-row-t"><b>' + l.n + '. ' + esc(l.title) + '</b><em>' + ic('lock') + (l.video ? 'Vidéo' : 'Leçon') + ' · ' + l.min + ' min</em></span></a>';
+          h0 += '<a class="px-row' + (cur && cur.t === 'l' && cur.l === l ? ' is-cur' : '') + '" href="#' + l.slug + '">' + tile(l) + '<span class="px-row-t"><b>' + l.n + '. ' + esc(l.title) + '</b><em>' + ic('lock') + (hasV(l) ? 'Vidéo' : 'Leçon') + ' · ' + l.min + ' min</em></span></a>';
         });
         h0 += '<a class="px-row px-row--test' + (cur && cur.t === 't' && cur.k === m.k ? ' is-cur' : '') + '" href="#test-' + (m.k + 1) + '"><span class="px-tile px-tile--q"><i class="px-tile-bar"></i><b>Test<br>module ' + (m.k + 1) + '</b><em>' + ic('quiz') + '</em></span><span class="px-row-t"><b>Test du module ' + (m.k + 1) + '</b><em>' + ic('lock') + '10 questions · ' + PASS + '/20 requis</em></span></a></div>';
       });
@@ -139,7 +140,7 @@
       var open = modOpen(m.k), pl = paidLock(m.k);
       h += '<div class="px-mod' + (open ? '' : ' is-locked') + (pl ? ' is-paid' : '') + '"><div class="px-mod-h"><small>Module ' + (m.k + 1) + (passed(m.k) ? ' · validé' : m.free && C.paid ? ' · offert' : pl ? ' · inclus dans la formation' : '') + '</small><b>' + esc(m.title) + '</b><span>' + m.lessons.length + ' leçons · 1 test</span>' + (open ? (passed(m.k) ? '<i class="px-mod-ok">' + ic('chk') + '</i>' : '') : '<i class="px-mod-lock">' + ic('lock') + '</i>') + '</div>';
       m.lessons.forEach(function (l) {
-        var st = done(l.slug) && !pl ? '<em class="is-ok">' + ic('chk') + 'Terminée</em>' : pl ? '<em class="is-paid">' + ic('lock') + (l.video ? 'Vidéo' : 'Leçon') + ' · ' + l.min + ' min</em>' : open ? '<em>' + (l.video ? 'Vidéo' : 'Leçon') + ' · ' + l.min + ' min</em>' : '<em>' + ic('lock') + 'Verrouillée</em>';
+        var st = done(l.slug) && !pl ? '<em class="is-ok">' + ic('chk') + 'Terminée</em>' : pl ? '<em class="is-paid">' + ic('lock') + (hasV(l) ? 'Vidéo' : 'Leçon') + ' · ' + l.min + ' min</em>' : open ? '<em>' + (hasV(l) ? 'Vidéo' : 'Leçon') + ' · ' + l.min + ' min</em>' : '<em>' + ic('lock') + 'Verrouillée</em>';
         h += '<a class="px-row' + (cur && cur.t === 'l' && cur.l === l ? ' is-cur' : '') + (open || pl ? '' : ' is-locked') + '" href="#' + l.slug + '">' + tile(l) + '<span class="px-row-t"><b>' + l.n + '. ' + esc(l.title) + '</b>' + st + '</span></a>';
       });
       var to = testOpen(m.k), bs = best(m.k);
@@ -169,7 +170,7 @@
   var setBack = function () { try { localStorage.setItem('bx-ecole-back', Date.now() + '|' + location.pathname + location.hash); } catch (e) { /* stockage indisponible */ } };
   function guestView(it) {
     var l = it.t === 'l' ? it.l : null, m = mods[l ? l.m : it.k];
-    var bg = l && l.video ? 'https://i.ytimg.com/vi/' + l.video + '/hqdefault.jpg' : '/assets/img/ecole/essentiel.jpg';
+    var bg = l && l.pvideo ? l.pvideo.poster : l && l.video ? 'https://i.ytimg.com/vi/' + l.video + '/hqdefault.jpg' : '/assets/img/ecole/essentiel.jpg';
     var kick = l ? 'Module ' + (m.k + 1) + ' · Leçon ' + l.n : 'Module ' + (m.k + 1) + ' · Test de validation';
     var title = l ? l.title : 'Test du module ' + (m.k + 1) + ' : ' + m.title;
     main.innerHTML = '<div class="px-stage px-gate"><img class="px-gate-bg" src="' + esc(bg) + '" alt="">' +
@@ -185,12 +186,12 @@
         '<p class="px-gate-s">' + ic('shield') + 'Inscription gratuite en 30 secondes' + (C.paid ? '' : ' · aucun paiement demandé') + '</p>' +
         '<p class="px-gate-in2">Déjà inscrit ? <a rel="nofollow" href="' + esc(memberUrl(true)) + '" data-px-back>Se connecter</a></p>' +
       '</div>' +
-      '<div class="px-gate-ctl" aria-hidden="true"><i>' + ic('play') + '</i><s><u></u></s><small>00:00 / ' + (l && l.video ? '03:30' : '04:00') + '</small></div>' +
+      '<div class="px-gate-ctl" aria-hidden="true"><i>' + ic('play') + '</i><s><u></u></s><small>00:00 / ' + (l && l.pvideo ? '0' + l.pvideo.dur : l && l.video ? '03:30' : '04:00') + '</small></div>' +
     '</div>' +
     '<article class="px-doc">' +
       '<p class="px-k">' + esc(kick) + ' · ' + esc(m.title) + '</p>' +
       '<h1>' + (l ? l.n + '. ' : '') + esc(title) + '</h1>' +
-      (l ? '<ul class="px-chips"><li>' + ic(l.video ? 'play' : 'doc') + (l.video ? 'Cours vidéo + leçon écrite' : 'Leçon écrite illustrée') + '</li><li>' + ic('clock') + l.min + ' min</li><li>' + ic('target') + 'Leçon ' + l.n + ' sur ' + all.length + '</li></ul>' +
+      (l ? '<ul class="px-chips"><li>' + ic(hasV(l) ? 'play' : 'doc') + (hasV(l) ? 'Cours vidéo + leçon écrite' : 'Leçon écrite illustrée') + '</li><li>' + ic('clock') + l.min + ' min</li><li>' + ic('target') + 'Leçon ' + l.n + ' sur ' + all.length + '</li></ul>' +
         '<p class="px-lead">' + l.lead + '</p>' +
         '<div class="px-obj"><b>Dans cette leçon, vous allez apprendre</b><ul>' + l.obj.map(function (o) { return '<li>' + ic('chk') + '<span>' + o + '</span></li>'; }).join('') + '</ul></div>'
         : '<p class="px-lead">10 questions, 2 points par bonne réponse, pour valider vos acquis. Il faut obtenir au moins ' + PASS + '/20 pour débloquer la suite du parcours.</p>') +
@@ -206,7 +207,7 @@
     var l = it.t === 'l' ? it.l : null, m = mods[itMod(it)];
     var paidMods = mods.filter(function (x) { return !x.free; });
     var nl = 0, nv = 0; paidMods.forEach(function (x) { nl += x.lessons.length; x.lessons.forEach(function (y) { if (y.video) nv++; }); });
-    var bg = l && l.video ? 'https://i.ytimg.com/vi/' + l.video + '/hqdefault.jpg' : '/assets/img/ecole/' + C.id + '.jpg';
+    var bg = l && l.pvideo ? l.pvideo.poster : l && l.video ? 'https://i.ytimg.com/vi/' + l.video + '/hqdefault.jpg' : '/assets/img/ecole/' + C.id + '.jpg';
     var kick = l ? 'Module ' + (m.k + 1) + ' · Leçon ' + l.n : 'Module ' + (m.k + 1) + ' · Test de validation';
     var free = mods.filter(function (x) { return x.free; })[0];
     main.innerHTML = '<div class="px-stage px-gate px-gate--buy"><img class="px-gate-bg" src="' + esc(bg) + '" alt="">' +
@@ -263,7 +264,9 @@
   // ───────── Leçon ─────────
   function lessonView(l) {
     var m = mods[l.m];
-    var media = l.video
+    var media = l.pvideo
+      ? '<div class="px-video px-video--own"><video data-px-pv controls playsinline preload="metadata" controlsList="nodownload noplaybackrate" disablePictureInPicture poster="' + esc(l.pvideo.poster) + '"></video><p class="px-pv-msg" data-px-pvmsg>' + ic('lock') + 'Chargement de la vidéo réservée aux membres de la formation…</p></div>'
+      : l.video
       ? '<div class="px-video"><iframe src="https://www.youtube-nocookie.com/embed/' + esc(l.video) + '?rel=0&amp;modestbranding=1" title="' + esc(l.title) + ' : le cours en vidéo" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
       : '<div class="px-cover"><div class="px-cover-in"><span class="px-cover-n">' + (l.n < 10 ? '0' : '') + l.n + '</span><p>Module ' + (m.k + 1) + ' · ' + esc(m.title) + '</p><h2>' + esc(l.title) + '</h2><span class="px-cover-m">' + ic('doc') + 'Leçon illustrée · ' + l.min + ' min de lecture</span></div></div>';
     var i = seq.indexOf(cur), nx = seq[i + 1];
@@ -272,7 +275,7 @@
       '<article class="px-doc">' +
         '<p class="px-k">Module ' + (m.k + 1) + ' · ' + esc(m.title) + '</p>' +
         '<h1>' + l.n + '. ' + esc(l.title) + '</h1>' +
-        '<ul class="px-chips"><li>' + ic(l.video ? 'play' : 'doc') + (l.video ? 'Cours vidéo + leçon écrite' : 'Leçon écrite illustrée') + '</li><li>' + ic('clock') + l.min + ' min</li><li>' + ic('target') + 'Leçon ' + l.n + ' sur ' + all.length + '</li></ul>' +
+        '<ul class="px-chips"><li>' + ic(hasV(l) ? 'play' : 'doc') + (hasV(l) ? 'Cours vidéo + leçon écrite' : 'Leçon écrite illustrée') + '</li><li>' + ic('clock') + l.min + ' min</li><li>' + ic('target') + 'Leçon ' + l.n + ' sur ' + all.length + '</li></ul>' +
         '<p class="px-lead">' + l.lead + '</p>' +
         '<div class="px-obj"><b>Dans cette leçon, vous allez apprendre</b><ul>' + l.obj.map(function (o) { return '<li>' + ic('chk') + '<span>' + o + '</span></li>'; }).join('') + '</ul></div>' +
         '<div class="entry px-text">' + l.html + '</div>' +
@@ -281,6 +284,7 @@
       '</article>';
     paintEnd(nxt);
     comments(l);
+    if (l.pvideo) privateVideo(l);
   }
   function paintEnd(nxt) {
     var box = main.querySelector('[data-px-end]'); if (!box) return;
@@ -370,6 +374,26 @@
     renderNav(); bar();
     if (ok && !was) toast(last ? 'Parcours ' + C.title + ' terminé !' : paidLock(k + 1) ? 'Module ' + (k + 1) + ' validé !' : 'Module ' + (k + 2) + ' débloqué !');
     main.scrollTop = 0; window.scrollTo({ top: app.offsetTop - 70, behavior: 'smooth' });
+  }
+
+  // ───────── Vidéo privée (Supabase Storage : lisible seulement par les acheteurs) ─────────
+  function privateVideo(l) {
+    var v = main.querySelector('[data-px-pv]'), msg = main.querySelector('[data-px-pvmsg]');
+    if (!v) return;
+    v.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+    var fail = function (t) { if (msg) { msg.innerHTML = ic('lock') + '<span>' + t + '</span>'; msg.classList.add('is-err'); } };
+    var M = window.BxMember;
+    if (!M || !M.ready) return fail('La vidéo est momentanément indisponible. Rechargez la page.');
+    M.ready().then(function () {
+      var cli = M.client && M.client();
+      if (!cli) return fail('La vidéo est momentanément indisponible. Rechargez la page.');
+      return cli.storage.from(l.pvideo.bucket).createSignedUrl(l.pvideo.path, 4 * 3600).then(function (r) {
+        if (!main.contains(v)) return;
+        if (r.error || !r.data || !r.data.signedUrl) return fail('Cette vidéo est réservée aux membres ayant acheté la formation ' + esc(C.title) + '.');
+        v.src = r.data.signedUrl;
+        if (msg) msg.remove();
+      });
+    }).catch(function () { fail('La vidéo est momentanément indisponible. Rechargez la page.'); });
   }
 
   // ───────── Commentaires ─────────
