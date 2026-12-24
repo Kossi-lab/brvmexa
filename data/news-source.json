@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T12:00:47.567Z",
+ "updatedAt": "2026-12-24T12:15:32.036Z",
  "items": [
   {
    "id": "sika-66556",
@@ -1570,22 +1570,6 @@
    "tries": 1
   },
   {
-   "id": "gn-27sa5h",
-   "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "BOABF"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
    "id": "gn-khm6q7",
    "title": "BICI Côte d'Ivoire (BICC) — BRVM",
    "summary": null,
@@ -3106,20 +3090,6 @@
    "tries": 1
   },
   {
-   "id": "gn-16ygwz1",
-   "title": "BRVM : 30 ans après, le défi de faire entrer davantage d’entreprises maliennes en bourse",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOVBRWkJ0cHEyQUlLbTE1YWdpOGNqUFlqVnMweUtYVUNrdXJ5aFo0ZGFvS3hUUTBaMkU1ZlhVaHNQNWFDdFBlSm94VExHVjNZMzk0MFBSOU41enZiR08yYUdxVFlKUUxvZjJ1Zk1BYXJxTDQwelM5M3dFTXVTbTFqVlFNRndNcVpaOUhLMnZvdTR4RmxuN1p4NUFodmtJYTZzcll5RE5MYkxmQdIBsgFBVV95cUxPakJZb1ZUdHB0czZlSkJOcmJreVpEUVc2UEZIMEpRNTVEQVZkQ2tDQkF4SW9ob0lWVnhYUXNadnhqNXpUV1NncFZhWVBHTDN3MUx1QnhBUnozX1c1eGZnX3BfNEpZTThnc2JjUUVqRzE1QXpZR21ORGRZVjNWSWxGWkJwV1R3aFQ4bEtlWjR3M1hBc0VsNWM1dC10LXVNN09KcUFLVkVidHQxZm1HNGRtQi13?oc=5",
-   "image": null,
-   "source": "Mali Actu",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-10T15:53:32.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
-  },
-  {
    "id": "sika-66277",
    "title": "Afrique : Ces pays qui ont affiché un excédent budgétaire en 2025",
    "summary": "Les caisses publiques africaines restent largement sous pression. En 2025, les déficits budgétaires ont constitué la si...",
@@ -3302,6 +3272,20 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-16ygwz1",
+   "title": "BRVM : 30 ans après, le défi de faire entrer davantage d’entreprises maliennes en bourse",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOVBRWkJ0cHEyQUlLbTE1YWdpOGNqUFlqVnMweUtYVUNrdXJ5aFo0ZGFvS3hUUTBaMkU1ZlhVaHNQNWFDdFBlSm94VExHVjNZMzk0MFBSOU41enZiR08yYUdxVFlKUUxvZjJ1Zk1BYXJxTDQwelM5M3dFTXVTbTFqVlFNRndNcVpaOUhLMnZvdTR4RmxuN1p4NUFodmtJYTZzcll5RE5MYkxmQdIBsgFBVV95cUxPakJZb1ZUdHB0czZlSkJOcmJreVpEUVc2UEZIMEpRNTVEQVZkQ2tDQkF4SW9ob0lWVnhYUXNadnhqNXpUV1NncFZhWVBHTDN3MUx1QnhBUnozX1c1eGZnX3BfNEpZTThnc2JjUUVqRzE1QXpZR21ORGRZVjNWSWxGWkJwV1R3aFQ4bEtlWjR3M1hBc0VsNWM1dC10LXVNN09KcUFLVkVidHQxZm1HNGRtQi13?oc=5",
+   "image": null,
+   "source": "Mali Actu",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T08:00:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-10o4vls",
@@ -4290,6 +4274,20 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-u8sf2t",
+   "title": "Point Boursier Hebdomadaire : La BRVM progresse de +7.76% soutenue par de fortes dynamiques",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY1hxTXdUNlBYQTJwd2lQVHpnakMxdE9pT2tjaVY1cnhHYWwydTdqUG5ZNWFVelVUTlV0M2RVUG9OQWREdmRLZ0tjZ2UxUUtlTXdzT18zNE1mbWFQNTBuVnNZdjZoQ0Fqb211Z0xkT1g0T1pXVXllT3ZGN1RNRjg4XzJtd0xZVzVZMHZPRzNjby1PRWkz?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-06T15:59:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   }
  ]
 }
