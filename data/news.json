@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T10:47:08.237Z",
+ "updatedAt": "2026-12-24T11:00:50.967Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66551",
+   "title": "Sénégal : L'OFNAC ouvre une enquête sur une tentative de corruption visant Ousmane Sonko",
+   "summary": "L'Office national de lutte contre la corruption s'est autosaisi d'une affaire impliquant l'actuel président de l'Assemblée nationale sénégalaise, suite à ses révélations sur une proposition de pot-de-vin.",
+   "body": [
+    "L'Office national de lutte contre la corruption (OFNAC) a officiellement ouvert une procédure après les déclarations publiques d'Ousmane Sonko, président de l'Assemblée nationale. Ce dernier a affirmé qu'un homme d'affaires lui avait proposé, lorsqu'il occupait le poste de Premier ministre, une somme de 250 millions de FCFA mensuels en échange de l'adoption d'un projet de loi, une offre qu'il assure avoir déclinée.",
+    "En réaction, Ousmane Sonko a dénoncé une manœuvre visant à détourner l'attention des enjeux liés au récent accord avec le Fonds monétaire international (FMI). Il conteste fermement toute implication dans des pratiques illicites, rappelant son parcours au sein de l'administration et des institutions. L'OFNAC, autorité administrative indépendante, a justifié son intervention par l'application de la loi n° 2025-12 du 3 septembre 2025."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66551",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-24T10:41:00Z",
+   "writtenAt": "2026-12-24T11:00:50.965Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/senegal-lofnac-sautosaisit-dun-dossier-de-corruption-concernant-lancien-premier-ministre-ousmane-sonko_66551",
+    "title": "Sénégal : L’OFNAC s’autosaisit d’un dossier de corruption concernant l’ancien premier ministre Ousmane Sonko"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66549",
@@ -3724,32 +3748,6 @@
     "name": "beninwebtv.com",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yZnU3MXRiVS1NUUJhZVBDMnQtRlZDTTFEbVB0V29GMUtKSHpWWVlZNVRrQjhrcWE2NjRtU1B1cXVmU1RRb3ZBQXY2MEROd1oyZ1dVZHNWMVR6S2RESzJxTEw4MFZaeXBXNmJzUXc5Z1JhRkJ4Um95RXBUVHlYdw?oc=5",
     "title": "BRVM : près de 3 000 milliards FCFA de capitalisation perdus depuis fin septembre"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-zsgiko",
-   "title": "Clôture anticipée de l'offre publique d'actions de Coris Bank",
-   "summary": "La vente publique d'actions de Coris Bank a pris fin de manière précipitée, soulevant des interrogations sur les conditions de cette opération financière.",
-   "body": [
-    "L'opération de vente publique d'actions de Coris Bank, clôturée le 16 décembre 2026, a suscité des débats au sein de la communauté financière. La rapidité avec laquelle cette phase a été interrompue interroge les observateurs du marché.",
-    "Cette fin prématurée de la souscription fait naître des questionnements sur la nature réelle de ce succès. Les investisseurs cherchent désormais à comprendre si cette clôture rapide traduit une forte demande populaire ou une concentration des titres entre quelques mains."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-zsgiko",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-16T02:11:10.000Z",
-   "writtenAt": "2026-12-16T02:30:32.070Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "origin": {
-    "name": "Matin Libre",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZG11eFVIc3ZablRtNWU3bG5RRFpzdTdIV3dDZkVqUHlkZDhTMU9zN0NDZlJBTnphb0t2NFdBcEhLRzV5dVNrak0xS3pScHRvalFubHhFb3lSYkhjdzBoVThnRjNWTWN2WTRJVVk5dWNMTXAtNzZmQXhaRmk4VV94eVhfMXgwYktRZVF3Z01kY3p4NmVUcnZINGxJaHBjeC10RUxNOHR6NjVNRldBRERKTVdxa1hFNVBKa0V0VlM5VlBSSFBY?oc=5",
-    "title": "Coris Bank : Succès populaire ou accaparement ? (Clôture « précipitée » d’une vente publique d’actions)"
    },
    "rewritten": true
   }

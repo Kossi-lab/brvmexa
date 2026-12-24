@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 24 décembre 2026
 
-> Script généré automatiquement le 2026-12-24 à 10:47 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (556 mots).
+> Script généré automatiquement le 2026-12-24 à 11:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (555 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Stabilité à la BRVM : Bernabé CI et Erium CI animent une séan
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en hausse de 0,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,04 %, et le BRVM Prestige en baisse de 0,01 %.
-Sur l’ensemble de la séance, 18 actions ont progressé, 16 ont reculé et 14 sont restées stables.
-Côté activité, environ 3,0 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 5,4 %, tandis que l’Énergie ferme la marche, en baisse de 1,2 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en baisse de 0,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,2 %, et le BRVM Prestige en baisse de 0,4 %.
+Sur l’ensemble de la séance, 17 actions ont progressé, 15 ont reculé et 16 sont restées stables.
+Côté activité, environ 3,2 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 5,4 %, tandis que l’Énergie ferme la marche, en baisse de 0,5 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, SODECI gagne 6,2 % à 11 000 francs CFA.
 Suivent CIE Côte d’Ivoire, en hausse de 5,0 %, et Sicable CI, en hausse de 4,8 %.
-En bas du tableau, Sucrivoire CI cède 7,3 %, Vivo Energy CI 5,3 % et Ecobank Côte d’Ivoire 4,7 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 4 323 titres, à 37 135 francs CFA, en hausse de 0,6 %.
+En bas du tableau, Sucrivoire CI cède 7,3 %, Bernabé CI 6,6 % et Vivo Energy CI 5,3 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 4 339 titres, à 37 100 francs CFA, en hausse de 0,5 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ La séance du 23 décembre 2026 s'est soldée par une quasi-stagnation des indic
 Cette stabilité globale masque une réalité plus contrastée sur le terrain. Sur les 32 valeurs ayant fait l'objet de transactions, le nombre de titres en baisse (18) a légèrement surpassé celui des valeurs en progression (14), illustrant une pression vendeuse persistante sur une partie de la cote.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Sénégal : L'OFNAC ouvre une enquête sur une tentative de corruption visant Ousmane Sonko. L'Office national de lutte contre la corruption s'est autosaisi d'une affaire impliquant l'actuel président de l'Assemblée nationale sénégalaise, suite à ses révélations sur une proposition de pot-de-vin.
 Sucrivoire : creusement de la perte nette au troisième trimestre 2026. À fin septembre 2026, Sucrivoire enregistre une aggravation de sa perte nette malgré une progression de son chiffre d'affaires.
-Sénégal : un investissement de 9 milliards FCFA pour un centre d'IA à Diamniadio. La Corée du Sud octroie 9 milliards FCFA pour bâtir d'ici 2033 un centre national d'intelligence artificielle à Diamniadio, visant à former des milliers de talents locaux.
 
 ## 3:15 · Le mot de la fin
 

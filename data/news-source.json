@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-24T10:47:08.235Z",
+ "updatedAt": "2026-12-24T11:00:50.965Z",
  "items": [
+  {
+   "id": "sika-66551",
+   "title": "Sénégal : L’OFNAC s’autosaisit d’un dossier de corruption concernant l’ancien premier ministre Ousmane Sonko",
+   "summary": "Au Sénégal, l'actualité alors dominée par l'accord entre le pays et le Fonds monétaire international rebondit sur une a...",
+   "url": "https://www.sikafinance.com/marches/senegal-lofnac-sautosaisit-dun-dossier-de-corruption-concernant-lancien-premier-ministre-ousmane-sonko_66551",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-24T10:41:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66549",
    "title": "SUCRIVOIRE : La hausse des ventes ne sauve pas les marges à fin septembre 2026",
@@ -4280,20 +4294,6 @@
    "symbols": [
     "CBIBF"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66169",
-   "title": "Sénégal : Le foncier et le cadastre retirés à la Direction générale des impôts et domaines sur fond de contestations",
-   "summary": "Au Sénégal, le gouvernement a procédé à une réforme majeure de son administration. Le foncier et le cadastre sont désor...",
-   "url": "https://www.sikafinance.com/marches/senegal-le-foncier-et-le-cadastre-retires-a-la-direction-generale-des-impots-et-domaines-sur-fond-de-contestations_66169",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T09:30:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
