@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T12:45:32.477Z",
+ "updatedAt": "2026-12-24T13:03:02.915Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,63 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-hoyg07",
+   "title": "La BRVM et la Bourse du Rwanda scellent un partenariat stratégique pour la finance durable",
+   "summary": "La Bourse Régionale des Valeurs Mobilières et la Bourse du Rwanda ont officialisé un accord de coopération visant à renforcer les liens entre leurs places boursières et promouvoir les investissements responsables.",
+   "body": [
+    "Ce 24 décembre 2026, la BRVM et la Bourse du Rwanda (RSE) ont franchi une étape clé en signant un protocole d'accord. Ce rapprochement institutionnel a pour objectif principal de favoriser le développement de la finance durable au sein de leurs écosystèmes respectifs.",
+    "Au-delà de cet engagement environnemental et social, ce partenariat ambitionne de créer des synergies durables entre les deux marchés financiers. Cette collaboration marque une volonté commune de dynamiser les échanges et d'harmoniser les pratiques boursières entre ces deux places africaines."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-hoyg07",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T12:53:21.000Z",
+   "writtenAt": "2026-12-24T13:00:39.071Z",
+   "symbols": [],
+   "origin": {
+    "name": "L'economiste du faso",
+    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQa3dhSmlmVnNFQWdRWkVGX1I1all3OHdLY2tXOVRCWGlGNUdWMWpaYzB1UDZmRnR6Q3dfcVRaOHN1Z2F1WkdFZjdVU01CS1F6OXRvQU9CbXp2Y1R2U1dRM2dYMW9WR2RjOFVXeGVkckx3dHppcVN4czZoN2RraGZkVzR3Ukx6OHpzQUtFeDNlMjdGZ0JWZlpRdW9lNW1PZlcwSFlnN0dWeUgxNkhEYkNLb3pMVnNhSl8xQ2RFOVhEakNRNG9DNmZmeTRjZnlxX2JIbmxLU3ExOU9fOVNEbXdScTZDWU0taldFOXViYlFEXzdldjNXbUl5Zm4zMnJCWXZDMEhJcEdVNDJmdUtpTk1Fb09WQlRicGVm?oc=5",
+    "title": "COMMUNIQUE DE PRESSE: la BRVM et la Bourse du Rwanda (RSE) signent un protocole d’accord pour développer la finance durable et rapprocher leurs marchés"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66558",
+   "title": "BRVM : repli généralisé des indices lors d'une séance écourtée avant Noël",
+   "summary": "Malgré un nombre de hausses supérieur aux baisses, la Bourse régionale a clôturé en baisse le 24 décembre, pénalisée par ses grandes capitalisations.",
+   "body": [
+    "La Bourse régionale a conclu la séance du jeudi 24 décembre en repli, au cours d'une journée écourtée en raison des fêtes de Noël. Bien que le marché ait affiché davantage de valeurs en hausse (21) qu'en baisse (16), l'ensemble des indices phares a fléchi. Le BRVM-Composite a abandonné 0,69 % à 475,96 points et le BRVM-30 a reculé de 0,77 % à 231,14 points. Le recul le plus prononcé a concerné le BRVM-Prestige, qui a perdu 1,20 % pour s'établir à 179,74 points.",
+    "Ce paradoxe entre la dynamique positive de la majorité des titres et la baisse des indices découle du poids de quelques grandes capitalisations. Coris Bank International BF a chuté de 7,41 % à 25 000 FCFA, effaçant 64 milliards de FCFA de sa valeur boursière. Sucrivoire CI (-7,31 %) et Ecobank CI (-5,12 %) ont également contribué à alourdir la tendance, contrebalançant les belles performances d'Africa Global Logistics CI (+6,90 %), de NEI-CEDA Côte d'Ivoire (+6,67 %) et de SODE CI (+6,18 %).",
+    "Du côté des échanges, le volume global a atteint 1,24 milliard de FCFA. La Société Générale Côte d'Ivoire a capté l'essentiel de l'attention des investisseurs en regroupant 324,22 millions de FCFA de transactions, soit plus du quart du total de la journée, illustrant l'activité prudente de cette fin d'année."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66558",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-24T12:52:00Z",
+   "writtenAt": "2026-12-24T13:03:02.911Z",
+   "symbols": [
+    "CBIBF",
+    "ECOC",
+    "NEIC",
+    "SCRC",
+    "SDCC",
+    "SDSC",
+    "SGBC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-agl-ci-et-nei-ceda-brillent-dans-une-seance-ecourtee-par-no%C3%ABl_66558",
+    "title": "BRVM : AGL CI et NEI-CEDA brillent dans une séance écourtée par Noël"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66556",
@@ -3700,54 +3757,6 @@
     "name": "Togo First",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQjFzUTJqX1BTYXdiODVPQ2pCc1V6NU1BSTVFQ0toRlRxTkxXdkk5QW1La3JBdU5NZG91UWdZRlB6alBDeUtvc09SV0xXT3ROc1hJYmNKWUdiNFIxOWtFaVUtR3BpNTJTQlltRGxKenM3aEg2VmJGTGhLMFhzSkwxMGNqTHhPSEdmR2tSUmxtUTVBMWRTRGVrUy1RMkJkS1ZKWmU2ZEc4cHZTSGNhVi1qcTNvQWQyZWtsNlFYU0ZmeDd5M0NwX3ZDWTM0MXhYVmpuRUlqaWVMYw?oc=5",
     "title": "Deux emprunts togolais de 56 milliards FCFA seront cotés à la BRVM le 22 décembre"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66386",
-   "title": "Le Sénégal et la Mauritanie renforcent leur coopération avec 15 nouveaux accords",
-   "summary": "Réunis à Dakar les 14 et 15 décembre 2026, le Sénégal et la Mauritanie ont signé quinze accords bilatéraux visant à dynamiser leurs échanges économiques et leur coopération sectorielle.",
-   "body": [
-    "À l'issue d'un comité mixte tenu à Dakar les 14 et 15 décembre 2026, les gouvernements sénégalais et mauritanien ont officialisé quinze partenariats. Ces accords couvrent des secteurs variés, allant de l'enseignement et de la formation professionnelle à l'environnement, en passant par le contrôle de la qualité des aliments et le tourisme.",
-    "Sur le plan économique, les deux nations ambitionnent de stimuler les investissements et de lever les obstacles au commerce. Les secteurs de l'énergie, des mines et des hydrocarbures occupent une place centrale, avec une attention particulière portée au projet gazier Grand Tortue Ahmeyim (GTA), aux énergies renouvelables et à l'hydrogène vert. Enfin, les deux pays ont réitéré l'importance stratégique d'infrastructures comme le pont de Rosso pour favoriser l'intégration sous-régionale."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66386",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-16T09:13:00Z",
-   "writtenAt": "2026-12-16T09:45:31.478Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/le-senegal-et-la-mauritanie-signent-15-accords-de-partenariat-couvrant-divers-secteurs_66386",
-    "title": "Le Sénégal et la Mauritanie signent 15 accords de partenariat couvrant divers secteurs"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-2il26p",
-   "title": "La Côte d'Ivoire lève 110 milliards FCFA sur le marché financier de l'UMOA",
-   "summary": "L'État ivoirien a réussi une opération de levée de fonds significative sur le marché financier régional ce 16 décembre 2026.",
-   "body": [
-    "Le Trésor public de Côte d'Ivoire a finalisé avec succès une opération de mobilisation de ressources sur le marché financier de l'Union monétaire ouest-africaine (UMOA). Le montant total collecté par l'État s'élève à 110 milliards FCFA.",
-    "Cette transaction, enregistrée le 16 décembre 2026, témoigne de la capacité de l'émetteur à solliciter les investisseurs de la zone pour financer ses besoins budgétaires au sein de cet espace économique régional."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-2il26p",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-16T08:34:53.000Z",
-   "writtenAt": "2026-12-16T08:45:24.091Z",
-   "symbols": [],
-   "origin": {
-    "name": "Financial Afrik",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmlYN0RveHh2WkFwSkdQdTJnQUJyVHF5bkEtSTBiUlNCUlMxZjhuMU90a0ZJX25ib0d1RnBadlpIMERnY3NWX1hKaFpBZWRhVTB5U2F5SmZwNm5hSGswVGtDc3NRQmlodkM0WFlrZDluUjFKUXJ3WGNtQ1FrRlZES2lYM1hUSEItVnBGMTVjdTExN2ZzRmVjX21XOUhlaTNUY29VZWRMaGRUUWctNWtyYkRTaUdwdjlMS0FmZloyM1BHZjg?oc=5",
-    "title": "La Côte d’Ivoire mobilise 110 milliards FCFA au niveau du marché financier de l’UMOA"
    },
    "rewritten": true
   }

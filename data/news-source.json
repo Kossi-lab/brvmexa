@@ -1,6 +1,37 @@
 {
- "updatedAt": "2026-12-24T12:45:32.475Z",
+ "updatedAt": "2026-12-24T13:03:02.912Z",
  "items": [
+  {
+   "id": "gn-hoyg07",
+   "title": "COMMUNIQUE DE PRESSE: la BRVM et la Bourse du Rwanda (RSE) signent un protocole d’accord pour développer la finance durable et rapprocher leurs marchés",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQa3dhSmlmVnNFQWdRWkVGX1I1all3OHdLY2tXOVRCWGlGNUdWMWpaYzB1UDZmRnR6Q3dfcVRaOHN1Z2F1WkdFZjdVU01CS1F6OXRvQU9CbXp2Y1R2U1dRM2dYMW9WR2RjOFVXeGVkckx3dHppcVN4czZoN2RraGZkVzR3Ukx6OHpzQUtFeDNlMjdGZ0JWZlpRdW9lNW1PZlcwSFlnN0dWeUgxNkhEYkNLb3pMVnNhSl8xQ2RFOVhEakNRNG9DNmZmeTRjZnlxX2JIbmxLU3ExOU9fOVNEbXdScTZDWU0taldFOXViYlFEXzdldjNXbUl5Zm4zMnJCWXZDMEhJcEdVNDJmdUtpTk1Fb09WQlRicGVm?oc=5",
+   "image": null,
+   "source": "L'economiste du faso",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T12:53:21.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66558",
+   "title": "BRVM : AGL CI et NEI-CEDA brillent dans une séance écourtée par Noël",
+   "summary": "La BRVM a terminé en retrait ce jeudi 24 décembre, à l'issue d'une séance écourtée à la veille de Noël. Malgré une...",
+   "url": "https://www.sikafinance.com/marches/brvm-agl-ci-et-nei-ceda-brillent-dans-une-seance-ecourtee-par-no%C3%ABl_66558",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-24T12:52:00Z",
+   "symbols": [
+    "NEIC",
+    "SDSC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66556",
    "title": "Assurance : Les quatre défis qui pèseront le plus sur le marché en 2027",
@@ -4260,34 +4291,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "sika-66176",
-   "title": "Burkina Faso : Les recettes publiques dépassent les prévisions de près de 100 milliards FCFA",
-   "summary": "Le Burkina Faso enregistre des résultats supérieurs aux attentes en matière de mobilisation des ressources publiques. A...",
-   "url": "https://www.sikafinance.com/marches/burkina-faso-les-recettes-publiques-depassent-les-previsions-de-pres-de-100-milliards-fcfa_66176",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T10:45:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-u8sf2t",
-   "title": "Point Boursier Hebdomadaire : La BRVM progresse de +7.76% soutenue par de fortes dynamiques",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY1hxTXdUNlBYQTJwd2lQVHpnakMxdE9pT2tjaVY1cnhHYWwydTdqUG5ZNWFVelVUTlV0M2RVUG9OQWREdmRLZ0tjZ2UxUUtlTXdzT18zNE1mbWFQNTBuVnNZdjZoQ0Fqb211Z0xkT1g0T1pXVXllT3ZGN1RNRjg4XzJtd0xZVzVZMHZPRzNjby1PRWkz?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-06T15:59:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
