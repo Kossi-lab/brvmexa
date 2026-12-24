@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T11:15:41.692Z",
+ "updatedAt": "2026-12-24T11:30:33.317Z",
  "items": [
   {
    "id": "sika-66551",
@@ -72,6 +72,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1fn8wkf",
+   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T09:50:53.000Z",
+   "symbols": [
+    "STAC"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "sika-66545",
@@ -171,6 +187,20 @@
    "publishedAt": "2026-12-23T23:49:56.000Z",
    "symbols": [],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1wtu12l",
+   "title": "Mali : 22 milliards de FCFA levés, plus de la moitié hors du marché domestique",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcmRJeng0LXN6dzZQQkV5Rzl4TW1TNDFQVWZIam5QRlBUMU5wTnliUnJZSEtNV3VYN0tOODBXOUxHWHJGa3Z1Q1k3bm1ZZ3lmVy1KSWVXYnBYQ2VaOWN3bmlmb0V0YVlYNTNBa0l6bklUeTkwckYzZ2htbW1MdzZteC1WT3ZaR2w4S0pwZFE2bU1ES1NpTHVfN2ltN3FFVkw3V09VTjRXbi12U0VubGJpNnFyREhHcC1uOWc?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-23T23:44:06.000Z",
+   "symbols": [],
+   "status": "new",
    "tries": 1
   },
   {
@@ -1558,22 +1588,6 @@
    ],
    "status": "skip",
    "tries": 1
-  },
-  {
-   "id": "gn-1fn8wkf",
-   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "STAC"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "gn-myg7ng",
@@ -4280,20 +4294,6 @@
    ],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-u8sf2t",
-   "title": "Point Boursier Hebdomadaire : La BRVM progresse de +7.76% soutenue par de fortes dynamiques",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY1hxTXdUNlBYQTJwd2lQVHpnakMxdE9pT2tjaVY1cnhHYWwydTdqUG5ZNWFVelVUTlV0M2RVUG9OQWREdmRLZ0tjZ2UxUUtlTXdzT18zNE1mbWFQNTBuVnNZdjZoQ0Fqb211Z0xkT1g0T1pXVXllT3ZGN1RNRjg4XzJtd0xZVzVZMHZPRzNjby1PRWkz?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-06T15:59:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
