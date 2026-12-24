@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-24T18:45:49.953Z",
+ "updatedAt": "2026-12-24T19:00:31.693Z",
  "items": [
+  {
+   "id": "sika-66563",
+   "title": "Congo : machines, stocks et créances désormais mobilisables pour faciliter l’accès des PME au crédit",
+   "summary": "En République du Congo, les petites et moyennes entreprises (PME) pourront désormais mobiliser leurs équipements, véhic...",
+   "url": "https://www.sikafinance.com/marches/congo-machines-stocks-et-creances-desormais-mobilisables-pour-faciliter-lacces-des-pme-au-credit_66563",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-24T18:53:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-hoyg07",
    "title": "COMMUNIQUE DE PRESSE: la BRVM et la Bourse du Rwanda (RSE) signent un protocole d’accord pour développer la finance durable et rapprocher leurs marchés",
@@ -10,7 +24,7 @@
    "source": "L'economiste du faso",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-24T12:53:21.000Z",
+   "publishedAt": "2026-12-24T12:58:22.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4275,20 +4289,6 @@
    "symbols": [
     "NSBC"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66175",
-   "title": "Sécurité : Standard Chartered rétablit sa banque mobile en Afrique et en Asie après une suspension préventive",
-   "summary": "Standard Chartered a rétabli dimanche ses services de banque mobile dans la plupart des marchés touchés par une suspens...",
-   "url": "https://www.sikafinance.com/marches/securite-standard-chartered-retablit-sa-banque-mobile-en-afrique-et-en-asie-apres-une-suspension-preventive_66175",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T11:12:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
