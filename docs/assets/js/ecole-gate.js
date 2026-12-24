@@ -82,7 +82,6 @@
       if (kind === 'essentiel') {
         var dest = PLAYER + (t.getAttribute('data-ec-item') ? '#' + t.getAttribute('data-ec-item') : t.getAttribute('data-ep-test') ? '#test-' + t.getAttribute('data-ep-test') : '');
         e.preventDefault();
-        if (!logged) { open('essentiel', dest); return; }
         location.href = dest;
         return;
       }
@@ -119,6 +118,6 @@
     open('essentiel', back, true);
   }
 
-  var go = function () { if (document.querySelector('.cz-hub')) hub(); else if (document.querySelector('.ec-bar, [data-px]')) lesson(); };
+  var go = function () { if (document.querySelector('.cz-hub')) hub(); else if (document.querySelector('.ec-bar')) lesson(); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
 })();
