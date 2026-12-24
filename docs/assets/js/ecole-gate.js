@@ -94,12 +94,15 @@
       if (t && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); t.click(); }
     });
     if (logged) {
-      var go = document.querySelector('[data-ep-go]');
-      if (go) go.textContent = (function () { try { return (JSON.parse(localStorage.getItem('bx-ecole-lus') || '[]') || []).length; } catch (e) { return 0; } })() ? 'Reprendre le cours' : 'Commencer le cours';
+      var started = (function () { try { return (JSON.parse(localStorage.getItem('bx-ecole-lus') || '[]') || []).length; } catch (e) { return 0; } })();
+      document.querySelectorAll('[data-ep-go]').forEach(function (go) {
+        if (go.classList.contains('lc-go')) go.innerHTML = (started ? 'Reprendre' : 'Commencer') + ' <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+        else go.textContent = started ? 'Reprendre le cours' : 'Commencer le cours';
+      });
       var fn = document.querySelector('[data-ep-free-note]');
       if (fn) fn.textContent = 'Vous êtes connecté : tout le cours vous est ouvert.';
       document.querySelectorAll('[data-ep-pro]').forEach(function (b) {
-        b.innerHTML = I.chk + '<span>Place réservée</span>'; b.classList.add('is-done'); b.setAttribute('aria-disabled', 'true');
+        b.innerHTML = I.chk + '<span>' + (b.classList.contains('lc-go') ? 'Réservé' : 'Place réservée') + '</span>'; b.classList.add('is-done'); b.setAttribute('aria-disabled', 'true');
       });
       document.querySelectorAll('[data-ep-pro-note]').forEach(function (n) { n.textContent = 'Vous serez prévenu en priorité du lancement. L’achat se fera depuis votre Espace membre.'; });
     }
