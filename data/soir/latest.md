@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 24 décembre 2026
 
-> Script généré automatiquement le 2026-12-24 à 11:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (555 mots).
+> Script généré automatiquement le 2026-12-24 à 11:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (570 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 24 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
-SODECI signe la meilleure performance du jour.
+Au programme ce soir : une BRVM quasiment stable, avec nettement plus de hausses que de baisses.
+Africa Global Logistics CI signe la meilleure performance du jour.
 Et à la une : Stabilité à la BRVM : Bernabé CI et Erium CI animent une séance contrastée.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en baisse de 0,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,2 %, et le BRVM Prestige en baisse de 0,4 %.
-Sur l’ensemble de la séance, 17 actions ont progressé, 15 ont reculé et 16 sont restées stables.
-Côté activité, environ 3,2 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 5,4 %, tandis que l’Énergie ferme la marche, en baisse de 0,5 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en baisse de 0,04 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,1 %, et le BRVM Prestige en baisse de 0,5 %.
+Sur l’ensemble de la séance, 20 actions ont progressé, 13 ont reculé et 15 sont restées stables.
+Côté activité, environ 3,3 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 5,3 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 0,6 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, SODECI gagne 6,2 % à 11 000 francs CFA.
-Suivent CIE Côte d’Ivoire, en hausse de 5,0 %, et Sicable CI, en hausse de 4,8 %.
-En bas du tableau, Sucrivoire CI cède 7,3 %, Bernabé CI 6,6 % et Vivo Energy CI 5,3 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 4 339 titres, à 37 100 francs CFA, en hausse de 0,5 %.
+Dans le haut du tableau, Africa Global Logistics CI gagne 6,7 % à 2 395 francs CFA.
+Suivent SODECI, en hausse de 6,2 %, et CIE Côte d’Ivoire, en hausse de 4,9 %.
+En bas du tableau, Sucrivoire CI cède 7,3 %, Bernabé CI 6,6 % et Société Générale CI 4,2 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 6 948 titres, à 35 350 francs CFA, en baisse de 4,2 %.
 
 ## 2:00 · L’actualité du jour
 
