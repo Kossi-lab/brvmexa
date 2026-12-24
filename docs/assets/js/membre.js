@@ -226,13 +226,21 @@
     if (top && !top.querySelector('.mb-apps')) top.insertAdjacentHTML('beforeend', APPS);
     if (top && !top.querySelector('.mb-vid')) top.insertAdjacentHTML('beforeend', VIDEO);
   }, 0);
+  var mode = 'login';
   var params = new URLSearchParams(location.search);
   var back = safeBack(params.get('retour'));
   var offre = params.get('offre');
   if (offre && PLANS[offre]) store.set('bx-plan', offre);
   if (back) store.set('bx-back', back); else back = safeBack(store.get('bx-back'));
+  // Retour École de la Bourse : on ouvre sur « Créer un compte » et on revient à la leçon une fois connecté
+  var lget = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  var lset = function (k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { /* stockage indisponible */ } };
+  if (back && /^\/apprendre\//.test(back)) lset('bx-ecole-back', Date.now() + '|' + back);
+  else if (!back) { var eb = /^(\d+)\|(.+)$/.exec(lget('bx-ecole-back') || ''); if (eb && Date.now() - Number(eb[1]) < 864e5) back = safeBack(eb[2]); }
+  var ecole = !!(back && /^\/apprendre\//.test(back));
+  if (ecole) { mode = params.get('mode') === 'login' ? 'login' : 'signup'; }
   var GOOGLE = '<svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>';
-  var mode = 'login', notice = '', recovering = /type=recovery/.test(location.hash);
+  var notice = '', recovering = /type=recovery/.test(location.hash);
 
   var tr = function (m) {
     m = String(m || '');
@@ -281,6 +289,7 @@
       : '<button type="button" class="mb-link" data-mode="login">J’ai déjà un compte : me connecter</button>';
     box.innerHTML = '<div class="mb-card mb-login">' +
       '<h2>' + title + '</h2>' +
+      (ecole ? '<p class="mb-pending mb-ecole"><b>École de la Bourse</b> · ' + (mode === 'signup' ? 'Créez votre compte gratuit pour accéder aux cours BRVM Essentiel. Vous reviendrez directement à votre leçon.' : 'Connectez-vous pour reprendre votre leçon.') + '</p>' : '') +
       (pending && PLANS[pending] ? '<p class="mb-pending">Offre choisie : <b>' + esc(PLANS[pending].label) + ' – ' + money(PLANS[pending].price) + '</b>. Connectez-vous pour passer au paiement.</p>' : '') +
       '<p class="muted">Un seul compte pour le site et l’application BRVMexa : utilisez la <b>même adresse e-mail</b> et la <b>même méthode</b> (Google ou e-mail) des deux côtés.</p>' +
       (mode !== 'forgot' ? '<button type="button" class="mb-google" data-mb-google>' + GOOGLE + '<span>Continuer avec Google</span></button><div class="mb-or"><span>ou avec votre e-mail</span></div>' : '') +
@@ -410,6 +419,7 @@
       if (st.user) store.set('bx-pending-email', null);
       if (!st.user && store.get('bx-pending-email')) return pendingEmailView(store.get('bx-pending-email'), false);
       if (!st.user) return loginView();
+      if (!st.unverified && ecole) { store.set('bx-back', null); lset('bx-ecole-back', null); location.replace(location.origin + back); return; }
       if (!st.unverified) return accountView(st);
       if (amr(st.session).some(function (m) { return m === 'otp' || m === 'magiclink'; })) {
         box.innerHTML = '<div class="mb-card mb-paycheck"><div class="mb-spin" aria-hidden="true"></div><h2>Confirmation de votre adresse…</h2></div>';

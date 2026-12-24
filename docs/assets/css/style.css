@@ -2759,3 +2759,106 @@ html[data-theme="light"] .entry .ec-warn li::before { color: var(--text); }
 html[data-theme="light"] .lx-tools { background: rgba(255, 255, 255, 0.94); }
 html[data-theme="light"] .ticker-closed span { color: var(--text); }
 
+
+/* ───────── École de la Bourse : programmes BRVM Essentiel & BRVM Masterclass ───────── */
+.ep-programs { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 8px 0 26px; }
+.ep-card { position: relative; display: flex; flex-direction: column; padding: 30px 28px 26px; border-radius: 26px; border: 1px solid var(--border); background: var(--surface); overflow: hidden; isolation: isolate; }
+.ep-card::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.ep-card--free::before { background: radial-gradient(110% 80% at 100% 0%, rgba(22, 196, 127, .16), transparent 60%); }
+.ep-card--pro { border-color: rgba(242, 179, 61, .45); background: linear-gradient(160deg, #18140B 0%, #111827 55%); box-shadow: 0 24px 60px rgba(242, 179, 61, .08); }
+.ep-card--pro::before { background: radial-gradient(110% 80% at 100% 0%, rgba(242, 179, 61, .22), transparent 60%); }
+.ep-card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; }
+.ep-badge { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; font-size: .74rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.ep-badge--free { background: var(--accent-soft); color: var(--accent); }
+.ep-badge--soon { background: rgba(242, 179, 61, .14); color: var(--gold); }
+.ep-badge--soon::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; animation: ep-pulse 1.8s ease-in-out infinite; }
+@keyframes ep-pulse { 50% { opacity: .25; } }
+.ep-level { font-size: .82rem; color: var(--sec); }
+.ep-name { margin: 0 0 .35em; font-family: var(--display); font-size: clamp(1.9rem, 3.4vw, 2.5rem); line-height: 1.05; letter-spacing: -.02em; }
+.ep-card--free .ep-name span { color: var(--accent); }
+.ep-card--pro .ep-name span, .ep-master-h h2 span { background: linear-gradient(90deg, #F2B33D, #FFD98A 55%, #F2B33D); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ep-tag { color: var(--sec); margin: 0 0 18px; }
+.ep-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 14px 0; border-top: 1px dashed var(--border); border-bottom: 1px dashed var(--border); margin-bottom: 18px; }
+.ep-price b { font-family: var(--display); font-size: 1.75rem; letter-spacing: -.01em; }
+.ep-card--free .ep-price b { color: var(--accent); }
+.ep-card--pro .ep-price b { color: var(--gold); }
+.ep-price span { font-size: .86rem; color: var(--muted); }
+.ep-feats { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 10px; }
+.ep-feats li { display: flex; gap: 10px; align-items: flex-start; font-size: .95rem; }
+.ep-feats svg { flex: none; width: 20px; height: 20px; margin-top: 1px; padding: 3px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); }
+.ep-card--pro .ep-feats svg, .ep-buy .ep-feats svg { background: rgba(242, 179, 61, .14); color: var(--gold); }
+.ep-cta { margin-top: auto; width: 100%; justify-content: center; }
+.ep-cta--gold { background: linear-gradient(90deg, #F2B33D, #FFCF6B); color: #1A1204; border: 0; font-weight: 700; }
+.ep-cta--gold:hover { color: #1A1204; filter: brightness(1.06); }
+.ep-cta--gold.is-done { background: rgba(242, 179, 61, .14); color: var(--gold); cursor: default; display: inline-flex; align-items: center; gap: 8px; }
+.ep-cta--gold.is-done svg { width: 18px; height: 18px; }
+.ep-note { margin: 10px 0 0; text-align: center; font-size: .82rem; color: var(--muted); }
+.ep-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 0 0 10px; counter-reset: ep; }
+.ep-steps > div { position: relative; padding: 18px 18px 16px 64px; border-radius: 18px; border: 1px solid var(--border); background: var(--bg-2); }
+.ep-steps span { position: absolute; left: 16px; top: 18px; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--accent); color: #06110B; font-weight: 800; }
+.ep-steps > div:last-child span { background: var(--gold); color: #1A1204; }
+.ep-steps b { display: block; margin-bottom: 2px; }
+.ep-steps p { margin: 0; font-size: .88rem; color: var(--sec); }
+.ep-h2-badge { display: inline-block; vertical-align: middle; margin-right: 8px; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-family: var(--font); font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.ep-gate-note { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 0 0 18px; padding: 14px 18px; border-radius: 16px; border: 1px solid rgba(22, 196, 127, .35); background: var(--accent-soft); }
+.ep-gate-note[hidden] { display: none; }
+.ep-gate-note > svg { flex: none; width: 26px; height: 26px; color: var(--accent); }
+.ep-gate-note span { flex: 1 1 260px; font-size: .93rem; }
+.ep-master { margin: 2.6em 0 0; padding: 38px 34px; border-radius: 30px; border: 1px solid rgba(242, 179, 61, .4); background: radial-gradient(90% 120% at 0% 0%, rgba(242, 179, 61, .14), transparent 55%), linear-gradient(160deg, #15110A, #0D1320 60%); scroll-margin-top: 110px; }
+.ep-master-h { max-width: 720px; margin-bottom: 28px; }
+.ep-master-h h2 { margin: 12px 0 .3em; font-family: var(--display); font-size: clamp(2rem, 4vw, 2.9rem); letter-spacing: -.02em; }
+.ep-master-h p { color: var(--sec); font-size: 1.05rem; margin: 0; }
+.ep-master-g { display: grid; grid-template-columns: 1.5fr 1fr; gap: 26px; align-items: start; }
+.ep-mods { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.ep-mods li { display: flex; gap: 14px; padding: 16px; border-radius: 18px; background: rgba(255, 255, 255, .03); border: 1px solid rgba(242, 179, 61, .16); }
+.ep-mn { flex: none; font-family: var(--display); font-size: 1.35rem; font-weight: 800; color: var(--gold); line-height: 1.1; }
+.ep-mods b { display: block; margin-bottom: 3px; }
+.ep-mods p { margin: 0; font-size: .86rem; color: var(--sec); line-height: 1.45; }
+.ep-buy { position: sticky; top: 110px; padding: 26px; border-radius: 24px; background: rgba(10, 15, 26, .7); border: 1px solid rgba(242, 179, 61, .45); box-shadow: 0 30px 70px rgba(0, 0, 0, .35); }
+.ep-buy-k { margin: 0 0 6px; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); }
+.ep-buy-p { display: flex; align-items: baseline; gap: 8px; }
+.ep-buy-p b { font-family: var(--display); font-size: 3rem; line-height: 1; color: var(--text); letter-spacing: -.02em; }
+.ep-buy-p span { font-weight: 700; color: var(--gold); }
+.ep-buy-s { margin: 6px 0 18px; font-size: .86rem; color: var(--muted); }
+.ep-buy-f { margin: 14px 0 0; font-size: .76rem; color: var(--muted); text-align: center; }
+.ep-cmp { margin-top: 10px; border-radius: 20px; border: 1px solid var(--border); overflow: hidden; }
+.ep-cmp-r { display: grid; grid-template-columns: .8fr 1.1fr 1.1fr; }
+.ep-cmp-r > span { padding: 14px 18px; border-top: 1px solid var(--border); font-size: .93rem; }
+.ep-cmp-r > span:first-child { color: var(--muted); font-weight: 600; }
+.ep-cmp-r > span:nth-child(3) { background: rgba(242, 179, 61, .05); }
+.ep-cmp-h > span { border-top: 0; font-family: var(--display); font-weight: 700; font-size: 1.02rem; background: var(--bg-2); }
+.ep-cmp-h > span:nth-child(2) { color: var(--accent); }
+.ep-cmp-h > span:nth-child(3) { color: var(--gold); background: rgba(242, 179, 61, .08); }
+.ep-g { color: var(--accent); } .ep-o { color: var(--gold); }
+/* Leçons : accès avec un compte gratuit */
+.ep-wall { position: relative; z-index: 2; margin: 22px 0 -40px; padding: 34px 30px 28px; border-radius: 26px; text-align: center; border: 1px solid rgba(22, 196, 127, .4); background: radial-gradient(90% 100% at 50% 0%, rgba(22, 196, 127, .16), transparent 65%), var(--surface); box-shadow: 0 30px 80px rgba(0, 0, 0, .35); }
+.ep-wall-ico { display: grid; place-items: center; width: 56px; height: 56px; margin: 0 auto 12px; border-radius: 18px; background: var(--accent-soft); color: var(--accent); }
+.ep-wall-ico svg { width: 28px; height: 28px; }
+.ep-wall-k { margin: 0 0 6px; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.ep-wall h2 { margin: 0 0 .4em; font-size: clamp(1.4rem, 3vw, 1.85rem); }
+.ep-wall-l { max-width: 520px; margin: 0 auto 16px; color: var(--sec); }
+.ep-wall .ep-feats { display: inline-grid; text-align: left; margin-bottom: 20px; }
+.ep-wall-a { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.ep-wall-f { margin: 14px 0 0; font-size: .8rem; color: var(--muted); }
+.ep-locked .ep-blur { filter: blur(6px); opacity: .45; user-select: none; pointer-events: none; -webkit-mask-image: linear-gradient(#000, transparent); mask-image: linear-gradient(#000, transparent); max-height: 360px; overflow: hidden; }
+.ep-locked .ep-hide { display: none !important; }
+.mb-ecole { border-color: rgba(22, 196, 127, .4) !important; }
+html[data-theme="light"] .ep-card--pro { background: linear-gradient(160deg, #FFF8E8 0%, #FFFFFF 60%); }
+html[data-theme="light"] .ep-master { background: radial-gradient(90% 120% at 0% 0%, rgba(242, 179, 61, .16), transparent 55%), #FFFBF1; }
+html[data-theme="light"] .ep-buy { background: #FFFFFF; box-shadow: 0 24px 60px rgba(120, 90, 20, .12); }
+html[data-theme="light"] .ep-mods li { background: #FFFFFF; }
+html[data-theme="light"] .ep-badge--soon, html[data-theme="light"] .ep-mn, html[data-theme="light"] .ep-buy-k, html[data-theme="light"] .ep-buy-p span, html[data-theme="light"] .ep-card--pro .ep-price b, html[data-theme="light"] .ep-o, html[data-theme="light"] .ep-cmp-h > span:nth-child(3) { color: #B7791F; }
+html[data-theme="light"] .ep-card--pro .ep-name span, html[data-theme="light"] .ep-master-h h2 span { background: linear-gradient(90deg, #B7791F, #E0A030); -webkit-background-clip: text; background-clip: text; }
+@media (max-width: 900px) {
+  .ep-programs, .ep-master-g { grid-template-columns: 1fr; }
+  .ep-buy { position: static; }
+  .ep-steps { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .ep-mods { grid-template-columns: 1fr; }
+  .ep-master { padding: 26px 18px; }
+  .ep-card { padding: 24px 20px 22px; }
+  .ep-cmp-r { grid-template-columns: .7fr 1fr 1fr; }
+  .ep-cmp-r > span { padding: 11px 10px; font-size: .82rem; }
+  .ep-wall { padding: 26px 18px 22px; }
+}
