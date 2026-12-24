@@ -40,8 +40,8 @@
       ? 'BRVM Masterclass sera bientôt disponible au prix de <b>22 000 F CFA</b>. Pour y accéder, il faudra d’abord <b>créer votre compte BRVMexa</b>, puis acheter le programme depuis votre Espace membre. Inscrivez-vous dès maintenant : vous serez prévenu en priorité du lancement.'
       : 'Les cours <b>BRVM Essentiel</b> sont <b>100 % gratuits</b>, mais réservés aux membres. <b>Avant de suivre le cours, créez votre compte BRVMexa</b> : c’est gratuit, sans engagement, et cela prend 30 secondes.';
     if (inv) lead = 'Cette leçon fait partie de la formation <b>BRVM Investisseur</b> (15 000 F CFA). <b>Créez d’abord votre compte BRVMexa</b> : le module 1 est offert, puis vous pourrez acheter la formation complète depuis votre compte.';
-    var feats = inv ? ['3 modules, 10 leçons et 5 cours vidéo', 'Module 1 offert avec votre compte', 'Formation complète : 15 000 F CFA'] : pro
-      ? ['24 cours vidéo en 6 modules', 'Fiches pratiques et études de cas', 'Achat unique : 22 000 F CFA']
+    var feats = inv ? ['3 modules, 10 leçons et 5 cours vidéo', 'Module 1 offert avec votre compte', 'Bonus : 1 mois de suivi offert', 'Formation complète : 15 000 F CFA'] : pro
+      ? ['24 cours vidéo en 6 modules', 'Bonus : 1 mois de suivi offert', 'Livre « Investir à la BRVM grâce à l’IA » offert (version numérique)', 'Achat unique : 22 000 F CFA']
       : ['3 modules, 10 leçons et 5 cours vidéo', 'Un test de validation à la fin de chaque module', 'Votre progression sauvegardée dans votre compte'];
     modal = document.createElement('div');
     modal.className = 'ep-modal' + (pro ? ' ep-modal--pro' : '');

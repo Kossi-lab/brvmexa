@@ -178,7 +178,7 @@
         '<p class="px-gate-k">' + esc(kick) + '</p>' +
         '<h2>Contenu réservé aux membres</h2>' +
         (C.paid
-          ? '<p class="px-gate-l">Inscrivez-vous d’abord pour suivre ce cours. Avec votre compte gratuit, le <b>module 1 est offert</b> ; les modules 2 et 3 sont inclus dans la formation ' + esc(C.title) + '.</p><div class="px-gate-p"><b>' + esc(C.priceLabel) + '</b><span>· paiement unique</span></div>'
+          ? '<p class="px-gate-l">Inscrivez-vous d’abord pour suivre ce cours. Avec votre compte gratuit, le <b>module 1 est offert</b> ; les modules 2 et 3 sont inclus dans la formation ' + esc(C.title) + '.</p><div class="px-gate-p"><b>' + esc(C.priceLabel) + '</b><span>· paiement unique</span></div>' + bonus()
           : '<p class="px-gate-l">Inscrivez-vous d’abord pour suivre ce cours. Créez votre compte BRVMexa et débloquez les <b>' + all.length + ' leçons</b>, les <b>' + nVid + ' cours vidéo</b> et le <b>test de validation</b> de ' + esc(C.title) + '.</p><div class="px-gate-p"><b>Gratuit</b><span>· avec un compte BRVMexa</span></div>') +
         '<button type="button" class="px-gate-g" data-px-google><svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><span>Continuer avec Google</span></button>' +
         '<a class="px-gate-e" rel="nofollow" href="' + esc(memberUrl()) + '" data-px-back>' + ic('mail') + '<span>Créer mon compte avec mon e-mail</span></a>' +
@@ -200,6 +200,8 @@
   }
 
   // ───────── Formation payante non achetée ─────────
+  var GIFT = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="8.5" width="17" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 12.5v8h14v-8M12 8.5v12M12 8.5C10.5 5 7 4.5 7 6.8 7 8.5 12 8.5 12 8.5zM12 8.5c1.5-3.5 5-4 5-1.7 0 1.7-5 1.7-5 1.7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
+  function bonus() { return (C.bonus || []).length ? '<p class="px-gate-bonus">' + C.bonus.map(function (b) { return GIFT + '<span><b>Bonus :</b> ' + esc(b) + '</span>'; }).join('') + '</p>' : ''; }
   function buyView(it) {
     var l = it.t === 'l' ? it.l : null, m = mods[itMod(it)];
     var paidMods = mods.filter(function (x) { return !x.free; });
@@ -213,7 +215,7 @@
         '<p class="px-gate-k">' + esc(kick) + '</p>' +
         '<h2>Contenu de la formation ' + esc(C.title) + '</h2>' +
         '<p class="px-gate-l">Achetez la formation pour débloquer les <b>modules ' + paidMods.map(function (x) { return x.k + 1; }).join(' et ') + '</b> : <b>' + nl + ' leçons</b>' + (nv ? ', <b>' + nv + ' vidéo' + (nv > 1 ? 's' : '') + '</b>' : '') + ' et <b>' + paidMods.length + ' tests</b> de validation.</p>' +
-        '<div class="px-gate-p"><b>' + esc(C.priceLabel) + '</b><span>· paiement unique</span></div>' +
+        '<div class="px-gate-p"><b>' + esc(C.priceLabel) + '</b><span>· paiement unique</span></div>' + bonus() +
         '<button type="button" class="px-gate-g px-gate-buy" data-px-buy>' + ic('lock') + '<span>Acheter la formation · ' + esc(C.priceLabel) + '</span></button>' +
         (free ? '<a class="px-gate-e" href="#' + free.lessons[0].slug + '">' + ic('play') + '<span>Commencer le module 1 offert</span></a>' : '') +
         '<p class="px-gate-s">' + ic('shield') + 'Paiement Mobile Money ou carte · accès débloqué sur votre compte</p>' +

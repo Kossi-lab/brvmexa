@@ -3417,3 +3417,16 @@ html[data-theme="light"] .lc-gift { color: #0E9F67; }
 html[data-theme="light"] .px-q-score { color: #B7791F !important; }
 html[data-theme="light"] .px-q-fb.is-good b, html[data-theme="light"] .px-q-o.is-answer span { color: #0E9F67; }
 html[data-theme="light"] .px-q-fb.is-bad b { color: #D63B54; }
+/* Bonus des formations payantes */
+.lc-bonus { list-style: none; margin: -4px 0 16px; padding: 12px 14px; display: grid; gap: 10px; border-radius: 14px; border: 1px dashed rgba(22, 196, 127, .45); background: var(--accent-soft); }
+.lc-bonus li { display: flex; align-items: center; gap: 10px; font-size: .88rem; color: var(--sec); line-height: 1.4; }
+.lc-bonus b { color: var(--text); }
+.lc-bonus svg { flex: none; width: 20px; height: 20px; color: var(--accent); }
+.lc-bonus small { display: block; color: var(--muted); font-size: .76rem; }
+.lc-bonus--pro { border-color: rgba(242, 179, 61, .5); background: rgba(242, 179, 61, .08); }
+.lc-bonus--pro svg { color: var(--gold); }
+.lc-book img { flex: none; width: 30px; height: 45px; object-fit: cover; border-radius: 4px; box-shadow: 0 4px 10px rgba(0, 0, 0, .35); }
+.px-gate-bonus { display: flex; justify-content: center; align-items: center; gap: 8px; margin: -6px 0 16px; padding: 8px 14px; border-radius: 12px; border: 1px dashed rgba(91, 227, 168, .55); background: rgba(22, 196, 127, .12); color: #fff; font-size: .9rem; }
+.px-gate-bonus svg { width: 18px; height: 18px; color: #5BE3A8; flex: none; }
+.px-gate-bonus b { color: #5BE3A8; }
+html[data-theme="light"] .lc-bonus svg { color: #0E9F67; } html[data-theme="light"] .lc-bonus--pro svg { color: #B7791F; }
