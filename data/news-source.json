@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T21:15:16.644Z",
+ "updatedAt": "2026-12-24T21:15:51.324Z",
  "items": [
   {
    "id": "sika-66563",
@@ -147,22 +147,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1fn8wkf",
-   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T09:50:53.000Z",
-   "symbols": [
-    "STAC"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
    "id": "sika-66545",
    "title": "Inclusion financière : La CDC-CI renforce son soutien aux SFD avec une enveloppe de 7 milliards de FCFA",
    "summary": "La Caisse des Dépôts et Consignations de Côte d'Ivoire (CDC-CI) a procédé, ce mercredi 23 décembre 2026, à ...",
@@ -289,22 +273,6 @@
    "symbols": [],
    "status": "new",
    "tries": 3
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-23T21:17:54.000Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "sika-66535",
@@ -1627,22 +1595,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-khm6q7",
-   "title": "BICI Côte d'Ivoire (BICC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yRVJ2dDZLUmxnWnhVYzlCaWloTE1iTjE3c1lpSjdIYUJTX2lEV0RGbTZ6aFZRT1dfMXhHdDFZd1diblFBMVMyaWdGb2lSWGFnNEV0TGhoOFFOQVBXVUFtclN6eGc1dw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "BICC"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "gn-1gfad7o",
@@ -4291,6 +4243,50 @@
    ],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-u8sf2t",
+   "title": "Point Boursier Hebdomadaire : La BRVM progresse de +7.76% soutenue par de fortes dynamiques",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY1hxTXdUNlBYQTJwd2lQVHpnakMxdE9pT2tjaVY1cnhHYWwydTdqUG5ZNWFVelVUTlV0M2RVUG9OQWREdmRLZ0tjZ2UxUUtlTXdzT18zNE1mbWFQNTBuVnNZdjZoQ0Fqb211Z0xkT1g0T1pXVXllT3ZGN1RNRjg4XzJtd0xZVzVZMHZPRzNjby1PRWkz?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-06T15:59:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-foxs5q",
+   "title": "Sonatel porte la BRVM, Dangote Refinery pèse sur la NGX",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXhwZHNHZ3lvblpUTjhTeDhSbEpBTks0LVMtVHQ5U1VfWVB0RG05MmlsOTN3TXZ6a1luU0dRcHViWnBLcFltZTB2MTNZQ0QtSFhkM0lxeDg4eFY1ZGxucWtobU5pQ0FRc2ZwVEVIOXYzejhhLTRBcGd0Y2t2ek9KeG1fYzVjN0N2RV8xMmNHTjI?oc=5",
+   "image": null,
+   "source": "Africtelegraph",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-05T08:00:00.000Z",
+   "symbols": [
+    "SNTS"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-32k3mk",
+   "title": "Novembre rouge à la BRVM : Les 5 chiffres qui expliquent une correction d’une ampleur inédite",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVGd1ZnltNUJETHFDcUlraGdrRlY1LWRaVVpUTjY0WmtZdEs3SVJRZFNQTnV0RlZVbEhOa09WQjR3eVRxUE5wTlFMY0E4NlBmUEVMazQ1V3NWcWZZaWNUUi1SYzA3UmxaOWtLbDN1X3lMZDRuV1RSMGFDbXYwWmdPenc2Q1VOUUN2UzZhM1E3Y3pfMTdJVTdGamlrRzNuaVdFOW9BMVkzanhaV2hoNmJ0RmdUV3dKRWRFeU1MajJ5QU9IVERyWHRlVDVXNHI?oc=5",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-02T08:11:26.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   }
  ]
 }
