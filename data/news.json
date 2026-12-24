@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T09:00:34.185Z",
+ "updatedAt": "2026-12-24T09:15:36.758Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66543",
+   "title": "Mali : 20,25 milliards FCFA mobilisés par AFG Bank et la BNDA pour la mine d'or de Kobada",
+   "summary": "AFG Bank Mali et la BNDA ont signé un accord de financement de 20,25 milliards FCFA pour soutenir le développement et l'exploitation de la mine d'or de Kobada, située au Mali.",
+   "body": [
+    "Ce financement syndiqué, exclusivement issu de ressources bancaires nationales, a été officialisé le 23 décembre dernier. AFG Bank Mali, qui agit en tant qu'arrangeur et agent du crédit, contribue à hauteur de 14,25 milliards FCFA, tandis que la Banque Nationale de Développement Agricole (BNDA) apporte 6 milliards FCFA. L'accord prévoit une durée de remboursement de 72 mois pour ce projet porté par Mines de Kobada SA, filiale de Toubani Resources Limited.",
+    "Cette opération souligne la montée en puissance des établissements financiers locaux dans le financement de grands projets miniers. La mise en service du site de Kobada est prévue pour le troisième trimestre 2027. Au-delà de cet investissement, AFG Bank Mali renforce son soutien au secteur via son programme « Local Content Champion Program », doté d'une enveloppe globale de 100 milliards FCFA destinée aux entreprises de la chaîne de valeur minière."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66543",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:45:00Z",
+   "writtenAt": "2026-12-24T09:15:36.756Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/mine-d-or-de-kobada-afg-bank-mali-et-la-nbda-mobilisent-20-milliards-fcfa-pour-le-financement-du-projet_66543",
+    "title": "Mine d'or de Kobada: AFG Bank Mali et la NBDA mobilisent 20 milliards FCFA pour le financement du projet"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-mmdu9g",
@@ -3729,30 +3753,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/le-senegal-et-la-mauritanie-organisent-une-commission-mixte-bilaterale-pour-booster-la-cooperation_66363",
     "title": "Le Sénégal et la Mauritanie organisent une Commission mixte bilatérale pour booster la Coopération"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66360",
-   "title": "Sénégal : le président Bassirou Diomaye Faye valide la loi de finances 2027 par décret",
-   "summary": "Le président sénégalais a officialisé la mise en vigueur du budget 2027 par décret, faisant suite au rejet des projets budgétaires par l'Assemblée nationale en novembre dernier.",
-   "body": [
-    "Le chef de l'État sénégalais, Bassirou Diomaye Faye, a signé le 14 décembre 2026 le décret n° 2026-2809 rendant exécutoire la loi de finances pour l'année 2027. Cette décision intervient après que les députés, suivant les directives du parti Pastef, ont refusé d'adopter les budgets ministériels le mois précédent, pointant du doigt des incohérences et la suppression de certains programmes sociaux.",
-    "Ce blocage parlementaire, motivé par des critiques sur la sincérité budgétaire, visait à protéger les investissements publics dans des secteurs clés comme la santé, l'éducation et l'industrie. Le gouvernement se trouve par ailleurs dans une période charnière, marquée par des discussions en cours avec le Fonds monétaire international pour un nouveau partenariat et des négociations avec les créanciers étrangers concernant le traitement de la dette nationale."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66360",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-15T08:25:00Z",
-   "writtenAt": "2026-12-15T08:45:30.855Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/senegal-bassirou-diomaye-faye-prend-un-decret-de-mise-en-vigueur-de-la-loi-de-finances-2027_66360",
-    "title": "Sénégal : Bassirou Diomaye Faye prend un décret de mise en vigueur de la loi de finances 2027"
    },
    "rewritten": true
   }

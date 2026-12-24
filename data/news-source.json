@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-24T09:00:34.183Z",
+ "updatedAt": "2026-12-24T09:15:36.756Z",
  "items": [
+  {
+   "id": "sika-66543",
+   "title": "Mine d'or de Kobada: AFG Bank Mali et la NBDA mobilisent 20 milliards FCFA pour le financement du projet",
+   "summary": "AFG Bank Mali et la Banque Nationale de Développement Agricole (BNDA) mobilisent un financement syndiqué de 20,25 milli...",
+   "url": "https://www.sikafinance.com/marches/mine-d-or-de-kobada-afg-bank-mali-et-la-nbda-mobilisent-20-milliards-fcfa-pour-le-financement-du-projet_66543",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:45:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-mmdu9g",
    "title": "Côte d’Ivoire-AIP/ La BRVM et la Bourse du Rwanda s’allient pour développer la finance durable",
@@ -123,7 +137,7 @@
   {
    "id": "sika-66534",
    "title": "La Caisse des Dépôts et Consignations de Côte d'Ivoire (CDC CI) devient investisseur dans la Stratégie PME d'Enko Capital",
-   "summary": "Enko Capital a le plaisir d'annoncer ce 18decembre, la souscription, en qualité d'investisseur institutionnel, de la Ca...",
+   "summary": "Enko Capital a le plaisir d'annoncer ce 23 décembre, la souscription, en qualité d'investisseur institutionnel, de la C...",
    "url": "https://www.sikafinance.com/marches/la-caisse-des-depots-et-consignations-de-cote-d-ivoire-cdc-ci-devient-investisseur-dans-la-strategie-pme-d-enko-capital_66534",
    "image": null,
    "source": "Sika Finance",
@@ -1382,6 +1396,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-27sa5h",
+   "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "BOABF"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-khm6q7",
@@ -4268,36 +4298,6 @@
    "symbols": [
     "SNTS"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-foxs5q",
-   "title": "Sonatel porte la BRVM, Dangote Refinery pèse sur la NGX",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXhwZHNHZ3lvblpUTjhTeDhSbEpBTks0LVMtVHQ5U1VfWVB0RG05MmlsOTN3TXZ6a1luU0dRcHViWnBLcFltZTB2MTNZQ0QtSFhkM0lxeDg4eFY1ZGxucWtobU5pQ0FRc2ZwVEVIOXYzejhhLTRBcGd0Y2t2ek9KeG1fYzVjN0N2RV8xMmNHTjI?oc=5",
-   "image": null,
-   "source": "Africtelegraph",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-05T08:00:00.000Z",
-   "symbols": [
-    "SNTS"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1up5jd1",
-   "title": "Le Sénégal lève 80 milliards de FCFA sur le marché de l’UMOA",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0F0MFU5ajZta0liclctVFZwM3FuYkZ4aF9sTWwtc3RpaFB1V0xSRklyWDBDbUZXaEpnc1gwUkVnb3hsVkdMWHVyU2NvMzd4Y0dYVng0dWN0d1VPSmFKdy1uN20tVHdOTklCQ2RKMjYyLVYtejdsc3VwcG5ISTJndWZVZlRFRmI1YjVPOFdGTGRfRFFXUGxESGo0MGt5MERFM0FOdA?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-04T22:07:07.000Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }

@@ -1,7 +1,7 @@
-# BRVMexa Soir — mercredi 23 décembre 2026
+# BRVMexa Soir — jeudi 24 décembre 2026
 
-> Script généré automatiquement le 2026-12-24 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (445 mots).
+> Script généré automatiquement le 2026-12-24 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (426 mots).
 
 ## 0:00 · Générique
 
@@ -9,36 +9,32 @@
 
 ## 0:10 · Les titres
 
-Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 23 décembre 2026.
+Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 24 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
-Bernabé CI signe la meilleure performance du jour.
-Et dans l’actualité : Partenariat stratégique entre la BRVM et la Bourse du Rwanda.
+Et à la une : Stabilité à la BRVM : Bernabé CI et Erium CI animent une séance contrastée.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en baisse de 0,01 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,03 %, et le BRVM Prestige en hausse de 0,03 %.
-Sur l’ensemble de la séance, 14 actions ont progressé, 18 ont reculé et 16 sont restées stables.
-Côté activité, environ 4,1 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 0,5 %, tandis que les Services publics ferme la marche, en baisse de 2,4 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, stable.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
+Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Bernabé CI gagne 7,1 % à 1 820 francs CFA.
-Suivent Erium CI, en hausse de 6,8 %, et Onatel Burkina Faso, en hausse de 3,5 %.
-En bas du tableau, SODECI cède 7,5 %, Tractafric Motors CI 6,5 % et NEI-CEDA CI 6,3 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 16 635 titres, à 36 900 francs CFA, en baisse de 0,7 %.
-
 ## 2:00 · L’actualité du jour
 
-Dans l’actualité du jour :
+Notre sujet principal ce soir : Stabilité à la BRVM : Bernabé CI et Erium CI animent une séance contrastée.
+La séance du 23 décembre 2026 s'est soldée par une quasi-stagnation des indices boursiers régionaux. Malgré cet équilibre global, le marché a été marqué par une forte sélectivité des investisseurs.
+Cette stabilité globale masque une réalité plus contrastée sur le terrain. Sur les 32 valeurs ayant fait l'objet de transactions, le nombre de titres en baisse (18) a légèrement surpassé celui des valeurs en progression (14), illustrant une pression vendeuse persistante sur une partie de la cote.
+Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
+En bref :
+Mali : 20,25 milliards FCFA mobilisés par AFG Bank et la BNDA pour la mine d'or de Kobada. AFG Bank Mali et la BNDA ont signé un accord de financement de 20,25 milliards FCFA pour soutenir le développement et l'exploitation de la mine d'or de Kobada, située au Mali.
 Partenariat stratégique entre la BRVM et la Bourse du Rwanda. La BRVM et la place boursière rwandaise unissent leurs forces pour promouvoir la finance durable.
-La BRVM scelle un partenariat stratégique avec les Bourses de Casablanca et du Rwanda. La BRVM s'associe aux places boursières de Casablanca et du Rwanda afin de soutenir le développement industriel du continent africain.
 
 ## 3:15 · Le mot de la fin
 
-Le mot du jour : « SGI ». La société de gestion et d’intermédiation est l’intermédiaire agréé qui ouvre votre compte titres et passe vos ordres en bourse. On ne peut pas acheter d’actions à la BRVM sans passer par une SGI.
+Le mot du jour : « capitalisation boursière ». C’est la valeur d’une société en bourse : le cours de l’action multiplié par le nombre d’actions. Elle change chaque jour avec le cours.
 
 ## 3:35 · BRVMexa, partout avec vous
 
