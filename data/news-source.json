@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-24T08:30:30.300Z",
+ "updatedAt": "2026-12-24T08:46:57.829Z",
  "items": [
+  {
+   "id": "gn-mmdu9g",
+   "title": "Côte d’Ivoire-AIP/ La BRVM et la Bourse du Rwanda s’allient pour développer la finance durable",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdndvd3ZPSWNGNlc0d3VWY3BSQ1Nvb01DeW55QnpnU3h4aExiWWxrbV9yX1dMdThfMlNJVEZ3bW5vQjNyd3Q3UzViVGV2dS1uZThib2xwLXVpeDZ5VktHSFZsaTdJazV6LXlzaFpEX0tneHNITHZRbTE3SzZLNXlVYkt3cnd2SnhnZXY1WDN3M0lCQkdjUlJ6dUtsallUZFotVlFESXJ3eWdaTGxKb2hTXw?oc=5",
+   "image": null,
+   "source": "AIP - Agence Ivoirienne de Presse",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:33:51.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1vv94gb",
    "title": "Côte d’Ivoire-AIP/ La BRVM s’allie aux Bourses de Casablanca et du Rwanda pour financer l’industrialisation africaine",
@@ -1368,22 +1382,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-27sa5h",
-   "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "BOABF"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "gn-khm6q7",

@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 23 décembre 2026
 
-> Script généré automatiquement le 2026-12-24 à 08:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (566 mots).
+> Script généré automatiquement le 2026-12-24 à 08:46 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (552 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Le titre Orange Côte d’Ivoire vient de franchir le seuil symbolique des 100 %
 Lors de la séance de cotation du jour, le titre a confirmé cette dynamique haussière en clôturant à 20 100 FCFA, enregistrant une progression journalière de 2,03 %. Cette évolution souligne l'intérêt soutenu des investisseurs pour cette valeur phare de la place abidjanaise.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Partenariat stratégique entre la BRVM et la Bourse du Rwanda. La BRVM et la place boursière rwandaise unissent leurs forces pour promouvoir la finance durable.
 La BRVM scelle un partenariat stratégique avec les Bourses de Casablanca et du Rwanda. La BRVM s'associe aux places boursières de Casablanca et du Rwanda afin de soutenir le développement industriel du continent africain.
-Le Ghana finance l'extension de la raffinerie Sentuo avec 50 millions USD. La BIDC a approuvé un financement de 50 millions de dollars pour accroître la capacité de traitement de la raffinerie ghanéenne Sentuo Oil Refinery, située à Tema.
 
 ## 3:15 · Le mot de la fin
 

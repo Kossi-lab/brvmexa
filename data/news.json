@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T08:30:30.303Z",
+ "updatedAt": "2026-12-24T08:46:57.831Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-mmdu9g",
+   "title": "Partenariat stratégique entre la BRVM et la Bourse du Rwanda",
+   "summary": "La BRVM et la place boursière rwandaise unissent leurs forces pour promouvoir la finance durable.",
+   "body": [
+    "La Bourse Régionale des Valeurs Mobilières (BRVM) a scellé une alliance avec la Bourse du Rwanda. Ce rapprochement institutionnel a pour objectif principal de stimuler la croissance de la finance durable.",
+    "Officialisée le 24 décembre 2026, cette collaboration permettra aux deux marchés financiers de conjuguer leurs expertises et de soutenir des initiatives écoresponsables au sein de leurs écosystèmes respectifs."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-mmdu9g",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:33:51.000Z",
+   "writtenAt": "2026-12-24T08:46:57.826Z",
+   "symbols": [],
+   "origin": {
+    "name": "AIP - Agence Ivoirienne de Presse",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdndvd3ZPSWNGNlc0d3VWY3BSQ1Nvb01DeW55QnpnU3h4aExiWWxrbV9yX1dMdThfMlNJVEZ3bW5vQjNyd3Q3UzViVGV2dS1uZThib2xwLXVpeDZ5VktHSFZsaTdJazV6LXlzaFpEX0tneHNITHZRbTE3SzZLNXlVYkt3cnd2SnhnZXY1WDN3M0lCQkdjUlJ6dUtsallUZFotVlFESXJ3eWdaTGxKb2hTXw?oc=5",
+    "title": "Côte d’Ivoire-AIP/ La BRVM et la Bourse du Rwanda s’allient pour développer la finance durable"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1vv94gb",
@@ -3729,30 +3753,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/senegal-bassirou-diomaye-faye-prend-un-decret-de-mise-en-vigueur-de-la-loi-de-finances-2027_66360",
     "title": "Sénégal : Bassirou Diomaye Faye prend un décret de mise en vigueur de la loi de finances 2027"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66359",
-   "title": "Le Ghana déploie un système de QR codes pour lutter contre la contrefaçon",
-   "summary": "L'Autorité ghanéenne des normes a inauguré le Programme national d'évaluation de la conformité numérique, une solution technologique permettant aux consommateurs de vérifier l'authenticité des produits via leur smartphone.",
-   "body": [
-    "Ce dispositif, baptisé NDCAP, repose sur l'apposition d'étiquettes sérialisées sur les articles certifiés. En scannant ces QR codes, les acheteurs accèdent instantanément à des informations clés telles que l'identité du fabricant, la conformité du produit et sa date de péremption. Le système rejette automatiquement les codes falsifiés ou les produits non enregistrés, offrant ainsi un outil de contrôle accessible gratuitement à tous les citoyens.",
-    "L'initiative s'appuie sur le Ghana Standards Authority Act de 2022 pour pallier les limites des inspections physiques traditionnelles. Alors que la contrefaçon, qui représenterait au moins 10 % du commerce en Afrique, pèse lourdement sur la rentabilité et l'emploi au sein des entreprises locales, ce programme vise à protéger les revenus des fabricants légitimes face à des produits souvent vendus 10 à 30 % moins cher."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66359",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-15T08:16:00Z",
-   "writtenAt": "2026-12-15T08:30:37.455Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/ghana-des-qr-codes-pour-traquer-les-produits-de-la-contrefacon_66359",
-    "title": "Ghana : Des QR codes pour traquer les produits de la contrefaçon"
    },
    "rewritten": true
   }
