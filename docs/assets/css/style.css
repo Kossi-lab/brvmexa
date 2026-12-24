@@ -3365,3 +3365,4 @@ html[data-theme="light"] .px-share:hover { color: #fff; background: #0E9F67; }
   .px-tabs { display: flex; }
 }
 @media (max-width: 520px) { .px-share span { display: none; } .px-gate-p b { font-size: 2rem; } }
+.lc-detail { padding: 6px 0 40px; } .lc-detail .fx-disclaimer { margin-top: 0; }

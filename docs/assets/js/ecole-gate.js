@@ -95,6 +95,7 @@
     if (logged) {
       var started = (function () { try { return (JSON.parse(localStorage.getItem('bx-ecole-lus') || '[]') || []).length; } catch (e) { return 0; } })();
       document.querySelectorAll('[data-ep-go]').forEach(function (go) {
+        if (go.classList.contains('lc-media')) return;
         if (go.classList.contains('lc-go')) go.innerHTML = (started ? 'Reprendre' : 'Commencer') + ' <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
         else go.textContent = started ? 'Reprendre le cours' : 'Commencer le cours';
       });
