@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 24 décembre 2026
 
-> Script généré automatiquement le 2026-12-24 à 09:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (444 mots).
+> Script généré automatiquement le 2026-12-24 à 09:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (563 mots).
 
 ## 0:00 · Générique
 
@@ -11,16 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 24 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
+NSIA Banque CI signe la meilleure performance du jour.
 Et à la une : Stabilité à la BRVM : Bernabé CI et Erium CI animent une séance contrastée.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, stable.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
-Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,01 %, et le BRVM Prestige en baisse de 0,04 %.
+Sur l’ensemble de la séance, 7 actions ont progressé, 6 ont reculé et 35 sont restées stables.
+Côté activité, environ 2,3 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 0,05 %, tandis que l’Énergie ferme la marche, en baisse de 0,5 %.
 
 ## 1:15 · Le palmarès
+
+Dans le haut du tableau, NSIA Banque CI gagne 1,3 % à 16 000 francs CFA.
+Suivent Bridge Bank Group CI, en hausse de 0,5 %, et Filtisac CI, en hausse de 0,4 %.
+En bas du tableau, TotalEnergies Marketing CI cède 1,8 %, SODECI 1,5 % et BOA Bénin 1,2 %.
+La valeur la plus échangée du jour est Sonatel, avec 4 547 titres, à 3 995 francs CFA, stable.
 
 ## 2:00 · L’actualité du jour
 
@@ -29,8 +37,8 @@ La séance du 23 décembre 2026 s'est soldée par une quasi-stagnation des indic
 Cette stabilité globale masque une réalité plus contrastée sur le terrain. Sur les 32 valeurs ayant fait l'objet de transactions, le nombre de titres en baisse (18) a légèrement surpassé celui des valeurs en progression (14), illustrant une pression vendeuse persistante sur une partie de la cote.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+La CDC-CI injecte 7 milliards FCFA pour soutenir les systèmes financiers décentralisés. La Caisse des Dépôts et Consignations de Côte d'Ivoire a alloué 7 milliards de FCFA à cinq institutions de microfinance pour stimuler l'inclusion financière et le financement de l'économie réelle.
 RDC : Un partenariat public-privé pour digitaliser le secteur des jeux de hasard. Le ministère des Finances de la RDC s'associe à PAYMETRUST pour déployer une plateforme numérique centralisée destinée à moderniser et sécuriser la gestion des flux financiers des jeux de hasard.
-Mali : 20,25 milliards FCFA mobilisés par AFG Bank et la BNDA pour la mine d'or de Kobada. AFG Bank Mali et la BNDA ont signé un accord de financement de 20,25 milliards FCFA pour soutenir le développement et l'exploitation de la mine d'or de Kobada, située au Mali.
 
 ## 3:15 · Le mot de la fin
 

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T09:30:33.253Z",
+ "updatedAt": "2026-12-24T09:45:31.127Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66545",
+   "title": "La CDC-CI injecte 7 milliards FCFA pour soutenir les systèmes financiers décentralisés",
+   "summary": "La Caisse des Dépôts et Consignations de Côte d'Ivoire a alloué 7 milliards de FCFA à cinq institutions de microfinance pour stimuler l'inclusion financière et le financement de l'économie réelle.",
+   "body": [
+    "Le 23 décembre 2026, la CDC-CI a officialisé des conventions de financement totalisant 7 milliards de FCFA au profit de cinq Systèmes Financiers Décentralisés (SFD). Les bénéficiaires de cette enveloppe sont Credit Access, Fin'Elle, COFINA, Witti Finances et Financia-CI.",
+    "Cette initiative marque la poursuite d'une stratégie entamée en 2022. En renouvelant son appui à ses partenaires historiques et en intégrant deux nouveaux acteurs, la Caisse renforce son maillage territorial. L'objectif est de faciliter l'accès au crédit pour les PME, les TPE et les femmes entrepreneures, confirmant ainsi le rôle de la CDC-CI en tant qu'investisseur institutionnel dédié au développement économique national."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66545",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-24T09:19:00Z",
+   "writtenAt": "2026-12-24T09:45:31.123Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/inclusion-financiere-la-cdc-ci-renforce-son-soutien-aux-sfd-avec-une-enveloppe-de-7-milliards-de-fcfa_66545",
+    "title": "Inclusion financière : La CDC-CI renforce son soutien aux SFD avec une enveloppe de 7 milliards de FCFA"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66544",
@@ -3728,30 +3752,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-turaco-gold-releve-les-estimations-du-projet-dafema-a-pres-de-168-tonnes-dor_66368",
     "title": "Côte d’Ivoire : Turaco Gold relève les estimations du projet d’Afema à près de 168 tonnes d’or"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66366",
-   "title": "Santé : dix nouveaux pays s'engagent dans des réformes structurelles pour la couverture universelle",
-   "summary": "Dix nations, dont la Côte d'Ivoire et le Cameroun, ont formalisé des pactes nationaux pour renforcer leurs systèmes de santé lors d'un forum international à Tokyo.",
-   "body": [
-    "Le 12 décembre 2026, lors du deuxième Forum de haut niveau sur la couverture sanitaire universelle à Tokyo, dix pays ont officialisé leur adhésion à des pactes nationaux de santé. Cette initiative, portée par le Japon, la Banque mondiale et l'OMS, porte désormais à 26 le nombre total d'États engagés dans des réformes visant à améliorer l'accès aux soins tout en optimisant les coûts. Parmi les nouveaux signataires figurent notamment la Côte d'Ivoire, le Cameroun, le Sénégal, la Tunisie, le Kenya et le Ghana.",
-    "Ces engagements interviennent dans un contexte de baisse des financements extérieurs, qui ont reculé en 2025 de 17% dans les pays à faible revenu et de 26% dans les économies à revenu intermédiaire inférieur. Face à cette contraction budgétaire, les pays adoptent des stratégies ciblées : le Sénégal prévoit de porter la part de son budget alloué à la santé à 15% d'ici 2029, tandis que le Cameroun privilégie la mise en place d'un système national d'assurance qualité pour ses établissements sanitaires."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66366",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-15T11:04:00Z",
-   "writtenAt": "2026-12-15T11:15:31.054Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/systeme-de-sante-dix-nouveaux-pays-dont-la-cote-divoire-et-le-cameroun-sengagent-dans-des-reformes-structurelles_66366",
-    "title": "Système de santé : Dix nouveaux pays, dont la Côte d’Ivoire et le Cameroun, s’engagent dans des réformes structurelles"
    },
    "rewritten": true
   }

@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-24T09:30:33.250Z",
+ "updatedAt": "2026-12-24T09:45:31.124Z",
  "items": [
+  {
+   "id": "sika-66545",
+   "title": "Inclusion financière : La CDC-CI renforce son soutien aux SFD avec une enveloppe de 7 milliards de FCFA",
+   "summary": "La Caisse des Dépôts et Consignations de Côte d'Ivoire (CDC-CI) a procédé, ce mercredi 23 décembre 2026, à ...",
+   "url": "https://www.sikafinance.com/marches/inclusion-financiere-la-cdc-ci-renforce-son-soutien-aux-sfd-avec-une-enveloppe-de-7-milliards-de-fcfa_66545",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-24T09:19:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66544",
    "title": "RDC : Le Ministère des Finances et PAYMETRUST concluent un partenariat public-privé pour moderniser la gestion du secteur des jeux de hasard",
@@ -1410,22 +1424,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-27sa5h",
-   "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "BOABF"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "gn-khm6q7",
