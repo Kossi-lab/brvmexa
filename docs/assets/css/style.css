@@ -3366,3 +3366,23 @@ html[data-theme="light"] .px-share:hover { color: #fff; background: #0E9F67; }
 }
 @media (max-width: 520px) { .px-share span { display: none; } .px-gate-p b { font-size: 2rem; } }
 .lc-detail { padding: 6px 0 40px; } .lc-detail .fx-disclaimer { margin-top: 0; }
+/* Formation intermédiaire (bleu) */
+.lc-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); }
+.lc-card--inv:hover { border-color: rgba(127, 162, 255, .6); }
+.lc-price--inv { color: #3F5CC8; }
+.lc-lvl--inv::before { background: #7FA2FF; }
+.lc-k--i { color: #8FA8FF; }
+.lc-gift { padding: 2px 8px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); font-size: .68rem; letter-spacing: .04em; }
+.lc-card--inv .lc-body h2 a:hover { color: #8FA8FF; }
+.lc-go--inv { background: rgba(127, 162, 255, .14); color: #8FA8FF; }
+.lc-go--inv:hover { background: #7FA2FF; color: #0A1230; }
+.px-paid { background: rgba(127, 162, 255, .14) !important; color: #8FA8FF !important; border-color: rgba(127, 162, 255, .4) !important; display: inline-flex !important; gap: 5px; align-items: center; }
+.px-paid svg { width: 12px; height: 12px; }
+.px-row-t em.is-paid { color: #8FA8FF; }
+.px-mod.is-paid .px-mod-h small { color: #8FA8FF; }
+.px-gate--buy .px-gate-k { color: #A9BEFF; }
+.px-gate-buy { background: linear-gradient(90deg, #7FA2FF, #A9BEFF) !important; color: #0A1230 !important; }
+.px-gate-buy svg { background: none !important; width: 20px !important; height: 20px !important; padding: 0 !important; }
+html[data-theme="light"] .lc-k--i, html[data-theme="light"] .lc-go--inv, html[data-theme="light"] .px-row-t em.is-paid, html[data-theme="light"] .px-mod.is-paid .px-mod-h small, html[data-theme="light"] .px-paid { color: #3F5CC8 !important; }
+html[data-theme="light"] .lc-go--inv:hover { color: #fff !important; background: #3F5CC8; }
+html[data-theme="light"] .lc-gift { color: #0E9F67; }

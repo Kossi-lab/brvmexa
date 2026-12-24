@@ -31,12 +31,16 @@
     if (modal) modal.remove();
     lastFocus = document.activeElement;
     setBack(back);
-    var pro = kind === 'masterclass';
+    var pro = kind === 'masterclass', inv = kind === 'investisseur';
     var title = pro ? 'Inscrivez-vous pour réserver votre place' : 'Inscrivez-vous pour suivre ce cours';
+    if (inv) {
+      title = 'Inscrivez-vous pour suivre cette leçon';
+    }
     var lead = pro
       ? 'BRVM Masterclass sera bientôt disponible au prix de <b>22 000 F CFA</b>. Pour y accéder, il faudra d’abord <b>créer votre compte BRVMexa</b>, puis acheter le programme depuis votre Espace membre. Inscrivez-vous dès maintenant : vous serez prévenu en priorité du lancement.'
       : 'Les cours <b>BRVM Essentiel</b> sont <b>100 % gratuits</b>, mais réservés aux membres. <b>Avant de suivre le cours, créez votre compte BRVMexa</b> : c’est gratuit, sans engagement, et cela prend 30 secondes.';
-    var feats = pro
+    if (inv) lead = 'Cette leçon fait partie de la formation <b>BRVM Investisseur</b> (15 000 F CFA). <b>Créez d’abord votre compte BRVMexa</b> : le module 1 est offert, puis vous pourrez acheter la formation complète depuis votre compte.';
+    var feats = inv ? ['3 modules, 10 leçons et 5 cours vidéo', 'Module 1 offert avec votre compte', 'Formation complète : 15 000 F CFA'] : pro
       ? ['24 cours vidéo en 6 modules', 'Fiches pratiques et études de cas', 'Achat unique : 22 000 F CFA']
       : ['3 modules, 10 leçons et 5 cours vidéo', 'Un test de validation à la fin de chaque module', 'Votre progression sauvegardée dans votre compte'];
     modal = document.createElement('div');
@@ -45,10 +49,10 @@
     modal.innerHTML = '<div class="ep-dlg" role="dialog" aria-modal="true" aria-labelledby="ep-dlg-t" tabindex="-1">' +
       (locked ? '' : '<button type="button" class="ep-x" aria-label="Fermer">×</button>') +
       '<div class="ep-dlg-ico">' + I.lock + '</div>' +
-      '<p class="ep-dlg-k">' + (pro ? 'BRVM Masterclass · bientôt disponible' : 'BRVM Essentiel · cours gratuit') + '</p>' +
+      '<p class="ep-dlg-k">' + (pro ? 'BRVM Masterclass · bientôt disponible' : inv ? 'BRVM Investisseur · formation intermédiaire' : 'BRVM Essentiel · cours gratuit') + '</p>' +
       '<h2 id="ep-dlg-t">' + title + '</h2>' +
       '<p class="ep-dlg-l">' + lead + '</p>' +
-      '<ol class="ep-dlg-steps"><li><span>1</span>Créez votre compte</li><li><span>2</span>' + (pro ? 'Soyez prévenu du lancement' : 'Accédez au cours') + '</li><li><span>3</span>' + (pro ? 'Achetez et suivez la Masterclass' : 'Apprenez à votre rythme') + '</li></ol>' +
+      '<ol class="ep-dlg-steps"><li><span>1</span>Créez votre compte</li><li><span>2</span>' + (pro ? 'Soyez prévenu du lancement' : inv ? 'Suivez le module 1 offert' : 'Accédez au cours') + '</li><li><span>3</span>' + (pro ? 'Achetez et suivez la Masterclass' : inv ? 'Débloquez la formation complète' : 'Apprenez à votre rythme') + '</li></ol>' +
       '<button type="button" class="ep-google" data-ep-google>' + I.g + '<span>Continuer avec Google</span></button>' +
       '<a class="btn ' + (pro ? 'ep-cta--gold' : 'btn--primary') + ' ep-dlg-cta" rel="nofollow" href="' + esc(member(back)) + '">' + I.mail + '<span>Créer mon compte avec mon e-mail</span></a>' +
       '<ul class="ep-dlg-f">' + feats.map(function (f) { return '<li>' + I.chk + f + '</li>'; }).join('') + '</ul>' +
@@ -79,8 +83,8 @@
       var t = e.target.closest('[data-ep-open]');
       if (!t) return;
       var kind = t.getAttribute('data-ep-open');
-      if (kind === 'essentiel') {
-        var dest = PLAYER + (t.getAttribute('data-ec-item') ? '#' + t.getAttribute('data-ec-item') : t.getAttribute('data-ep-test') ? '#test-' + t.getAttribute('data-ep-test') : '');
+      if (kind === 'essentiel' || kind === 'investisseur') {
+        var dest = '/apprendre/' + kind + '/' + (t.getAttribute('data-ec-item') ? '#' + t.getAttribute('data-ec-item') : t.getAttribute('data-ep-test') ? '#test-' + t.getAttribute('data-ep-test') : '');
         e.preventDefault();
         location.href = dest;
         return;
@@ -108,15 +112,16 @@
     }
   }
 
-  var PLAYER = '/apprendre/essentiel/';
+  var INV = ['comment-acheter-des-actions-brvm', 'passer-un-ordre-de-bourse', 'dividendes-brvm', 'per-bpa-rendement', 'risque-et-diversification', 'strategie-investissement-long-terme'];
   function lesson() {
     var slug = (document.querySelector('[data-ec-lesson]') || { getAttribute: function () { return ''; } }).getAttribute('data-ec-lesson');
+    var course = INV.indexOf(slug) > -1 ? 'investisseur' : 'essentiel', PLAYER = '/apprendre/' + course + '/';
     if (logged) { if (slug) location.replace(PLAYER + '#' + slug); return; }
     var back = slug ? PLAYER + '#' + slug : location.pathname + location.hash;
     document.documentElement.classList.add('ep-locked');
     var main = document.getElementById('contenu');
     if (main) { main.setAttribute('aria-hidden', 'true'); main.setAttribute('inert', ''); }
-    open('essentiel', back, true);
+    open(course, back, true);
   }
 
   var go = function () { if (document.querySelector('.cz-hub')) hub(); else if (document.querySelector('.ec-bar')) lesson(); };
