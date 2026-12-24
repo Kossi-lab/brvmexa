@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-24T08:15:28.436Z",
+ "updatedAt": "2026-12-24T08:30:30.300Z",
  "items": [
+  {
+   "id": "gn-1vv94gb",
+   "title": "Côte d’Ivoire-AIP/ La BRVM s’allie aux Bourses de Casablanca et du Rwanda pour financer l’industrialisation africaine",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQzh1TDdTaVdvQ1JaU3ROMnRuSzZxSVZpUktMS3NUUUdPcEJZdm5GLTJwU0xub3ZsdVhjaER3c2ZUWTdGSkNURTVJTHB2b2dQNHVCMmthS0FEVDh2bVFGRmd2SkpYTGo1dEtRVjl4a2JSSWpKUjVfaFFZbEEwSTF2emRGeVlqMXZReUEyLWFKUEtyVFdDUkpic1NpdHY5UFBobkY5R3hsaFNrcTZ2SjZpTnotSW5VLV9BQXdVYWlocjZJald0LWdvRjNqLWIyZw?oc=5",
+   "image": null,
+   "source": "AIP - Agence Ivoirienne de Presse",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:25:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-pfcddy",
    "title": "Bridge Bank Group (BBGC) — BRVM",
@@ -4288,20 +4302,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-xziv2a",
-   "title": "AFINHAB réussit la double cotation de son 2e Social Bond à la BRVM et à la Bourse de Luxembourg",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX1pYUmxEQWFQT3N2cXBlQWF1SG9rZVZqS2JjeGtPN05SczFrMGpvTkxCWHRZQWJjR0tuR09icDVtWXNHeHVCTExXaFhPem80MWM2Mi1qWXozZ3F4c0taUDVqR2tSYmdnSmdqbzdxV0ZJZGtxalZLYTlEbXF6SzBKREZuNXRzOHlWT3Vla2lNZUJ3bmFTeTR4dmtDSXgtcTAwc19FMHhIT0VyX2ZIRnFpM0xIWlFoMmxuSXg5SXB6UnRTNkx6TTJ5amlncnZ4dzRnUDJfZVlzVDRXSUE5TW1wNUdaQ3dkckxmWEhv?oc=5",
-   "image": null,
-   "source": "AGENCE ECOFIN",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-01T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }

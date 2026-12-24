@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T08:15:28.437Z",
+ "updatedAt": "2026-12-24T08:30:30.303Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1vv94gb",
+   "title": "La BRVM scelle un partenariat stratégique avec les Bourses de Casablanca et du Rwanda",
+   "summary": "La BRVM s'associe aux places boursières de Casablanca et du Rwanda afin de soutenir le développement industriel du continent africain.",
+   "body": [
+    "Dans une démarche visant à stimuler l'industrialisation en Afrique, la Bourse régionale des valeurs mobilières (BRVM) a officialisé une alliance avec ses homologues de Casablanca et du Rwanda.",
+    "Cette collaboration entre les trois places financières a pour objectif principal de favoriser le financement des projets industriels sur le continent, marquant une étape supplémentaire dans l'intégration des marchés financiers régionaux."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1vv94gb",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:25:00.000Z",
+   "writtenAt": "2026-12-24T08:30:30.300Z",
+   "symbols": [],
+   "origin": {
+    "name": "AIP - Agence Ivoirienne de Presse",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQzh1TDdTaVdvQ1JaU3ROMnRuSzZxSVZpUktMS3NUUUdPcEJZdm5GLTJwU0xub3ZsdVhjaER3c2ZUWTdGSkNURTVJTHB2b2dQNHVCMmthS0FEVDh2bVFGRmd2SkpYTGo1dEtRVjl4a2JSSWpKUjVfaFFZbEEwSTF2emRGeVlqMXZReUEyLWFKUEtyVFdDUkpic1NpdHY5UFBobkY5R3hsaFNrcTZ2SjZpTnotSW5VLV9BQXdVYWlocjZJald0LWdvRjNqLWIyZw?oc=5",
+    "title": "Côte d’Ivoire-AIP/ La BRVM s’allie aux Bourses de Casablanca et du Rwanda pour financer l’industrialisation africaine"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66535",
@@ -3729,30 +3753,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/ghana-des-qr-codes-pour-traquer-les-produits-de-la-contrefacon_66359",
     "title": "Ghana : Des QR codes pour traquer les produits de la contrefaçon"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66357",
-   "title": "Analyse de la valorisation boursière sur la BRVM en cette fin d'année 2026",
-   "summary": "Alors que la BRVM enregistre une progression de 40 % depuis le début de l'année 2026, le décalage avec la croissance des bénéfices des entreprises cotées interroge les observateurs.",
-   "body": [
-    "Depuis janvier 2026, le marché financier régional a connu une dynamique haussière marquée, affichant une performance proche de 40 %. Cette progression rapide des cours soulève des questions sur le niveau de valorisation actuel des titres.",
-    "Toutefois, cette ascension boursière ne semble pas être totalement corrélée à la performance opérationnelle des sociétés. En effet, la progression des bénéfices réalisés par les entreprises cotées ne suit pas le même rythme que celui de la capitalisation boursière sur la même période."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66357",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-15T07:16:00Z",
-   "writtenAt": "2026-12-15T07:45:22.757Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/la-brvm-est-elle-devenue-trop-chere-_66357",
-    "title": "La BRVM est-elle devenue trop chère ?"
    },
    "rewritten": true
   }
