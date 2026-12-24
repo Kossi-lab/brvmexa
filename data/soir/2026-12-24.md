@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 24 décembre 2026
 
-> Script généré automatiquement le 2026-12-24 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (567 mots).
+> Script généré automatiquement le 2026-12-24 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (565 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 24 décembre 2026.
-Au programme ce soir : une BRVM en repli.
+Au programme ce soir : une BRVM quasiment stable.
 Erium CI signe la meilleure performance du jour.
 Et à la une : Stabilité à la BRVM : Bernabé CI et Erium CI animent une séance contrastée.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en baisse de 0,4 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,5 %, et le BRVM Prestige en baisse de 0,6 %.
-Sur l’ensemble de la séance, 13 actions ont progressé, 13 ont reculé et 22 sont restées stables.
-Côté activité, environ 2,9 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 0,5 %, tandis que la Consommation de base ferme la marche, en baisse de 1,0 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en hausse de 0,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,04 %, et le BRVM Prestige en baisse de 0,01 %.
+Sur l’ensemble de la séance, 15 actions ont progressé, 14 ont reculé et 19 sont restées stables.
+Côté activité, environ 3,0 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 5,4 %, tandis que l’Énergie ferme la marche, en baisse de 1,2 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Erium CI gagne 3,0 % à 1 540 francs CFA.
-Suivent BICI Côte d’Ivoire, en hausse de 2,2 %, et SAFCA CI, en hausse de 1,4 %.
+Suivent BICI Côte d’Ivoire, en hausse de 2,2 %, et NSIA Banque CI, en hausse de 1,8 %.
 En bas du tableau, Sucrivoire CI cède 7,3 %, Ecobank Côte d’Ivoire 4,7 % et Oragroup Togo 4,2 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 3 878 titres, à 37 000 francs CFA, en hausse de 0,3 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 3 880 titres, à 37 000 francs CFA, en hausse de 0,3 %.
 
 ## 2:00 · L’actualité du jour
 
