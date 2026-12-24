@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-24T10:30:32.419Z",
+ "updatedAt": "2026-12-24T10:47:08.235Z",
  "items": [
+  {
+   "id": "sika-66549",
+   "title": "SUCRIVOIRE : La hausse des ventes ne sauve pas les marges à fin septembre 2026",
+   "summary": "La perte nette de SUCRIVOIRE s'est creusée à fin septembre 2026, malgré la progression des ventes et le recul des dotat...",
+   "url": "https://www.sikafinance.com/marches/sucrivoire-la-hausse-des-ventes-ne-sauve-pas-les-marges-a-fin-septembre-2026_66549",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-24T10:15:00Z",
+   "symbols": [
+    "SCRC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66547",
    "title": "Sénégal : La Corée du Sud va injecter 9 milliards FCFA dans un centre d'IA à Diamniadio",
@@ -4277,20 +4293,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-07T09:30:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66168",
-   "title": "Électricité : Le Bénin confie à l’Algérie la construction d’une centrale de 40 MW",
-   "summary": "Le Bénin prévoit de renforcer ses capacités de production d'électricité avec la construction d'une centrale de 40 mégaw...",
-   "url": "https://www.sikafinance.com/marches/electricite-le-benin-confie-a-lalgerie-la-construction-dune-centrale-de-40-mw_66168",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T09:07:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T10:30:32.427Z",
+ "updatedAt": "2026-12-24T10:47:08.237Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66549",
+   "title": "Sucrivoire : creusement de la perte nette au troisième trimestre 2026",
+   "summary": "À fin septembre 2026, Sucrivoire enregistre une aggravation de sa perte nette malgré une progression de son chiffre d'affaires.",
+   "body": [
+    "À la fin du mois de septembre 2026, l'entreprise Sucrivoire a vu sa perte nette s'accroître. Cette deterioration financière intervient en dépit d'une augmentation des ventes enregistrée sur la même période.",
+    "Par ailleurs, cette évolution négative des résultats s'est produite alors que les dotations ont reculé, traduisant des pressions persistantes sur les marges de la société."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66549",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-24T10:15:00Z",
+   "writtenAt": "2026-12-24T10:47:08.233Z",
+   "symbols": [
+    "SCRC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/sucrivoire-la-hausse-des-ventes-ne-sauve-pas-les-marges-a-fin-septembre-2026_66549",
+    "title": "SUCRIVOIRE : La hausse des ventes ne sauve pas les marges à fin septembre 2026"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66547",
@@ -3724,30 +3750,6 @@
     "name": "Matin Libre",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZG11eFVIc3ZablRtNWU3bG5RRFpzdTdIV3dDZkVqUHlkZDhTMU9zN0NDZlJBTnphb0t2NFdBcEhLRzV5dVNrak0xS3pScHRvalFubHhFb3lSYkhjdzBoVThnRjNWTWN2WTRJVVk5dWNMTXAtNzZmQXhaRmk4VV94eVhfMXgwYktRZVF3Z01kY3p4NmVUcnZINGxJaHBjeC10RUxNOHR6NjVNRldBRERKTVdxa1hFNVBKa0V0VlM5VlBSSFBY?oc=5",
     "title": "Coris Bank : Succès populaire ou accaparement ? (Clôture « précipitée » d’une vente publique d’actions)"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1s5300q",
-   "title": "LabelVie Groupe fait son entrée officielle à la Bourse de Casablanca",
-   "summary": "Le groupe LabelVie a officiellement intégré la place boursière de Casablanca, affichant une capitalisation boursière initiale de 4,6 milliards de dollars.",
-   "body": [
-    "La Bourse de Casablanca a enregistré, ce 15 décembre 2026, le début des transactions boursières pour le groupe LabelVie.",
-    "Cette opération d'introduction en bourse permet à l'entreprise d'afficher une valorisation totale de 4,6 milliards de dollars dès sa première séance de cotation."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1s5300q",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-15T20:21:13.000Z",
-   "writtenAt": "2026-12-15T20:30:42.574Z",
-   "symbols": [],
-   "origin": {
-    "name": "Financial Afrik",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOR1F2SUNzWGx2NkRiZy01bE1mQmlKMnd5Vm1YRHVpcDJGSFA4LXFSSzJtTGpnYVVvWWk0UmxpZ05makVNLTl5OWExWDc3cTZHSGdjd29NRGpvRnVpdktqMXh2R1BLR25vLVhRZ0dtYjN2bFVXejQyOXpEU2gtMmhQVVV2Z1V0N0s0SmxVZnNnZFNBcGJRaktXQmdUWG1zVWVMMHNEQnp6ZDNycDVMQnZ4UXNhR29QbkNOTEdkQW9yMXlPV1RUR3ZXalBSRll4aTI4TGc?oc=5",
-    "title": "Bourse de Casablanca : LabelVie Groupe débute sa cotation avec un cap à 4,6 milliards de dollars"
    },
    "rewritten": true
   }
