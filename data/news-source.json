@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T01:00:58.339Z",
+ "updatedAt": "2026-12-24T01:15:28.816Z",
  "items": [
   {
    "id": "sika-66535",
@@ -255,22 +255,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-c25ulg",
-   "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWnZodnlzMzFOTjBpZDZnTGMwcTlQcndqaF9mbWlNN053QkRMRUlZMGtHUFVaM3Q2RGNQc3RjNzBXdk5VR2Y5OFgta0lidndUdGw5X3hMNUJKaXh1ejhtNkZkUXM1QQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-23T08:17:52.000Z",
-   "symbols": [
-    "NSBC"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "gn-1kmodvn",
@@ -4304,6 +4288,20 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-xziv2a",
+   "title": "AFINHAB réussit la double cotation de son 2e Social Bond à la BRVM et à la Bourse de Luxembourg",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX1pYUmxEQWFQT3N2cXBlQWF1SG9rZVZqS2JjeGtPN05SczFrMGpvTkxCWHRZQWJjR0tuR09icDVtWXNHeHVCTExXaFhPem80MWM2Mi1qWXozZ3F4c0taUDVqR2tSYmdnSmdqbzdxV0ZJZGtxalZLYTlEbXF6SzBKREZuNXRzOHlWT3Vla2lNZUJ3bmFTeTR4dmtDSXgtcTAwc19FMHhIT0VyX2ZIRnFpM0xIWlFoMmxuSXg5SXB6UnRTNkx6TTJ5amlncnZ4dzRnUDJfZVlzVDRXSUE5TW1wNUdaQ3dkckxmWEhv?oc=5",
+   "image": null,
+   "source": "AGENCE ECOFIN",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-01T08:00:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   }
  ]
 }
