@@ -1,6 +1,34 @@
 {
- "updatedAt": "2026-12-24T11:45:28.594Z",
+ "updatedAt": "2026-12-24T12:00:47.567Z",
  "items": [
+  {
+   "id": "sika-66556",
+   "title": "Assurance : Les quatre défis qui pèseront le plus sur le marché en 2027",
+   "summary": "Les compagnies d'assurance qui prendront les devants face à ces quatre mutations seront les mieux armées pour conquérir...",
+   "url": "https://www.sikafinance.com/marches/assurance-les-quatre-defis-qui-peseront-le-plus-sur-le-marche-en-2027_66556",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": true,
+   "publishedAt": "2026-12-24T11:43:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66557",
+   "title": "Côte d’Ivoire : Hafou Touré prend la direction générale de La Poste",
+   "summary": "La Poste de Côte d'Ivoire confie sa direction générale à Hafou Touré, avec pour priorité la modernisation de ses ...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-hafou-toure-prend-la-direction-generale-de-la-poste_66557",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-24T11:37:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66551",
    "title": "Sénégal : L’OFNAC s’autosaisit d’un dossier de corruption concernant l’ancien premier ministre Ousmane Sonko",
@@ -201,7 +229,7 @@
    "publishedAt": "2026-12-23T23:44:06.000Z",
    "symbols": [],
    "status": "new",
-   "tries": 2
+   "tries": 3
   },
   {
    "id": "gn-1lr0nmy",
@@ -1540,6 +1568,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-27sa5h",
+   "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "BOABF"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-khm6q7",
@@ -4244,54 +4288,6 @@
    "premium": false,
    "publishedAt": "2026-12-07T10:45:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66172",
-   "title": "Coris Bank Bénin pulvérise les délais de souscription, son OPV bouclée en seulement 77 minutes",
-   "summary": "Le Groupe Coris accélère la cadence sur le marché financier régional. À peine le record de Coris Bank Internatio...",
-   "url": "https://www.sikafinance.com/marches/coris-bank-benin-pulverise-les-delais-de-souscription-son-opv-bouclee-en-seulement-77-minutes_66172",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T10:36:00Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1xq4q4g",
-   "title": "Coris Bank Bénin vers la BRVM : les souscriptions à l’OPV sont ouvertes",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWh3Y3ZVZDlUbThUUDVib1FRNVpGTTFHNDJUeVB5RjZxUjloWkVzRHNDbGtqLTlZTVNGUU1IdnFhbzZpVUpYcllHLVhDUXBXLW9lQ1Q2RHRfMUJfV0kwRVpvZzV5RVBoZGFfR0RzZmNkUWxnbjRqNjhLNjRsZVZrSGtRakJUdEd3N0FQQklUc1M0YUdtNjRLa3ZDbVJxY0VTeDMwX21uVFdzcEdvUTNwYg?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-07T10:32:51.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66171",
-   "title": "BRVM : Le marché reprend l'ascendant, Coris Bank BF en figure de proue",
-   "summary": "Après plusieurs semaines de correction, la BRVM opère un spectaculaire retournement de tendance. Les acheteurs reprenn...",
-   "url": "https://www.sikafinance.com/marches/brvm-le-marche-reprend-l-ascendant-coris-bank-bf-en-figure-de-proue_66171",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-12-07T09:37:00Z",
-   "symbols": [
-    "CBIBF"
-   ],
    "status": "done",
    "tries": 1
   }

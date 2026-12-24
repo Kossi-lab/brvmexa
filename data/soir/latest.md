@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 24 décembre 2026
 
-> Script généré automatiquement le 2026-12-24 à 11:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (569 mots).
+> Script généré automatiquement le 2026-12-24 à 12:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (582 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,26 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 24 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de hausses que de baisses.
+Au programme ce soir : une BRVM en repli.
 Africa Global Logistics CI signe la meilleure performance du jour.
 Et à la une : Stabilité à la BRVM : Bernabé CI et Erium CI animent une séance contrastée.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en hausse de 0,03 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,08 %, et le BRVM Prestige en baisse de 0,5 %.
-Sur l’ensemble de la séance, 21 actions ont progressé, 13 ont reculé et 14 sont restées stables.
-Côté activité, environ 3,3 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 5,2 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 0,2 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 476 points, en baisse de 0,7 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,8 %, et le BRVM Prestige en baisse de 1,2 %.
+Sur l’ensemble de la séance, 21 actions ont progressé, 16 ont reculé et 11 sont restées stables.
+Côté activité, environ 4,8 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 5,2 %, tandis que les Services financiers ferme la marche, en baisse de 1,5 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Africa Global Logistics CI gagne 6,7 % à 2 395 francs CFA.
+Dans le haut du tableau, Africa Global Logistics CI gagne 6,9 % à 2 400 francs CFA.
 Suivent NEI-CEDA CI, en hausse de 6,7 %, et SODECI, en hausse de 6,2 %.
-En bas du tableau, Sucrivoire CI cède 7,3 %, Bernabé CI 6,6 % et Société Générale CI 4,2 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 6 948 titres, à 35 350 francs CFA, en baisse de 4,2 %.
+En bas du tableau, Coris Bank International cède 7,4 %, Sucrivoire CI 7,3 % et Ecobank Côte d’Ivoire 5,1 %.
+La valeur la plus échangée du jour est Société Générale CI, avec 9 141 titres, à 35 350 francs CFA, en baisse de 4,2 %.
+À noter aussi : Ecobank Côte d’Ivoire, très échangée, recule de 5,1 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +38,8 @@ La séance du 23 décembre 2026 s'est soldée par une quasi-stagnation des indic
 Cette stabilité globale masque une réalité plus contrastée sur le terrain. Sur les 32 valeurs ayant fait l'objet de transactions, le nombre de titres en baisse (18) a légèrement surpassé celui des valeurs en progression (14), illustrant une pression vendeuse persistante sur une partie de la cote.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-Sénégal : L'OFNAC ouvre une enquête sur une tentative de corruption visant Ousmane Sonko. L'Office national de lutte contre la corruption s'est autosaisi d'une affaire impliquant l'actuel président de l'Assemblée nationale sénégalaise, suite à ses révélations sur une proposition de pot-de-vin.
-Sucrivoire : creusement de la perte nette au troisième trimestre 2026. À fin septembre 2026, Sucrivoire enregistre une aggravation de sa perte nette malgré une progression de son chiffre d'affaires.
+Assurance : les quatre enjeux majeurs identifiés pour l'année 2027. À l'approche de 2027, le secteur de l'assurance se prépare à affronter quatre mutations stratégiques déterminantes pour la compétitivité et la croissance des compagnies sur le marché.
+Hafou Touré nommée à la tête de La Poste de Côte d’Ivoire pour piloter sa modernisation. Le ministre Djibril Ouattara a officialisé la nomination de Hafou Touré à la direction générale de La Poste de Côte d'Ivoire, succédant à Isaac Gnamba-Yao.
 
 ## 3:15 · Le mot de la fin
 
