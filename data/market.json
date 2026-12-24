@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-24T10:30:23.848Z",
+ "updatedAt": "2026-12-24T10:34:03.318Z",
  "sessionDate": "2026-12-24",
- "sessionTime": "10:15",
+ "sessionTime": "10:30",
  "source": "brvm.org",
  "transactionsValue": 2977469430,
  "capitalisationActions": 18814034985218,
  "capitalisationBonds": 13563973711737,
- "advancing": 15,
- "declining": 14,
- "unchanged": 19,
- "totalVolume": 81673,
+ "advancing": 18,
+ "declining": 16,
+ "unchanged": 14,
+ "totalVolume": 106372,
  "gainers": [
   {
    "symbol": "SDCC",
