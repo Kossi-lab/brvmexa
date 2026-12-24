@@ -1,0 +1,365 @@
+/* BRVMexa — Lecteur de cours de l’École de la Bourse (BRVM Essentiel).
+   Modules, leçons vidéo et texte, test obligatoire de 20 questions par module (15/20 pour débloquer la suite),
+   progression sauvegardée sur l’appareil et dans le compte, commentaires des membres. */
+(function () {
+  'use strict';
+  var C = window.BX_COURS;
+  var app = document.querySelector('[data-px]');
+  if (!C || !app) return;
+
+  // ───────── Icônes ─────────
+  var P = {
+    chk: '<path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>',
+    lock: '<rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 10.5V7.8a3.5 3.5 0 0 1 7 0v2.7" fill="none" stroke="currentColor" stroke-width="2"/>',
+    play: '<path d="M8 5.5v13l11-6.5z" fill="currentColor"/>',
+    doc: '<path d="M7 3.5h7l4 4v13H7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 12h5M10 16h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+    quiz: '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="16.8" r="1.1" fill="currentColor"/>',
+    left: '<path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>',
+    right: '<path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>',
+    back: '<path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>',
+    side: '<rect x="3.5" y="4.5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9.5 4.5v15" stroke="currentColor" stroke-width="2"/>',
+    clock: '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+    target: '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/>',
+    redo: '<path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4.5v4h4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>',
+    trophy: '<path d="M8 4.5h8v5a4 4 0 0 1-8 0zM8 6.5H4.5a3 3 0 0 0 3.5 4M16 6.5h3.5a3 3 0 0 1-3.5 4M12 13.5v3M8.5 19.5h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
+    msg: '<path d="M4.5 5.5h15v10h-9l-4 3.5v-3.5h-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+    x: '<path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>'
+  };
+  var ic = function (n) { return '<svg viewBox="0 0 24 24" aria-hidden="true">' + P[n] + '</svg>'; };
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+
+  // ───────── Progression ─────────
+  var LK = 'bx-ecole-lus', TK = 'bx-ecole-tests';
+  var lget = function (k, d) { try { var v = JSON.parse(localStorage.getItem(k) || 'null'); return v == null ? d : v; } catch (e) { return d; } };
+  var lset = function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* stockage indisponible */ } };
+  var lus = lget(LK, []); if (!Array.isArray(lus)) lus = [];
+  var tests = lget(TK, {}); if (!tests || typeof tests !== 'object') tests = {};
+  var PASS = C.pass || 15;
+  var mods = C.modules;
+  var all = [];
+  mods.forEach(function (m, k) { m.k = k; m.lessons.forEach(function (l) { l.m = k; all.push(l); }); });
+  var TOTAL = all.length + mods.length;
+
+  var done = function (slug) { return lus.indexOf(slug) > -1; };
+  var best = function (k) { return (tests[k] && tests[k].best) || 0; };
+  var passed = function (k) { return best(k) >= PASS; };
+  var modOpen = function (k) { return k === 0 || passed(k - 1); };
+  var testOpen = function (k) { return modOpen(k) && mods[k].lessons.every(function (l) { return done(l.slug); }); };
+  var count = function () { var n = all.filter(function (l) { return done(l.slug); }).length; mods.forEach(function (m) { if (passed(m.k)) n++; }); return n; };
+
+  var sb = null, user = null, syncT = null;
+  function save() {
+    lset(LK, lus); lset(TK, tests);
+    if (!sb || !user) return;
+    clearTimeout(syncT);
+    syncT = setTimeout(function () {
+      var e = {}; var meta = (user.user_metadata && user.user_metadata.ecole) || {};
+      Object.keys(meta).forEach(function (k) { e[k] = meta[k]; });
+      e[C.id] = { lus: lus, tests: tests, at: new Date().toISOString() };
+      sb.auth.updateUser({ data: { ecole: e } }).then(function (r) { if (r && r.data && r.data.user) user = r.data.user; }, function () { /* hors ligne : réessai au prochain changement */ });
+    }, 800);
+  }
+  function merge(remote) {
+    if (!remote) return false;
+    var ch = false;
+    (remote.lus || []).forEach(function (s) { if (lus.indexOf(s) < 0) { lus.push(s); ch = true; } });
+    Object.keys(remote.tests || {}).forEach(function (k) {
+      var r = remote.tests[k];
+      if (r && r.best > best(k)) { tests[k] = r; ch = true; }
+    });
+    return ch;
+  }
+
+  // ───────── Structure de la page ─────────
+  app.innerHTML =
+    '<div class="px-bar">' +
+      '<button type="button" class="px-ib" data-px-side aria-label="Afficher le sommaire">' + ic('side') + '</button>' +
+      '<div class="px-bar-t"><b>' + esc(C.title) + '</b><span data-px-now></span></div>' +
+      '<div class="px-bar-a"><button type="button" class="px-ib" data-px-prev aria-label="Leçon précédente">' + ic('left') + '</button>' +
+      '<button type="button" class="px-ib" data-px-next aria-label="Leçon suivante">' + ic('right') + '</button>' +
+      '<button type="button" class="btn btn--primary btn--sm px-done" data-px-done></button></div>' +
+    '</div>' +
+    '<div class="px-body"><aside class="px-side" data-px-nav aria-label="Sommaire du cours"></aside><div class="px-veil" data-px-veil></div>' +
+    '<section class="px-main" data-px-main tabindex="-1"></section></div>';
+  var nav = app.querySelector('[data-px-nav]'), main = app.querySelector('[data-px-main]');
+  var bDone = app.querySelector('[data-px-done]'), bPrev = app.querySelector('[data-px-prev]'), bNext = app.querySelector('[data-px-next]');
+
+  // Ordre de parcours : leçons du module puis son test
+  var seq = [];
+  mods.forEach(function (m) { m.lessons.forEach(function (l) { seq.push({ t: 'l', l: l }); }); seq.push({ t: 't', k: m.k }); });
+  var idOf = function (it) { return it.t === 'l' ? it.l.slug : 'test-' + (it.k + 1); };
+  var openIt = function (it) { return it.t === 'l' ? modOpen(it.l.m) : testOpen(it.k); };
+  var cur = null;
+
+  function tile(l) {
+    return '<span class="px-tile' + (l.video ? '' : ' px-tile--t') + '"><i class="px-tile-bar"></i><b>' + esc(l.tile).replace('|', '<br>') + '</b>' + (l.video ? '<em>' + ic('play') + '</em>' : '') + '</span>';
+  }
+  function renderNav() {
+    var n = count(), pct = Math.round(n / TOTAL * 100);
+    var h = '<div class="px-prog"><a class="px-ib" href="/apprendre/" aria-label="Retour à l’École de la Bourse">' + ic('back') + '</a>' +
+      '<div><p><span><b>' + n + '</b> sur ' + TOTAL + ' étapes terminées</span><b>' + pct + ' %</b></p><i><s style="width:' + pct + '%"></s></i></div></div>';
+    mods.forEach(function (m) {
+      var open = modOpen(m.k);
+      h += '<div class="px-mod' + (open ? '' : ' is-locked') + '"><div class="px-mod-h"><small>Module ' + (m.k + 1) + (passed(m.k) ? ' · validé' : '') + '</small><b>' + esc(m.title) + '</b><span>' + m.lessons.length + ' leçons · 1 test</span>' + (open ? (passed(m.k) ? '<i class="px-mod-ok">' + ic('chk') + '</i>' : '') : '<i class="px-mod-lock">' + ic('lock') + '</i>') + '</div>';
+      m.lessons.forEach(function (l) {
+        var st = done(l.slug) ? '<em class="is-ok">' + ic('chk') + 'Terminée</em>' : open ? '<em>' + (l.video ? 'Vidéo' : 'Leçon') + ' · ' + l.min + ' min</em>' : '<em>' + ic('lock') + 'Verrouillée</em>';
+        h += '<a class="px-row' + (cur && cur.t === 'l' && cur.l === l ? ' is-cur' : '') + (open ? '' : ' is-locked') + '" href="#' + l.slug + '">' + tile(l) + '<span class="px-row-t"><b>' + l.n + '. ' + esc(l.title) + '</b>' + st + '</span></a>';
+      });
+      var to = testOpen(m.k), bs = best(m.k);
+      var tst = passed(m.k) ? '<em class="is-ok">' + ic('chk') + 'Réussi · ' + bs + '/20</em>' : to ? '<em class="is-todo">' + (bs ? 'Meilleur score ' + bs + '/20 · ' : '') + PASS + '/20 requis</em>' : '<em>' + ic('lock') + 'Terminez les leçons</em>';
+      h += '<a class="px-row px-row--test' + (cur && cur.t === 't' && cur.k === m.k ? ' is-cur' : '') + (to ? '' : ' is-locked') + '" href="#test-' + (m.k + 1) + '"><span class="px-tile px-tile--q"><i class="px-tile-bar"></i><b>Test<br>module ' + (m.k + 1) + '</b><em>' + ic('quiz') + '</em></span><span class="px-row-t"><b>Test du module ' + (m.k + 1) + '</b>' + tst + '</span></a></div>';
+    });
+    nav.innerHTML = h;
+    var c = nav.querySelector('.is-cur'); if (c && c.scrollIntoView && window.innerWidth > 900) c.scrollIntoView({ block: 'nearest' });
+  }
+
+  function bar() {
+    var i = seq.indexOf(cur);
+    bPrev.disabled = i <= 0;
+    bNext.disabled = i >= seq.length - 1 || !openIt(seq[i + 1]);
+    app.querySelector('[data-px-now]').textContent = cur.t === 'l' ? 'Leçon ' + cur.l.n + ' · ' + cur.l.title : 'Test du module ' + (cur.k + 1);
+    if (cur.t === 'l') {
+      var ok = done(cur.l.slug);
+      bDone.hidden = false; bDone.classList.toggle('is-ok', ok);
+      bDone.innerHTML = ok ? ic('chk') + '<span>Leçon terminée</span>' : '<span>Terminer la leçon</span>';
+    } else bDone.hidden = true;
+  }
+
+  // ───────── Leçon ─────────
+  function lessonView(l) {
+    var m = mods[l.m];
+    var media = l.video
+      ? '<div class="px-video"><iframe src="https://www.youtube-nocookie.com/embed/' + esc(l.video) + '?rel=0&amp;modestbranding=1" title="' + esc(l.title) + ' : le cours en vidéo" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
+      : '<div class="px-cover"><div class="px-cover-in"><span class="px-cover-n">' + (l.n < 10 ? '0' : '') + l.n + '</span><p>Module ' + (m.k + 1) + ' · ' + esc(m.title) + '</p><h2>' + esc(l.title) + '</h2><span class="px-cover-m">' + ic('doc') + 'Leçon illustrée · ' + l.min + ' min de lecture</span></div></div>';
+    var i = seq.indexOf(cur), nx = seq[i + 1];
+    var nxt = nx ? (nx.t === 'l' ? 'Leçon ' + nx.l.n + ' : ' + nx.l.title : 'Test du module ' + (nx.k + 1)) : '';
+    main.innerHTML = '<div class="px-stage">' + media + '</div>' +
+      '<article class="px-doc">' +
+        '<p class="px-k">Module ' + (m.k + 1) + ' · ' + esc(m.title) + '</p>' +
+        '<h1>' + l.n + '. ' + esc(l.title) + '</h1>' +
+        '<ul class="px-chips"><li>' + ic(l.video ? 'play' : 'doc') + (l.video ? 'Cours vidéo + leçon écrite' : 'Leçon écrite illustrée') + '</li><li>' + ic('clock') + l.min + ' min</li><li>' + ic('target') + 'Leçon ' + l.n + ' sur ' + all.length + '</li></ul>' +
+        '<p class="px-lead">' + l.lead + '</p>' +
+        '<div class="px-obj"><b>Dans cette leçon, vous allez apprendre</b><ul>' + l.obj.map(function (o) { return '<li>' + ic('chk') + '<span>' + o + '</span></li>'; }).join('') + '</ul></div>' +
+        '<div class="entry px-text">' + l.html + '</div>' +
+        '<div class="px-end" data-px-end></div>' +
+        '<section class="px-com" data-px-com aria-labelledby="px-com-t"></section>' +
+      '</article>';
+    paintEnd(nxt);
+    comments(l);
+  }
+  function paintEnd(nxt) {
+    var box = main.querySelector('[data-px-end]'); if (!box) return;
+    var ok = done(cur.l.slug);
+    box.innerHTML = ok
+      ? '<div class="px-end-in is-ok"><span class="px-end-ic">' + ic('chk') + '</span><div><b>Leçon terminée</b><p>' + (nxt ? 'À suivre : ' + esc(nxt) : 'Vous êtes allé au bout du parcours. Bravo !') + '</p></div>' + (nxt ? '<button type="button" class="btn btn--primary" data-px-go-next>Continuer ' + ic('right') + '</button>' : '') + '</div>'
+      : '<div class="px-end-in"><span class="px-end-ic">' + ic('target') + '</span><div><b>Vous avez lu et compris cette leçon ?</b><p>Marquez-la comme terminée pour avancer vers le test du module.</p></div><button type="button" class="btn btn--primary" data-px-mark>Terminer la leçon</button></div>';
+  }
+  function markDone() {
+    if (!cur || cur.t !== 'l' || done(cur.l.slug)) return;
+    lus.push(cur.l.slug); save();
+    var i = seq.indexOf(cur), nx = seq[i + 1];
+    renderNav(); bar(); paintEnd(nx ? (nx.t === 'l' ? 'Leçon ' + nx.l.n + ' : ' + nx.l.title : 'Test du module ' + (nx.k + 1)) : '');
+    if (nx && nx.t === 't' && testOpen(nx.k)) toast('Toutes les leçons du module sont terminées : le test est débloqué !');
+  }
+
+  // ───────── Test du module ─────────
+  var quiz = null;
+  var shuffle = function (a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; };
+  function testView(k) {
+    var m = mods[k], bs = best(k);
+    quiz = null;
+    main.innerHTML = '<div class="px-quiz"><div class="px-q-hero">' +
+      '<span class="px-q-badge">' + ic('quiz') + 'Test obligatoire</span>' +
+      '<h1>Test du module ' + (k + 1) + ' : ' + esc(m.title) + '</h1>' +
+      '<p>Ce test valide vos acquis avant de passer à la suite. Obtenez au moins <b>' + PASS + '/20</b> pour ' + (k < mods.length - 1 ? 'débloquer le module ' + (k + 2) : 'terminer le parcours BRVM Essentiel') + '.</p>' +
+      '<ul class="px-q-facts"><li><b>20</b>questions</li><li><b>' + PASS + '/20</b>pour valider</li><li><b>≈ 10</b>minutes</li><li><b>∞</b>tentatives</li></ul>' +
+      (bs ? '<p class="px-q-best' + (passed(k) ? ' is-ok' : '') + '">' + (passed(k) ? ic('trophy') + 'Module validé · meilleur score ' + bs + '/20' : 'Meilleur score : ' + bs + '/20. Encore un effort !') + '</p>' : '') +
+      '<button type="button" class="btn btn--primary px-q-start" data-px-start>' + (bs ? 'Repasser le test' : 'Commencer le test') + '</button>' +
+      '<p class="px-q-tip">Conseil : relisez les points « À retenir » de chaque leçon avant de commencer.</p></div></div>';
+  }
+  function startQuiz(k) {
+    var qs = shuffle(mods[k].test).map(function (q) {
+      var o = q.o.map(function (t, i) { return { t: t, ok: i === 0 }; });
+      return { q: q.q, o: shuffle(o), e: q.e, pick: -1 };
+    });
+    quiz = { k: k, qs: qs, i: 0 };
+    question();
+  }
+  function question() {
+    var z = quiz, q = z.qs[z.i], n = z.qs.length;
+    main.innerHTML = '<div class="px-quiz"><div class="px-q-card">' +
+      '<div class="px-q-top"><span>Test du module ' + (z.k + 1) + '</span><b>Question ' + (z.i + 1) + ' / ' + n + '</b></div>' +
+      '<i class="px-q-prog"><s style="width:' + Math.round(z.i / n * 100) + '%"></s></i>' +
+      '<h2 class="px-q-q">' + esc(q.q) + '</h2>' +
+      '<div class="px-q-opts" role="radiogroup" aria-label="Réponses">' + q.o.map(function (o, i) {
+        return '<button type="button" role="radio" aria-checked="' + (q.pick === i) + '" class="px-q-o' + (q.pick === i ? ' is-pick' : '') + '" data-px-pick="' + i + '"><span>' + 'ABCD'.charAt(i) + '</span>' + esc(o.t) + '</button>';
+      }).join('') + '</div>' +
+      '<div class="px-q-nav"><button type="button" class="btn btn--ghost" data-px-qprev' + (z.i ? '' : ' disabled') + '>' + ic('left') + 'Précédente</button>' +
+      '<button type="button" class="btn btn--primary" data-px-qnext' + (q.pick < 0 ? ' disabled' : '') + '>' + (z.i === n - 1 ? 'Voir mon résultat' : 'Question suivante') + ic('right') + '</button></div>' +
+      '</div></div>';
+    main.focus({ preventScroll: true });
+  }
+  function result() {
+    var z = quiz, k = z.k;
+    var score = z.qs.filter(function (q) { return q.pick > -1 && q.o[q.pick].ok; }).length;
+    var was = passed(k);
+    if (!tests[k]) tests[k] = { best: 0 };
+    if (score > best(k)) { tests[k].best = score; tests[k].at = new Date().toISOString(); }
+    tests[k].last = score; save();
+    var ok = score >= PASS, last = k === mods.length - 1;
+    var deg = Math.round(score / 20 * 360);
+    main.innerHTML = '<div class="px-quiz"><div class="px-q-res ' + (ok ? 'is-ok' : 'is-ko') + '">' +
+      '<div class="px-ring" style="--d:' + deg + 'deg"><div><b>' + score + '</b><span>/20</span></div></div>' +
+      '<h1>' + (ok ? (last ? 'Félicitations, parcours terminé !' : 'Bravo, module ' + (k + 1) + ' validé !') : 'Pas encore : il vous faut ' + PASS + '/20') + '</h1>' +
+      '<p>' + (ok ? (last ? 'Vous avez validé les trois modules de BRVM Essentiel. Vous êtes prêt à passer au niveau supérieur avec BRVM Masterclass.' : 'Le module ' + (k + 2) + ' « ' + esc(mods[k + 1].title) + ' » est maintenant débloqué.') : 'Vous avez obtenu ' + score + ' bonnes réponses sur 20. Revoyez les corrections ci-dessous, relisez les leçons concernées puis retentez votre chance.') + '</p>' +
+      '<div class="px-q-act">' + (ok ? (last ? '<a class="btn ep-cta--gold" href="/apprendre/#masterclass">Découvrir BRVM Masterclass</a>' : '<a class="btn btn--primary" href="#' + mods[k + 1].lessons[0].slug + '">Commencer le module ' + (k + 2) + ic('right') + '</a>') + '<button type="button" class="btn btn--ghost" data-px-start>' + ic('redo') + 'Repasser le test</button>' : '<button type="button" class="btn btn--primary" data-px-start>' + ic('redo') + 'Retenter le test</button><a class="btn btn--ghost" href="#' + mods[k].lessons[0].slug + '">Revoir les leçons</a>') + '</div>' +
+      '</div><h2 class="px-q-ch">Corrigé détaillé</h2><ol class="px-q-corr">' + z.qs.map(function (q) {
+        var good = q.pick > -1 && q.o[q.pick].ok, right = q.o.filter(function (o) { return o.ok; })[0].t;
+        return '<li class="' + (good ? 'is-ok' : 'is-ko') + '"><span class="px-q-mark">' + ic(good ? 'chk' : 'x') + '</span><div><b>' + esc(q.q) + '</b>' +
+          (good ? '' : '<p class="px-q-your">Votre réponse : ' + esc(q.pick > -1 ? q.o[q.pick].t : '—') + '</p>') +
+          '<p class="px-q-right">Bonne réponse : <b>' + esc(right) + '</b></p><p class="px-q-exp">' + esc(q.e) + '</p></div></li>';
+      }).join('') + '</ol></div>';
+    renderNav(); bar();
+    if (ok && !was) toast(last ? 'Parcours BRVM Essentiel terminé !' : 'Module ' + (k + 2) + ' débloqué !');
+    main.scrollTop = 0; window.scrollTo({ top: app.offsetTop - 70, behavior: 'smooth' });
+  }
+
+  // ───────── Commentaires ─────────
+  var TABLE = 'ecole_comments';
+  var ago = function (d) {
+    var s = (Date.now() - new Date(d).getTime()) / 1000;
+    if (s < 60) return 'à l’instant';
+    if (s < 3600) return 'il y a ' + Math.floor(s / 60) + ' min';
+    if (s < 86400) return 'il y a ' + Math.floor(s / 3600) + ' h';
+    if (s < 86400 * 30) return 'il y a ' + Math.floor(s / 86400) + ' j';
+    return new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+  };
+  var initials = function (n) { return String(n || '?').trim().split(/\s+/).slice(0, 2).map(function (w) { return w.charAt(0).toUpperCase(); }).join('') || '?'; };
+  function myName() {
+    var md = (user && user.user_metadata) || {};
+    return md.full_name || md.name || (user && user.email ? user.email.split('@')[0] : 'Membre');
+  }
+  function comments(l) {
+    var box = main.querySelector('[data-px-com]'); if (!box) return;
+    var key = C.id + '/' + l.slug;
+    box.innerHTML = '<div class="px-com-h"><h2 id="px-com-t">' + ic('msg') + 'Commentaires <span data-px-cn></span></h2><p>Une question sur la leçon ? Posez-la ici : les membres et l’équipe BRVMexa vous répondent.</p></div>' +
+      '<form class="px-com-f" data-px-cf><span class="px-av">' + esc(initials(myName())) + '</span><div><textarea name="body" rows="3" maxlength="1500" required placeholder="Écrivez votre question ou votre commentaire…"></textarea><div class="px-com-fa"><small>Restez courtois. Pas de conseil d’achat ou de vente.</small><button class="btn btn--primary btn--sm" type="submit">Publier</button></div></div></form>' +
+      '<p class="px-com-msg" data-px-cm role="status" aria-live="polite"></p><ul class="px-com-l" data-px-cl><li class="px-com-load">Chargement des commentaires…</li></ul>';
+    var list = box.querySelector('[data-px-cl]'), msg = box.querySelector('[data-px-cm]'), form = box.querySelector('[data-px-cf]');
+    var off = function (t) { form.hidden = true; list.innerHTML = '<li class="px-com-empty">' + t + '</li>'; };
+    if (!sb) { off('Les commentaires sont momentanément indisponibles.'); return; }
+    var load = function () {
+      sb.from(TABLE).select('id, author, body, created_at, user_id').eq('lesson', key).order('created_at', { ascending: false }).limit(100).then(function (r) {
+        if (r.error) { off(/does not exist|schema cache|PGRST205|42P01/i.test((r.error.code || '') + ' ' + r.error.message) ? 'Les commentaires ouvrent très bientôt sur cette leçon.' : 'Impossible de charger les commentaires pour le moment.'); return; }
+        var rows = r.data || [];
+        box.querySelector('[data-px-cn]').textContent = rows.length ? '(' + rows.length + ')' : '';
+        if (!rows.length) { list.innerHTML = '<li class="px-com-empty">Soyez le premier à poser une question sur cette leçon.</li>'; return; }
+        list.innerHTML = '';
+        rows.forEach(function (c) {
+          var li = document.createElement('li'); li.className = 'px-com-i';
+          li.innerHTML = '<span class="px-av"></span><div><p class="px-com-m"><b></b><time></time></p><p class="px-com-b"></p></div>';
+          li.querySelector('.px-av').textContent = initials(c.author);
+          li.querySelector('b').textContent = c.author || 'Membre';
+          li.querySelector('time').textContent = ago(c.created_at);
+          li.querySelector('time').setAttribute('datetime', c.created_at);
+          li.querySelector('.px-com-b').textContent = c.body;
+          if (user && c.user_id === user.id) {
+            var del = document.createElement('button'); del.type = 'button'; del.className = 'px-com-del'; del.textContent = 'Supprimer';
+            del.addEventListener('click', function () {
+              del.disabled = true;
+              sb.from(TABLE).delete().eq('id', c.id).then(function (x) { if (x.error) { del.disabled = false; msg.textContent = 'Suppression impossible.'; } else load(); });
+            });
+            li.querySelector('.px-com-m').appendChild(del);
+          }
+          list.appendChild(li);
+        });
+      });
+    };
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var ta = form.querySelector('textarea'), body = ta.value.trim();
+      if (body.length < 2) { msg.textContent = 'Votre commentaire est trop court.'; return; }
+      if (!user) { msg.textContent = 'Connectez-vous pour commenter.'; return; }
+      var b = form.querySelector('button'); b.disabled = true; msg.textContent = 'Publication…';
+      sb.from(TABLE).insert({ lesson: key, body: body, author: myName().slice(0, 60) }).then(function (r) {
+        b.disabled = false;
+        if (r.error) { msg.textContent = 'Publication impossible pour le moment. Réessayez plus tard.'; return; }
+        ta.value = ''; msg.textContent = 'Commentaire publié. Merci !'; load();
+      });
+    });
+    load();
+  }
+
+  // ───────── Navigation ─────────
+  var tt = null;
+  function toast(t) {
+    var el = document.createElement('div'); el.className = 'px-toast'; el.innerHTML = ic('trophy') + '<span></span>';
+    el.querySelector('span').textContent = t; document.body.appendChild(el);
+    clearTimeout(tt); setTimeout(function () { el.classList.add('is-in'); }, 20);
+    tt = setTimeout(function () { el.classList.remove('is-in'); setTimeout(function () { el.remove(); }, 400); }, 4200);
+  }
+  function firstTodo() {
+    for (var i = 0; i < seq.length; i++) {
+      var it = seq[i];
+      if (!openIt(it)) continue;
+      if (it.t === 'l' ? !done(it.l.slug) : !passed(it.k)) return it;
+    }
+    return seq[0];
+  }
+  function route() {
+    var id = decodeURIComponent(location.hash.replace(/^#/, ''));
+    var it = null;
+    for (var i = 0; i < seq.length; i++) if (idOf(seq[i]) === id) it = seq[i];
+    var blocked = it && !openIt(it);
+    if (!it || blocked) {
+      var to = firstTodo();
+      if (blocked) setTimeout(function () { toast(it.t === 't' ? 'Terminez d’abord toutes les leçons du module.' : 'Validez le test du module précédent (' + PASS + '/20) pour débloquer cette leçon.'); }, 50);
+      if (history.replaceState) history.replaceState(null, '', '#' + idOf(to));
+      it = to;
+    }
+    cur = it;
+    if (it.t === 'l') lessonView(it.l); else testView(it.k);
+    renderNav(); bar();
+    app.classList.remove('is-side');
+    if (window.scrollY > app.offsetTop) window.scrollTo({ top: app.offsetTop - 70 });
+  }
+  window.addEventListener('hashchange', route);
+  var step = function (d) { var i = seq.indexOf(cur) + d; if (seq[i] && openIt(seq[i])) location.hash = idOf(seq[i]); };
+  bPrev.addEventListener('click', function () { step(-1); });
+  bNext.addEventListener('click', function () { step(1); });
+  bDone.addEventListener('click', markDone);
+  app.addEventListener('click', function (e) {
+    var t = e.target;
+    if (t.closest('[data-px-side]')) app.classList.toggle(window.innerWidth > 900 ? 'is-collapsed' : 'is-side');
+    if (t.closest('[data-px-veil]')) app.classList.remove('is-side');
+    if (t.closest('[data-px-mark]')) markDone();
+    if (t.closest('[data-px-go-next]')) step(1);
+    if (t.closest('[data-px-start]') && cur.t === 't') startQuiz(cur.k);
+    var lock = t.closest('.px-row.is-locked');
+    if (lock) { e.preventDefault(); toast(lock.classList.contains('px-row--test') ? 'Terminez d’abord toutes les leçons du module.' : 'Validez le test du module précédent (' + PASS + '/20) pour débloquer ce module.'); }
+    var pk = t.closest('[data-px-pick]');
+    if (pk && quiz) { quiz.qs[quiz.i].pick = +pk.getAttribute('data-px-pick'); question(); }
+    if (t.closest('[data-px-qnext]') && quiz) { if (quiz.i < quiz.qs.length - 1) { quiz.i++; question(); } else result(); }
+    if (t.closest('[data-px-qprev]') && quiz && quiz.i > 0) { quiz.i--; question(); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!quiz || !main.querySelector('.px-q-card')) return;
+    var k = { a: 0, b: 1, c: 2, d: 3, '1': 0, '2': 1, '3': 2, '4': 3 }[String(e.key).toLowerCase()];
+    if (k != null && !/input|textarea/i.test(e.target.tagName)) { quiz.qs[quiz.i].pick = k; question(); }
+  });
+
+  route();
+
+  // Compte : progression synchronisée entre appareils, et nom de l’auteur des commentaires
+  var M = window.BxMember;
+  if (M && M.ready) M.ready().then(function (st) {
+    sb = M.client && M.client(); user = st && st.user;
+    if (!user) return;
+    var remote = user.user_metadata && user.user_metadata.ecole && user.user_metadata.ecole[C.id];
+    var ch = merge(remote);
+    lset(LK, lus); lset(TK, tests);
+    var local = JSON.stringify({ l: lus.slice().sort(), t: tests }), rem = remote ? JSON.stringify({ l: (remote.lus || []).slice().sort(), t: remote.tests || {} }) : '';
+    if (local !== rem) save();
+    if (ch && !quiz) route(); else if (cur && cur.t === 'l') comments(cur.l);
+  });
+})();
