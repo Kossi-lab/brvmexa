@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T14:15:51.551Z",
+ "updatedAt": "2026-12-24T14:30:32.216Z",
  "items": [
   {
    "id": "gn-hoyg07",
@@ -214,6 +214,20 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-24T08:25:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-398osh",
+   "title": "Côte d’Ivoire – AIP/ Les 30 ans de la BRVM placés sous le signe de la souveraineté financière des États de l’UEMOA",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVkVHRnNrWlZOVnhYeTFnb2VaZFMwNWlLX01NM2xRTW42RTJueE14R0hteUlDRDlFYkJTR1doRnNUeGkzOEJWbnpJUFVIR3MyRkRScnd2S1phRF9acEJLYXNleFVIOGJfRU1nb2dHd0VaMXMxT2VYcnBGN0VtNFdneVNqMWZWMFdTdkFCcFM1VmFIR1VhZDB0VmZhMHdYUTFlOF9SWmdwV2s5Ul9yOVUzVkdiWHhueTZOUllJZkNEdXNiRzJxNTdJNw?oc=5",
+   "image": null,
+   "source": "AIP - Agence Ivoirienne de Presse",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:05:26.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4277,20 +4291,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-u8sf2t",
-   "title": "Point Boursier Hebdomadaire : La BRVM progresse de +7.76% soutenue par de fortes dynamiques",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY1hxTXdUNlBYQTJwd2lQVHpnakMxdE9pT2tjaVY1cnhHYWwydTdqUG5ZNWFVelVUTlV0M2RVUG9OQWREdmRLZ0tjZ2UxUUtlTXdzT18zNE1mbWFQNTBuVnNZdjZoQ0Fqb211Z0xkT1g0T1pXVXllT3ZGN1RNRjg4XzJtd0xZVzVZMHZPRzNjby1PRWkz?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-06T15:59:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }

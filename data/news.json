@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T14:15:51.553Z",
+ "updatedAt": "2026-12-24T14:30:32.218Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -381,6 +381,30 @@
     "name": "AIP - Agence Ivoirienne de Presse",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQzh1TDdTaVdvQ1JaU3ROMnRuSzZxSVZpUktMS3NUUUdPcEJZdm5GLTJwU0xub3ZsdVhjaER3c2ZUWTdGSkNURTVJTHB2b2dQNHVCMmthS0FEVDh2bVFGRmd2SkpYTGo1dEtRVjl4a2JSSWpKUjVfaFFZbEEwSTF2emRGeVlqMXZReUEyLWFKUEtyVFdDUkpic1NpdHY5UFBobkY5R3hsaFNrcTZ2SjZpTnotSW5VLV9BQXdVYWlocjZJald0LWdvRjNqLWIyZw?oc=5",
     "title": "Côte d’Ivoire-AIP/ La BRVM s’allie aux Bourses de Casablanca et du Rwanda pour financer l’industrialisation africaine"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-398osh",
+   "title": "La BRVM célèbre ses trois décennies au service de la souveraineté financière de l'UEMOA",
+   "summary": "La Bourse régionale des valeurs mobilières marque son trentième anniversaire en mettant l'accent sur son rôle stratégique dans l'autonomie financière des pays membres de l'Union économique et monétaire ouest-africaine.",
+   "body": [
+    "Le 24 décembre 2026, la Bourse régionale des valeurs mobilières (BRVM) a franchi le cap symbolique de ses trente ans d'existence. Cet anniversaire met en lumière la contribution de l'institution au développement économique et à la souveraineté financière des États de l'UEMOA.",
+    "Depuis sa création, la place boursière s'est imposée comme un levier essentiel pour le financement des économies de la zone. Cette célébration souligne l'engagement continu de la BRVM à renforcer l'intégration financière régionale au profit des pays membres."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-398osh",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:05:26.000Z",
+   "writtenAt": "2026-12-24T14:30:32.215Z",
+   "symbols": [],
+   "origin": {
+    "name": "AIP - Agence Ivoirienne de Presse",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVkVHRnNrWlZOVnhYeTFnb2VaZFMwNWlLX01NM2xRTW42RTJueE14R0hteUlDRDlFYkJTR1doRnNUeGkzOEJWbnpJUFVIR3MyRkRScnd2S1phRF9acEJLYXNleFVIOGJfRU1nb2dHd0VaMXMxT2VYcnBGN0VtNFdneVNqMWZWMFdTdkFCcFM1VmFIR1VhZDB0VmZhMHdYUTFlOF9SWmdwV2s5Ul9yOVUzVkdiWHhueTZOUllJZkNEdXNiRzJxNTdJNw?oc=5",
+    "title": "Côte d’Ivoire – AIP/ Les 30 ans de la BRVM placés sous le signe de la souveraineté financière des États de l’UEMOA"
    },
    "rewritten": true
   },
@@ -3733,30 +3757,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/nigeria-apres-25-milliards-usd-engloutis-dans-des-rehabilitations-infructueuses-la-nnpc-cede-51-de-deux-raffineries-a-un-groupe-chinois_66388",
     "title": "Nigeria : Après 25 milliards USD engloutis dans des réhabilitations infructueuses, la NNPC cède 51% de deux raffineries à un groupe chinois"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-2a35ee",
-   "title": "Le Togo introduit deux nouveaux emprunts obligataires à la BRVM ce 22 décembre",
-   "summary": "Le marché financier régional s'apprête à accueillir deux nouveaux titres de créance émis par l'État togolais, totalisant une valeur de 56 milliards FCFA.",
-   "body": [
-    "La Bourse régionale des valeurs mobilières (BRVM) va procéder, le 22 décembre prochain, à la première cotation de deux emprunts obligataires émis par le Trésor public du Togo. Cette opération porte sur un montant global de 56 milliards FCFA.",
-    "Cette nouvelle inscription au tableau de la cote témoigne de la poursuite des activités de financement de l'État togolais sur le marché financier de l'UEMOA. Les investisseurs pourront suivre l'évolution de ces titres dès leur introduction officielle à la fin du mois."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-2a35ee",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-16T09:22:00.000Z",
-   "writtenAt": "2026-12-16T10:30:31.760Z",
-   "symbols": [],
-   "origin": {
-    "name": "Togo First",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQjFzUTJqX1BTYXdiODVPQ2pCc1V6NU1BSTVFQ0toRlRxTkxXdkk5QW1La3JBdU5NZG91UWdZRlB6alBDeUtvc09SV0xXT3ROc1hJYmNKWUdiNFIxOWtFaVUtR3BpNTJTQlltRGxKenM3aEg2VmJGTGhLMFhzSkwxMGNqTHhPSEdmR2tSUmxtUTVBMWRTRGVrUy1RMkJkS1ZKWmU2ZEc4cHZTSGNhVi1qcTNvQWQyZWtsNlFYU0ZmeDd5M0NwX3ZDWTM0MXhYVmpuRUlqaWVMYw?oc=5",
-    "title": "Deux emprunts togolais de 56 milliards FCFA seront cotés à la BRVM le 22 décembre"
    },
    "rewritten": true
   }
