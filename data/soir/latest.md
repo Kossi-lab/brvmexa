@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 23 décembre 2026
 
-> Script généré automatiquement le 2026-12-24 à 08:46 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (552 mots).
+> Script généré automatiquement le 2026-12-24 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (445 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 23 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
 Bernabé CI signe la meilleure performance du jour.
-Et à la une : Orange Côte d’Ivoire : une ascension boursière historique à la BRVM.
+Et dans l’actualité : Partenariat stratégique entre la BRVM et la Bourse du Rwanda.
 
 ## 0:30 · La séance
 
@@ -32,11 +32,7 @@ La valeur la plus échangée du jour est Société Générale CI, avec 16 635 ti
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : Orange Côte d’Ivoire : une ascension boursière historique à la BRVM.
-Le titre Orange Côte d’Ivoire vient de franchir le seuil symbolique des 100 % de progression depuis son introduction en Bourse. Cette performance marque une étape clé pour l'un des poids lourds du marché financier régional.
-Lors de la séance de cotation du jour, le titre a confirmé cette dynamique haussière en clôturant à 20 100 FCFA, enregistrant une progression journalière de 2,03 %. Cette évolution souligne l'intérêt soutenu des investisseurs pour cette valeur phare de la place abidjanaise.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
 Partenariat stratégique entre la BRVM et la Bourse du Rwanda. La BRVM et la place boursière rwandaise unissent leurs forces pour promouvoir la finance durable.
 La BRVM scelle un partenariat stratégique avec les Bourses de Casablanca et du Rwanda. La BRVM s'associe aux places boursières de Casablanca et du Rwanda afin de soutenir le développement industriel du continent africain.
 
