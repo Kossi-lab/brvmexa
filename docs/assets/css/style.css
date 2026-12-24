@@ -3430,3 +3430,12 @@ html[data-theme="light"] .px-q-fb.is-bad b { color: #D63B54; }
 .px-gate-bonus svg { width: 18px; height: 18px; color: #5BE3A8; flex: none; }
 .px-gate-bonus b { color: #5BE3A8; }
 html[data-theme="light"] .lc-bonus svg { color: #0E9F67; } html[data-theme="light"] .lc-bonus--pro svg { color: #B7791F; }
+/* Paiement des formations */
+.px-spin { width: 38px; height: 38px; margin: 8px auto 0; border-radius: 50%; border: 3px solid rgba(127, 140, 160, .25); border-top-color: var(--accent); animation: px-rot .9s linear infinite; }
+@keyframes px-rot { to { transform: rotate(360deg); } }
+.ep-dlg-msg { min-height: 1.2em; margin: 10px 0 0; font-size: .86rem; color: #FF7A8F; }
+.ep-dlg-f--top { margin: 0 0 18px; padding: 0 0 16px; border-top: 0; border-bottom: 1px dashed var(--border); }
+.ep-dlg-cta svg { width: 18px; height: 18px; }
+.ep-dlg-cta:disabled { opacity: .7; cursor: wait; }
+.px-toast { max-width: min(560px, calc(100vw - 30px)); line-height: 1.45; }
+html[data-theme="light"] .ep-dlg-msg { color: #D63B54; }

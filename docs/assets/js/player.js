@@ -226,8 +226,38 @@
       (l ? '<p class="px-lead">' + l.lead + '</p><div class="px-obj"><b>Dans cette leçon, vous allez apprendre</b><ul>' + l.obj.map(function (o) { return '<li>' + ic('chk') + '<span>' + o + '</span></li>'; }).join('') + '</ul></div>' : '<p class="px-lead">10 questions, 2 points par bonne réponse : ' + PASS + '/20 minimum pour passer à la suite.</p>') +
     '</article>';
   }
+  var buying = false;
   function buy() {
-    toast('Le paiement en ligne de ' + C.title + ' ouvre très bientôt : nous vous préviendrons par e-mail.');
+    if (guest) { focusGate(); return; }
+    if (buying) return;
+    var P = window.BxPay;
+    if (!P) { toast('Le paiement est momentanément indisponible. Réessayez dans un instant.'); return; }
+    buying = true;
+    var b = main.querySelector('[data-px-buy] span'); if (b) b.textContent = 'Ouverture du paiement sécurisé…';
+    P.checkout(C.id).catch(function (e) {
+      buying = false;
+      if (b) b.textContent = 'Acheter la formation · ' + C.priceLabel;
+      if (e.owned) { owned = true; route(); toast('Vous avez déjà cette formation : elle est débloquée.'); return; }
+      toast(e.message || 'Le paiement est momentanément indisponible.');
+    });
+  }
+  function payCheck() {
+    var P = window.BxPay, order = P && P.pending();
+    if (!order) return;
+    main.innerHTML = '<div class="px-quiz"><div class="px-q-hero"><span class="px-q-badge">' + ic('shield') + 'Paiement sécurisé</span><h1>Vérification de votre paiement…</h1><p>Ne fermez pas cette page : nous confirmons votre paiement auprès de l’opérateur. Cela prend quelques secondes.</p><div class="px-spin" aria-hidden="true"></div></div></div>';
+    P.verify(order, function (st) {
+      P.clean();
+      if (st === 'paid') {
+        owned = true;
+        var first = seq.filter(function (x) { return !mods[itMod(x)].free; })[0];
+        if (first) location.hash = idOf(first); else route();
+        route();
+        toast('Paiement confirmé ! ' + C.title + ' est débloquée. Votre accès au suivi WhatsApp vient de vous être envoyé par e-mail.');
+      } else {
+        route();
+        toast(st === 'failed' ? 'Le paiement n’a pas abouti : aucun montant n’a été validé. Vous pouvez réessayer.' : 'Votre paiement est en cours de confirmation : la formation se débloquera automatiquement. Revenez dans quelques minutes.');
+      }
+    });
   }
 
   // ───────── Leçon ─────────
@@ -414,7 +444,7 @@
     var el = document.createElement('div'); el.className = 'px-toast'; el.innerHTML = ic('trophy') + '<span></span>';
     el.querySelector('span').textContent = t; document.body.appendChild(el);
     clearTimeout(tt); setTimeout(function () { el.classList.add('is-in'); }, 20);
-    tt = setTimeout(function () { el.classList.remove('is-in'); setTimeout(function () { el.remove(); }, 400); }, 4200);
+    tt = setTimeout(function () { el.classList.remove('is-in'); setTimeout(function () { el.remove(); }, 400); }, t.length > 80 ? 7500 : 4200);
   }
   function firstTodo() {
     for (var i = 0; i < seq.length; i++) {
@@ -498,6 +528,12 @@
     lset(LK, lus); lset(TK, tests);
     var local = JSON.stringify({ l: lus.slice().sort(), t: tests }), rem = remote ? JSON.stringify({ l: (remote.lus || []).slice().sort(), t: remote.tests || {} }) : '';
     if (local !== rem) save();
-    if (ch && !quiz) route(); else if (cur && cur.t === 'l') comments(cur.l);
+    if (ch && !quiz) route(); else if (cur && cur.t === 'l' && !paidLock(itMod(cur))) comments(cur.l);
+    if (C.paid && window.BxPay) {
+      window.BxPay.owned().then(function (list) {
+        if (list.indexOf(C.id) > -1 && !owned) { owned = true; if (!quiz) route(); }
+        payCheck();
+      });
+    }
   });
 })();

@@ -20,6 +20,56 @@
   };
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
 
+  // ───────── Paiement des formations (fonction « saspay » côté serveur) ─────────
+  window.BxPay = {
+    call: function (body) {
+      var M = window.BxMember, sb = M && M.client && M.client(), cfg = window.BRVMEXA || {};
+      if (!sb || !cfg.supabaseUrl) return Promise.reject(new Error('Le paiement est momentanément indisponible.'));
+      return sb.auth.getSession().then(function (r) {
+        var ss = r.data && r.data.session;
+        if (!ss) { var e0 = new Error('Connectez-vous pour continuer.'); e0.status = 401; throw e0; }
+        return fetch(cfg.supabaseUrl + '/functions/v1/saspay', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + ss.access_token, apikey: cfg.supabaseKey },
+          body: JSON.stringify(body)
+        }).then(function (res) {
+          return res.json().catch(function () { return {}; }).then(function (j) {
+            if (!res.ok) { var e = new Error(j.error || 'Le paiement est momentanément indisponible. Réessayez dans un instant.'); e.status = res.status; e.owned = !!j.owned; throw e; }
+            return j;
+          });
+        });
+      });
+    },
+    owned: function () {
+      var M = window.BxMember;
+      if (!M || !M.ready) return Promise.resolve([]);
+      return M.ready().then(function (st) {
+        var sb = M.client && M.client();
+        if (!st || !st.user || !sb) return [];
+        return sb.from('course_purchases').select('course').then(function (r) { return (r.data || []).map(function (x) { return x.course; }); }, function () { return []; });
+      });
+    },
+    checkout: function (course) {
+      return this.call({ action: 'checkout', course: course }).then(function (r) { if (r && r.url) location.href = r.url; return r; });
+    },
+    // Retour de la page de paiement SasPay : ?commande=… → vérification auprès de SasPay (jamais sur la seule parole du navigateur)
+    pending: function () { var m = /[?&]commande=([0-9a-f-]{36})/i.exec(location.search); return m ? m[1] : ''; },
+    verify: function (order, cb) {
+      var tries = 0, self = this;
+      var tick = function () {
+        tries++;
+        self.call({ action: 'verify', order: order }).then(function (r) {
+          if (r.status === 'paid') return cb('paid', r);
+          if (/failed|cancel|expired|mismatch/.test(r.status)) return cb('failed', r);
+          if (tries >= 20) return cb('slow', r);
+          setTimeout(tick, 3000);
+        }, function (e) { if (tries >= 3) cb('error', e); else setTimeout(tick, 3000); });
+      };
+      tick();
+    },
+    clean: function () { if (history.replaceState) history.replaceState(null, '', location.pathname + location.hash); }
+  };
+
   var modal = null, lastFocus = null;
   function close() {
     if (!modal || modal.hasAttribute('data-locked')) return;
@@ -77,6 +127,62 @@
   }
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
 
+  // Fenêtre d’achat (membre connecté) : précommande BRVM Masterclass
+  function buyModal(course) {
+    if (modal) modal.remove();
+    lastFocus = document.activeElement;
+    modal = document.createElement('div');
+    modal.className = 'ep-modal ep-modal--pro';
+    modal.innerHTML = '<div class="ep-dlg" role="dialog" aria-modal="true" aria-labelledby="ep-dlg-t" tabindex="-1">' +
+      '<button type="button" class="ep-x" aria-label="Fermer">×</button>' +
+      '<div class="ep-dlg-ico">' + I.lock + '</div>' +
+      '<p class="ep-dlg-k">BRVM Masterclass · précommande</p>' +
+      '<h2 id="ep-dlg-t">Réservez votre place dans la Masterclass</h2>' +
+      '<p class="ep-dlg-l">Paiement unique de <b>22 000 F CFA</b>. Vos bonus arrivent <b>tout de suite par e-mail</b> : le livre numérique et votre accès au suivi WhatsApp. La formation s’ouvrira sur votre compte dès son lancement.</p>' +
+      '<ul class="ep-dlg-f ep-dlg-f--top"><li>' + I.chk + '24 cours vidéo en 6 modules, dès l’ouverture</li><li>' + I.chk + 'Bonus : 1 mois de suivi offert sur WhatsApp</li><li>' + I.chk + 'Livre « Investir à la BRVM grâce à l’IA » offert, en PDF</li></ul>' +
+      '<button type="button" class="btn ep-cta--gold ep-dlg-cta" data-ep-checkout="' + course + '">' + I.lock + '<span>Précommander · 22 000 F CFA</span></button>' +
+      '<p class="ep-dlg-msg" data-ep-msg role="status" aria-live="polite"></p>' +
+      '<p class="ep-dlg-s">Paiement sécurisé par SasPay : Mobile Money ou carte bancaire.</p>' +
+      '</div>';
+    document.body.appendChild(modal);
+    document.documentElement.classList.add('ep-modal-open');
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal || e.target.closest('.ep-x')) close();
+      var b = e.target.closest('[data-ep-checkout]');
+      if (b) {
+        var msg = modal.querySelector('[data-ep-msg]');
+        b.disabled = true; b.querySelector('span').textContent = 'Ouverture du paiement sécurisé…'; msg.textContent = '';
+        window.BxPay.checkout(b.getAttribute('data-ep-checkout')).catch(function (err) {
+          b.disabled = false; b.querySelector('span').textContent = 'Précommander · 22 000 F CFA';
+          msg.textContent = err.message;
+          if (err.owned) { close(); markOwned(['masterclass']); }
+        });
+      }
+    });
+    setTimeout(function () { modal.querySelector('.ep-dlg').focus(); }, 30);
+  }
+  function note(title, text, ok) {
+    if (modal) modal.remove();
+    modal = document.createElement('div');
+    modal.className = 'ep-modal' + (ok ? '' : ' ep-modal--pro');
+    modal.innerHTML = '<div class="ep-dlg" role="dialog" aria-modal="true" tabindex="-1"><button type="button" class="ep-x" aria-label="Fermer">×</button>' +
+      '<div class="ep-dlg-ico">' + (ok ? I.chk : I.lock) + '</div><h2>' + title + '</h2><p class="ep-dlg-l">' + text + '</p>' +
+      '<button type="button" class="btn btn--primary ep-dlg-cta ep-x2">Continuer</button></div>';
+    document.body.appendChild(modal);
+    document.documentElement.classList.add('ep-modal-open');
+    modal.addEventListener('click', function (e) { if (e.target === modal || e.target.closest('.ep-x, .ep-x2')) close(); });
+  }
+  var ownedList = [];
+  function markOwned(list) {
+    ownedList = list;
+    if (list.indexOf('masterclass') > -1) document.querySelectorAll('[data-ep-pro]').forEach(function (b) {
+      b.innerHTML = I.chk + '<span>Précommandée</span>'; b.classList.add('is-done'); b.setAttribute('aria-disabled', 'true');
+    });
+    if (list.indexOf('investisseur') > -1) document.querySelectorAll('.lc-go--inv').forEach(function (b) {
+      b.innerHTML = I.chk + '<span>Ma formation</span>';
+    });
+  }
+
   function hub() {
     document.documentElement.classList.toggle('ep-member', logged);
     document.addEventListener('click', function (e) {
@@ -91,6 +197,7 @@
       }
       e.preventDefault();
       if (!logged) open('masterclass', '/apprendre/#masterclass');
+      else if (ownedList.indexOf('masterclass') < 0) buyModal('masterclass');
     });
     document.addEventListener('keydown', function (e) {
       var t = e.target.closest && e.target.closest('div[data-ep-open]');
@@ -105,10 +212,18 @@
       });
       var fn = document.querySelector('[data-ep-free-note]');
       if (fn) fn.textContent = 'Vous êtes connecté : tout le cours vous est ouvert.';
-      document.querySelectorAll('[data-ep-pro]').forEach(function (b) {
-        b.innerHTML = I.chk + '<span>' + (b.classList.contains('lc-go') ? 'Réservé' : 'Place réservée') + '</span>'; b.classList.add('is-done'); b.setAttribute('aria-disabled', 'true');
-      });
-      document.querySelectorAll('[data-ep-pro-note]').forEach(function (n) { n.textContent = 'Vous serez prévenu en priorité du lancement. L’achat se fera depuis votre Espace membre.'; });
+      document.querySelectorAll('.lc-go--pro[data-ep-pro]').forEach(function (b) { b.innerHTML = 'Précommander <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'; });
+      window.BxPay.owned().then(markOwned);
+      var order = window.BxPay.pending();
+      if (order) {
+        note('Vérification de votre paiement…', 'Ne fermez pas cette page, cela prend quelques secondes.', true);
+        window.BxPay.verify(order, function (st, r) {
+          window.BxPay.clean();
+          if (st === 'paid') { note('Paiement confirmé !', 'Merci ! Votre place dans <b>BRVM Masterclass</b> est réservée. Un e-mail vient de vous être envoyé avec votre livre numérique et votre accès au suivi WhatsApp.', true); window.BxPay.owned().then(markOwned); }
+          else if (st === 'failed') note('Le paiement n’a pas abouti', 'Aucun montant n’a été validé. Vous pouvez réessayer quand vous voulez.', false);
+          else note('Paiement en cours de confirmation', 'L’opérateur n’a pas encore confirmé votre paiement. Votre accès s’activera automatiquement : revenez sur cette page dans quelques minutes.', false);
+        });
+      }
     }
   }
 
