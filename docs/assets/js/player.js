@@ -1,5 +1,5 @@
 /* BRVMexa — Lecteur de cours de l’École de la Bourse (BRVM Essentiel, BRVM Investisseur).
-   Modules, leçons vidéo et texte, test obligatoire de 20 questions par module (15/20 pour débloquer la suite),
+   Modules, leçons vidéo et texte, test obligatoire de 10 questions par module (2 points par bonne réponse, 16/20 pour débloquer la suite),
    progression sauvegardée sur l’appareil et dans le compte, commentaires des membres. */
 (function () {
   'use strict';
@@ -46,7 +46,7 @@
   var tests = lget(TK, {}); if (!tests || typeof tests !== 'object') tests = {};
   var mig = function (t) { ['0', '1', '2'].forEach(function (i) { if (t[i]) { var k = 'm' + (+i + 1); if (!t[k] || (t[i].best || 0) > (t[k].best || 0)) t[k] = t[i]; delete t[i]; } }); return t; };
   tests = mig(tests);
-  var PASS = C.pass || 15;
+  var PASS = C.pass || 16, QN = 10;
   var mods = C.modules;
   var all = [];
   mods.forEach(function (m, k) { m.k = k; m.lessons.forEach(function (l) { l.m = k; all.push(l); }); });
@@ -127,7 +127,7 @@
         m.lessons.forEach(function (l) {
           h0 += '<a class="px-row' + (cur && cur.t === 'l' && cur.l === l ? ' is-cur' : '') + '" href="#' + l.slug + '">' + tile(l) + '<span class="px-row-t"><b>' + l.n + '. ' + esc(l.title) + '</b><em>' + ic('lock') + (l.video ? 'Vidéo' : 'Leçon') + ' · ' + l.min + ' min</em></span></a>';
         });
-        h0 += '<a class="px-row px-row--test' + (cur && cur.t === 't' && cur.k === m.k ? ' is-cur' : '') + '" href="#test-' + (m.k + 1) + '"><span class="px-tile px-tile--q"><i class="px-tile-bar"></i><b>Test<br>module ' + (m.k + 1) + '</b><em>' + ic('quiz') + '</em></span><span class="px-row-t"><b>Test du module ' + (m.k + 1) + '</b><em>' + ic('lock') + '20 questions · ' + PASS + '/20 requis</em></span></a></div>';
+        h0 += '<a class="px-row px-row--test' + (cur && cur.t === 't' && cur.k === m.k ? ' is-cur' : '') + '" href="#test-' + (m.k + 1) + '"><span class="px-tile px-tile--q"><i class="px-tile-bar"></i><b>Test<br>module ' + (m.k + 1) + '</b><em>' + ic('quiz') + '</em></span><span class="px-row-t"><b>Test du module ' + (m.k + 1) + '</b><em>' + ic('lock') + '10 questions · ' + PASS + '/20 requis</em></span></a></div>';
       });
       nav.innerHTML = h0;
       return;
@@ -143,7 +143,7 @@
         h += '<a class="px-row' + (cur && cur.t === 'l' && cur.l === l ? ' is-cur' : '') + (open || pl ? '' : ' is-locked') + '" href="#' + l.slug + '">' + tile(l) + '<span class="px-row-t"><b>' + l.n + '. ' + esc(l.title) + '</b>' + st + '</span></a>';
       });
       var to = testOpen(m.k), bs = best(m.k);
-      var tst = pl ? '<em class="is-paid">' + ic('lock') + '20 questions · ' + PASS + '/20 requis</em>' : passed(m.k) ? '<em class="is-ok">' + ic('chk') + 'Réussi · ' + bs + '/20</em>' : to ? '<em class="is-todo">' + (bs ? 'Meilleur score ' + bs + '/20 · ' : '') + PASS + '/20 requis</em>' : '<em>' + ic('lock') + 'Terminez les leçons</em>';
+      var tst = pl ? '<em class="is-paid">' + ic('lock') + '10 questions · ' + PASS + '/20 requis</em>' : passed(m.k) ? '<em class="is-ok">' + ic('chk') + 'Réussi · ' + bs + '/20</em>' : to ? '<em class="is-todo">' + (bs ? 'Meilleur score ' + bs + '/20 · ' : '') + PASS + '/20 requis</em>' : '<em>' + ic('lock') + 'Terminez les leçons</em>';
       h += '<a class="px-row px-row--test' + (cur && cur.t === 't' && cur.k === m.k ? ' is-cur' : '') + (to || pl ? '' : ' is-locked') + '" href="#test-' + (m.k + 1) + '"><span class="px-tile px-tile--q"><i class="px-tile-bar"></i><b>Test<br>module ' + (m.k + 1) + '</b><em>' + ic('quiz') + '</em></span><span class="px-row-t"><b>Test du module ' + (m.k + 1) + '</b>' + tst + '</span></a></div>';
     });
     nav.innerHTML = h;
@@ -193,7 +193,7 @@
       (l ? '<ul class="px-chips"><li>' + ic(l.video ? 'play' : 'doc') + (l.video ? 'Cours vidéo + leçon écrite' : 'Leçon écrite illustrée') + '</li><li>' + ic('clock') + l.min + ' min</li><li>' + ic('target') + 'Leçon ' + l.n + ' sur ' + all.length + '</li></ul>' +
         '<p class="px-lead">' + l.lead + '</p>' +
         '<div class="px-obj"><b>Dans cette leçon, vous allez apprendre</b><ul>' + l.obj.map(function (o) { return '<li>' + ic('chk') + '<span>' + o + '</span></li>'; }).join('') + '</ul></div>'
-        : '<p class="px-lead">20 questions pour valider vos acquis. Il faut obtenir au moins ' + PASS + '/20 pour débloquer la suite du parcours.</p>') +
+        : '<p class="px-lead">10 questions, 2 points par bonne réponse, pour valider vos acquis. Il faut obtenir au moins ' + PASS + '/20 pour débloquer la suite du parcours.</p>') +
       '<div class="px-teaser"><div class="px-teaser-t" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>' +
         '<div class="px-teaser-c">' + ic('lock') + '<b>La suite de cette leçon est réservée aux membres</b><p>Le cours complet, la vidéo, le test et les commentaires s’affichent dès que vous êtes inscrit.</p><button type="button" class="btn btn--primary" data-px-signup>S’inscrire gratuitement</button></div></div>' +
     '</article>';
@@ -221,7 +221,7 @@
       '<div class="px-gate-ctl" aria-hidden="true"><i>' + ic('play') + '</i><s><u></u></s><small>00:00 / 04:00</small></div>' +
     '</div>' +
     '<article class="px-doc"><p class="px-k">' + esc(kick) + ' · ' + esc(m.title) + '</p><h1>' + (l ? l.n + '. ' + esc(l.title) : 'Test du module ' + (m.k + 1) + ' : ' + esc(m.title)) + '</h1>' +
-      (l ? '<p class="px-lead">' + l.lead + '</p><div class="px-obj"><b>Dans cette leçon, vous allez apprendre</b><ul>' + l.obj.map(function (o) { return '<li>' + ic('chk') + '<span>' + o + '</span></li>'; }).join('') + '</ul></div>' : '<p class="px-lead">20 questions pour valider vos acquis : ' + PASS + '/20 minimum pour passer à la suite.</p>') +
+      (l ? '<p class="px-lead">' + l.lead + '</p><div class="px-obj"><b>Dans cette leçon, vous allez apprendre</b><ul>' + l.obj.map(function (o) { return '<li>' + ic('chk') + '<span>' + o + '</span></li>'; }).join('') + '</ul></div>' : '<p class="px-lead">10 questions, 2 points par bonne réponse : ' + PASS + '/20 minimum pour passer à la suite.</p>') +
     '</article>';
   }
   function buy() {
@@ -274,37 +274,49 @@
     main.innerHTML = '<div class="px-quiz"><div class="px-q-hero">' +
       '<span class="px-q-badge">' + ic('quiz') + 'Test obligatoire</span>' +
       '<h1>Test du module ' + (k + 1) + ' : ' + esc(m.title) + '</h1>' +
-      '<p>Ce test valide vos acquis avant de passer à la suite. Obtenez au moins <b>' + PASS + '/20</b> pour ' + (k < mods.length - 1 ? 'débloquer le module ' + (k + 2) : 'terminer le parcours ' + esc(C.title)) + '.</p>' +
-      '<ul class="px-q-facts"><li><b>20</b>questions</li><li><b>' + PASS + '/20</b>pour valider</li><li><b>≈ 10</b>minutes</li><li><b>∞</b>tentatives</li></ul>' +
+      '<p>10 questions, <b>2 points</b> par bonne réponse. Votre score s’affiche en direct ; il faut au moins <b>' + PASS + '/20</b> pour ' + (k < mods.length - 1 ? 'débloquer le module ' + (k + 2) : 'terminer le parcours ' + esc(C.title)) + '.</p>' +
+      '<ul class="px-q-facts"><li><b>10</b>questions</li><li><b>2 pts</b>par bonne réponse</li><li><b>' + PASS + '/20</b>pour valider</li><li><b>∞</b>tentatives</li></ul>' +
       (bs ? '<p class="px-q-best' + (passed(k) ? ' is-ok' : '') + '">' + (passed(k) ? ic('trophy') + 'Module validé · meilleur score ' + bs + '/20' : 'Meilleur score : ' + bs + '/20. Encore un effort !') + '</p>' : '') +
       '<button type="button" class="btn btn--primary px-q-start" data-px-start>' + (bs ? 'Repasser le test' : 'Commencer le test') + '</button>' +
       '<p class="px-q-tip">Conseil : relisez les points « À retenir » de chaque leçon avant de commencer.</p></div></div>';
   }
   function startQuiz(k) {
-    var qs = shuffle(mods[k].test).map(function (q) {
+    var qs = shuffle(mods[k].test).slice(0, QN).map(function (q) {
       var o = q.o.map(function (t, i) { return { t: t, ok: i === 0 }; });
       return { q: q.q, o: shuffle(o), e: q.e, pick: -1 };
     });
-    quiz = { k: k, qs: qs, i: 0 };
+    quiz = { k: k, qs: qs, i: 0, score: 0 };
     question();
   }
-  function question() {
-    var z = quiz, q = z.qs[z.i], n = z.qs.length;
-    main.innerHTML = '<div class="px-quiz"><div class="px-q-card">' +
-      '<div class="px-q-top"><span>Test du module ' + (z.k + 1) + '</span><b>Question ' + (z.i + 1) + ' / ' + n + '</b></div>' +
-      '<i class="px-q-prog"><s style="width:' + Math.round(z.i / n * 100) + '%"></s></i>' +
+  function question(pop) {
+    var z = quiz, q = z.qs[z.i], n = z.qs.length, done = q.pick > -1, good = done && q.o[q.pick].ok;
+    main.innerHTML = '<div class="px-quiz"><div class="px-q-card' + (done ? (good ? ' is-good' : ' is-bad') : '') + '">' +
+      '<div class="px-q-top"><span>Test du module ' + (z.k + 1) + ' · Question ' + (z.i + 1) + ' / ' + n + '</span>' +
+        '<b class="px-q-score' + (pop ? ' is-pop' : '') + '"><small>Score</small>' + z.score + '<i>/20</i>' + (pop ? '<em>+2</em>' : '') + '</b></div>' +
+      '<i class="px-q-prog"><s style="width:' + Math.round((z.i + (done ? 1 : 0)) / n * 100) + '%"></s></i>' +
       '<h2 class="px-q-q">' + esc(q.q) + '</h2>' +
       '<div class="px-q-opts" role="radiogroup" aria-label="Réponses">' + q.o.map(function (o, i) {
-        return '<button type="button" role="radio" aria-checked="' + (q.pick === i) + '" class="px-q-o' + (q.pick === i ? ' is-pick' : '') + '" data-px-pick="' + i + '"><span>' + 'ABCD'.charAt(i) + '</span>' + esc(o.t) + '</button>';
+        var c = !done ? '' : i === q.pick ? (o.ok ? ' is-right' : ' is-wrong') : (o.ok ? ' is-answer' : ' is-dim');
+        var mark = !done ? 'ABCD'.charAt(i) : i === q.pick ? ic(o.ok ? 'chk' : 'x') : o.ok ? ic('chk') : 'ABCD'.charAt(i);
+        return '<button type="button" role="radio" aria-checked="' + (q.pick === i) + '" class="px-q-o' + c + '" data-px-pick="' + i + '"' + (done ? ' disabled' : '') + '><span>' + mark + '</span>' + esc(o.t) + '</button>';
       }).join('') + '</div>' +
-      '<div class="px-q-nav"><button type="button" class="btn btn--ghost" data-px-qprev' + (z.i ? '' : ' disabled') + '>' + ic('left') + 'Précédente</button>' +
-      '<button type="button" class="btn btn--primary" data-px-qnext' + (q.pick < 0 ? ' disabled' : '') + '>' + (z.i === n - 1 ? 'Voir mon résultat' : 'Question suivante') + ic('right') + '</button></div>' +
+      (done ? '<div class="px-q-fb ' + (good ? 'is-good' : 'is-bad') + '" role="status"><b>' + (good ? ic('chk') + 'Bonne réponse · +2 points' : ic('x') + 'Mauvaise réponse · 0 point') + '</b><p>' + esc(q.e) + '</p></div>' : '<p class="px-q-hint">Choisissez une réponse : elle sera corrigée immédiatement.</p>') +
+      '<div class="px-q-nav"><span class="px-q-left">' + (n - z.i - 1) + ' question' + (n - z.i - 1 > 1 ? 's' : '') + ' restante' + (n - z.i - 1 > 1 ? 's' : '') + '</span>' +
+      '<button type="button" class="btn btn--primary" data-px-qnext' + (done ? '' : ' disabled') + '>' + (z.i === n - 1 ? 'Voir mon score final' : 'Question suivante') + ic('right') + '</button></div>' +
       '</div></div>';
     main.focus({ preventScroll: true });
   }
+  function pick(k) {
+    var z = quiz, q = z.qs[z.i];
+    if (!z || q.pick > -1 || k < 0 || k >= q.o.length) return;
+    q.pick = k;
+    var ok = q.o[k].ok;
+    if (ok) z.score += 2;
+    question(ok);
+  }
   function result() {
     var z = quiz, k = z.k;
-    var score = z.qs.filter(function (q) { return q.pick > -1 && q.o[q.pick].ok; }).length;
+    var score = z.score;
     var was = passed(k);
     var key = tk(k);
     if (!tests[key]) tests[key] = { best: 0 };
@@ -315,8 +327,8 @@
     main.innerHTML = '<div class="px-quiz"><div class="px-q-res ' + (ok ? 'is-ok' : 'is-ko') + '">' +
       '<div class="px-ring" style="--d:' + deg + 'deg"><div><b>' + score + '</b><span>/20</span></div></div>' +
       '<h1>' + (ok ? (last ? 'Félicitations, parcours terminé !' : 'Bravo, module ' + (k + 1) + ' validé !') : 'Pas encore : il vous faut ' + PASS + '/20') + '</h1>' +
-      '<p>' + (ok ? (last ? 'Vous avez validé ' + (mods.length > 1 ? 'les ' + mods.length + ' modules' : 'le module') + ' de ' + esc(C.title) + '. ' + esc(C.next.text) : (paidLock(k + 1) ? 'Le module ' + (k + 2) + ' « ' + esc(mods[k + 1].title) + ' » est inclus dans la formation complète : achetez-la pour continuer.' : 'Le module ' + (k + 2) + ' « ' + esc(mods[k + 1].title) + ' » est maintenant débloqué.')) : 'Vous avez obtenu ' + score + ' bonnes réponses sur 20. Revoyez les corrections ci-dessous, relisez les leçons concernées puis retentez votre chance.') + '</p>' +
-      '<div class="px-q-act">' + (ok ? (last ? '<a class="btn ep-cta--gold" href="' + esc(C.next.url) + '">Découvrir ' + esc(C.next.title) + '</a>' : (paidLock(k + 1) ? '<a class="btn ep-cta--gold" href="#' + mods[k + 1].lessons[0].slug + '">' + ic('lock') + 'Débloquer le module ' + (k + 2) + '</a>' : '<a class="btn btn--primary" href="#' + mods[k + 1].lessons[0].slug + '">Commencer le module ' + (k + 2) + ic('right') + '</a>')) + '<button type="button" class="btn btn--ghost" data-px-start>' + ic('redo') + 'Repasser le test</button>' : '<button type="button" class="btn btn--primary" data-px-start>' + ic('redo') + 'Retenter le test</button><a class="btn btn--ghost" href="#' + mods[k].lessons[0].slug + '">Revoir les leçons</a>') + '</div>' +
+      '<p>' + (ok ? (last ? 'Vous avez validé ' + (mods.length > 1 ? 'les ' + mods.length + ' modules' : 'le module') + ' de ' + esc(C.title) + '. ' + esc(C.next.text) : (paidLock(k + 1) ? 'Le module ' + (k + 2) + ' « ' + esc(mods[k + 1].title) + ' » est inclus dans la formation complète : achetez-la pour continuer.' : 'Le module ' + (k + 2) + ' « ' + esc(mods[k + 1].title) + ' » est maintenant débloqué.')) : 'Votre score final est de ' + score + '/20 (' + (score / 2) + ' bonne' + (score > 2 ? 's' : '') + ' réponse' + (score > 2 ? 's' : '') + ' sur ' + z.qs.length + '). Il faut au moins ' + PASS + '/20 : revoyez les corrections ci-dessous, puis reprenez le test.') + '</p>' +
+      '<div class="px-q-act">' + (ok ? (last ? '<a class="btn ep-cta--gold" href="' + esc(C.next.url) + '">Découvrir ' + esc(C.next.title) + '</a>' : (paidLock(k + 1) ? '<a class="btn ep-cta--gold" href="#' + mods[k + 1].lessons[0].slug + '">' + ic('lock') + 'Débloquer le module ' + (k + 2) + '</a>' : '<a class="btn btn--primary" href="#' + mods[k + 1].lessons[0].slug + '">Commencer le module ' + (k + 2) + ic('right') + '</a>')) + '<button type="button" class="btn btn--ghost" data-px-start>' + ic('redo') + 'Repasser le test</button>' : '<button type="button" class="btn btn--primary" data-px-start>' + ic('redo') + 'Reprendre le test</button><a class="btn btn--ghost" href="#' + mods[k].lessons[0].slug + '">Revoir les leçons</a>') + '</div>' +
       '</div><h2 class="px-q-ch">Corrigé détaillé</h2><ol class="px-q-corr">' + z.qs.map(function (q) {
         var good = q.pick > -1 && q.o[q.pick].ok, right = q.o.filter(function (o) { return o.ok; })[0].t;
         return '<li class="' + (good ? 'is-ok' : 'is-ko') + '"><span class="px-q-mark">' + ic(good ? 'chk' : 'x') + '</span><div><b>' + esc(q.q) + '</b>' +
@@ -461,14 +473,14 @@
     var lock = t.closest('.px-row.is-locked');
     if (lock) { e.preventDefault(); toast(lock.classList.contains('px-row--test') ? 'Terminez d’abord toutes les leçons du module.' : 'Validez le test du module précédent (' + PASS + '/20) pour débloquer ce module.'); }
     var pk = t.closest('[data-px-pick]');
-    if (pk && quiz) { quiz.qs[quiz.i].pick = +pk.getAttribute('data-px-pick'); question(); }
+    if (pk && quiz) pick(+pk.getAttribute('data-px-pick'));
     if (t.closest('[data-px-qnext]') && quiz) { if (quiz.i < quiz.qs.length - 1) { quiz.i++; question(); } else result(); }
-    if (t.closest('[data-px-qprev]') && quiz && quiz.i > 0) { quiz.i--; question(); }
   });
   document.addEventListener('keydown', function (e) {
     if (!quiz || !main.querySelector('.px-q-card')) return;
     var k = { a: 0, b: 1, c: 2, d: 3, '1': 0, '2': 1, '3': 2, '4': 3 }[String(e.key).toLowerCase()];
-    if (k != null && !/input|textarea/i.test(e.target.tagName)) { quiz.qs[quiz.i].pick = k; question(); }
+    if (k != null && !/input|textarea/i.test(e.target.tagName)) pick(k);
+    if (e.key === 'Enter' && quiz.qs[quiz.i].pick > -1 && !/input|textarea|button/i.test(e.target.tagName)) { if (quiz.i < quiz.qs.length - 1) { quiz.i++; question(); } else result(); }
   });
 
   route();
