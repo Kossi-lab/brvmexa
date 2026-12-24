@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-24T09:15:36.756Z",
+ "updatedAt": "2026-12-24T09:30:33.250Z",
  "items": [
+  {
+   "id": "sika-66544",
+   "title": "RDC : Le Ministère des Finances et PAYMETRUST concluent un partenariat public-privé pour moderniser la gestion du secteur des jeux de hasard",
+   "summary": "La transformation numérique des secteurs économiques constitue un enjeu majeur pour la modernisation de l'action ...",
+   "url": "https://www.sikafinance.com/marches/rdc-le-ministere-des-finances-et-paymetrust-concluent-un-partenariat-public-prive-pour-moderniser-la-gestion-du-secteur-des-jeux-de-hasard_66544",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-24T09:14:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66543",
    "title": "Mine d'or de Kobada: AFG Bank Mali et la NBDA mobilisent 20 milliards FCFA pour le financement du projet",
@@ -4282,22 +4296,6 @@
    "premium": false,
    "publishedAt": "2026-12-06T13:37:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1f8o19p",
-   "title": "La quotidienne des marchés financiers africains : Sonatel sonne la révolte à la BRVM, Dangote Refinery chahutée",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUEJ1LVMydXI2bzJGLUcxZGpIdEVWcnZpTk9VNUVMX0JQd2g2STNjLTB1TWFVU1VHYzF4cXdOcG55MGhtbjE4aThON1VpZHJzM2ZXdzZzcUJyYmdvNzVRajN3UVBfRHk0SW84V1I2bHp3UXlUeXJ1OXVlclplZ0VodlFHMVdYMzFfYWRnMjIzTWNjS3hERHZYUWVldGNGblhmclhnbG85VHFNZWhLLTFqY0M5UHprQWdNY1Faa2ZpQnlnTnpYZXNWNkQyMmI2VDFrZU1kRHJRZTIxNDczRXlzbVY5cDlCQQ?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-05T09:30:09.000Z",
-   "symbols": [
-    "SNTS"
-   ],
    "status": "done",
    "tries": 1
   }

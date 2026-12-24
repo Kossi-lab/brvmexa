@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T09:15:36.758Z",
+ "updatedAt": "2026-12-24T09:30:33.253Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66544",
+   "title": "RDC : Un partenariat public-privé pour digitaliser le secteur des jeux de hasard",
+   "summary": "Le ministère des Finances de la RDC s'associe à PAYMETRUST pour déployer une plateforme numérique centralisée destinée à moderniser et sécuriser la gestion des flux financiers des jeux de hasard.",
+   "body": [
+    "Le gouvernement congolais, par l'intermédiaire du ministère des Finances, a officialisé un partenariat public-privé avec PAYMETRUST. Ce projet, dont le coût est estimé à plus de 7,7 millions USD, consiste à concevoir, financer et exploiter une infrastructure technologique centralisée pour encadrer les activités liées aux jeux de hasard.",
+    "L'objectif de cette initiative est d'améliorer la traçabilité des transactions et d'optimiser le recouvrement des recettes fiscales et parafiscales. En s'appuyant sur l'expertise de PAYMETRUST, spécialisé dans les solutions de paiement numérique en Afrique, la RDC souhaite doter ce secteur en pleine expansion d'outils de gestion plus performants et sécurisés."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66544",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-24T09:14:00Z",
+   "writtenAt": "2026-12-24T09:30:33.250Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/rdc-le-ministere-des-finances-et-paymetrust-concluent-un-partenariat-public-prive-pour-moderniser-la-gestion-du-secteur-des-jeux-de-hasard_66544",
+    "title": "RDC : Le Ministère des Finances et PAYMETRUST concluent un partenariat public-privé pour moderniser la gestion du secteur des jeux de hasard"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66543",
@@ -3728,31 +3752,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/systeme-de-sante-dix-nouveaux-pays-dont-la-cote-divoire-et-le-cameroun-sengagent-dans-des-reformes-structurelles_66366",
     "title": "Système de santé : Dix nouveaux pays, dont la Côte d’Ivoire et le Cameroun, s’engagent dans des réformes structurelles"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66363",
-   "title": "Sénégal et Mauritanie : cap sur une intégration économique renforcée",
-   "summary": "Les Premiers ministres sénégalais et mauritanien ont réuni leurs secteurs privés à Dakar pour dynamiser la coopération bilatérale et bâtir une zone de prospérité partagée.",
-   "body": [
-    "Les 14 et 15 décembre 2026, Dakar a accueilli la 14e session de la Grande Commission mixte de coopération bilatérale entre le Sénégal et la Mauritanie. Présidés par les deux chefs de gouvernement, ces travaux ont réuni 24 représentants du secteur privé, à parité entre les deux nations, afin d'identifier des leviers de croissance communs dans des secteurs clés tels que l'énergie, les mines, l'agriculture et le tourisme.",
-    "Le Premier ministre sénégalais, Ahmadou Mouhamadou Al Aminou Lo, a insisté sur la nécessité de simplifier les procédures frontalières et de renforcer le tissu industriel via des partenariats privés. De son côté, le chef du gouvernement mauritanien, El Moctar Ould Jaay, a souligné l'importance d'améliorer le climat des affaires et de réduire les coûts de production pour favoriser l'intégration économique.",
-    "Cette dynamique de coopération s'appuie notamment sur le projet gazier Grand Tortue Ahmeyim. Ce partenariat stratégique, impliquant bp, Kosmos Energy, PETROSEN et SMH, affiche une capacité de production de 2,4 millions de tonnes de GNL par an pour sa première phase, marquant une étape majeure dans l'exploitation des ressources énergétiques partagées par les deux pays."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66363",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-15T10:04:00Z",
-   "writtenAt": "2026-12-15T10:30:30.210Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/le-senegal-et-la-mauritanie-organisent-une-commission-mixte-bilaterale-pour-booster-la-cooperation_66363",
-    "title": "Le Sénégal et la Mauritanie organisent une Commission mixte bilatérale pour booster la Coopération"
    },
    "rewritten": true
   }
