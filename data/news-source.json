@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-25T01:45:27.649Z",
+ "updatedAt": "2026-12-25T02:00:33.129Z",
  "items": [
+  {
+   "id": "gn-vxj6r3",
+   "title": "À l’occasion des 30 ans de la BRVM, le président de la Banque africaine de développement appelle à faire de l’épargne africaine un moteur de la transformation du continent",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZEVCcFo2VVhlcnVONVpCWExScTRVQVkzajFqNldoeVo4dDBWcmVqQjFyQkFIMUROQ0VVeFRLX2FMSWZOejRNWGxIYmNPbUlsMjlTV01QQXVIUzNKb1cyenFQUkdnNjd0bXdJUEFFWDVmeUhSMWoyclFyN1JxRnQwWHhwLUpCZ2I0N2JBdzV5d0pyTjItaUV1dVdR?oc=5",
+   "image": null,
+   "source": "African Development Bank Group",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T19:26:44.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66563",
    "title": "Congo : machines, stocks et créances désormais mobilisables pour faciliter l’accès des PME au crédit",
@@ -4275,22 +4289,6 @@
    "symbols": [],
    "status": "done",
    "tries": 2
-  },
-  {
-   "id": "sika-66177",
-   "title": "NSIA Banque Côte d'Ivoire accompagne les entreprises dans la protection de leurs activités",
-   "summary": "Dans un environnement économique marqué par des risques opérationnels de plus en plus variés, la capacité des entrepris...",
-   "url": "https://www.sikafinance.com/marches/nsia-banque-cote-d-ivoire-accompagne-les-entreprises-dans-la-protection-de-leurs-activites_66177",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T11:16:00Z",
-   "symbols": [
-    "NSBC"
-   ],
-   "status": "done",
-   "tries": 1
   }
  ]
 }

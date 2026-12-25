@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 24 décembre 2026
 
-> Script généré automatiquement le 2026-12-25 à 01:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (586 mots).
+> Script généré automatiquement le 2026-12-25 à 02:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (585 mots).
 
 ## 0:00 · Générique
 
@@ -38,8 +38,8 @@ La séance du 23 décembre 2026 s'est soldée par une quasi-stagnation des indic
 Cette stabilité globale masque une réalité plus contrastée sur le terrain. Sur les 32 valeurs ayant fait l'objet de transactions, le nombre de titres en baisse (18) a légèrement surpassé celui des valeurs en progression (14), illustrant une pression vendeuse persistante sur une partie de la cote.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+30 ans de la BRVM : la BAD exhorte à mobiliser l'épargne locale pour le développement. À l'occasion du trentième anniversaire de la BRVM, le président de la Banque africaine de développement souligne le rôle stratégique de l'épargne africaine dans la transformation économique du continent.
 Congo : le nouveau registre des sûretés mobilières facilite l'accès au crédit pour les PME. Le Congo a inauguré le Répertoire national des sûretés mobilières pour permettre aux PME d'utiliser leurs actifs mobiliers comme garanties bancaires.
-La BRVM et la Bourse du Rwanda scellent un partenariat stratégique pour la finance durable. La Bourse Régionale des Valeurs Mobilières et la Bourse du Rwanda ont officialisé un accord de coopération visant à renforcer les liens entre leurs places boursières et promouvoir les investissements responsables.
 
 ## 3:15 · Le mot de la fin
 
