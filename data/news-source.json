@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T12:16:57.827Z",
+ "updatedAt": "2026-12-25T12:30:38.003Z",
  "items": [
   {
    "id": "gn-8xnu2d",
@@ -4275,16 +4275,18 @@
    "tries": 1
   },
   {
-   "id": "gn-u8sf2t",
-   "title": "Point Boursier Hebdomadaire : La BRVM progresse de +7.76% soutenue par de fortes dynamiques",
+   "id": "gn-1ltcelr",
+   "title": "L'introduction en bourse de Coris Bank Bénin s'est clôturée en moins de deux heures, établissant un nouveau record à la BRVM",
    "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY1hxTXdUNlBYQTJwd2lQVHpnakMxdE9pT2tjaVY1cnhHYWwydTdqUG5ZNWFVelVUTlV0M2RVUG9OQWREdmRLZ0tjZ2UxUUtlTXdzT18zNE1mbWFQNTBuVnNZdjZoQ0Fqb211Z0xkT1g0T1pXVXllT3ZGN1RNRjg4XzJtd0xZVzVZMHZPRzNjby1PRWkz?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORzdlTUZrWmtHUWdBQ0lSaTY3YWFKVzNqTDBqaGZjQW1rX0xhMGVuMTU1UG9SQ1RNTE4xT0FzSHY5SkFKdEpVWVFFeVY4NzdLMy1RclNZSnlaaUVsS0MzemVZdzJKVG1XcFhrTGVsLS1ZcXMyQTVtTGV2SEdFdkRRbmRmWm95UDZPckh1VmxnMzFyTlhUYXlzZURjNmNYQU9NSGY2cmVIMmExb3ZFaGs3RGl5TU1femdEZmNkc0NWLUg0QVgycDdMN05OTmxuU1lGa2kzOEkzOHpjN3hxWjRYV0xDVU9Cak1HbXJhWkJB?oc=5",
    "image": null,
    "source": "Dabafinance",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-06T15:59:00.000Z",
-   "symbols": [],
+   "publishedAt": "2026-12-07T02:16:00.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
    "status": "new",
    "tries": 0
   }
