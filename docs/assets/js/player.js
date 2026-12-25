@@ -97,7 +97,7 @@
   // ───────── Structure de la page ─────────
   app.innerHTML =
     '<div class="px-top">' +
-      '<div class="lc-tabs px-tabs" role="tablist"><a class="is-on" role="tab" aria-selected="true" href="/apprendre/">' + ic('play') + 'Formations <em>3</em></a><a role="tab" aria-selected="false" href="/lexique/">' + ic('doc') + 'Lexique <em>69</em></a></div>' +
+      '<div class="lc-tabs px-tabs" role="tablist"><a class="is-on" role="tab" aria-selected="true" href="/apprendre/">' + ic('play') + 'Formations <em>4</em></a><a role="tab" aria-selected="false" href="/lexique/">' + ic('doc') + 'Lexique <em>69</em></a></div>' +
       '<div class="px-crumb"><a class="px-backl" href="/apprendre/">' + ic('back') + '<span>Toutes les formations</span></a><i class="px-dotsep"></i><b>' + esc(C.title) + '</b><span class="lc-price px-free' + (C.paid ? ' px-paid px-paid--' + C.id : '') + '">' + (C.paid ? ic('lock') : '') + esc(C.priceLabel) + '</span>' +
       '<button type="button" class="px-share" data-px-share>' + ic('share') + '<span>Partager</span></button></div>' +
     '</div>' +

@@ -172,6 +172,38 @@
     document.documentElement.classList.add('ep-modal-open');
     modal.addEventListener('click', function (e) { if (e.target === modal || e.target.closest('.ep-x, .ep-x2')) close(); });
   }
+  // Fenêtre « Coaching personnalisé » : avantages + discussion WhatsApp
+  var WA = 'https://wa.me/message/SEN6NVDIAREEM1';
+  var WAICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.5l4.9-1.3A9.4 9.4 0 1 0 12 2.5zm0 17.1c-1.5 0-3-.4-4.2-1.2l-.3-.2-2.9.8.8-2.8-.2-.3A7.7 7.7 0 1 1 12 19.6zm4.3-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.4.2-.4v-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1l-.4-.3z"/></svg>';
+  function coachModal() {
+    if (modal) modal.remove();
+    lastFocus = document.activeElement;
+    var adv = [
+      ['Un bilan complet de votre situation', 'Vos objectifs, votre budget, votre horizon et votre tolérance au risque, analysés ensemble.'],
+      ['Un plan d’investissement sur mesure', 'Une stratégie claire et chiffrée, construite pour vous : combien investir, comment et à quel rythme.'],
+      ['Des séances individuelles', 'Des rendez-vous en tête-à-tête, en appel ou en visio, à votre rythme et selon vos disponibilités.'],
+      ['Vos premiers pas accompagnés', 'Choix d’une SGI, ouverture du compte-titres, premiers ordres : on avance avec vous, étape par étape.'],
+      ['La revue de votre portefeuille', 'Analyse de vos lignes, de votre diversification et des points à améliorer, avec un plan d’action.'],
+      ['Un suivi sur WhatsApp', 'Vos questions entre deux séances, des réponses rapides et un suivi régulier de vos progrès.']
+    ];
+    modal = document.createElement('div');
+    modal.className = 'ep-modal ep-modal--coach';
+    modal.innerHTML = '<div class="ep-dlg ep-dlg--coach" role="dialog" aria-modal="true" aria-labelledby="ep-dlg-t" tabindex="-1">' +
+      '<button type="button" class="ep-x" aria-label="Fermer">×</button>' +
+      '<p class="ep-dlg-k">Coaching personnalisé · accompagnement 1 à 1</p>' +
+      '<h2 id="ep-dlg-t">Investissez avec un coach à vos côtés</h2>' +
+      '<p class="ep-dlg-l">Un accompagnement <b>100 % sur mesure</b>, adapté à vos objectifs, à votre budget et à votre niveau. Que vous débutiez ou que vous ayez déjà un portefeuille, nous construisons ensemble votre stratégie à la BRVM.</p>' +
+      '<ul class="ep-coach-adv">' + adv.map(function (a) { return '<li><span>' + I.chk + '</span><div><b>' + a[0] + '</b><p>' + a[1] + '</p></div></li>'; }).join('') + '</ul>' +
+      '<ol class="ep-dlg-steps"><li><span>1</span>Écrivez-nous sur WhatsApp</li><li><span>2</span>Premier échange pour cerner vos besoins</li><li><span>3</span>Une offre adaptée à votre profil</li></ol>' +
+      '<div class="ep-coach-price"><b>Sur devis</b><span>Tarif adapté à chaque profil, communiqué après le premier échange.</span></div>' +
+      '<p class="ep-dlg-s">Accompagnement pédagogique : vos décisions d’investissement restent les vôtres. Investir comporte un risque de perte en capital.</p>' +
+      '<div class="ep-coach-foot"><a class="ep-wa" href="' + WA + '" target="_blank" rel="noopener">' + WAICON + '<span>Discuter sur WhatsApp</span></a></div>' +
+      '</div>';
+    document.body.appendChild(modal);
+    document.documentElement.classList.add('ep-modal-open');
+    modal.addEventListener('click', function (e) { if (e.target === modal || e.target.closest('.ep-x')) close(); });
+    setTimeout(function () { modal.querySelector('.ep-dlg').focus(); }, 30);
+  }
   var ownedList = [];
   function markOwned(list) {
     ownedList = list;
@@ -189,6 +221,7 @@
       var t = e.target.closest('[data-ep-open]');
       if (!t) return;
       var kind = t.getAttribute('data-ep-open');
+      if (kind === 'coaching') { e.preventDefault(); coachModal(); return; }
       if (kind === 'essentiel' || kind === 'investisseur' || kind === 'masterclass') {
         var dest = '/apprendre/' + kind + '/' + (t.getAttribute('data-ec-item') ? '#' + t.getAttribute('data-ec-item') : t.getAttribute('data-ep-test') ? '#test-' + t.getAttribute('data-ep-test') : '');
         e.preventDefault();
