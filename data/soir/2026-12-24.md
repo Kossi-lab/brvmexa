@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 24 décembre 2026
 
-> Script généré automatiquement le 2026-12-25 à 08:47 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (585 mots).
+> Script généré automatiquement le 2026-12-25 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (480 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 24 décembre 2026.
 Au programme ce soir : une BRVM en repli.
 Africa Global Logistics CI signe la meilleure performance du jour.
-Et à la une : Stabilité à la BRVM : Bernabé CI et Erium CI animent une séance contrastée.
+Et dans l’actualité : 30 ans de la BRVM : la BAD exhorte à mobiliser l'épargne locale pour le développement.
 
 ## 0:30 · La séance
 
@@ -33,11 +33,7 @@ La valeur la plus échangée du jour est Société Générale CI, avec 9 141 tit
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : Stabilité à la BRVM : Bernabé CI et Erium CI animent une séance contrastée.
-La séance du 23 décembre 2026 s'est soldée par une quasi-stagnation des indices boursiers régionaux. Malgré cet équilibre global, le marché a été marqué par une forte sélectivité des investisseurs.
-Cette stabilité globale masque une réalité plus contrastée sur le terrain. Sur les 32 valeurs ayant fait l'objet de transactions, le nombre de titres en baisse (18) a légèrement surpassé celui des valeurs en progression (14), illustrant une pression vendeuse persistante sur une partie de la cote.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
 30 ans de la BRVM : la BAD exhorte à mobiliser l'épargne locale pour le développement. À l'occasion du trentième anniversaire de la BRVM, le président de la Banque africaine de développement souligne le rôle stratégique de l'épargne africaine dans la transformation économique du continent.
 Congo : le nouveau registre des sûretés mobilières facilite l'accès au crédit pour les PME. Le Congo a inauguré le Répertoire national des sûretés mobilières pour permettre aux PME d'utiliser leurs actifs mobiliers comme garanties bancaires.
 
