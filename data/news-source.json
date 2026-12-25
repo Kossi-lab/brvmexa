@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-25T09:15:48.175Z",
+ "updatedAt": "2026-12-25T09:30:29.502Z",
  "items": [
+  {
+   "id": "gn-wlw5cj",
+   "title": "Coris Bank International (CBIBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-25T06:45:59.000Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "status": "skip",
+   "tries": 1
+  },
   {
    "id": "gn-vxj6r3",
    "title": "À l’occasion des 30 ans de la BRVM, le président de la Banque africaine de développement appelle à faire de l’épargne africaine un moteur de la transformation du continent",
@@ -717,22 +733,6 @@
    "publishedAt": "2026-12-22T08:54:00Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-wlw5cj",
-   "title": "Coris Bank International (CBIBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-22T07:23:24.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "skip",
    "tries": 1
   },
   {
