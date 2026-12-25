@@ -3446,3 +3446,17 @@ html[data-theme="light"] .ep-dlg-msg { color: #D63B54; }
 .px-pv-msg svg { width: 15px; height: 15px; color: #5BE3A8; }
 .px-pv-msg.is-err { background: rgba(240, 82, 107, .9); }
 .px-pv-msg.is-err svg { color: #fff; }
+/* Masterclass : vignettes or, badge prix, vidéo à venir */
+.px-tile--g { background: linear-gradient(135deg, #3A2A0A, #120E06 70%); border-color: rgba(242, 179, 61, .35); }
+.px-tile--g::after { background: linear-gradient(160deg, transparent 45%, rgba(242, 179, 61, .5) 47%, transparent 52%); }
+.px-tile--g .px-tile-bar { background: var(--gold); }
+.px-paid--masterclass { background: rgba(242, 179, 61, .14) !important; color: var(--gold) !important; border-color: rgba(242, 179, 61, .45) !important; }
+.px-cover-soon { margin-left: 8px; background: rgba(242, 179, 61, .18) !important; color: #FFD98A !important; }
+.px-chip-soon { border-color: rgba(242, 179, 61, .45) !important; color: var(--gold) !important; }
+.px-chip-soon svg { color: var(--gold) !important; }
+html[data-theme="light"] .px-paid--masterclass, html[data-theme="light"] .px-chip-soon, html[data-theme="light"] .px-chip-soon svg { color: #B7791F !important; }
+.px-gate-bonus { flex-direction: column; gap: 4px; }
+.px-gate-bonus span { display: inline-flex; align-items: center; gap: 7px; }
+.px-gate-bonus b { margin-right: 2px; }
+.px-gate-buy--masterclass { background: linear-gradient(90deg, #F2B33D, #FFD98A) !important; color: #1A1204 !important; }
+.px-loading { display: flex; align-items: center; gap: 12px; padding: 22px; border-radius: 16px; border: 1px dashed var(--border); color: var(--muted); } .px-loading .px-spin { margin: 0; width: 22px; height: 22px; flex: none; }

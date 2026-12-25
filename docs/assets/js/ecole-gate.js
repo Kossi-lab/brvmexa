@@ -176,7 +176,7 @@
   function markOwned(list) {
     ownedList = list;
     if (list.indexOf('masterclass') > -1) document.querySelectorAll('[data-ep-pro]').forEach(function (b) {
-      b.innerHTML = I.chk + '<span>Précommandée</span>'; b.classList.add('is-done'); b.setAttribute('aria-disabled', 'true');
+      b.innerHTML = I.chk + '<span>Ma formation</span>';
     });
     if (list.indexOf('investisseur') > -1) document.querySelectorAll('.lc-go--inv').forEach(function (b) {
       b.innerHTML = I.chk + '<span>Ma formation</span>';
@@ -189,7 +189,7 @@
       var t = e.target.closest('[data-ep-open]');
       if (!t) return;
       var kind = t.getAttribute('data-ep-open');
-      if (kind === 'essentiel' || kind === 'investisseur') {
+      if (kind === 'essentiel' || kind === 'investisseur' || kind === 'masterclass') {
         var dest = '/apprendre/' + kind + '/' + (t.getAttribute('data-ec-item') ? '#' + t.getAttribute('data-ec-item') : t.getAttribute('data-ep-test') ? '#test-' + t.getAttribute('data-ep-test') : '');
         e.preventDefault();
         location.href = dest;
@@ -212,7 +212,6 @@
       });
       var fn = document.querySelector('[data-ep-free-note]');
       if (fn) fn.textContent = 'Vous êtes connecté : tout le cours vous est ouvert.';
-      document.querySelectorAll('.lc-go--pro[data-ep-pro]').forEach(function (b) { b.innerHTML = 'Précommander <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'; });
       window.BxPay.owned().then(markOwned);
       var order = window.BxPay.pending();
       if (order) {
