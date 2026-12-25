@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T18:15:26.879Z",
+ "updatedAt": "2026-12-25T18:30:31.870Z",
  "items": [
   {
    "id": "gn-8xnu2d",
@@ -48,6 +48,22 @@
    ],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-25T02:55:39.000Z",
+   "symbols": [
+    "ONTBF"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-vxj6r3",
@@ -351,22 +367,6 @@
    "symbols": [],
    "status": "new",
    "tries": 3
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-23T21:17:54.000Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "sika-66535",
@@ -3337,20 +3337,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1ej1pcr",
-   "title": "Célébration du 30è anniversaire de la BRVM : L’Antenne Nationale de Bourse du Niger organise une journée portes ouvertes à Niamey",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaFpUeVZDQmJVbzhWY3Y4NWRZOVdRRE9haTBScDJoM2lPdVIzTFFEUzdaZXBqNkZkczVJZHRSYVMzblhFd1ZhaEdjVzExRUFSdF9QZlFVUVBDejREWUpId3dWamUtSFFZU1RZV3F6NTRYUnVXem9QZm9IbVN1NGNfT3M5ZUNaWmNpbklWOVA0SjV3OXpNenF5Qm04NktPY1pYR19TbEtOOERpbTE1REo4OWNFa2VLY1I0ODc2TWxIWlowZlBqQTNLYkJnM2VaQnhocVNPNl9UTldsRkFVMm55ZGhPU2dGQQ?oc=5",
-   "image": null,
-   "source": "Le Sahel.org",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-10T08:48:17.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-1xqtmc1",
    "title": "Mali : 32,89 milliards de FCFA levés, des rendements jusqu’à 7,67 %",
    "summary": null,
@@ -3399,6 +3385,20 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbHo5VGZMX0l2cERqVXQ5a1VUU1h1T2RyZWNodl9fbWRUV1JKVEp2VXV4eHhhUWtVYW40enUwM211MXZwU1JnSlRRVTRseEFMUlBnSEFGdHBFbGRiSFVranNndlRLZTZYLWV2Zmc1WjgyYjgtYXF3dWlxeVc0UEtlZ0pXRDRxR19rVDM4NHA0MXg4R1p4aTFNT28wdw?oc=5",
    "image": null,
    "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T08:00:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1ej1pcr",
+   "title": "Célébration du 30è anniversaire de la BRVM : L’Antenne Nationale de Bourse du Niger organise une journée portes ouvertes à Niamey – Le Sahel",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaFpUeVZDQmJVbzhWY3Y4NWRZOVdRRE9haTBScDJoM2lPdVIzTFFEUzdaZXBqNkZkczVJZHRSYVMzblhFd1ZhaEdjVzExRUFSdF9QZlFVUVBDejREWUpId3dWamUtSFFZU1RZV3F6NTRYUnVXem9QZm9IbVN1NGNfT3M5ZUNaWmNpbklWOVA0SjV3OXpNenF5Qm04NktPY1pYR19TbEtOOERpbTE1REo4OWNFa2VLY1I0ODc2TWxIWlowZlBqQTNLYkJnM2VaQnhocVNPNl9UTldsRkFVMm55ZGhPU2dGQQ?oc=5",
+   "image": null,
+   "source": "Le Sahel.org",
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-10T08:00:00.000Z",
