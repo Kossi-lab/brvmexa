@@ -3460,3 +3460,4 @@ html[data-theme="light"] .px-paid--masterclass, html[data-theme="light"] .px-chi
 .px-gate-bonus b { margin-right: 2px; }
 .px-gate-buy--masterclass { background: linear-gradient(90deg, #F2B33D, #FFD98A) !important; color: #1A1204 !important; }
 .px-loading { display: flex; align-items: center; gap: 12px; padding: 22px; border-radius: 16px; border: 1px dashed var(--border); color: var(--muted); } .px-loading .px-spin { margin: 0; width: 22px; height: 22px; flex: none; }
+.px-gate-buy.is-soon { cursor: default; opacity: .92; }

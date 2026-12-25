@@ -51,7 +51,8 @@
   var all = [];
   mods.forEach(function (m, k) { m.k = k; m.lessons.forEach(function (l) { l.m = k; all.push(l); }); });
   var TOTAL = all.length + mods.length;
-  var hasV = function (l) { return !!(l && (l.video || l.pvideo)); };
+  var hasV = function (l) { return !!(l && (l.video || l.pvideo || l.vid)); };
+  var closed = !!C.closed;
   var hasFree = mods.some(function (m) { return m.free; });
   var paidLabel = function () {
     var pm = mods.filter(function (m) { return !m.free; }).map(function (m) { return m.k + 1; });
@@ -127,7 +128,7 @@
     var n = count(), pct = Math.round(n / TOTAL * 100);
     if (guest) {
       var h0 = '<div class="px-ghead"><b>' + esc(C.title) + '</b><span>' + all.length + ' leçons · ' + mods.length + ' tests</span></div>' +
-        '<button type="button" class="px-lockbar" data-px-signup>' + ic('lock') + '<span>' + (C.paid ? (hasFree ? 'Inscrivez-vous pour commencer le module 1 offert' : 'Inscrivez-vous puis achetez la formation pour la débloquer') : 'Inscrivez-vous gratuitement pour débloquer le cours') + '</span></button>';
+        '<button type="button" class="px-lockbar" data-px-signup>' + ic('lock') + '<span>' + (C.paid ? (hasFree ? 'Inscrivez-vous pour commencer le module 1 offert' : closed ? 'Bientôt disponible : inscrivez-vous pour être prévenu' : 'Inscrivez-vous puis achetez la formation pour la débloquer') : 'Inscrivez-vous gratuitement pour débloquer le cours') + '</span></button>';
       mods.forEach(function (m) {
         h0 += '<div class="px-mod is-guest"><div class="px-mod-h"><small>Module ' + (m.k + 1) + '</small><b>' + esc(m.title) + '</b><span>' + m.lessons.length + ' leçons · 1 test</span></div>';
         m.lessons.forEach(function (l) {
@@ -140,7 +141,7 @@
     }
     var h = '<div class="px-prog"><a class="px-ib" href="/apprendre/" aria-label="Retour à l’École de la Bourse">' + ic('back') + '</a>' +
       '<div><p><span><b>' + n + '</b> sur ' + TOTAL + ' étapes terminées</span><b>' + pct + ' %</b></p><i><s style="width:' + pct + '%"></s></i></div></div>' +
-      (C.paid && !owned ? '<button type="button" class="px-lockbar" data-px-buyopen>' + ic('lock') + '<span>Achetez la formation pour débloquer ' + paidLabel() + '</span></button>' : '');
+      (C.paid && !owned ? '<button type="button" class="px-lockbar" data-px-buyopen>' + ic('lock') + '<span>' + (closed ? 'Bientôt disponible : les inscriptions ouvrent prochainement' : 'Achetez la formation pour débloquer ' + paidLabel()) + '</span></button>' : '');
     mods.forEach(function (m) {
       var open = modOpen(m.k), pl = paidLock(m.k);
       h += '<div class="px-mod' + (open ? '' : ' is-locked') + (pl ? ' is-paid' : '') + '"><div class="px-mod-h"><small>Module ' + (m.k + 1) + (passed(m.k) ? ' · validé' : m.free && C.paid ? ' · offert' : pl ? ' · inclus dans la formation' : '') + '</small><b>' + esc(m.title) + '</b><span>' + m.lessons.length + ' leçons · 1 test</span>' + (open ? (passed(m.k) ? '<i class="px-mod-ok">' + ic('chk') + '</i>' : '') : '<i class="px-mod-lock">' + ic('lock') + '</i>') + '</div>';
@@ -162,7 +163,7 @@
     bNext.disabled = i >= seq.length - 1 || !openIt(seq[i + 1]);
     app.querySelector('[data-px-now]').textContent = cur.t === 'l' ? 'Leçon ' + cur.l.n + ' · ' + cur.l.title : 'Test du module ' + (cur.k + 1);
     if (guest) { bDone.hidden = false; bDone.classList.remove('is-ok'); bDone.innerHTML = '<span>' + (C.paid ? 'Créer mon compte' : 'S’inscrire gratuitement') + '</span>'; bPrev.disabled = true; bNext.disabled = true; return; }
-    if (paidLock(itMod(cur))) { bDone.hidden = false; bDone.classList.remove('is-ok'); bDone.innerHTML = ic('lock') + '<span>Acheter · ' + esc(C.priceLabel) + '</span>'; return; }
+    if (paidLock(itMod(cur))) { bDone.hidden = false; bDone.classList.remove('is-ok'); bDone.innerHTML = closed ? ic('clock') + '<span>Bientôt disponible</span>' : ic('lock') + '<span>Acheter · ' + esc(C.priceLabel) + '</span>'; return; }
     if (cur.t === 'l') {
       var ok = done(cur.l.slug);
       bDone.hidden = false; bDone.classList.toggle('is-ok', ok);
@@ -182,9 +183,9 @@
       '<div class="px-gate-in" data-px-gate tabindex="-1">' +
         '<span class="px-gate-ic">' + ic('lock') + '</span>' +
         '<p class="px-gate-k">' + esc(kick) + '</p>' +
-        '<h2>Contenu réservé aux membres</h2>' +
+        '<h2>' + (closed ? esc(C.title) + ' : bientôt disponible' : 'Contenu réservé aux membres') + '</h2>' +
         (C.paid
-          ? '<p class="px-gate-l">' + (hasFree ? 'Inscrivez-vous d’abord pour suivre ce cours. Avec votre compte gratuit, le <b>module 1 est offert</b> ; ' + paidLabel() + ' sont inclus dans la formation ' + esc(C.title) + '.' : 'Inscrivez-vous d’abord, puis achetez la formation <b>' + esc(C.title) + '</b> pour accéder à ' + paidLabel() + ', ' + all.length + ' leçons et ' + mods.length + ' tests de validation.') + '</p><div class="px-gate-p"><b>' + esc(C.priceLabel) + '</b><span>· paiement unique</span></div>' + bonus()
+          ? '<p class="px-gate-l">' + (hasFree ? 'Inscrivez-vous d’abord pour suivre ce cours. Avec votre compte gratuit, le <b>module 1 est offert</b> ; ' + paidLabel() + ' sont inclus dans la formation ' + esc(C.title) + '.' : closed ? '<b>' + esc(C.title) + '</b> ouvre très bientôt : ' + paidLabel() + ', <b>' + nVid + ' cours vidéo</b>, ' + all.length + ' leçons et ' + mods.length + ' tests de validation. Créez votre compte BRVMexa pour être prévenu en priorité de l’ouverture.' : 'Inscrivez-vous d’abord, puis achetez la formation <b>' + esc(C.title) + '</b> pour accéder à ' + paidLabel() + ', ' + all.length + ' leçons et ' + mods.length + ' tests de validation.') + '</p><div class="px-gate-p"><b>' + esc(C.priceLabel) + '</b><span>· ' + (closed ? 'bientôt disponible' : 'paiement unique') + '</span></div>' + bonus()
           : '<p class="px-gate-l">Inscrivez-vous d’abord pour suivre ce cours. Créez votre compte BRVMexa et débloquez les <b>' + all.length + ' leçons</b>, les <b>' + nVid + ' cours vidéo</b> et le <b>test de validation</b> de ' + esc(C.title) + '.</p><div class="px-gate-p"><b>Gratuit</b><span>· avec un compte BRVMexa</span></div>') +
         '<button type="button" class="px-gate-g" data-px-google><svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><span>Continuer avec Google</span></button>' +
         '<a class="px-gate-e" rel="nofollow" href="' + esc(memberUrl()) + '" data-px-back>' + ic('mail') + '<span>Créer mon compte avec mon e-mail</span></a>' +
@@ -211,7 +212,7 @@
   function buyView(it) {
     var l = it.t === 'l' ? it.l : null, m = mods[itMod(it)];
     var paidMods = mods.filter(function (x) { return !x.free; });
-    var nl = 0, nv = 0; paidMods.forEach(function (x) { nl += x.lessons.length; x.lessons.forEach(function (y) { if (y.video) nv++; }); });
+    var nl = 0, nv = 0; paidMods.forEach(function (x) { nl += x.lessons.length; x.lessons.forEach(function (y) { if (hasV(y)) nv++; }); });
     var bg = l && l.pvideo ? l.pvideo.poster : l && l.video ? 'https://i.ytimg.com/vi/' + l.video + '/hqdefault.jpg' : '/assets/img/ecole/' + C.id + '.jpg';
     var kick = l ? 'Module ' + (m.k + 1) + ' · Leçon ' + l.n : 'Module ' + (m.k + 1) + ' · Test de validation';
     var free = mods.filter(function (x) { return x.free; })[0];
@@ -219,12 +220,13 @@
       '<div class="px-gate-in" data-px-gate tabindex="-1">' +
         '<span class="px-gate-ic">' + ic('lock') + '</span>' +
         '<p class="px-gate-k">' + esc(kick) + '</p>' +
-        '<h2>Contenu de la formation ' + esc(C.title) + '</h2>' +
-        '<p class="px-gate-l">Achetez la formation pour débloquer <b>' + paidLabel() + '</b> : <b>' + nl + ' leçons</b>' + (nv ? ', <b>' + nv + ' vidéo' + (nv > 1 ? 's' : '') + '</b>' : '') + ' et <b>' + paidMods.length + ' tests</b> de validation.</p>' +
-        '<div class="px-gate-p"><b>' + esc(C.priceLabel) + '</b><span>· paiement unique</span></div>' + bonus() +
-        '<button type="button" class="px-gate-g px-gate-buy px-gate-buy--' + C.id + '" data-px-buy>' + ic('lock') + '<span>Acheter la formation · ' + esc(C.priceLabel) + '</span></button>' +
+        '<h2>' + (closed ? esc(C.title) + ' : bientôt disponible' : 'Contenu de la formation ' + esc(C.title)) + '</h2>' +
+        '<p class="px-gate-l">' + (closed ? 'Les inscriptions ouvrent très bientôt. La formation comprend <b>' + paidLabel() + '</b> :' : 'Achetez la formation pour débloquer <b>' + paidLabel() + '</b> :') + ' <b>' + nl + ' leçons</b>' + (nv ? ', <b>' + nv + ' vidéo' + (nv > 1 ? 's' : '') + '</b>' : '') + ' et <b>' + paidMods.length + ' tests</b> de validation.</p>' +
+        '<div class="px-gate-p"><b>' + esc(C.priceLabel) + '</b><span>· ' + (closed ? 'à l’ouverture' : 'paiement unique') + '</span></div>' + bonus() +
+        (closed ? '<button type="button" class="px-gate-g px-gate-buy px-gate-buy--' + C.id + ' is-soon" data-px-buy>' + ic('clock') + '<span>Bientôt disponible</span></button>'
+          : '<button type="button" class="px-gate-g px-gate-buy px-gate-buy--' + C.id + '" data-px-buy>' + ic('lock') + '<span>Acheter la formation · ' + esc(C.priceLabel) + '</span></button>') +
         (free ? '<a class="px-gate-e" href="#' + free.lessons[0].slug + '">' + ic('play') + '<span>Commencer le module 1 offert</span></a>' : '') +
-        '<p class="px-gate-s">' + ic('shield') + 'Paiement Mobile Money ou carte · accès débloqué sur votre compte</p>' +
+        '<p class="px-gate-s">' + ic('shield') + (closed ? 'Vous serez prévenu par e-mail dès l’ouverture des inscriptions' : 'Paiement Mobile Money ou carte · accès débloqué sur votre compte') + '</p>' +
       '</div>' +
       '<div class="px-gate-ctl" aria-hidden="true"><i>' + ic('play') + '</i><s><u></u></s><small>00:00 / 04:00</small></div>' +
     '</div>' +
@@ -235,6 +237,7 @@
   var buying = false;
   function buy() {
     if (guest) { focusGate(); return; }
+    if (closed) { toast(C.title + ' sera bientôt disponible : vous serez prévenu par e-mail dès l’ouverture des inscriptions.'); return; }
     if (buying) return;
     var P = window.BxPay;
     if (!P) { toast('Le paiement est momentanément indisponible. Réessayez dans un instant.'); return; }
