@@ -87,11 +87,11 @@
       title = 'Inscrivez-vous pour suivre cette leçon';
     }
     var lead = pro
-      ? 'BRVM Masterclass sera bientôt disponible au prix de <b>22 000 F CFA</b>. Pour y accéder, il faudra d’abord <b>créer votre compte BRVMexa</b>, puis acheter le programme depuis votre Espace membre. Inscrivez-vous dès maintenant : vous serez prévenu en priorité du lancement.'
+      ? 'BRVM Masterclass sera bientôt disponible au prix de <b>22 000 F CFA</b>. Pour y accéder, il faudra d’abord <b>créer votre compte BRVMexa</b>, puis acheter le programme depuis votre Espace membre. Inscrivez-vous dès maintenant : le <b>module 1 est offert</b> avec votre compte, et vous serez prévenu en priorité du lancement.'
       : 'Les cours <b>BRVM Essentiel</b> sont <b>100 % gratuits</b>, mais réservés aux membres. <b>Avant de suivre le cours, créez votre compte BRVMexa</b> : c’est gratuit, sans engagement, et cela prend 30 secondes.';
     if (inv) lead = 'Cette leçon fait partie de la formation <b>BRVM Investisseur</b> (15 000 F CFA). <b>Créez d’abord votre compte BRVMexa</b> : le module 1 est offert, puis vous pourrez acheter la formation complète depuis votre compte.';
     var feats = inv ? ['3 modules, 10 leçons et 5 cours vidéo', 'Module 1 offert avec votre compte', 'Bonus : 1 mois de suivi offert', 'Formation complète : 15 000 F CFA'] : pro
-      ? ['26 cours vidéo en 7 modules', 'Bonus : 1 mois de suivi offert', 'Livre « Investir à la BRVM grâce à l’IA » offert (version numérique)', 'Achat unique : 22 000 F CFA']
+      ? ['26 cours vidéo en 7 modules', 'Module 1 offert avec votre compte', 'Bonus : 1 mois de suivi offert', 'Livre « Investir à la BRVM grâce à l’IA » offert (version numérique)', 'Achat unique : 22 000 F CFA']
       : ['3 modules, 10 leçons et 5 cours vidéo', 'Un test de validation à la fin de chaque module', 'Votre progression sauvegardée dans votre compte'];
     modal = document.createElement('div');
     modal.className = 'ep-modal' + (pro ? ' ep-modal--pro' : '');
@@ -102,7 +102,7 @@
       '<p class="ep-dlg-k">' + (pro ? 'BRVM Masterclass · bientôt disponible' : inv ? 'BRVM Investisseur · formation intermédiaire' : 'BRVM Essentiel · cours gratuit') + '</p>' +
       '<h2 id="ep-dlg-t">' + title + '</h2>' +
       '<p class="ep-dlg-l">' + lead + '</p>' +
-      '<ol class="ep-dlg-steps"><li><span>1</span>Créez votre compte</li><li><span>2</span>' + (pro ? 'Soyez prévenu du lancement' : inv ? 'Suivez le module 1 offert' : 'Accédez au cours') + '</li><li><span>3</span>' + (pro ? 'Achetez et suivez la Masterclass' : inv ? 'Débloquez la formation complète' : 'Apprenez à votre rythme') + '</li></ol>' +
+      '<ol class="ep-dlg-steps"><li><span>1</span>Créez votre compte</li><li><span>2</span>' + (pro ? 'Suivez le module 1 offert' : inv ? 'Suivez le module 1 offert' : 'Accédez au cours') + '</li><li><span>3</span>' + (pro ? 'Achetez et suivez la Masterclass' : inv ? 'Débloquez la formation complète' : 'Apprenez à votre rythme') + '</li></ol>' +
       '<button type="button" class="ep-google" data-ep-google>' + I.g + '<span>Continuer avec Google</span></button>' +
       '<a class="btn ' + (pro ? 'ep-cta--gold' : 'btn--primary') + ' ep-dlg-cta" rel="nofollow" href="' + esc(member(back)) + '">' + I.mail + '<span>Créer mon compte avec mon e-mail</span></a>' +
       '<ul class="ep-dlg-f">' + feats.map(function (f) { return '<li>' + I.chk + f + '</li>'; }).join('') + '</ul>' +
