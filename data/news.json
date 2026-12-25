@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T19:15:29.573Z",
+ "updatedAt": "2026-12-25T19:30:32.794Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-y258y6",
+   "title": "La Bourse Régionale des Valeurs Mobilières célèbre son trentième anniversaire",
+   "summary": "La BRVM marque ses trois décennies d'activité en rendant hommage aux personnalités ayant contribué à sa création et à son développement.",
+   "body": [
+    "La Bourse Régionale des Valeurs Mobilières a officiellement franchi le cap des 30 ans d'existence. Cette étape symbolique a été l'occasion pour l'institution de mettre à l'honneur les fondateurs et les bâtisseurs qui ont permis l'émergence et la pérennisation de ce marché financier.",
+    "Cet anniversaire, célébré le 25 décembre 2026, souligne le parcours accompli par la place boursière depuis sa mise en place. La cérémonie a mis en avant la reconnaissance envers ceux qui ont œuvré à la construction de cet outil essentiel pour l'économie de la zone UEMOA."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-y258y6",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-25T19:23:04.000Z",
+   "writtenAt": "2026-12-25T19:30:32.792Z",
+   "symbols": [],
+   "origin": {
+    "name": "Pressecotedivoire",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVkdDMVJMZEpfUVdFTzk5czc1MjFhVWYyeGVJbjRsYU1tTklHd2dxOHM3SjY3c2NGc3lKdUpmVEJWYmF1WlI5R2txaHFsYW5PTGhCVUNDYlBmZmNiT3Z2TGo2U2NYNGZJRjE2N3FrZ3Q2by1kaUFGbmstVlNRVlpEZ0NORHduR0laQmRKOVlTX1dzQUdQOGUyQzg4a25pdlJWWEFjZkxHMEFsZHp6RlNxMk4tX0lPS01ubGM5dzNad0lOamN0OHZpcG9TbDEyOTQ?oc=5",
+    "title": "BRVM : 30 ans d’existence célébrés sous le signe de la reconnaissance aux fondateurs et bâtisseurs"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-8xnu2d",
@@ -3732,31 +3756,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/orange-multiplie-par-6-la-capacite-de-son-reseau-terrestre-djoliba-pour-renforcer-la-connectivite-en-afrique-de-louest_66400",
     "title": "Orange multiplie par 6 la capacité de son réseau terrestre Djoliba pour renforcer la connectivité en Afrique de l’Ouest"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66394",
-   "title": "Le Bénin s'associe à l'IFC pour lancer un fonds dédié au développement industriel",
-   "summary": "Le gouvernement béninois et la Société financière internationale ont signé un accord pour créer le Fonds de Développement Industriel du Bénin, visant à attirer les capitaux privés vers le secteur productif national.",
-   "body": [
-    "Le 16 décembre, le Bénin a officialisé un partenariat stratégique avec la Société financière internationale (IFC), branche du groupe de la Banque mondiale, pour concevoir et piloter le Fonds de Développement Industriel du Bénin (FDI-Bénin). Cet outil financier a pour mission de capter des investissements privés afin de renforcer les capacités industrielles du pays, stimuler la création d'emplois et accroître la valeur ajoutée locale.",
-    "La mise en œuvre de ce fonds repose sur quatre piliers : l'appui technique à la gouvernance, le ciblage des secteurs prioritaires, l'élaboration de mécanismes de financement innovants — incluant garanties et cofinancements — et l'intensification du dialogue avec les investisseurs. Pour les autorités béninoises, cette initiative est une étape clé pour transformer l'économie nationale et consolider le statut du pays comme plateforme industrielle régionale.",
-    "La signature de ce protocole d'accord a réuni les ministres béninois Olushegun Adjadi Bakari et Hugues Oscar Lokossou, ainsi que Nathalie Kouassi Akon, directrice de division pour l'IFC en Afrique de l'Ouest et dans le Golfe de Guinée. L'objectif commun est de bâtir un écosystème industriel robuste, capable de générer une croissance durable et de favoriser l'essor des chaînes de valeur locales."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66394",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-16T11:16:00Z",
-   "writtenAt": "2026-12-16T11:30:30.906Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/le-benin-s-allie-a-ifc-pour-mettre-en-place-un-fonds-de-developpement-industriel-destine-a-mobiliser-les-capitaux-prives_66394",
-    "title": "Le Bénin s'allie à IFC pour mettre en place un Fonds de développement industriel destiné à mobiliser les capitaux privés"
    },
    "rewritten": true
   }
