@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T05:15:24.544Z",
+ "updatedAt": "2026-12-25T05:31:01.755Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -1758,6 +1758,30 @@
    "rewritten": true
   },
   {
+   "id": "gn-xucdbf",
+   "title": "La BRVM rend hommage à Abdoulaye Bio Tchané pour son rôle historique",
+   "summary": "La Bourse régionale des valeurs mobilières a officiellement honoré Abdoulaye Bio Tchané, figure clé ayant contribué à la mise en place de cette institution financière sous-régionale.",
+   "body": [
+    "Le 20 décembre 2026, la Bourse régionale des valeurs mobilières (BRVM) a tenu à saluer la contribution majeure d'Abdoulaye Bio Tchané. Ce dernier est reconnu comme l'un des principaux architectes ayant permis la création de la place boursière ouest-africaine.",
+    "Cette distinction souligne l'engagement historique de M. Bio Tchané dans le développement du marché financier régional. Cet hommage met en lumière le parcours des personnalités ayant œuvré à l'édification de l'infrastructure boursière actuelle."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-xucdbf",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-20T22:51:11.000Z",
+   "writtenAt": "2026-12-25T05:30:53.744Z",
+   "symbols": [],
+   "origin": {
+    "name": "BENIN WEB TV",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa1NuUzdaRmNmcUsxQnU4SzBwOWkzNUNIVm1SMnhNbGVQOFZSWW5pRUU3Z0kwcHpmUHhWVUVhT194WjJRYkFBRG9yOXlKMFc2OWVRbWE3VUtQeTBRcktVak9Zd0Zsc3dQSW1aSV9HTkRvRF9iZWZHYnliTW1wOUJaOWpfTklXbUx6eC1lMEZRckhJc0hZWUtNekpNeWxJclFQT0J3?oc=5",
+    "title": "La BRVM distingue Abdoulaye Bio Tchané, l’un des artisans de sa création"
+   },
+   "rewritten": true
+  },
+  {
    "id": "sika-66466",
    "title": "Côte d'Ivoire : le plan ambitieux pour doubler la capacité électrique d'ici 2030",
    "summary": "La Côte d'Ivoire prévoit d'atteindre 7 869 MW de puissance installée en 2030, contre 3 360 MW en 2026, en misant sur le gaz naturel et le développement des énergies renouvelables.",
@@ -1802,6 +1826,30 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-500-chantiers-engages-pour-ameliorer-la-qualite-de-la-fourniture-delectricite_66465",
     "title": "Côte d’Ivoire : 500 chantiers engagés pour améliorer la qualité de la fourniture d’électricité"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-1e74207",
+   "title": "Abdoulaye Bio Tchané honoré pour sa contribution à la fondation de la BRVM",
+   "summary": "L'ancien dirigeant Abdoulaye Bio Tchané a reçu une distinction officielle soulignant son implication déterminante dans la mise en place de la Bourse régionale.",
+   "body": [
+    "Le 20 décembre 2026, une cérémonie a mis à l'honneur Abdoulaye Bio Tchané. Cette reconnaissance salue son rôle moteur et son engagement historique lors de la création de la Bourse régionale des valeurs mobilières.",
+    "Cette distinction souligne l'importance du travail accompli par les bâtisseurs de l'institution financière ouest-africaine, dont les efforts ont permis de structurer le marché boursier actuel au sein de l'Union économique et monétaire ouest-africaine."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1e74207",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-20T22:08:55.000Z",
+   "writtenAt": "2026-12-25T05:31:01.752Z",
+   "symbols": [],
+   "origin": {
+    "name": "Bénin Web TV",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY2hSbHhLdXpHOHVveDgtTnBnR2s1YjlJOFZPellMa2ZodktlYkR5SUx5NjVUNF9fUXBMeTRqUW9FSXh1eW51NDBLUmRpR3IwZUI3SmU2aHMtY0QtZkU1S3VrNmhfYTd2blRhZUZ1Ykp3WFVBWjVWV0ZtNDJzSi1VaHVWNGFiMDFRcHpWZnV3VQ?oc=5",
+    "title": "BRVM : Abdoulaye Bio Tchané distingué pour son rôle dans la création de la Bourse"
    },
    "rewritten": true
   },
@@ -3708,55 +3756,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/solibra-ci-le-dynamisme-commercial-ne-profite-pas-pleinement-aux-resultats-a-fin-septembre_66392",
     "title": "SOLIBRA CI : Le dynamisme commercial ne profite pas pleinement aux résultats à fin septembre"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66390",
-   "title": "Afrique subsaharienne : le rôle clé de la discipline budgétaire face à l'inflation",
-   "summary": "Selon une étude du FMI, la maîtrise de l'inflation en Afrique subsaharienne dépend étroitement de la coordination entre les politiques monétaires des banques centrales et la rigueur budgétaire des États.",
-   "body": [
-    "Le Fonds monétaire international (FMI) souligne que l'efficacité des mesures monétaires en Afrique subsaharienne est conditionnée par les arbitrages budgétaires des gouvernements. La persistance de l'inflation, exacerbée par la hausse des prix mondiaux des matières premières, est souvent liée à une « dominance budgétaire » où les besoins de financement de l'État entravent la stabilité des prix.",
-    "L'étude démontre que les pays ayant adopté le ciblage de l'inflation, à l'instar de la Côte d'Ivoire, du Sénégal, de l'Afrique du Sud ou du Kenya, ont mieux contenu la hausse des prix grâce à une cohérence renforcée entre leur politique monétaire et leurs ajustements budgétaires. À l'inverse, des cadres moins structurés ont montré des résultats plus mitigés.",
-    "Contrairement aux idées reçues, la transmission monétaire en Afrique subsaharienne n'est pas structurellement moins efficace qu'ailleurs. La réussite dépend de l'indépendance des banques centrales, de la transparence des institutions et de la maturité des systèmes financiers, confirmant que la discipline budgétaire est un levier indispensable pour garantir l'impact des décisions monétaires sur l'économie réelle."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66390",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-16T10:36:00Z",
-   "writtenAt": "2026-12-16T10:45:27.363Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/afrique-subsaharienne-la-discipline-budgetaire-un-levier-decisif-pour-lefficacite-de-la-politique-monetaire_66390",
-    "title": "Afrique subsaharienne : La discipline budgétaire, un levier décisif pour l’efficacité de la politique monétaire"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66391",
-   "title": "Nigeria : La hausse des prix ralentit à 13,92 % en novembre 2026",
-   "summary": "Le taux d'inflation annuel au Nigeria poursuit sa décrue en novembre 2026, bien que les prix des produits alimentaires continuent de peser sur le pouvoir d'achat des ménages.",
-   "body": [
-    "D'après les chiffres communiqués le 15 décembre par le Bureau national de la statistique, l'inflation annuelle nigériane s'est établie à 13,92 % en novembre 2026. Ce résultat marque une baisse par rapport aux 14,06 % enregistrés en octobre et aux 17,33 % constatés un an auparavant. Cette tendance à la décélération est soutenue par le recul de l'inflation sous-jacente, tombée à 11,49 %, ainsi que par une progression modérée des prix des services et des produits importés.",
-    "Malgré ce repli global, le coût de l'alimentation reste une préoccupation majeure avec une inflation sectorielle de 17,94 % sur un an, contre 14,21 % en novembre 2025. Des produits de consommation courante comme le riz, le poisson, le bœuf et les fruits ont alimenté cette hausse. Par ailleurs, les indicateurs mensuels montrent un regain de tension : l'inflation globale est passée de 0,43 % en octobre à 1,10 % en novembre, sous l'effet conjugué de la hausse des prix alimentaires et de l'énergie."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66391",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-16T10:34:00Z",
-   "writtenAt": "2026-12-16T11:00:43.306Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/nigeria-linflation-ralentit-a-14-en-novembre-malgre-la-persistance-des-tensions-alimentaires_66391",
-    "title": "Nigeria : L’inflation ralentit à 14 % en novembre malgré la persistance des tensions alimentaires"
    },
    "rewritten": true
   }

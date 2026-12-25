@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T05:15:24.543Z",
+ "updatedAt": "2026-12-25T05:31:01.753Z",
  "items": [
   {
    "id": "gn-vxj6r3",
@@ -1067,6 +1067,20 @@
    "tries": 1
   },
   {
+   "id": "gn-xucdbf",
+   "title": "La BRVM distingue Abdoulaye Bio Tchané, l’un des artisans de sa création",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa1NuUzdaRmNmcUsxQnU4SzBwOWkzNUNIVm1SMnhNbGVQOFZSWW5pRUU3Z0kwcHpmUHhWVUVhT194WjJRYkFBRG9yOXlKMFc2OWVRbWE3VUtQeTBRcktVak9Zd0Zsc3dQSW1aSV9HTkRvRF9iZWZHYnliTW1wOUJaOWpfTklXbUx6eC1lMEZRckhJc0hZWUtNekpNeWxJclFQT0J3?oc=5",
+   "image": null,
+   "source": "BENIN WEB TV",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-20T22:51:11.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "sika-66466",
    "title": "Gaz, solaire, biomasse, hydroélectricité : Comment la Côte d’Ivoire compte plus que doubler sa capacité électrique d’ici 2030",
    "summary": "Gaz, solaire, biomasse, hydroélectricité : Comment la Côte d'Ivoire compte plus que doubler sa capacité électriqu...",
@@ -1090,6 +1104,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-20T22:11:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1e74207",
+   "title": "BRVM : Abdoulaye Bio Tchané distingué pour son rôle dans la création de la Bourse",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY2hSbHhLdXpHOHVveDgtTnBnR2s1YjlJOFZPellMa2ZodktlYkR5SUx5NjVUNF9fUXBMeTRqUW9FSXh1eW51NDBLUmRpR3IwZUI3SmU2aHMtY0QtZkU1S3VrNmhfYTd2blRhZUZ1Ykp3WFVBWjVWV0ZtNDJzSi1VaHVWNGFiMDFRcHpWZnV3VQ?oc=5",
+   "image": null,
+   "source": "Bénin Web TV",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-20T22:08:55.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -3591,20 +3619,6 @@
    "tries": 0
   },
   {
-   "id": "gn-ba8qx7",
-   "title": "La Bourse, comment ça marche ?",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRFVBVVFtODQ4SWNRX1Fvd1JLREk1UUtibzNuUG9GZ0RUMkx1YmNwaXJhZmkyRWRIRl8zMXc3MkRyMUJlTXNJZktSWEdSMVFFRU45LW1OeVdhT0hSb0dYblEweV96TWlrVTFLc1VlR3Jta29rYzZZeklJemtYZjB5LWo2OUg0Qlg2bGJKemxiVUZQWDJyNGc?oc=5",
-   "image": null,
-   "source": "République Togolaise",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T09:36:48.000Z",
-   "symbols": [],
-   "status": "skip",
-   "tries": 1
-  },
-  {
    "id": "sika-66238",
    "title": "Bénin : Le budget de l’État 2027 arrêté à 4 757 milliards FCFA, en hausse de 15 %",
    "summary": "Le Bénin disposera d'un budget de 4 757 milliards FCFA en 2027, contre 4 148,4 milliards FCFA dans la loi de finances r...",
@@ -3659,6 +3673,20 @@
    "symbols": [],
    "status": "new",
    "tries": 0
+  },
+  {
+   "id": "gn-ba8qx7",
+   "title": "La Bourse, comment ça marche ?",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRFVBVVFtODQ4SWNRX1Fvd1JLREk1UUtibzNuUG9GZ0RUMkx1YmNwaXJhZmkyRWRIRl8zMXc3MkRyMUJlTXNJZktSWEdSMVFFRU45LW1OeVdhT0hSb0dYblEweV96TWlrVTFLc1VlR3Jta29rYzZZeklJemtYZjB5LWo2OUg0Qlg2bGJKemxiVUZQWDJyNGc?oc=5",
+   "image": null,
+   "source": "République Togolaise",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T08:00:00.000Z",
+   "symbols": [],
+   "status": "skip",
+   "tries": 1
   },
   {
    "id": "gn-nzh7yi",
@@ -4259,36 +4287,6 @@
    ],
    "status": "skip",
    "tries": 1
-  },
-  {
-   "id": "sika-66182",
-   "title": "Carine Niaye Domoraud, Directrice des PME de NSIA Banque CI : ‘’Comment financer durablement le développement des établissements privés’’",
-   "summary": "Carine Niaye Domoraud, Directrice des PME de NSIA Banque Côte d'Ivoire : Comment financer durablement le déve...",
-   "url": "https://www.sikafinance.com/marches/carine-niaye-domoraud-directrice-des-pme-de-nsia-banque-ci-comment-financer-durablement-le-developpement-des-etablissements-prives_66182",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T14:10:00Z",
-   "symbols": [
-    "NSBC"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66180",
-   "title": "Côte d’Ivoire : Orange et le WIC signent une convention pour mobiliser 250 millions FCFA par an en faveur des entrepreneures",
-   "summary": "Le groupe Orange et le Women's Investment Club (WIC) Côte d'Ivoire ont conclu, ce vendredi 4 décembre à Abidjan, ...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-orange-et-le-wic-signent-une-convention-pour-mobiliser-250-millions-fcfa-par-an-en-faveur-des-entrepreneures_66180",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T13:00:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 2
   }
  ]
 }
