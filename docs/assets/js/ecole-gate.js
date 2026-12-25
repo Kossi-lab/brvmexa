@@ -91,7 +91,7 @@
       : 'Les cours <b>BRVM Essentiel</b> sont <b>100 % gratuits</b>, mais réservés aux membres. <b>Avant de suivre le cours, créez votre compte BRVMexa</b> : c’est gratuit, sans engagement, et cela prend 30 secondes.';
     if (inv) lead = 'Cette leçon fait partie de la formation <b>BRVM Investisseur</b> (15 000 F CFA). <b>Créez d’abord votre compte BRVMexa</b> : le module 1 est offert, puis vous pourrez acheter la formation complète depuis votre compte.';
     var feats = inv ? ['3 modules, 10 leçons et 5 cours vidéo', 'Module 1 offert avec votre compte', 'Bonus : 1 mois de suivi offert', 'Formation complète : 15 000 F CFA'] : pro
-      ? ['24 cours vidéo en 6 modules', 'Bonus : 1 mois de suivi offert', 'Livre « Investir à la BRVM grâce à l’IA » offert (version numérique)', 'Achat unique : 22 000 F CFA']
+      ? ['26 cours vidéo en 7 modules', 'Bonus : 1 mois de suivi offert', 'Livre « Investir à la BRVM grâce à l’IA » offert (version numérique)', 'Achat unique : 22 000 F CFA']
       : ['3 modules, 10 leçons et 5 cours vidéo', 'Un test de validation à la fin de chaque module', 'Votre progression sauvegardée dans votre compte'];
     modal = document.createElement('div');
     modal.className = 'ep-modal' + (pro ? ' ep-modal--pro' : '');
@@ -139,7 +139,7 @@
       '<p class="ep-dlg-k">BRVM Masterclass · précommande</p>' +
       '<h2 id="ep-dlg-t">Réservez votre place dans la Masterclass</h2>' +
       '<p class="ep-dlg-l">Paiement unique de <b>22 000 F CFA</b>. Vos bonus arrivent <b>tout de suite par e-mail</b> : le livre numérique et votre accès au suivi WhatsApp. La formation s’ouvrira sur votre compte dès son lancement.</p>' +
-      '<ul class="ep-dlg-f ep-dlg-f--top"><li>' + I.chk + '24 cours vidéo en 6 modules, dès l’ouverture</li><li>' + I.chk + 'Bonus : 1 mois de suivi offert sur WhatsApp</li><li>' + I.chk + 'Livre « Investir à la BRVM grâce à l’IA » offert, en PDF</li></ul>' +
+      '<ul class="ep-dlg-f ep-dlg-f--top"><li>' + I.chk + '26 cours vidéo en 7 modules, dès l’ouverture</li><li>' + I.chk + 'Bonus : 1 mois de suivi offert sur WhatsApp</li><li>' + I.chk + 'Livre « Investir à la BRVM grâce à l’IA » offert, en PDF</li></ul>' +
       '<button type="button" class="btn ep-cta--gold ep-dlg-cta" data-ep-checkout="' + course + '">' + I.lock + '<span>Précommander · 22 000 F CFA</span></button>' +
       '<p class="ep-dlg-msg" data-ep-msg role="status" aria-live="polite"></p>' +
       '<p class="ep-dlg-s">Paiement sécurisé par SasPay : Mobile Money ou carte bancaire.</p>' +
