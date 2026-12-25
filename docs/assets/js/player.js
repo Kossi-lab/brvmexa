@@ -171,6 +171,8 @@
     } else bDone.hidden = true;
   }
 
+  var WA = 'https://wa.me/message/SEN6NVDIAREEM1';
+  function waBtn() { return '<a class="px-gate-wa" href="' + WA + '" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg><span>Discuter sur WhatsApp</span></a>'; }
   // ───────── Visiteur sans compte : aperçu verrouillé ─────────
   var memberUrl = function (login) { return '/membre/?retour=' + encodeURIComponent(location.pathname + location.hash) + (login ? '&mode=login' : '') + '#compte'; };
   var setBack = function () { try { localStorage.setItem('bx-ecole-back', Date.now() + '|' + location.pathname + location.hash); } catch (e) { /* stockage indisponible */ } };
@@ -190,7 +192,7 @@
         '<button type="button" class="px-gate-g" data-px-google><svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><span>Continuer avec Google</span></button>' +
         '<a class="px-gate-e" rel="nofollow" href="' + esc(memberUrl()) + '" data-px-back>' + ic('mail') + '<span>Créer mon compte avec mon e-mail</span></a>' +
         '<p class="px-gate-s">' + ic('shield') + 'Inscription gratuite en 30 secondes' + (C.paid ? '' : ' · aucun paiement demandé') + '</p>' +
-        '<p class="px-gate-in2">Déjà inscrit ? <a rel="nofollow" href="' + esc(memberUrl(true)) + '" data-px-back>Se connecter</a></p>' +
+        '<p class="px-gate-in2">Déjà inscrit ? <a rel="nofollow" href="' + esc(memberUrl(true)) + '" data-px-back>Se connecter</a></p>' + waBtn() +
       '</div>' +
       '<div class="px-gate-ctl" aria-hidden="true"><i>' + ic('play') + '</i><s><u></u></s><small>00:00 / ' + (l && l.pvideo ? '0' + l.pvideo.dur : l && l.video ? '03:30' : '04:00') + '</small></div>' +
     '</div>' +
@@ -226,7 +228,7 @@
         (closed ? '<button type="button" class="px-gate-g px-gate-buy px-gate-buy--' + C.id + ' is-soon" data-px-buy>' + ic('clock') + '<span>Bientôt disponible</span></button>'
           : '<button type="button" class="px-gate-g px-gate-buy px-gate-buy--' + C.id + '" data-px-buy>' + ic('lock') + '<span>Acheter la formation · ' + esc(C.priceLabel) + '</span></button>') +
         (free ? '<a class="px-gate-e" href="#' + free.lessons[0].slug + '">' + ic('play') + '<span>Commencer le module 1 offert</span></a>' : '') +
-        '<p class="px-gate-s">' + ic('shield') + (closed ? 'Vous serez prévenu par e-mail dès l’ouverture des inscriptions' : 'Paiement Mobile Money ou carte · accès débloqué sur votre compte') + '</p>' +
+        '<p class="px-gate-s">' + ic('shield') + (closed ? 'Vous serez prévenu par e-mail dès l’ouverture des inscriptions' : 'Paiement Mobile Money ou carte · accès débloqué sur votre compte') + '</p>' + waBtn() +
       '</div>' +
       '<div class="px-gate-ctl" aria-hidden="true"><i>' + ic('play') + '</i><s><u></u></s><small>00:00 / 04:00</small></div>' +
     '</div>' +
