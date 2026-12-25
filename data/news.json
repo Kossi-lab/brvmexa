@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T13:15:42.741Z",
+ "updatedAt": "2026-12-25T13:30:31.058Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -59,6 +59,32 @@
     "name": "Financial Afrik",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNUtwb1FrWXJGOHFhVS03Zi1reC1aR0VJaHIwQTFBUkdEUjl6Mjd2RzdmUm5qQ1hfeFFqVzRrVUJHZ0tZOW1CaXMwaHBvcGtVSE5WX2JCdjhyRlpqeG9aNnBXSmVIVEJtbTJmb2hGUEhRY1JoYlhRRUFBdDd1Rnd1Qnd1cml4VVRsUXFESjg3QnY2SG5mR1dicVdqbUdXTlJVMFE?oc=5",
     "title": "Sucrivoire : 9,72 milliards FCFA de pertes malgré le rebond de la production"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-wlw5cj",
+   "title": "Actualité de la valeur Coris Bank International sur le marché de la BRVM",
+   "summary": "La rédaction de BRVMexa fait le point sur les informations relatives au titre Coris Bank International coté à la Bourse régionale des valeurs mobilières.",
+   "body": [
+    "La valeur Coris Bank International, identifiée sous le mnémonique CBIBF, fait l'objet d'un suivi au sein de la Bourse régionale des valeurs mobilières (BRVM).",
+    "Cette note intervient dans un contexte de veille boursière pour les investisseurs s'intéressant aux mouvements et à la présence de cet établissement bancaire sur le marché financier régional en cette fin d'année 2026."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-wlw5cj",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-25T06:45:59.000Z",
+   "writtenAt": "2026-12-25T13:30:31.054Z",
+   "symbols": [
+    "CBIBF"
+   ],
+   "origin": {
+    "name": "Dabafinance",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
+    "title": "Coris Bank International (CBIBF) — BRVM"
    },
    "rewritten": true
   },
@@ -3731,30 +3757,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/le-benin-s-allie-a-ifc-pour-mettre-en-place-un-fonds-de-developpement-industriel-destine-a-mobiliser-les-capitaux-prives_66394",
     "title": "Le Bénin s'allie à IFC pour mettre en place un Fonds de développement industriel destiné à mobiliser les capitaux privés"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66393",
-   "title": "Libéria : La Chambre des représentants ratifie le contrat biométrique avec l'autrichien OeSD",
-   "summary": "Après un rejet initial en novembre, la Chambre des représentants libérienne a finalement validé un contrat de 52 millions USD avec la société OeSD pour la gestion du système d'identification biométrique national.",
-   "body": [
-    "Ce revirement parlementaire, acté jeudi dernier suite à une motion du député Jeremiah G. Sokan Sr., fait suite à un rejet prononcé le 18 novembre. À cette époque, les législateurs avaient dénoncé des irrégularités dans les procédures de passation des marchés, ainsi que des risques financiers et de souveraineté liés à cet accord signé le 30 avril 2026. Le dossier est désormais transmis au Sénat pour une ultime approbation.",
-    "Le contrat, d'une durée de 10 ans, prévoit un partage des revenus de 65 % pour l'entreprise autrichienne contre 35 % pour l'État. Des estimations parlementaires suggèrent une perte fiscale de 7,6 millions USD sur la décennie, en plus de frais opérationnels annuels de 4,5 millions USD. Cette décision intervient malgré les critiques du FMI et de la Banque mondiale, qui avaient mis en garde contre le coût élevé du projet et le transfert de données régaliennes à un acteur privé."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66393",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-16T11:03:00Z",
-   "writtenAt": "2026-12-16T11:15:27.186Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/liberia-rejetee-en-novembre-la-concession-biometrique-controversee-de-52-millions-usd-finalement-ratifiee-avec-lautrichien-oesd_66393",
-    "title": "Libéria : Rejetée en novembre, la concession biométrique controversée de 52 millions USD finalement ratifiée avec l’autrichien OeSD"
    },
    "rewritten": true
   }

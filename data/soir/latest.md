@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 25 décembre 2026
 
-> Script généré automatiquement le 2026-12-25 à 13:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (576 mots).
+> Script généré automatiquement le 2026-12-25 à 13:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (577 mots).
 
 ## 0:00 · Générique
 
@@ -38,8 +38,8 @@ Notre sujet principal ce soir : Sucrivoire : un troisième trimestre difficile m
 En effet, la société a vu sa perte nette se creuser davantage. Ce résultat décevant, qui intervient malgré une baisse des dotations, témoigne de difficultés structurelles pesant sur la rentabilité de l'opérateur sucrier.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Actualité de la valeur Coris Bank International sur le marché de la BRVM. La rédaction de BRVMexa fait le point sur les informations relatives au titre Coris Bank International coté à la Bourse régionale des valeurs mobilières.
 30 ans de la BRVM : la BAD exhorte à mobiliser l'épargne locale pour le développement. À l'occasion du trentième anniversaire de la BRVM, le président de la Banque africaine de développement souligne le rôle stratégique de l'épargne africaine dans la transformation économique du continent.
-Congo : le nouveau registre des sûretés mobilières facilite l'accès au crédit pour les PME. Le Congo a inauguré le Répertoire national des sûretés mobilières pour permettre aux PME d'utiliser leurs actifs mobiliers comme garanties bancaires.
 
 ## 3:15 · Le mot de la fin
 
