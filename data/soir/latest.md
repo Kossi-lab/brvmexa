@@ -1,7 +1,7 @@
-# BRVMexa Soir — jeudi 24 décembre 2026
+# BRVMexa Soir — vendredi 25 décembre 2026
 
-> Script généré automatiquement le 2026-12-25 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (480 mots).
+> Script généré automatiquement le 2026-12-25 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (576 mots).
 
 ## 0:00 · Générique
 
@@ -9,10 +9,10 @@
 
 ## 0:10 · Les titres
 
-Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 24 décembre 2026.
+Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 25 décembre 2026.
 Au programme ce soir : une BRVM en repli.
 Africa Global Logistics CI signe la meilleure performance du jour.
-Et dans l’actualité : 30 ans de la BRVM : la BAD exhorte à mobiliser l'épargne locale pour le développement.
+Et à la une : Sucrivoire : un troisième trimestre difficile malgré une croissance du chiffre d'affaires.
 
 ## 0:30 · La séance
 
@@ -33,13 +33,17 @@ La valeur la plus échangée du jour est Société Générale CI, avec 9 141 tit
 
 ## 2:00 · L’actualité du jour
 
-Dans l’actualité du jour :
+Notre sujet principal ce soir : Sucrivoire : un troisième trimestre difficile malgré une croissance du chiffre d'affaires.
+À fin septembre 2026, Sucrivoire affiche une perte nette en augmentation. Cette contre-performance, marquée par une pression sur les marges, efface les avancées réalisées durant le premier semestre.
+En effet, la société a vu sa perte nette se creuser davantage. Ce résultat décevant, qui intervient malgré une baisse des dotations, témoigne de difficultés structurelles pesant sur la rentabilité de l'opérateur sucrier.
+Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
+En bref :
 30 ans de la BRVM : la BAD exhorte à mobiliser l'épargne locale pour le développement. À l'occasion du trentième anniversaire de la BRVM, le président de la Banque africaine de développement souligne le rôle stratégique de l'épargne africaine dans la transformation économique du continent.
 Congo : le nouveau registre des sûretés mobilières facilite l'accès au crédit pour les PME. Le Congo a inauguré le Répertoire national des sûretés mobilières pour permettre aux PME d'utiliser leurs actifs mobiliers comme garanties bancaires.
 
 ## 3:15 · Le mot de la fin
 
-Le mot du jour : « capitalisation boursière ». C’est la valeur d’une société en bourse : le cours de l’action multiplié par le nombre d’actions. Elle change chaque jour avec le cours.
+Le mot du jour : « PER ». Le PER compare le prix d’une action au bénéfice qu’elle rapporte. Un PER de 10 signifie que l’on paie l’action dix fois le bénéfice annuel par action. Il se compare surtout entre sociétés d’un même secteur.
 
 ## 3:35 · BRVMexa, partout avec vous
 
