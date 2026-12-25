@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T11:00:30.401Z",
+ "updatedAt": "2026-12-25T11:15:31.126Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-8xnu2d",
+   "title": "Sucrivoire : un déficit de 9,72 milliards FCFA en dépit d'une hausse de la production",
+   "summary": "La société Sucrivoire affiche une perte financière de 9,72 milliards FCFA au titre de l'exercice 2026, malgré une augmentation de ses volumes de production.",
+   "body": [
+    "Le bilan financier de Sucrivoire pour l'année 2026 révèle un résultat négatif s'élevant à 9,72 milliards FCFA. Ce déficit survient dans un contexte où l'entreprise a pourtant réussi à accroître sa production de sucre.",
+    "Malgré ce redressement opérationnel sur le plan des volumes, la structure n'a pas réussi à équilibrer ses comptes, enregistrant ainsi une perte importante pour cet exercice."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-8xnu2d",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-25T11:04:11.000Z",
+   "writtenAt": "2026-12-25T11:15:31.122Z",
+   "symbols": [
+    "SCRC"
+   ],
+   "origin": {
+    "name": "Financial Afrik",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNUtwb1FrWXJGOHFhVS03Zi1reC1aR0VJaHIwQTFBUkdEUjl6Mjd2RzdmUm5qQ1hfeFFqVzRrVUJHZ0tZOW1CaXMwaHBvcGtVSE5WX2JCdjhyRlpqeG9aNnBXSmVIVEJtbTJmb2hGUEhRY1JoYlhRRUFBdDd1Rnd1Qnd1cml4VVRsUXFESjg3QnY2SG5mR1dicVdqbUdXTlJVMFE?oc=5",
+    "title": "Sucrivoire : 9,72 milliards FCFA de pertes malgré le rebond de la production"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-vxj6r3",
@@ -3729,33 +3755,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/liberia-rejetee-en-novembre-la-concession-biometrique-controversee-de-52-millions-usd-finalement-ratifiee-avec-lautrichien-oesd_66393",
     "title": "Libéria : Rejetée en novembre, la concession biométrique controversée de 52 millions USD finalement ratifiée avec l’autrichien OeSD"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66392",
-   "title": "SOLIBRA CI : Une croissance commerciale solide mais une rentabilité sous pression",
-   "summary": "Au troisième trimestre 2026, SOLIBRA enregistre une hausse de son chiffre d'affaires de 10,9 %, bien que ses bénéfices n'augmentent que de 2 % en raison d'une contraction des marges.",
-   "body": [
-    "Au terme des neuf premiers mois de l'année 2026, SOLIBRA affiche une activité robuste avec des volumes distribués en progression de 10,1 %, atteignant 5,21 millions d'hectolitres. Le chiffre d'affaires suit cette dynamique positive en s'établissant à 264,66 milliards FCFA, soit une hausse de 10,9 % par rapport à la même période l'an dernier.",
-    "Malgré ces performances commerciales, la progression des résultats reste plus modeste. Le résultat des activités ordinaires s'établit à 44,39 milliards FCFA et le résultat net à 33,22 milliards FCFA, marquant une hausse de 2 % dans les deux cas. Ce décalage avec la croissance du chiffre d'affaires entraîne une baisse des marges, la marge nette passant de 13,6 % à 12,6 % sur un an.",
-    "Sur le plan boursier, l'action SOLIBRA, cotée à 39 000 FCFA, maintient une tendance technique constructive tout en restant en dessous de son récent sommet de 44 600 FCFA. Avec un RSI à 52,63, le titre se trouve dans une phase d'équilibre, bien que les volumes d'échanges actuels incitent à une certaine vigilance de la part des investisseurs."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66392",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-16T10:50:00Z",
-   "writtenAt": "2026-12-16T11:15:36.300Z",
-   "symbols": [
-    "SLBC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/solibra-ci-le-dynamisme-commercial-ne-profite-pas-pleinement-aux-resultats-a-fin-septembre_66392",
-    "title": "SOLIBRA CI : Le dynamisme commercial ne profite pas pleinement aux résultats à fin septembre"
    },
    "rewritten": true
   }

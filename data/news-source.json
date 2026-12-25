@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-25T11:00:30.399Z",
+ "updatedAt": "2026-12-25T11:15:31.122Z",
  "items": [
+  {
+   "id": "gn-8xnu2d",
+   "title": "Sucrivoire : 9,72 milliards FCFA de pertes malgré le rebond de la production",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNUtwb1FrWXJGOHFhVS03Zi1reC1aR0VJaHIwQTFBUkdEUjl6Mjd2RzdmUm5qQ1hfeFFqVzRrVUJHZ0tZOW1CaXMwaHBvcGtVSE5WX2JCdjhyRlpqeG9aNnBXSmVIVEJtbTJmb2hGUEhRY1JoYlhRRUFBdDd1Rnd1Qnd1cml4VVRsUXFESjg3QnY2SG5mR1dicVdqbUdXTlJVMFE?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-25T11:04:11.000Z",
+   "symbols": [
+    "SCRC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-c25ulg",
    "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
@@ -4270,20 +4286,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-07T15:20:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66184",
-   "title": "Afrique : La BAD et le Qatar préparent un mécanisme de cofinancement pour soutenir les investissements",
-   "summary": "Le Groupe de la Banque africaine de développement (BAD) et le Fonds du Qatar pour le développement (QFFD) envisagent de...",
-   "url": "https://www.sikafinance.com/marches/afrique-la-bad-et-le-qatar-preparent-un-mecanisme-de-cofinancement-pour-soutenir-les-investissements_66184",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T14:52:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
