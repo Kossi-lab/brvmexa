@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T21:00:36.032Z",
+ "updatedAt": "2026-12-25T21:15:26.774Z",
  "items": [
   {
    "id": "gn-y258y6",
@@ -337,6 +337,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1bkqz72",
+   "title": "Saph Côte d'Ivoire (SPHC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVWZyMmlqQ1JyNjFwRnlINzU3WEp4VDh1Ykszano4RXU1TzJSa3RTaklKVWN1UTZDNllocVY4d05fcDNXdVN1M0pyWDE1RU9zS2xLSzN0UEtuZVE5RExzR1N5amN3QQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "SPHC"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-pfcddy",
@@ -4273,20 +4289,6 @@
    "symbols": [
     "CBIBF"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66187",
-   "title": "Électricité : Le Ghana réduit de 56% ses livraisons à la Côte d’Ivoire et suspend ses exportations vers 3 pays voisins",
-   "summary": "Le Ghana revoit à la baisse ses engagements énergétiques envers ses voisins ouest-africains. Face à la progression de l...",
-   "url": "https://www.sikafinance.com/marches/electricite-le-ghana-reduit-de-56-ses-livraisons-a-la-cote-divoire-et-suspend-ses-exportations-vers-3-pays-voisins_66187",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T15:23:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }
