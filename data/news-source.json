@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T14:00:27.229Z",
+ "updatedAt": "2026-12-26T14:15:21.185Z",
  "items": [
   {
    "id": "sika-66571",
@@ -32,22 +32,6 @@
    "tries": 1
   },
   {
-   "id": "gn-c25ulg",
-   "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWnZodnlzMzFOTjBpZDZnTGMwcTlQcndqaF9mbWlNN053QkRMRUlZMGtHUFVaM3Q2RGNQc3RjNzBXdk5VR2Y5OFgta0lidndUdGw5X3hMNUJKaXh1ejhtNkZkUXM1QQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-25T08:40:03.000Z",
-   "symbols": [
-    "NSBC"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
    "id": "gn-y258y6",
    "title": "BRVM : 30 ans d’existence célébrés sous le signe de la reconnaissance aux fondateurs et bâtisseurs",
    "summary": null,
@@ -60,38 +44,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-wlw5cj",
-   "title": "Coris Bank International (CBIBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-25T06:45:59.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-25T02:55:39.000Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "gn-vxj6r3",
@@ -369,17 +321,33 @@
    "tries": 0
   },
   {
-   "id": "gn-1gfad7o",
-   "title": "Sogb Côte d'Ivoire (SOGC) — BRVM",
+   "id": "gn-wlw5cj",
+   "title": "Coris Bank International (CBIBF) — BRVM",
    "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZUtjYXhXV041LTR6dVZsNkFvNzVIUXFtWlBibk55VUdnOV9OcEVSQzY3N1EzMGlhbEVJRFdBaUdPZ3dXLUpSUWppRXZZT1JTU29NeVJibE5XQU9UMkdLTWMyNEhzdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
    "image": null,
    "source": "Dabafinance",
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-24T08:00:00.000Z",
    "symbols": [
-    "SOGC"
+    "CBIBF"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-c25ulg",
+   "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWnZodnlzMzFOTjBpZDZnTGMwcTlQcndqaF9mbWlNN053QkRMRUlZMGtHUFVaM3Q2RGNQc3RjNzBXdk5VR2Y5OFgta0lidndUdGw5X3hMNUJKaXh1ejhtNkZkUXM1QQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "NSBC"
    ],
    "status": "new",
    "tries": 0
@@ -1763,6 +1731,22 @@
    "tries": 1
   },
   {
+   "id": "gn-27sa5h",
+   "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "BOABF"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
    "id": "gn-khm6q7",
    "title": "BICI Côte d'Ivoire (BICC) — BRVM",
    "summary": null,
@@ -1774,6 +1758,38 @@
    "publishedAt": "2026-12-18T08:00:00.000Z",
    "symbols": [
     "BICC"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-1gfad7o",
+   "title": "Sogb Côte d'Ivoire (SOGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZUtjYXhXV041LTR6dVZsNkFvNzVIUXFtWlBibk55VUdnOV9OcEVSQzY3N1EzMGlhbEVJRFdBaUdPZ3dXLUpSUWppRXZZT1JTU29NeVJibE5XQU9UMkdLTWMyNEhzdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "SOGC"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "ONTBF"
    ],
    "status": "new",
    "tries": 0
@@ -3495,6 +3511,20 @@
    "tries": 1
   },
   {
+   "id": "gn-15368yr",
+   "title": "UEMOA : ce que la BRVM Academy va changer pour les épargnants et les étudiants",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlpjaTAtYVdFVEp5a1otS2Z1TVFaLXAwei1KbjNxNXB1TDNUT0pwSjZlNlF2c05BRkkzLTdmSE9weGVyTEFuUFNqWXMtU1FPRVhVWVdLQWU2amktcDlxR0ZwY3ZBNjZXSkJCZmlkOWdjMVFEeEJLcXlYdm8yWEFqR0pQUHVSOEloRVJ6dmhCeERadWx4a3d3WWh1ZEtERmRiX0VhMGFhcTEwS2NQQVg4U1QtaUFSRmM?oc=5",
+   "image": null,
+   "source": "La Nouvelle Tribune",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T19:56:17.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "gn-g6m24u",
    "title": "BRVM Academy : La bourse s'ouvre à tous",
    "summary": null,
@@ -3718,20 +3748,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-09T08:07:10.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-15368yr",
-   "title": "UEMOA : ce que la BRVM Academy va changer pour les épargnants et les étudiants",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlpjaTAtYVdFVEp5a1otS2Z1TVFaLXAwei1KbjNxNXB1TDNUT0pwSjZlNlF2c05BRkkzLTdmSE9weGVyTEFuUFNqWXMtU1FPRVhVWVdLQWU2amktcDlxR0ZwY3ZBNjZXSkJCZmlkOWdjMVFEeEJLcXlYdm8yWEFqR0pQUHVSOEloRVJ6dmhCeERadWx4a3d3WWh1ZEtERmRiX0VhMGFhcTEwS2NQQVg4U1QtaUFSRmM?oc=5",
-   "image": null,
-   "source": "La Nouvelle Tribune",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4272,20 +4288,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-07T16:32:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66189",
-   "title": "Desert to Power : 205 millions USD mobilisés, mais le défi des 10 GW solaires reste entier",
-   "summary": "Dans le Sahel, le soleil ne manque pas. Les infrastructures, les financements et les capacités d'exécution, eux, demeur...",
-   "url": "https://www.sikafinance.com/marches/desert-to-power-205-millions-usd-mobilises-mais-le-defi-des-10-gw-solaires-reste-entier_66189",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T16:23:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
