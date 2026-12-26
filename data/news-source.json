@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T09:45:19.739Z",
+ "updatedAt": "2026-12-26T10:00:25.254Z",
  "items": [
   {
    "id": "gn-8xnu2d",
@@ -1731,6 +1731,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-khm6q7",
+   "title": "BICI Côte d'Ivoire (BICC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yRVJ2dDZLUmxnWnhVYzlCaWloTE1iTjE3c1lpSjdIYUJTX2lEV0RGbTZ6aFZRT1dfMXhHdDFZd1diblFBMVMyaWdGb2lSWGFnNEV0TGhoOFFOQVBXVUFtclN6eGc1dw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [
+    "BICC"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-1gfad7o",
@@ -3465,6 +3481,20 @@
    "tries": 1
   },
   {
+   "id": "gn-15368yr",
+   "title": "UEMOA : ce que la BRVM Academy va changer pour les épargnants et les étudiants",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlpjaTAtYVdFVEp5a1otS2Z1TVFaLXAwei1KbjNxNXB1TDNUT0pwSjZlNlF2c05BRkkzLTdmSE9weGVyTEFuUFNqWXMtU1FPRVhVWVdLQWU2amktcDlxR0ZwY3ZBNjZXSkJCZmlkOWdjMVFEeEJLcXlYdm8yWEFqR0pQUHVSOEloRVJ6dmhCeERadWx4a3d3WWh1ZEtERmRiX0VhMGFhcTEwS2NQQVg4U1QtaUFSRmM?oc=5",
+   "image": null,
+   "source": "La Nouvelle Tribune",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T19:56:17.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "gn-g6m24u",
    "title": "BRVM Academy : La bourse s'ouvre à tous",
    "summary": null,
@@ -3688,20 +3718,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-09T08:07:10.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-15368yr",
-   "title": "UEMOA : ce que la BRVM Academy va changer pour les épargnants et les étudiants",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlpjaTAtYVdFVEp5a1otS2Z1TVFaLXAwei1KbjNxNXB1TDNUT0pwSjZlNlF2c05BRkkzLTdmSE9weGVyTEFuUFNqWXMtU1FPRVhVWVdLQWU2amktcDlxR0ZwY3ZBNjZXSkJCZmlkOWdjMVFEeEJLcXlYdm8yWEFqR0pQUHVSOEloRVJ6dmhCeERadWx4a3d3WWh1ZEtERmRiX0VhMGFhcTEwS2NQQVg4U1QtaUFSRmM?oc=5",
-   "image": null,
-   "source": "La Nouvelle Tribune",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4273,20 +4289,6 @@
    "symbols": [
     "CBIBF"
    ],
-   "status": "new",
-   "tries": 0
-  },
-  {
-   "id": "gn-u8sf2t",
-   "title": "Point Boursier Hebdomadaire : La BRVM progresse de +7.76% soutenue par de fortes dynamiques",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY1hxTXdUNlBYQTJwd2lQVHpnakMxdE9pT2tjaVY1cnhHYWwydTdqUG5ZNWFVelVUTlV0M2RVUG9OQWREdmRLZ0tjZ2UxUUtlTXdzT18zNE1mbWFQNTBuVnNZdjZoQ0Fqb211Z0xkT1g0T1pXVXllT3ZGN1RNRjg4XzJtd0xZVzVZMHZPRzNjby1PRWkz?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-06T15:59:00.000Z",
-   "symbols": [],
    "status": "new",
    "tries": 0
   }
