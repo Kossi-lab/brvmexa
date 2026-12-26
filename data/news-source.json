@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-26T11:00:25.747Z",
+ "updatedAt": "2026-12-26T11:17:01.815Z",
  "items": [
+  {
+   "id": "sika-66571",
+   "title": "Air Côte d’Ivoire réceptionne deux Airbus et annonce la reprise de ses vols vers Casablanca et Johannesburg",
+   "summary": "Les deux A319, entrés dans la flotte le 24 décembre, portent à 16 le nombre d'appareils de la compagnie ivoirienne. Ce ...",
+   "url": "https://www.sikafinance.com/marches/air-cote-divoire-receptionne-deux-airbus-et-annonce-la-reprise-de-ses-vols-vers-casablanca-et-johannesburg_66571",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-26T11:00:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-8xnu2d",
    "title": "Sucrivoire : 9,72 milliards FCFA de pertes malgré le rebond de la production",
@@ -4275,22 +4289,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1ltcelr",
-   "title": "L'introduction en bourse de Coris Bank Bénin s'est clôturée en moins de deux heures, établissant un nouveau record à la BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORzdlTUZrWmtHUWdBQ0lSaTY3YWFKVzNqTDBqaGZjQW1rX0xhMGVuMTU1UG9SQ1RNTE4xT0FzSHY5SkFKdEpVWVFFeVY4NzdLMy1RclNZSnlaaUVsS0MzemVZdzJKVG1XcFhrTGVsLS1ZcXMyQTVtTGV2SEdFdkRRbmRmWm95UDZPckh1VmxnMzFyTlhUYXlzZURjNmNYQU9NSGY2cmVIMmExb3ZFaGs3RGl5TU1femdEZmNkc0NWLUg0QVgycDdMN05OTmxuU1lGa2kzOEkzOHpjN3hxWjRYV0xDVU9Cak1HbXJhWkJB?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-07T02:16:00.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "new",
-   "tries": 0
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T11:00:25.749Z",
+ "updatedAt": "2026-12-26T11:17:01.818Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66571",
+   "title": "Air Côte d'Ivoire renforce sa flotte et prépare de nouvelles dessertes",
+   "summary": "La compagnie aérienne a intégré deux A319 pour porter sa flotte à 16 appareils, préparant ainsi le retour de ses vols vers Casablanca et Johannesburg.",
+   "body": [
+    "À l'approche de son quinzième anniversaire, le transporteur aérien a pris livraison de deux Airbus A319 le 24 décembre 2026. Cette acquisition élève à seize le total des aéronefs composant sa flotte opérationnelle.",
+    "Ce développement matériel servira de support à un programme de vols élargi pour l'année 2027. La compagnie planifie notamment de relancer ses liaisons vers Johannesburg et Casablanca, renouant ainsi avec l'Afrique australe et l'Afrique du Nord.",
+    "Le plan de vol prévoit également le rétablissement des dessertes de N'Djamena et Freetown, ainsi que l'introduction de deux nouvelles destinations à Bangui et Praia. Par ailleurs, la société projette d'accroître ses fréquences régionales pour optimiser les correspondances depuis sa base d'Abidjan."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66571",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-26T11:00:00Z",
+   "writtenAt": "2026-12-26T11:17:01.812Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/air-cote-divoire-receptionne-deux-airbus-et-annonce-la-reprise-de-ses-vols-vers-casablanca-et-johannesburg_66571",
+    "title": "Air Côte d’Ivoire réceptionne deux Airbus et annonce la reprise de ses vols vers Casablanca et Johannesburg"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-y258y6",
@@ -3731,31 +3756,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-switch-metals-avance-sur-le-lithium-et-prepare-une-premiere-evaluation-du-tantale_66403",
     "title": "Côte d’Ivoire : Switch Metals avance sur le lithium et prépare une première évaluation du tantale"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66400",
-   "title": "Orange décuple la capacité de son réseau fibre optique Djoliba en Afrique de l'Ouest",
-   "summary": "Dès décembre 2026, le réseau transfrontalier Djoliba verra sa capacité passer de 400 Gbit/s à 2,4 Tbit/s, renforçant ainsi la résilience numérique de huit pays ouest-africains.",
-   "body": [
-    "Le groupe Orange a annoncé une montée en puissance significative de son infrastructure terrestre Djoliba. Lancé en janvier 2021, ce réseau de fibre optique de 12 000 kilomètres relie actuellement le Sénégal, la Côte d'Ivoire, le Mali, le Burkina Faso, la Guinée, le Libéria, le Ghana et le Nigéria. Cette augmentation de 500 % de la capacité vise à sécuriser les communications régionales et à mieux répondre aux besoins croissants des entreprises et des opérateurs.",
-    "Cette mise à niveau technologique, s'appuyant sur le système ASON, permet un réacheminement automatique du trafic en cas de défaillance des câbles sous-marins, comme ce fut le cas lors des incidents de 2024. Par ailleurs, Orange prévoit d'étendre la portée de son réseau à trois nouveaux pays dès 2027 : la Guinée-Bissau, la Sierra Leone et la République démocratique du Congo.",
-    "La robustesse du dispositif a été confirmée en juin 2026 lors d'un test technique entre Dakar et Bamako, atteignant un débit de 800 Gbit/s sur 1 400 kilomètres sans perte de signal. Avec cette initiative, l'opérateur entend consolider une infrastructure stratégique pour la transformation digitale du continent, tout en soutenant la croissance de ses activités dans la zone Afrique et Moyen-Orient."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66400",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-16T12:12:00Z",
-   "writtenAt": "2026-12-16T13:00:35.757Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/orange-multiplie-par-6-la-capacite-de-son-reseau-terrestre-djoliba-pour-renforcer-la-connectivite-en-afrique-de-louest_66400",
-    "title": "Orange multiplie par 6 la capacité de son réseau terrestre Djoliba pour renforcer la connectivité en Afrique de l’Ouest"
    },
    "rewritten": true
   }
