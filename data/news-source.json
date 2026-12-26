@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T19:00:22.248Z",
+ "updatedAt": "2026-12-26T19:15:24.001Z",
  "items": [
   {
    "id": "sika-66571",
@@ -44,6 +44,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-25T02:55:39.000Z",
+   "symbols": [
+    "ONTBF"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-vxj6r3",
@@ -205,22 +221,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1fn8wkf",
-   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T09:50:53.000Z",
-   "symbols": [
-    "STAC"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
    "id": "sika-66545",
    "title": "Inclusion financière : La CDC-CI renforce son soutien aux SFD avec une enveloppe de 7 milliards de FCFA",
    "summary": "La Caisse des Dépôts et Consignations de Côte d'Ivoire (CDC-CI) a procédé, ce mercredi 23 décembre 2026, à ...",
@@ -321,6 +321,22 @@
    "tries": 0
   },
   {
+   "id": "gn-1fn8wkf",
+   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "STAC"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
    "id": "gn-wlw5cj",
    "title": "Coris Bank International (CBIBF) — BRVM",
    "summary": null,
@@ -367,22 +383,6 @@
    ],
    "status": "skip",
    "tries": 1
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "gn-1gfad7o",
