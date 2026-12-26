@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T14:30:20.289Z",
+ "updatedAt": "2026-12-26T14:45:20.028Z",
  "items": [
   {
    "id": "sika-66571",
@@ -221,22 +221,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1fn8wkf",
-   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T09:50:53.000Z",
-   "symbols": [
-    "STAC"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
    "id": "sika-66545",
    "title": "Inclusion financière : La CDC-CI renforce son soutien aux SFD avec une enveloppe de 7 milliards de FCFA",
    "summary": "La Caisse des Dépôts et Consignations de Côte d'Ivoire (CDC-CI) a procédé, ce mercredi 23 décembre 2026, à ...",
@@ -332,6 +316,22 @@
    "publishedAt": "2026-12-24T08:00:00.000Z",
    "symbols": [
     "SPHC"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-1fn8wkf",
+   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "STAC"
    ],
    "status": "new",
    "tries": 0
