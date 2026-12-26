@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T07:15:42.497Z",
+ "updatedAt": "2026-12-26T07:30:40.708Z",
  "items": [
   {
    "id": "gn-8xnu2d",
@@ -34,6 +34,20 @@
    "tries": 0
   },
   {
+   "id": "gn-y258y6",
+   "title": "BRVM : 30 ans d’existence célébrés sous le signe de la reconnaissance aux fondateurs et bâtisseurs",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVkdDMVJMZEpfUVdFTzk5czc1MjFhVWYyeGVJbjRsYU1tTklHd2dxOHM3SjY3c2NGc3lKdUpmVEJWYmF1WlI5R2txaHFsYW5PTGhCVUNDYlBmZmNiT3Z2TGo2U2NYNGZJRjE2N3FrZ3Q2by1kaUFGbmstVlNRVlpEZ0NORHduR0laQmRKOVlTX1dzQUdQOGUyQzg4a25pdlJWWEFjZkxHMEFsZHp6RlNxMk4tX0lPS01ubGM5dzNad0lOamN0OHZpcG9TbDEyOTQ?oc=5",
+   "image": null,
+   "source": "Pressecotedivoire",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-25T07:25:52.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "gn-wlw5cj",
    "title": "Coris Bank International (CBIBF) — BRVM",
    "summary": null,
@@ -64,20 +78,6 @@
    ],
    "status": "new",
    "tries": 0
-  },
-  {
-   "id": "gn-y258y6",
-   "title": "BRVM : 30 ans d’existence célébrés sous le signe de la reconnaissance aux fondateurs et bâtisseurs",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVkdDMVJMZEpfUVdFTzk5czc1MjFhVWYyeGVJbjRsYU1tTklHd2dxOHM3SjY3c2NGc3lKdUpmVEJWYmF1WlI5R2txaHFsYW5PTGhCVUNDYlBmZmNiT3Z2TGo2U2NYNGZJRjE2N3FrZ3Q2by1kaUFGbmstVlNRVlpEZ0NORHduR0laQmRKOVlTX1dzQUdQOGUyQzg4a25pdlJWWEFjZkxHMEFsZHp6RlNxMk4tX0lPS01ubGM5dzNad0lOamN0OHZpcG9TbDEyOTQ?oc=5",
-   "image": null,
-   "source": "Pressecotedivoire",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-25T01:25:52.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
   },
   {
    "id": "gn-vxj6r3",
@@ -3465,20 +3465,6 @@
    "tries": 1
   },
   {
-   "id": "gn-15368yr",
-   "title": "UEMOA : ce que la BRVM Academy va changer pour les épargnants et les étudiants",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlpjaTAtYVdFVEp5a1otS2Z1TVFaLXAwei1KbjNxNXB1TDNUT0pwSjZlNlF2c05BRkkzLTdmSE9weGVyTEFuUFNqWXMtU1FPRVhVWVdLQWU2amktcDlxR0ZwY3ZBNjZXSkJCZmlkOWdjMVFEeEJLcXlYdm8yWEFqR0pQUHVSOEloRVJ6dmhCeERadWx4a3d3WWh1ZEtERmRiX0VhMGFhcTEwS2NQQVg4U1QtaUFSRmM?oc=5",
-   "image": null,
-   "source": "La Nouvelle Tribune",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T19:56:17.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-g6m24u",
    "title": "BRVM Academy : La bourse s'ouvre à tous",
    "summary": null,
@@ -3702,6 +3688,20 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-09T08:07:10.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-15368yr",
+   "title": "UEMOA : ce que la BRVM Academy va changer pour les épargnants et les étudiants",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlpjaTAtYVdFVEp5a1otS2Z1TVFaLXAwei1KbjNxNXB1TDNUT0pwSjZlNlF2c05BRkkzLTdmSE9weGVyTEFuUFNqWXMtU1FPRVhVWVdLQWU2amktcDlxR0ZwY3ZBNjZXSkJCZmlkOWdjMVFEeEJLcXlYdm8yWEFqR0pQUHVSOEloRVJ6dmhCeERadWx4a3d3WWh1ZEtERmRiX0VhMGFhcTEwS2NQQVg4U1QtaUFSRmM?oc=5",
+   "image": null,
+   "source": "La Nouvelle Tribune",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
