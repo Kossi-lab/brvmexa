@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T08:30:24.713Z",
+ "updatedAt": "2026-12-26T08:45:21.874Z",
  "items": [
   {
    "id": "gn-8xnu2d",
@@ -3465,20 +3465,6 @@
    "tries": 1
   },
   {
-   "id": "gn-15368yr",
-   "title": "UEMOA : ce que la BRVM Academy va changer pour les épargnants et les étudiants",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlpjaTAtYVdFVEp5a1otS2Z1TVFaLXAwei1KbjNxNXB1TDNUT0pwSjZlNlF2c05BRkkzLTdmSE9weGVyTEFuUFNqWXMtU1FPRVhVWVdLQWU2amktcDlxR0ZwY3ZBNjZXSkJCZmlkOWdjMVFEeEJLcXlYdm8yWEFqR0pQUHVSOEloRVJ6dmhCeERadWx4a3d3WWh1ZEtERmRiX0VhMGFhcTEwS2NQQVg4U1QtaUFSRmM?oc=5",
-   "image": null,
-   "source": "La Nouvelle Tribune",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T19:56:17.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-g6m24u",
    "title": "BRVM Academy : La bourse s'ouvre à tous",
    "summary": null,
@@ -3702,6 +3688,20 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-09T08:07:10.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-15368yr",
+   "title": "UEMOA : ce que la BRVM Academy va changer pour les épargnants et les étudiants",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlpjaTAtYVdFVEp5a1otS2Z1TVFaLXAwei1KbjNxNXB1TDNUT0pwSjZlNlF2c05BRkkzLTdmSE9weGVyTEFuUFNqWXMtU1FPRVhVWVdLQWU2amktcDlxR0ZwY3ZBNjZXSkJCZmlkOWdjMVFEeEJLcXlYdm8yWEFqR0pQUHVSOEloRVJ6dmhCeERadWx4a3d3WWh1ZEtERmRiX0VhMGFhcTEwS2NQQVg4U1QtaUFSRmM?oc=5",
+   "image": null,
+   "source": "La Nouvelle Tribune",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
