@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T18:45:20.987Z",
+ "updatedAt": "2026-12-27T19:00:42.674Z",
  "items": [
   {
    "id": "sika-66572",
@@ -760,6 +760,20 @@
    "tries": 1
   },
   {
+   "id": "gn-xspwmg",
+   "title": "Coris, Dangote, Managem… De Casablanca à Abidjan, quelles valeurs ont marqué les Bourses africaines en 2026 ?",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMWdVSVJiZTY0UUFnSHExWWRZSklGeWowcHI1YzZBd0NVNVI4QWhDTDVNdjAtRlZSMk8yVXV6Vmo4NVhnVEdUWVVpUEpKWTA0cFBwSnFBV0hybUZxSUdxelNFZUJXeWhHZnlOQUVtLTNpV2ZIVG4zYjZ4dGNiU0FEU1E4bXV5VWlsZVdCUkRLeVZyWmxQM2kyeENfcmhMaUVFZWJ5UHNQQ0Q4b09rOTlMUDJuOXlsc0VYaHZmMG1QTVlDUGE3LUZxcVpobWRpWHB0MzZUaEJzSWticHpSNEtJN2xOVkZ3MHpUZ05sUjJhQzA5SzRM?oc=5",
+   "image": null,
+   "source": "Jeune Afrique",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-22T16:00:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "sika-66505",
    "title": "BRVM : Orange CI soutient le marché dans une séance équilibrée",
    "summary": "La BRVM a renoué avec la hausse ce mardi 22 décembre, au terme d'une séance où acheteurs et vendeurs se sont pre...",
@@ -869,20 +883,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-22T08:54:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-xspwmg",
-   "title": "Coris, Dangote, Managem… De Casablanca à Abidjan, quelles valeurs ont marqué les Bourses africaines en 2026 ?",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMWdVSVJiZTY0UUFnSHExWWRZSklGeWowcHI1YzZBd0NVNVI4QWhDTDVNdjAtRlZSMk8yVXV6Vmo4NVhnVEdUWVVpUEpKWTA0cFBwSnFBV0hybUZxSUdxelNFZUJXeWhHZnlOQUVtLTNpV2ZIVG4zYjZ4dGNiU0FEU1E4bXV5VWlsZVdCUkRLeVZyWmxQM2kyeENfcmhMaUVFZWJ5UHNQQ0Q4b09rOTlMUDJuOXlsc0VYaHZmMG1QTVlDUGE3LUZxcVpobWRpWHB0MzZUaEJzSWticHpSNEtJN2xOVkZ3MHpUZ05sUjJhQzA5SzRM?oc=5",
-   "image": null,
-   "source": "Jeune Afrique",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-22T07:01:59.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -3525,20 +3525,6 @@
    "tries": 1
   },
   {
-   "id": "gn-g6m24u",
-   "title": "BRVM Academy : La bourse s'ouvre à tous",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vRlFTeE9pOV9NTm02dVdQRWtRQ3dWUzlXOGZ4bFFoTGZ0ZHlaaXN4U2lLU2NLMGlNcjBtMVRPY0h3R01GTEVHRS1IUmVwaXBlZ0I3ZWpoVmZVMV9t?oc=5",
-   "image": null,
-   "source": "Medi1 News",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T19:35:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "sika-66258",
    "title": "Transformation numérique en Côte d’Ivoire : Notre sélection des métiers les plus lucratifs",
    "summary": "Avec près de 60% d'Ivoiriens connectés à l'Internet mobile et une transformation numérique rapide qui modernise les foy...",
@@ -3734,6 +3720,20 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-09T09:15:40.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-g6m24u",
+   "title": "BRVM Academy : La bourse s'ouvre à tous",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vRlFTeE9pOV9NTm02dVdQRWtRQ3dWUzlXOGZ4bFFoTGZ0ZHlaaXN4U2lLU2NLMGlNcjBtMVRPY0h3R01GTEVHRS1IUmVwaXBlZ0I3ZWpoVmZVMV9t?oc=5",
+   "image": null,
+   "source": "Medi1 News",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
