@@ -1,0 +1,197 @@
+{
+ "source": "BRVM — Bulletin Officiel de la Cote n° 244 du mardi 22 décembre 2026, colonne « Dernier dividende payé » (montant net et date)",
+ "boc": "2026-12-22",
+ "net": true,
+ "splitAdjusted": true,
+ "note": "Montant net par action (FCFA) et date de paiement du dernier dividende, recopiés du bulletin officiel. Bridge Bank Group CI (BBGC) : aucun dividende indiqué.",
+ "items": {
+  "ABJC": {
+   "net": 201.52,
+   "date": "2026-09-30"
+  },
+  "BICB": {
+   "net": 254.6,
+   "date": "2026-07-31"
+  },
+  "BICC": {
+   "net": 1157.2,
+   "date": "2026-07-06"
+  },
+  "BNBC": {
+   "net": 150.0,
+   "date": "2023-07-24"
+  },
+  "BOAB": {
+   "net": 585.0,
+   "date": "2026-05-26"
+  },
+  "BOABF": {
+   "net": 397.0,
+   "date": "2026-04-23"
+  },
+  "BOAC": {
+   "net": 597.53,
+   "date": "2026-05-06"
+  },
+  "BOAM": {
+   "net": 305.04,
+   "date": "2026-06-03"
+  },
+  "BOAN": {
+   "net": 209.25,
+   "date": "2025-06-03"
+  },
+  "BOAS": {
+   "net": 450.0,
+   "date": "2026-06-01"
+  },
+  "CABC": {
+   "net": 152.02,
+   "date": "2026-06-01"
+  },
+  "CBIBF": {
+   "net": 900.0,
+   "date": "2026-06-19"
+  },
+  "CFAC": {
+   "net": 55.44,
+   "date": "2026-08-14"
+  },
+  "CIEC": {
+   "net": 205.92,
+   "date": "2026-07-28"
+  },
+  "ECOC": {
+   "net": 781.44,
+   "date": "2026-05-26"
+  },
+  "ETIT": {
+   "net": 0.92,
+   "date": "2026-06-30"
+  },
+  "FTSC": {
+   "net": 1726.56,
+   "date": "2025-09-30"
+  },
+  "LNBB": {
+   "net": 164.17,
+   "date": "2026-08-03"
+  },
+  "NEIC": {
+   "net": 140.4,
+   "date": "2026-09-10"
+  },
+  "NSBC": {
+   "net": 675.98,
+   "date": "2026-08-04"
+  },
+  "NTLC": {
+   "net": 369.6,
+   "date": "2026-09-07"
+  },
+  "ONTBF": {
+   "net": 145.32,
+   "date": "2026-06-15"
+  },
+  "ORAC": {
+   "net": 704.0,
+   "date": "2026-06-08"
+  },
+  "ORGT": {
+   "net": 59.52,
+   "date": "2020-07-17"
+  },
+  "PALC": {
+   "net": 441.04,
+   "date": "2026-06-29"
+  },
+  "PRSC": {
+   "net": 183.92,
+   "date": "2026-10-23"
+  },
+  "SAFC": {
+   "net": 23.04,
+   "date": "2011-07-29"
+  },
+  "SCRC": {
+   "net": 40.5,
+   "date": "2021-08-20"
+  },
+  "SDCC": {
+   "net": 462.0,
+   "date": "2026-09-16"
+  },
+  "SDSC": {
+   "net": 92.0,
+   "date": "2026-10-27"
+  },
+  "SEMC": {
+   "net": 14.0,
+   "date": "2021-12-28"
+  },
+  "SGBC": {
+   "net": 2298.75,
+   "date": "2026-08-24"
+  },
+  "SHEC": {
+   "net": 85.07,
+   "date": "2026-09-25"
+  },
+  "SIBC": {
+   "net": 374.0,
+   "date": "2026-07-31"
+  },
+  "SICC": {
+   "net": 1919.0,
+   "date": "2000-09-25"
+  },
+  "SIVC": {
+   "net": 63.0,
+   "date": "2017-09-29"
+  },
+  "SLBC": {
+   "net": 1871.76,
+   "date": "2026-07-30"
+  },
+  "SMBC": {
+   "net": 704.0,
+   "date": "2026-09-18"
+  },
+  "SNTS": {
+   "net": 174.0,
+   "date": "2026-05-26"
+  },
+  "SOGC": {
+   "net": 501.6,
+   "date": "2026-08-06"
+  },
+  "SPHC": {
+   "net": 430.32,
+   "date": "2026-08-28"
+  },
+  "STAC": {
+   "net": 66.15,
+   "date": "2022-07-18"
+  },
+  "STBC": {
+   "net": 1707.2,
+   "date": "2026-08-13"
+  },
+  "TTLC": {
+   "net": 139.77,
+   "date": "2026-08-31"
+  },
+  "TTLS": {
+   "net": 176.65,
+   "date": "2026-07-17"
+  },
+  "UNLC": {
+   "net": 1233.0,
+   "date": "2012-07-09"
+  },
+  "UNXC": {
+   "net": 60.75,
+   "date": "2022-07-29"
+  }
+ }
+}

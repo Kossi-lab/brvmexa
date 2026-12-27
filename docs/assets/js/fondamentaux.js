@@ -75,10 +75,35 @@
       buyBy: prevBusinessDay(nx.date), yield: price ? nx.amount / price : null, last: last, paid5: paid5 };
   }
 
+  // Dernier dividende officiel : Bulletin Officiel de la Cote de la BRVM (montant NET payé et date de paiement).
+  // Il fait foi pour le montant et la date ; l'historique (dividends.json) sert seulement à retrouver la date de détachement.
+  var addYears = function (d, k) { var y = Number(d.slice(0, 4)) + k; return (y + d.slice(4)).replace(/-02-29$/, '-02-28'); };
+  function officialDividend(boc, info, price, today) {
+    today = today || isoD(Date.now());
+    var t = Date.parse(today), year = Number(today.slice(0, 4));
+    var pay = boc.date, last = { d: pay, a: boc.net, pay: true };
+    var hist = (info && info.history ? info.history : []).slice().sort(function (a, b) { return a.d.localeCompare(b.d); });
+    var years = {};
+    hist.forEach(function (p) { var y = Number(p.d.slice(0, 4)); if (y >= year - 4 && y <= year) years[y] = 1; });
+    var py = Number(pay.slice(0, 4)); if (py >= year - 4 && py <= year) years[py] = 1;
+    var paid5 = Object.keys(years).length;
+    if (t - Date.parse(pay) > 395 * DAY) return { none: true, last: last, paid5: paid5, official: true }; // rien payé depuis plus d'un an : pas d'estimation
+    // Date de détachement de ce même versement (quelques jours avant le paiement), si l'historique la connaît
+    var ex = null;
+    hist.forEach(function (p) { var g = (Date.parse(pay) - Date.parse(p.d)) / DAY; if (g >= 0 && g <= 45) ex = p.d; });
+    var k = 1;
+    while (Date.parse(addYears(ex || pay, k)) < t - 30 * DAY) k++;
+    var nPay = tradingDay(addYears(pay, k)), nEx = ex ? tradingDay(addYears(ex, k)) : null;
+    var key = nEx || nPay;
+    return { date: key, exKnown: !!nEx, pay: nPay, amount: boc.net, due: Date.parse(key) < t, then: null,
+      days: Math.round((Date.parse(key) - t) / DAY), buyBy: nEx ? prevBusinessDay(nEx) : null,
+      yield: price ? boc.net / price : null, last: last, paid5: paid5, official: true };
+  }
+
   // ───────── Calcul des ratios ─────────
   // Dividende brut annuel de la fiche de l'action (dividends.json), habituel si le dernier versement est exceptionnel (audit A-14)
   function grossOf(info) { return !info || !info.annual ? null : info.exceptional && info.usual ? info.usual : info.annual; }
-  function analyse(q, f, dv) {
+  function analyse(q, f, dv, boc) {
     if (!f.netIncome) { // version gratuite : seuls le cours et la capitalisation sont calculables
       return { sym: q.symbol, name: q.shortName || q.name, fullName: q.name, page: stockUrl(q), sector: q.sector, country: q.countryName,
         price: q.close, change: q.change, year: f.year || null, f: f, cap: q.close && f.shares ? q.close * f.shares : null, locked: true };
@@ -92,8 +117,15 @@
     var caPrev = L > 0 ? f.revenue[L - 1] : null;
     var eps = L >= 0 ? f.eps[L] : null;
     if (eps == null && rn != null && f.shares) eps = rn * 1e6 / f.shares;
-    var gross = !!dv; // flux des dividendes disponible : même chiffre que la fiche de l'action
-    var div = gross ? grossOf(dv[q.symbol]) : L >= 0 ? f.dividend[L] : null;
+    var off = boc && boc[q.symbol]; // bulletin officiel chargé : il fait foi
+    var gross = !boc && !!dv; // sinon, flux des dividendes : même chiffre que la fiche de l'action
+    var recentOff = off && Date.now() - Date.parse(off.date) <= 395 * DAY; // payé depuis moins d'un an (+ 1 mois de marge)
+    var div = boc ? (recentOff ? off.net : null) : gross ? grossOf(dv[q.symbol]) : L >= 0 ? f.dividend[L] : null;
+    // Tableau sur 5 ans : le dividende du dernier exercice est celui du bulletin officiel (payé l'année suivante)
+    if (off && L >= 0 && Number(off.date.slice(0, 4)) === Number(f.years[L]) + 1) {
+      f = Object.assign({}, f, { dividend: f.dividend.slice() });
+      f.dividend[L] = off.net;
+    }
     var first = -1;
     for (var j = 0; j < L; j++) if (f.netIncome[j] != null) { first = j; break; }
     var span = L - first;
@@ -106,7 +138,7 @@
       per: eps > 0 && price ? price / eps : null,
       loss: rn != null && rn < 0,
       yield: div > 0 && price ? div / price : null,
-      div: div, gross: gross,
+      div: div, gross: gross, official: !!boc,
       payout: div > 0 && eps > 0 ? div / eps : null,
       margin: rn != null && ca > 0 ? rn / ca : null,
       grRev: ca > 0 && caPrev > 0 ? ca / caPrev - 1 : null,
@@ -163,32 +195,37 @@
   function divBlock(s) {
     var nd = s.nd;
     if (!nd) return ''; // calendrier des dividendes indisponible
-    var lastTxt = nd.last ? frDate(nd.last.d) : '—';
-    var lastHint = nd.last ? money(nd.last.a) + ' F brut par action' + (nd.last.ex ? ' · exercice ' + nd.last.ex : '') : '';
+    var off = !!nd.official, kind = off ? 'net' : 'brut';
+    var amt = function (v) { return off ? tidy(n2.format(v)) : money(v); }; // montants officiels : au centime près, comme au bulletin
+    var lastTxt = nd.last ? (off ? 'Payé le ' : '') + frDate(nd.last.d) : '—';
+    var lastHint = nd.last ? amt(nd.last.a) + ' F ' + kind + ' par action' + (off ? ' · bulletin officiel de la BRVM' : nd.last.ex ? ' · exercice ' + nd.last.ex : '') : '';
     var reg = card('Régularité', nd.paid5 + ' année' + (nd.paid5 > 1 ? 's' : '') + ' sur 5', 'Avec au moins un versement', nd.paid5 >= 4 ? 'up' : nd.paid5 <= 1 ? 'down' : '');
     var head = '<div class="fx-nd" aria-label="Prochain dividende"><div class="fx-nd-head"><h4>Prochain dividende</h4>' +
       '<span class="fx-chip ' + (nd.none ? 'flat' : nd.due ? 'warn' : 'up') + '">' + (nd.none ? 'Aucun versement prévu' : nd.due ? 'Annonce attendue' : 'Estimation') + '</span></div>';
-    if (nd.none) return head + '<div class="fx-cards fx-nd-cards">' + card('Prochain dividende', 'Non prévu', 'Aucun versement depuis plus de 18 mois') +
+    if (nd.none) return head + '<div class="fx-cards fx-nd-cards">' + card('Prochain dividende', 'Non prévu', off ? 'Aucun dividende payé depuis plus d’un an' : 'Aucun versement depuis plus de 18 mois') +
       card('Dernier versement', lastTxt, lastHint) + reg + '</div></div>';
     return head + '<div class="fx-cards fx-nd-cards">' +
-      card('Date de détachement estimée', (nd.due ? 'Vers le ' : '') + frDate(nd.date), nd.due ? 'Date habituelle passée : annonce imminente' : 'Dans ' + nd.days + ' jour' + (nd.days > 1 ? 's' : ''), nd.due ? 'up' : '') +
-      card('Achetez au plus tard le', nd.due ? 'Avant le détachement' : frDate(nd.buyBy), 'Il faut détenir l’action avant la date de détachement') +
-      card('Montant brut estimé', money(nd.amount) + ' F', 'Par action, avant impôt') +
+      card(off && !nd.exKnown ? 'Date de paiement estimée' : 'Date de détachement estimée', (nd.due ? 'Vers le ' : '') + frDate(nd.date), nd.due ? 'Date habituelle passée : annonce imminente' : 'Dans ' + nd.days + ' jour' + (nd.days > 1 ? 's' : ''), nd.due ? 'up' : '') +
+      card('Achetez au plus tard le', nd.due || !nd.buyBy ? 'Avant le détachement' : frDate(nd.buyBy), 'Il faut détenir l’action avant la date de détachement') +
+      card(off ? 'Montant net estimé' : 'Montant brut estimé', amt(nd.amount) + ' F', off ? 'Par action, après impôt (dernier montant officiel)' : 'Par action, avant impôt') +
       card('Rendement estimé', pctv(nd.yield), 'Au cours actuel', nd.yield >= 0.06 ? 'up' : '') +
       card('Dernier versement', lastTxt, lastHint) + reg + '</div>' +
       (nd.then ? '<p class="fx-nd-then">Puis un second versement estimé vers le ' + frDate(nd.then.date) + ' (environ ' + money(nd.then.amount) + ' F brut par action).</p>' : '') +
-      '<p class="fx-nd-note">Estimation d’après le calendrier des années précédentes : seule l’annonce officielle de la société fait foi (date exacte et montant). Montants bruts, avant impôt.</p></div>';
+      '<p class="fx-nd-note">' + (off ? 'Dernier dividende (montant net payé et date) : Bulletin Officiel de la Cote de la BRVM. Prochain versement estimé d’après ce calendrier : seule l’annonce officielle de la société fait foi.' : 'Estimation d’après le calendrier des années précédentes : seule l’annonce officielle de la société fait foi (date exacte et montant). Montants bruts, avant impôt.') + '</p></div>';
   }
 
   // Petites explications (icône « i » en haut à droite de chaque carte, au survol ou au toucher)
   var TIPS = [
+    [/^Date de paiement estimée/, 'Le jour où le dividende est versé sur votre compte, estimé d’après le dernier paiement officiel. La date de détachement, qui compte pour y avoir droit, tombe quelques jours avant et est annoncée par la société.'],
+    [/^Montant net estimé/, 'Montant que vous recevez par action, après l’impôt retenu à la source : c’est le dernier dividende net payé, tel que publié au bulletin officiel de la BRVM.'],
+    [/^Rendement net/, 'Dernier dividende net payé (bulletin officiel de la BRVM) divisé par le cours actuel : ce que l’action vous rapporte après impôt, en pourcentage de votre mise.'],
     [/^Date de détachement/, 'Le jour où le dividende se « détache » de l’action : à partir de cette date, un nouvel acheteur n’y a plus droit. Elle est estimée d’après les années précédentes ; la société annonce la date exacte quelques semaines avant.'],
     [/^Achetez au plus tard/, 'Dernière séance pour acheter l’action et toucher ce dividende. Si vous achetez le jour du détachement ou après, c’est le vendeur qui le recevra.'],
     [/^Montant brut/, 'Ce que la société versera pour chaque action détenue, avant l’impôt retenu à la source (son taux dépend du pays de la société). Estimé d’après le dernier versement.'],
     [/^Rendement estimé/, 'Ce que ce dividende vous rapporte par rapport au prix actuel de l’action. Exemple : 5 % = 5 000 F de dividende pour 100 000 F investis.'],
     [/^Dernier versement/, 'Le dernier dividende réellement payé par la société, avec l’exercice (l’année de bénéfices) auquel il correspond.'],
     [/^Régularité/, 'Nombre d’années, sur les 5 dernières, où la société a versé au moins un dividende. 5 sur 5 : un payeur fidèle.'],
-    [/^Prochain dividende/, 'La société n’a rien versé depuis plus de 18 mois : aucun versement n’est prévisible pour l’instant. À surveiller lors de ses prochains résultats.'],
+    [/^Prochain dividende/, 'La société n’a rien versé depuis plus d’un an : aucun versement n’est prévisible pour l’instant. À surveiller lors de ses prochains résultats.'],
     [/^BPA/, 'Bénéfice par action : la part du bénéfice annuel qui revient à chaque action. S’il progresse d’année en année, c’est bon signe.'],
     [/^PER/, 'Combien d’années de bénéfices il faut pour « rembourser » le prix de l’action. Plus il est bas, moins l’action est chère. Comparez-le à la médiane du secteur.'],
     [/^Rendement/, 'Dividende brut versé sur les 12 derniers mois divisé par le cours actuel (le même chiffre que sur la fiche de l’action) : le revenu annuel que l’action vous verse, en pourcentage de votre mise.'],
@@ -258,7 +295,7 @@
     var cards = [
       card('BPA ' + (s.year || ''), s.eps != null ? money(s.eps) + ' F' : '—', 'Bénéfice net ÷ nombre d’actions'),
       card('PER', s.loss ? 'n.s.' : mult(s.per), mPer ? 'Médiane du secteur : ' + mult(mPer) : 'Cours ÷ BPA', rel(s.per, mPer, true)),
-      card(s.gross || demo ? 'Rendement brut' : 'Rendement', pctv(s.yield), mYield ? 'Médiane du secteur : ' + pctv(mYield) : 'Dividende brut sur 12 mois ÷ cours', rel(s.yield, mYield, false)),
+      card(s.official ? 'Rendement net' : s.gross || demo ? 'Rendement brut' : 'Rendement', pctv(s.yield), mYield ? 'Médiane du secteur : ' + pctv(mYield) : s.official ? 'Dernier dividende net ÷ cours' : 'Dividende brut sur 12 mois ÷ cours', rel(s.yield, mYield, false)),
       card('Taux de distribution', pctv(s.payout), 'Dividende ÷ BPA', s.payout > 1 ? 'down' : ''),
       card('Marge nette', pctv(s.margin), 'Bénéfice ÷ ' + (bank ? 'PNB' : 'chiffre d’affaires'), s.margin < 0 ? 'down' : ''),
       card('Croissance du bénéfice', pctv(s.grNet, true), 'Sur un an', s.grNet != null ? (s.grNet >= 0 ? 'up' : 'down') : ''),
@@ -298,9 +335,9 @@
 
   function start(quotes, fund, member) {
     var items, rows, med, premium = false;
-    var compute = function (fd, dv) {
+    var compute = function (fd, dv, boc) {
       items = fd.items || {};
-      rows = (quotes.items || []).filter(function (q) { return items[q.symbol]; }).map(function (q) { return analyse(q, items[q.symbol], dv); });
+      rows = (quotes.items || []).filter(function (q) { return items[q.symbol]; }).map(function (q) { return analyse(q, items[q.symbol], dv, boc); });
       med = { per: {}, yield: {} };
       var sectors = {};
       rows.forEach(function (s) { (sectors[s.sector] = sectors[s.sector] || []).push(s); });
@@ -526,12 +563,17 @@
 
     // Membre Premium : les comptes détaillés sont lus dans la base protégée (refusés aux autres comptes)
     if (member && member.premium && window.BxMember) {
-      var divs = getJson(base + '/dividends.json?t=' + Math.floor(Date.now() / 600000)).catch(function () { return null; });
-      Promise.all([window.BxMember.data('fondamentaux'), divs]).then(function (res) {
-        var full = res[0], dv = res[1] && res[1].items ? res[1].items : null;
+      var tk = Math.floor(Date.now() / 600000);
+      var divs = getJson(base + '/dividends.json?t=' + tk).catch(function () { return null; });
+      var bocs = getJson(base + '/dividends_boc.json?t=' + tk).catch(function () { return null; });
+      Promise.all([window.BxMember.data('fondamentaux'), divs, bocs]).then(function (res) {
+        var full = res[0], dv = res[1] && res[1].items ? res[1].items : null, boc = res[2] && res[2].items ? res[2].items : null;
         premium = true;
-        compute(full, dv);
-        if (dv) rows.forEach(function (s) { s.nd = nextDividend(dv[s.sym], s.price); });
+        compute(full, dv, boc);
+        rows.forEach(function (s) {
+          if (boc) s.nd = boc[s.sym] ? officialDividend(boc[s.sym], dv && dv[s.sym], s.price) : { none: true, last: null, paid5: 0, official: true };
+          else if (dv) s.nd = nextDividend(dv[s.sym], s.price);
+        });
         promo.remove();
         drawHead();
         stats();
