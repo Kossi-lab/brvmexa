@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T13:15:25.759Z",
+ "updatedAt": "2026-12-27T13:30:22.183Z",
  "items": [
   {
    "id": "sika-66571",
@@ -44,6 +44,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-25T02:55:39.000Z",
+   "symbols": [
+    "ONTBF"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-vxj6r3",
@@ -412,22 +428,6 @@
    "publishedAt": "2026-12-24T08:00:00.000Z",
    "symbols": [
     "BBGC"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "Onatel Burkina Faso (ONTBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "ONTBF"
    ],
    "status": "new",
    "tries": 0
@@ -3725,20 +3725,6 @@
    "tries": 1
   },
   {
-   "id": "gn-ozv1wb",
-   "title": "Afrique de l'Ouest: La Bourse régionale des valeurs mobilières lance BRVM Academy",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zRGdJanJ5S3A0Q19qNEZOd1VQaFJ0VGNtY2RRZmlxQldEN3EzT1ozUkdQQk5kdWg0TWVQOFZhSkFpOW0wVENPbk1iQW1MUFZ2RE5lYjFYMHNHZEpfNUhr?oc=5",
-   "image": null,
-   "source": "allAfrica.fr",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T08:07:10.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-15368yr",
    "title": "UEMOA : ce que la BRVM Academy va changer pour les épargnants et les étudiants",
    "summary": null,
@@ -3764,6 +3750,20 @@
    "publishedAt": "2026-12-09T08:00:00.000Z",
    "symbols": [],
    "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "gn-ozv1wb",
+   "title": "Afrique de l'Ouest: La Bourse régionale des valeurs mobilières lance BRVM Academy",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zRGdJanJ5S3A0Q19qNEZOd1VQaFJ0VGNtY2RRZmlxQldEN3EzT1ozUkdQQk5kdWg0TWVQOFZhSkFpOW0wVENPbk1iQW1MUFZ2RE5lYjFYMHNHZEpfNUhr?oc=5",
+   "image": null,
+   "source": "allAfrica.fr",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T08:00:00.000Z",
+   "symbols": [],
+   "status": "done",
    "tries": 1
   },
   {
