@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-27T16:45:21.191Z",
+ "updatedAt": "2026-12-27T17:00:29.826Z",
  "items": [
+  {
+   "id": "sika-66572",
+   "title": "La BOAD victime d’une cyberattaque par rançongiciel et d’une fuite de données",
+   "summary": "La Banque ouest-africaine de développement (BOAD) a confirmé, le 26 décembre 2026, avoir identifié un incident de cyber...",
+   "url": "https://www.sikafinance.com/marches/la-boad-victime-dune-cyberattaque-par-rancongiciel-et-dune-fuite-de-donnees_66572",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-27T16:45:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66571",
    "title": "Air Côte d’Ivoire réceptionne deux Airbus et annonce la reprise de ses vols vers Casablanca et Johannesburg",
@@ -61,7 +75,7 @@
   },
   {
    "id": "sika-66563",
-   "title": "Congo : machines, stocks et créances désormais mobilisables pour faciliter l’accès des PME au crédit",
+   "title": "Congo : Machines, stocks et créances désormais mobilisables pour faciliter l’accès des PME au crédit",
    "summary": "En République du Congo, les petites et moyennes entreprises (PME) pourront désormais mobiliser leurs équipements, véhic...",
    "url": "https://www.sikafinance.com/marches/congo-machines-stocks-et-creances-desormais-mobilisables-pour-faciliter-lacces-des-pme-au-credit_66563",
    "image": null,
@@ -4274,20 +4288,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-07T17:03:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66190",
-   "title": "Smartphones en Afrique : La chute des ventes s’accélère de 7% à 40%, le crédit prend le relais",
-   "summary": "La dégradation s'accélère : après un repli de 7% au deuxième trimestre, la baisse est désormais près de six fois plus m...",
-   "url": "https://www.sikafinance.com/marches/smartphones-en-afrique-la-chute-des-ventes-saccelere-de-7-a-40-le-credit-prend-le-relais_66190",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T16:32:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

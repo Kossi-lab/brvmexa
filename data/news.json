@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T16:45:21.194Z",
+ "updatedAt": "2026-12-27T17:00:29.830Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66572",
+   "title": "La BOAD confrontée à une cyberattaque par rançongiciel et une fuite de données",
+   "summary": "La Banque ouest-africaine de développement a révélé le 26 décembre 2026 avoir subi une cyberattaque. L'institution a activé ses protocoles de sécurité pour protéger ses systèmes.",
+   "body": [
+    "La Banque ouest-africaine de développement (BOAD) a officiellement reconnu, le 26 décembre 2026, avoir été la cible d'un rançongiciel. Cette intrusion informatique a également entraîné la diffusion non autorisée de certaines informations sur des plateformes externes.",
+    "Face à cette situation, les équipes techniques de l'institution ont mis en place des mesures de protection immédiates et une surveillance accrue des infrastructures critiques. Des experts mènent actuellement des analyses approfondies pour identifier l'origine de l'attaque, tandis que les autorités compétentes ont été saisies du dossier. La banque recommande la prudence et invite ses partenaires à privilégier uniquement les communications officielles."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66572",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-27T16:45:00Z",
+   "writtenAt": "2026-12-27T17:00:29.826Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/la-boad-victime-dune-cyberattaque-par-rancongiciel-et-dune-fuite-de-donnees_66572",
+    "title": "La BOAD victime d’une cyberattaque par rançongiciel et d’une fuite de données"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66571",
@@ -3733,31 +3757,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/le-groupe-l-archer-investit-dans-ring-africa-pour-financer-les-start-ups-des-l-amorcage_66405",
     "title": "Le groupe L'Archer investit dans Ring Africa pour financer les start-ups dès l'amorçage"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66404",
-   "title": "Nigeria : Relance du projet gazier d'Olokola pour un investissement de 12 milliards USD",
-   "summary": "La NNPC et Renaissance Africa Energy s'associent pour réactiver le projet GNL d'Olokola, visant une décision finale d'investissement pour fin 2028.",
-   "body": [
-    "Le Nigeria redonne vie au projet de terminal de gaz naturel liquéfié (GNL) d'Olokola, situé dans le Sud-ouest du pays. La Nigerian National Petroleum Company Limited (NNPC) et Renaissance Africa Energy Company Limited ont officialisé ce partenariat par la signature d'un protocole d'accord à Lagos, le 15 décembre. Cet investissement, évalué entre 10 et 12 milliards de dollars (soit jusqu'à 7 114,7 milliards FCFA), doit aboutir à une décision finale d'investissement au quatrième trimestre 2028.",
-    "Initialement lancé en 2005 avec des majors pétrolières internationales, le projet avait été mis en sommeil suite au retrait des partenaires étrangers. Cette nouvelle dynamique s'inscrit dans la stratégie nationale « Décennie du gaz », qui ambitionne d'atteindre une production de 12 milliards de pieds cubes de gaz par jour d'ici 2030. L'infrastructure d'Olokola viendra compléter les capacités d'exportation actuelles du pays, portées par les installations de Nigeria LNG à Bonny.",
-    "En consolidant ses infrastructures, Abuja cherche à valoriser ses vastes réserves gazières pour soutenir l'industrie, la production d'électricité et les exportations. Le succès de cette initiative dépendra de la capacité des partenaires à confirmer leurs engagements financiers lors de l'échéance fixée en 2028, ouvrant ainsi la voie à la construction effective du terminal."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66404",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-16T14:53:00Z",
-   "writtenAt": "2026-12-16T15:00:59.626Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/nigeria-la-nnpc-relance-le-projet-gnl-d-olokola-de-12-milliards-usd-avec-renaissance-africa-energy_66404",
-    "title": "Nigeria : La NNPC relance le projet GNL d'Olokola de 12 milliards USD avec Renaissance Africa Energy"
    },
    "rewritten": true
   }
