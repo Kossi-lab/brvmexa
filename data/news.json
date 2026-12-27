@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T00:30:30.259Z",
+ "updatedAt": "2026-12-27T00:45:45.507Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -555,6 +555,32 @@
     "name": "AIP - Agence Ivoirienne de Presse",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVkVHRnNrWlZOVnhYeTFnb2VaZFMwNWlLX01NM2xRTW42RTJueE14R0hteUlDRDlFYkJTR1doRnNUeGkzOEJWbnpJUFVIR3MyRkRScnd2S1phRF9acEJLYXNleFVIOGJfRU1nb2dHd0VaMXMxT2VYcnBGN0VtNFdneVNqMWZWMFdTdkFCcFM1VmFIR1VhZDB0VmZhMHdYUTFlOF9SWmdwV2s5Ul9yOVUzVkdiWHhueTZOUllJZkNEdXNiRzJxNTdJNw?oc=5",
     "title": "Côte d’Ivoire – AIP/ Les 30 ans de la BRVM placés sous le signe de la souveraineté financière des États de l’UEMOA"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-pfcddy",
+   "title": "Actualités récentes concernant Bridge Bank Group sur la BRVM",
+   "summary": "La rédaction fait le point sur les informations relatives à l'établissement bancaire Bridge Bank Group (BBGC) coté sur le marché financier régional.",
+   "body": [
+    "La Bourse régionale des valeurs mobilières (BRVM) suit de près l'évolution de Bridge Bank Group (BBGC). Cette entité bancaire demeure un acteur suivi par les investisseurs au sein de la place boursière ouest-africaine.",
+    "En ce 24 décembre 2026, les données relatives à cette valeur sont disponibles pour les acteurs du marché souhaitant analyser la trajectoire de l'institution financière."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-pfcddy",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "writtenAt": "2026-12-27T00:45:45.504Z",
+   "symbols": [
+    "BBGC"
+   ],
+   "origin": {
+    "name": "Dabafinance",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
+    "title": "Bridge Bank Group (BBGC) — BRVM"
    },
    "rewritten": true
   },
@@ -3732,30 +3758,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/nigeria-la-nnpc-relance-le-projet-gnl-d-olokola-de-12-milliards-usd-avec-renaissance-africa-energy_66404",
     "title": "Nigeria : La NNPC relance le projet GNL d'Olokola de 12 milliards USD avec Renaissance Africa Energy"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66403",
-   "title": "Switch Metals confirme la présence de tantale et de niobium sur son projet minier à Issia",
-   "summary": "Le projet minier d'Issia en Côte d'Ivoire révèle des résultats prometteurs. Switch Metals prévoit d'évaluer ses ressources en tantale dès le début de l'année 2027.",
-   "body": [
-    "La société minière Switch Metals, cotée à Londres, a communiqué le 15 décembre de nouveaux résultats concernant ses activités d'exploration dans le sud-ouest ivoirien. Les forages menés sur le site d'Issia ont mis en évidence la présence de tantale et de niobium, en complément du lithium déjà identifié sur une étendue de 500 mètres.",
-    "Ce secteur, où la SODEMI a par le passé exploité du coltan, fait l'objet d'une stratégie de recherche ciblée. L'entreprise compte publier une première estimation des ressources en tantale au cours du premier trimestre 2027. Parallèlement, les campagnes de forage se poursuivront pour délimiter l'étendue des gisements de lithium, tandis que le potentiel en niobium reste à préciser."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66403",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-16T14:28:00Z",
-   "writtenAt": "2026-12-16T14:45:23.269Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-switch-metals-avance-sur-le-lithium-et-prepare-une-premiere-evaluation-du-tantale_66403",
-    "title": "Côte d’Ivoire : Switch Metals avance sur le lithium et prépare une première évaluation du tantale"
    },
    "rewritten": true
   }
