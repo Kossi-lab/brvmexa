@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T12:15:25.991Z",
+ "updatedAt": "2026-12-27T12:30:21.711Z",
  "items": [
   {
    "id": "sika-66571",
@@ -3725,20 +3725,6 @@
    "tries": 1
   },
   {
-   "id": "gn-ozv1wb",
-   "title": "Afrique de l'Ouest: La Bourse régionale des valeurs mobilières lance BRVM Academy",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zRGdJanJ5S3A0Q19qNEZOd1VQaFJ0VGNtY2RRZmlxQldEN3EzT1ozUkdQQk5kdWg0TWVQOFZhSkFpOW0wVENPbk1iQW1MUFZ2RE5lYjFYMHNHZEpfNUhr?oc=5",
-   "image": null,
-   "source": "allAfrica.fr",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T08:07:10.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-15368yr",
    "title": "UEMOA : ce que la BRVM Academy va changer pour les épargnants et les étudiants",
    "summary": null,
@@ -3764,6 +3750,20 @@
    "publishedAt": "2026-12-09T08:00:00.000Z",
    "symbols": [],
    "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "gn-ozv1wb",
+   "title": "Afrique de l'Ouest: La Bourse régionale des valeurs mobilières lance BRVM Academy",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zRGdJanJ5S3A0Q19qNEZOd1VQaFJ0VGNtY2RRZmlxQldEN3EzT1ozUkdQQk5kdWg0TWVQOFZhSkFpOW0wVENPbk1iQW1MUFZ2RE5lYjFYMHNHZEpfNUhr?oc=5",
+   "image": null,
+   "source": "allAfrica.fr",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T08:00:00.000Z",
+   "symbols": [],
+   "status": "done",
    "tries": 1
   },
   {
