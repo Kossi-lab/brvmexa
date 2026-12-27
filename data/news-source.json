@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T08:15:19.142Z",
+ "updatedAt": "2026-12-27T08:30:27.991Z",
  "items": [
   {
    "id": "sika-66571",
@@ -303,22 +303,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-27sa5h",
-   "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "BOABF"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "gn-1bkqz72",
@@ -3511,20 +3495,6 @@
    "tries": 1
   },
   {
-   "id": "gn-g6m24u",
-   "title": "BRVM Academy : La bourse s'ouvre à tous",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vRlFTeE9pOV9NTm02dVdQRWtRQ3dWUzlXOGZ4bFFoTGZ0ZHlaaXN4U2lLU2NLMGlNcjBtMVRPY0h3R01GTEVHRS1IUmVwaXBlZ0I3ZWpoVmZVMV9t?oc=5",
-   "image": null,
-   "source": "Medi1 News",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T19:35:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "sika-66258",
    "title": "Transformation numérique en Côte d’Ivoire : Notre sélection des métiers les plus lucratifs",
    "summary": "Avec près de 60% d'Ivoiriens connectés à l'Internet mobile et une transformation numérique rapide qui modernise les foy...",
@@ -3734,6 +3704,20 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-09T08:07:10.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-g6m24u",
+   "title": "BRVM Academy : La bourse s'ouvre à tous",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vRlFTeE9pOV9NTm02dVdQRWtRQ3dWUzlXOGZ4bFFoTGZ0ZHlaaXN4U2lLU2NLMGlNcjBtMVRPY0h3R01GTEVHRS1IUmVwaXBlZ0I3ZWpoVmZVMV9t?oc=5",
+   "image": null,
+   "source": "Medi1 News",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4291,6 +4275,20 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-u8sf2t",
+   "title": "Point Boursier Hebdomadaire : La BRVM progresse de +7.76% soutenue par de fortes dynamiques",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY1hxTXdUNlBYQTJwd2lQVHpnakMxdE9pT2tjaVY1cnhHYWwydTdqUG5ZNWFVelVUTlV0M2RVUG9OQWREdmRLZ0tjZ2UxUUtlTXdzT18zNE1mbWFQNTBuVnNZdjZoQ0Fqb211Z0xkT1g0T1pXVXllT3ZGN1RNRjg4XzJtd0xZVzVZMHZPRzNjby1PRWkz?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-06T15:59:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   }
  ]
 }
