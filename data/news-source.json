@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T22:30:21.284Z",
+ "updatedAt": "2026-12-27T22:46:53.807Z",
  "items": [
   {
    "id": "sika-66572",
@@ -335,6 +335,22 @@
    "tries": 0
   },
   {
+   "id": "gn-mfpk6q",
+   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "SGBC"
+   ],
+   "status": "skip",
+   "tries": 1
+  },
+  {
    "id": "gn-1fn8wkf",
    "title": "Setao Côte d'Ivoire (STAC) — BRVM",
    "summary": null,
@@ -365,6 +381,22 @@
    ],
    "status": "new",
    "tries": 0
+  },
+  {
+   "id": "gn-vyoglt",
+   "title": "CIE Côte d'Ivoire (CIEC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52QmFSNGNGUXZlQUlaOGFWckF0UkVKMzZZbkdCQjZJM0REang4LWFsRzkwal81VGt6bUR2OWlDcy1ZdlpZQS00R0ZQMDFVemlEdWFiZmh3bnh1SjdYMnpYQmdMaXE1QQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "CIEC"
+   ],
+   "status": "skip",
+   "tries": 1
   },
   {
    "id": "gn-c25ulg",
@@ -1806,22 +1838,6 @@
    "publishedAt": "2026-12-18T08:00:00.000Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-mfpk6q",
-   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [
-    "SGBC"
-   ],
-   "status": "skip",
    "tries": 1
   },
   {
@@ -4274,20 +4290,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-07T17:31:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66191",
-   "title": "Le Nigeria mise sur des allègements fiscaux pour réduire le coût de la vie et taxe les géants du numérique",
-   "summary": "Le Nigeria engage un nouveau virage dans sa politique fiscale, avec un double objectif : soulager les ménages confronté...",
-   "url": "https://www.sikafinance.com/marches/le-nigeria-mise-sur-des-allegements-fiscaux-pour-reduire-le-cout-de-la-vie-et-taxe-les-geants-du-numerique_66191",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T17:03:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
