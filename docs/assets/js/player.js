@@ -53,6 +53,8 @@
   var TOTAL = all.length + mods.length;
   var hasV = function (l) { return !!(l && (l.video || l.pvideo || l.vid)); };
   var closed = !!C.closed;
+  var NOMIN = C.id === 'masterclass';
+  var mn = function (l) { return NOMIN ? '' : ' · ' + l.min + ' min'; };
   var hasFree = mods.some(function (m) { return m.free; });
   var paidLabel = function () {
     var pm = mods.filter(function (m) { return !m.free; }).map(function (m) { return m.k + 1; });
@@ -132,7 +134,7 @@
       mods.forEach(function (m) {
         h0 += '<div class="px-mod is-guest"><div class="px-mod-h"><small>Module ' + (m.k + 1) + '</small><b>' + esc(m.title) + '</b><span>' + m.lessons.length + ' leçons · 1 test</span></div>';
         m.lessons.forEach(function (l) {
-          h0 += '<a class="px-row' + (cur && cur.t === 'l' && cur.l === l ? ' is-cur' : '') + '" href="#' + l.slug + '">' + tile(l) + '<span class="px-row-t"><b>' + l.n + '. ' + esc(l.title) + '</b><em>' + ic('lock') + (hasV(l) ? 'Vidéo' : 'Leçon') + ' · ' + l.min + ' min</em></span></a>';
+          h0 += '<a class="px-row' + (cur && cur.t === 'l' && cur.l === l ? ' is-cur' : '') + '" href="#' + l.slug + '">' + tile(l) + '<span class="px-row-t"><b>' + l.n + '. ' + esc(l.title) + '</b><em>' + ic('lock') + (hasV(l) ? 'Vidéo' : 'Leçon') + mn(l) + '</em></span></a>';
         });
         h0 += '<a class="px-row px-row--test' + (cur && cur.t === 't' && cur.k === m.k ? ' is-cur' : '') + '" href="#test-' + (m.k + 1) + '"><span class="px-tile px-tile--q"><i class="px-tile-bar"></i><b>Test<br>module ' + (m.k + 1) + '</b><em>' + ic('quiz') + '</em></span><span class="px-row-t"><b>Test du module ' + (m.k + 1) + '</b><em>' + ic('lock') + '10 questions · facultatif</em></span></a></div>';
       });
@@ -146,7 +148,7 @@
       var open = modOpen(m.k), pl = paidLock(m.k);
       h += '<div class="px-mod' + (open ? '' : ' is-locked') + (pl ? ' is-paid' : '') + '"><div class="px-mod-h"><small>Module ' + (m.k + 1) + (passed(m.k) ? ' · validé' : m.free && C.paid ? ' · offert' : pl ? ' · inclus dans la formation' : '') + '</small><b>' + esc(m.title) + '</b><span>' + m.lessons.length + ' leçons · 1 test</span>' + (open ? (passed(m.k) ? '<i class="px-mod-ok">' + ic('chk') + '</i>' : '') : '<i class="px-mod-lock">' + ic('lock') + '</i>') + '</div>';
       m.lessons.forEach(function (l) {
-        var st = done(l.slug) && !pl ? '<em class="is-ok">' + ic('chk') + 'Terminée</em>' : pl ? '<em class="is-paid">' + ic('lock') + (hasV(l) ? 'Vidéo' : 'Leçon') + ' · ' + l.min + ' min</em>' : open ? '<em>' + (hasV(l) ? 'Vidéo' : 'Leçon') + ' · ' + l.min + ' min</em>' : '<em>' + ic('lock') + 'Verrouillée</em>';
+        var st = done(l.slug) && !pl ? '<em class="is-ok">' + ic('chk') + 'Terminée</em>' : pl ? '<em class="is-paid">' + ic('lock') + (hasV(l) ? 'Vidéo' : 'Leçon') + mn(l) + '</em>' : open ? '<em>' + (hasV(l) ? 'Vidéo' : 'Leçon') + mn(l) + '</em>' : '<em>' + ic('lock') + 'Verrouillée</em>';
         h += '<a class="px-row' + (cur && cur.t === 'l' && cur.l === l ? ' is-cur' : '') + (open || pl ? '' : ' is-locked') + '" href="#' + l.slug + '">' + tile(l) + '<span class="px-row-t"><b>' + l.n + '. ' + esc(l.title) + '</b>' + st + '</span></a>';
       });
       var to = testOpen(m.k), bs = best(m.k);
@@ -199,7 +201,7 @@
     '<article class="px-doc">' +
       '<p class="px-k">' + esc(kick) + ' · ' + esc(m.title) + '</p>' +
       '<h1>' + (l ? l.n + '. ' : '') + esc(title) + '</h1>' +
-      (l ? '<ul class="px-chips"><li>' + ic(hasV(l) ? 'play' : 'doc') + (hasV(l) ? 'Cours vidéo + leçon écrite' : 'Leçon écrite illustrée') + '</li><li>' + ic('clock') + l.min + ' min</li><li>' + ic('target') + 'Leçon ' + l.n + ' sur ' + all.length + '</li>' + (l.vsoon ? '<li class="px-chip-soon">' + ic('play') + 'Vidéo bientôt disponible</li>' : '') + '</ul>' +
+      (l ? '<ul class="px-chips"><li>' + ic(hasV(l) ? 'play' : 'doc') + (hasV(l) ? 'Cours vidéo + leçon écrite' : 'Leçon écrite illustrée') + '</li>' + (NOMIN ? '' : '<li>' + ic('clock') + l.min + ' min</li>') + '<li>' + ic('target') + 'Leçon ' + l.n + ' sur ' + all.length + '</li>' + (l.vsoon ? '<li class="px-chip-soon">' + ic('play') + 'Vidéo bientôt disponible</li>' : '') + '</ul>' +
         '<p class="px-lead">' + l.lead + '</p>' +
         '<div class="px-obj"><b>Dans cette leçon, vous allez apprendre</b><ul>' + l.obj.map(function (o) { return '<li>' + ic('chk') + '<span>' + o + '</span></li>'; }).join('') + '</ul></div>'
         : '<p class="px-lead">10 questions, 2 points par bonne réponse, pour valider vos acquis. Il est facultatif : il ne bloque pas la suite du parcours.</p>') +
@@ -278,14 +280,14 @@
       ? '<div class="px-video px-video--own"><video data-px-pv controls playsinline preload="metadata" controlsList="nodownload noplaybackrate" disablePictureInPicture poster="' + esc(l.pvideo.poster) + '"></video><p class="px-pv-msg" data-px-pvmsg>' + ic('lock') + 'Chargement de la vidéo réservée aux membres de la formation…</p></div>'
       : l.video
       ? '<div class="px-video"><iframe src="https://www.youtube-nocookie.com/embed/' + esc(l.video) + '?rel=0&amp;modestbranding=1" title="' + esc(l.title) + ' : le cours en vidéo" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
-      : '<div class="px-cover"><div class="px-cover-in"><span class="px-cover-n">' + (l.n < 10 ? '0' : '') + l.n + '</span><p>Module ' + (m.k + 1) + ' · ' + esc(m.title) + '</p><h2>' + esc(l.title) + '</h2><span class="px-cover-m">' + ic('doc') + 'Leçon illustrée · ' + l.min + ' min de lecture</span>' + (l.vsoon ? '<span class="px-cover-m px-cover-soon">' + ic('play') + 'Vidéo bientôt disponible</span>' : '') + '</div></div>';
+      : '<div class="px-cover"><div class="px-cover-in"><span class="px-cover-n">' + (l.n < 10 ? '0' : '') + l.n + '</span><p>Module ' + (m.k + 1) + ' · ' + esc(m.title) + '</p><h2>' + esc(l.title) + '</h2><span class="px-cover-m">' + ic('doc') + 'Leçon illustrée' + (NOMIN ? '' : ' · ' + l.min + ' min de lecture') + '</span>' + (l.vsoon ? '<span class="px-cover-m px-cover-soon">' + ic('play') + 'Vidéo bientôt disponible</span>' : '') + '</div></div>';
     var i = seq.indexOf(cur), nx = seq[i + 1];
     var nxt = nx ? (nx.t === 'l' ? 'Leçon ' + nx.l.n + ' : ' + nx.l.title : 'Test du module ' + (nx.k + 1)) : '';
     main.innerHTML = '<div class="px-stage">' + media + '</div>' +
       '<article class="px-doc">' +
         '<p class="px-k">Module ' + (m.k + 1) + ' · ' + esc(m.title) + '</p>' +
         '<h1>' + l.n + '. ' + esc(l.title) + '</h1>' +
-        '<ul class="px-chips"><li>' + ic(hasV(l) ? 'play' : 'doc') + (hasV(l) ? 'Cours vidéo + leçon écrite' : 'Leçon écrite illustrée') + '</li><li>' + ic('clock') + l.min + ' min</li><li>' + ic('target') + 'Leçon ' + l.n + ' sur ' + all.length + '</li>' + (l.vsoon ? '<li class="px-chip-soon">' + ic('play') + 'Vidéo bientôt disponible</li>' : '') + '</ul>' +
+        '<ul class="px-chips"><li>' + ic(hasV(l) ? 'play' : 'doc') + (hasV(l) ? 'Cours vidéo + leçon écrite' : 'Leçon écrite illustrée') + '</li>' + (NOMIN ? '' : '<li>' + ic('clock') + l.min + ' min</li>') + '<li>' + ic('target') + 'Leçon ' + l.n + ' sur ' + all.length + '</li>' + (l.vsoon ? '<li class="px-chip-soon">' + ic('play') + 'Vidéo bientôt disponible</li>' : '') + '</ul>' +
         '<p class="px-lead">' + l.lead + '</p>' +
         '<div class="px-obj"><b>Dans cette leçon, vous allez apprendre</b><ul>' + l.obj.map(function (o) { return '<li>' + ic('chk') + '<span>' + o + '</span></li>'; }).join('') + '</ul></div>' +
         '<div class="entry px-text">' + (l.html || '<p class="px-loading"><span class="px-spin" aria-hidden="true"></span>Chargement de la leçon…</p>') + '</div>' +

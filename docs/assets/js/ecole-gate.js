@@ -1,4 +1,4 @@
-/* École de la Bourse : BRVM Essentiel est gratuit avec un compte BRVMexa ; BRVM Masterclass arrive bientôt.
+/* École de la Bourse : BRVM Essentiel est gratuit avec un compte BRVMexa ; BRVM Masterclass est disponible.
    Sans compte, un clic sur un cours floute la page et ouvre la fenêtre d’inscription. */
 (function () {
   'use strict';
@@ -82,12 +82,12 @@
     lastFocus = document.activeElement;
     setBack(back);
     var pro = kind === 'masterclass', inv = kind === 'investisseur';
-    var title = pro ? 'Inscrivez-vous pour réserver votre place' : 'Inscrivez-vous pour suivre ce cours';
+    var title = pro ? 'Inscrivez-vous pour suivre la Masterclass' : 'Inscrivez-vous pour suivre ce cours';
     if (inv) {
       title = 'Inscrivez-vous pour suivre cette leçon';
     }
     var lead = pro
-      ? 'BRVM Masterclass sera bientôt disponible au prix de <b>22 000 F CFA</b>. Pour y accéder, il faudra d’abord <b>créer votre compte BRVMexa</b>, puis acheter le programme depuis votre Espace membre. Inscrivez-vous dès maintenant : le <b>module 1 est offert</b> avec votre compte, et vous serez prévenu en priorité du lancement.'
+      ? 'BRVM Masterclass est disponible au prix de <b>22 000 F CFA</b>. Pour y accéder, <b>créez d’abord votre compte BRVMexa</b> : le <b>module 1 est offert</b> avec votre compte, puis vous pourrez acheter la formation complète depuis votre compte.'
       : 'Les cours <b>BRVM Essentiel</b> sont <b>100 % gratuits</b>, mais réservés aux membres. <b>Avant de suivre le cours, créez votre compte BRVMexa</b> : c’est gratuit, sans engagement, et cela prend 30 secondes.';
     if (inv) lead = 'Cette leçon fait partie de la formation <b>BRVM Investisseur</b> (15 000 F CFA). <b>Créez d’abord votre compte BRVMexa</b> : le module 1 est offert, puis vous pourrez acheter la formation complète depuis votre compte.';
     var feats = inv ? ['3 modules, 10 leçons et 10 cours vidéo', 'Module 1 offert avec votre compte', 'Bonus : 1 mois de suivi offert', 'Formation complète : 15 000 F CFA'] : pro
@@ -99,7 +99,7 @@
     modal.innerHTML = '<div class="ep-dlg" role="dialog" aria-modal="true" aria-labelledby="ep-dlg-t" tabindex="-1">' +
       (locked ? '' : '<button type="button" class="ep-x" aria-label="Fermer">×</button>') +
       '<div class="ep-dlg-ico">' + I.lock + '</div>' +
-      '<p class="ep-dlg-k">' + (pro ? 'BRVM Masterclass · bientôt disponible' : inv ? 'BRVM Investisseur · formation intermédiaire' : 'BRVM Essentiel · cours gratuit') + '</p>' +
+      '<p class="ep-dlg-k">' + (pro ? 'BRVM Masterclass · formation avancée' : inv ? 'BRVM Investisseur · formation intermédiaire' : 'BRVM Essentiel · cours gratuit') + '</p>' +
       '<h2 id="ep-dlg-t">' + title + '</h2>' +
       '<p class="ep-dlg-l">' + lead + '</p>' +
       '<ol class="ep-dlg-steps"><li><span>1</span>Créez votre compte</li><li><span>2</span>' + (pro ? 'Suivez le module 1 offert' : inv ? 'Suivez le module 1 offert' : 'Accédez au cours') + '</li><li><span>3</span>' + (pro ? 'Achetez et suivez la Masterclass' : inv ? 'Débloquez la formation complète' : 'Apprenez à votre rythme') + '</li></ol>' +
@@ -127,7 +127,7 @@
   }
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
 
-  // Fenêtre d’achat (membre connecté) : précommande BRVM Masterclass
+  // Fenêtre d’achat (membre connecté) : achat BRVM Masterclass
   function buyModal(course) {
     if (modal) modal.remove();
     lastFocus = document.activeElement;
@@ -136,11 +136,11 @@
     modal.innerHTML = '<div class="ep-dlg" role="dialog" aria-modal="true" aria-labelledby="ep-dlg-t" tabindex="-1">' +
       '<button type="button" class="ep-x" aria-label="Fermer">×</button>' +
       '<div class="ep-dlg-ico">' + I.lock + '</div>' +
-      '<p class="ep-dlg-k">BRVM Masterclass · précommande</p>' +
-      '<h2 id="ep-dlg-t">Réservez votre place dans la Masterclass</h2>' +
-      '<p class="ep-dlg-l">Paiement unique de <b>22 000 F CFA</b>. Vos bonus arrivent <b>tout de suite par e-mail</b> : le livre numérique et votre accès au suivi WhatsApp. La formation s’ouvrira sur votre compte dès son lancement.</p>' +
-      '<ul class="ep-dlg-f ep-dlg-f--top"><li>' + I.chk + '26 cours vidéo en 7 modules, dès l’ouverture</li><li>' + I.chk + 'Bonus : 1 mois de suivi offert sur WhatsApp</li><li>' + I.chk + 'Livre « Investir à la BRVM grâce à l’IA » offert, en PDF</li></ul>' +
-      '<button type="button" class="btn ep-cta--gold ep-dlg-cta" data-ep-checkout="' + course + '">' + I.lock + '<span>Précommander · 22 000 F CFA</span></button>' +
+      '<p class="ep-dlg-k">BRVM Masterclass · formation avancée</p>' +
+      '<h2 id="ep-dlg-t">Accédez à toute la Masterclass</h2>' +
+      '<p class="ep-dlg-l">Paiement unique de <b>22 000 F CFA</b>. Vos bonus arrivent <b>tout de suite par e-mail</b> : le livre numérique et votre accès au suivi WhatsApp. Les 26 cours vidéo sont accessibles tout de suite sur votre compte.</p>' +
+      '<ul class="ep-dlg-f ep-dlg-f--top"><li>' + I.chk + '26 cours vidéo en 7 modules, accessibles tout de suite</li><li>' + I.chk + 'Bonus : 1 mois de suivi offert sur WhatsApp</li><li>' + I.chk + 'Livre « Investir à la BRVM grâce à l’IA » offert, en PDF</li></ul>' +
+      '<button type="button" class="btn ep-cta--gold ep-dlg-cta" data-ep-checkout="' + course + '">' + I.lock + '<span>Acheter · 22 000 F CFA</span></button>' +
       '<p class="ep-dlg-msg" data-ep-msg role="status" aria-live="polite"></p>' +
       '<p class="ep-dlg-s">Paiement sécurisé par SasPay : Mobile Money ou carte bancaire.</p>' +
       '</div>';
@@ -153,7 +153,7 @@
         var msg = modal.querySelector('[data-ep-msg]');
         b.disabled = true; b.querySelector('span').textContent = 'Ouverture du paiement sécurisé…'; msg.textContent = '';
         window.BxPay.checkout(b.getAttribute('data-ep-checkout')).catch(function (err) {
-          b.disabled = false; b.querySelector('span').textContent = 'Précommander · 22 000 F CFA';
+          b.disabled = false; b.querySelector('span').textContent = 'Acheter · 22 000 F CFA';
           msg.textContent = err.message;
           if (err.owned) { close(); markOwned(['masterclass']); }
         });
@@ -251,7 +251,7 @@
         note('Vérification de votre paiement…', 'Ne fermez pas cette page, cela prend quelques secondes.', true);
         window.BxPay.verify(order, function (st, r) {
           window.BxPay.clean();
-          if (st === 'paid') { note('Paiement confirmé !', 'Merci ! Votre place dans <b>BRVM Masterclass</b> est réservée. Un e-mail vient de vous être envoyé avec votre livre numérique et votre accès au suivi WhatsApp.', true); window.BxPay.owned().then(markOwned); }
+          if (st === 'paid') { note('Paiement confirmé !', 'Merci ! Votre formation <b>BRVM Masterclass</b> est débloquée. Un e-mail vient de vous être envoyé avec votre livre numérique et votre accès au suivi WhatsApp.', true); window.BxPay.owned().then(markOwned); }
           else if (st === 'failed') note('Le paiement n’a pas abouti', 'Aucun montant n’a été validé. Vous pouvez réessayer quand vous voulez.', false);
           else note('Paiement en cours de confirmation', 'L’opérateur n’a pas encore confirmé votre paiement. Votre accès s’activera automatiquement : revenez sur cette page dans quelques minutes.', false);
         });
