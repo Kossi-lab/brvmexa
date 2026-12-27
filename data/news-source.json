@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T17:00:29.826Z",
+ "updatedAt": "2026-12-27T17:15:18.641Z",
  "items": [
   {
    "id": "sika-66572",
@@ -3525,20 +3525,6 @@
    "tries": 1
   },
   {
-   "id": "gn-g6m24u",
-   "title": "BRVM Academy : La bourse s'ouvre à tous",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vRlFTeE9pOV9NTm02dVdQRWtRQ3dWUzlXOGZ4bFFoTGZ0ZHlaaXN4U2lLU2NLMGlNcjBtMVRPY0h3R01GTEVHRS1IUmVwaXBlZ0I3ZWpoVmZVMV9t?oc=5",
-   "image": null,
-   "source": "Medi1 News",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T19:35:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "sika-66258",
    "title": "Transformation numérique en Côte d’Ivoire : Notre sélection des métiers les plus lucratifs",
    "summary": "Avec près de 60% d'Ivoiriens connectés à l'Internet mobile et une transformation numérique rapide qui modernise les foy...",
@@ -3734,6 +3720,20 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-09T09:15:40.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-g6m24u",
+   "title": "BRVM Academy : La bourse s'ouvre à tous",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vRlFTeE9pOV9NTm02dVdQRWtRQ3dWUzlXOGZ4bFFoTGZ0ZHlaaXN4U2lLU2NLMGlNcjBtMVRPY0h3R01GTEVHRS1IUmVwaXBlZ0I3ZWpoVmZVMV9t?oc=5",
+   "image": null,
+   "source": "Medi1 News",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
