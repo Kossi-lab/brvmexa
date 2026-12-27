@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T09:45:27.332Z",
+ "updatedAt": "2026-12-27T10:00:26.770Z",
  "items": [
   {
    "id": "sika-66571",
@@ -1513,20 +1513,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1q6ofng",
-   "title": "BRVM : la Bourse régionale affiche un marché de plus de 32 000 milliards FCFA 30 ans après sa création",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTGVJOWctSkdjdkstcDRIcXlwZjdxX0tSYmJWZkpoY1UtdWk3ZWFlUjN6SnNlcWozWGEyQTRxdlZ2Vk15dzBQa1BaeE5vQ3pyTkotcm5QaEw4a2RfT0JaeEdtanZReThjTFlKbjlUZ1JvM2RqamhJamtJU3MyWFY2M1N0ZFlQNFk4UHlqeHEzZEJBUDhNZk8zNWF0ZVBqaHBfWWRTQXl1emE5d3NCLUdhLVFoQ3dhbEF4VHc0Smo2d3BwcEJ1Q2hUQ3JBTVFlNTVMSC1EOFYwbTA?oc=5",
-   "image": null,
-   "source": "Abidjan.net News",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T17:57:49.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-uymiqt",
    "title": "La Bourse de Casablanca, la BRVM et la Bourse du Rwanda ouvrent la voie aux cotations simultanées",
    "summary": null,
@@ -1790,6 +1776,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-18T10:20:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1q6ofng",
+   "title": "BRVM : la Bourse régionale affiche un marché de plus de 32 000 milliards FCFA 30 ans après sa création",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTGVJOWctSkdjdkstcDRIcXlwZjdxX0tSYmJWZkpoY1UtdWk3ZWFlUjN6SnNlcWozWGEyQTRxdlZ2Vk15dzBQa1BaeE5vQ3pyTkotcm5QaEw4a2RfT0JaeEdtanZReThjTFlKbjlUZ1JvM2RqamhJamtJU3MyWFY2M1N0ZFlQNFk4UHlqeHEzZEJBUDhNZk8zNWF0ZVBqaHBfWWRTQXl1emE5d3NCLUdhLVFoQ3dhbEF4VHc0Smo2d3BwcEJ1Q2hUQ3JBTVFlNTVMSC1EOFYwbTA?oc=5",
+   "image": null,
+   "source": "Abidjan.net News",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
