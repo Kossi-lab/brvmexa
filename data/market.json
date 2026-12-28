@@ -1,50 +1,50 @@
 {
- "updatedAt": "2026-12-28T14:30:22.514Z",
+ "updatedAt": "2026-12-28T14:31:05.267Z",
  "sessionDate": "2026-12-28",
  "sessionTime": "14:15",
  "source": "brvm.org",
- "transactionsValue": 2008902181,
- "capitalisationActions": 18861614619965,
+ "transactionsValue": 2362401166,
+ "capitalisationActions": 18860739557155,
  "capitalisationBonds": 13570564348762,
  "advancing": 17,
- "declining": 22,
- "unchanged": 9,
- "totalVolume": 852328,
+ "declining": 21,
+ "unchanged": 10,
+ "totalVolume": 905564,
  "gainers": [
+  {
+   "symbol": "SDSC",
+   "shortName": "Africa Global Logistics CI",
+   "close": 2565,
+   "change": 6.88,
+   "volume": 16633
+  },
   {
    "symbol": "NEIC",
    "shortName": "NEI-CEDA CI",
    "close": 1700,
    "change": 6.25,
-   "volume": 518
+   "volume": 531
   },
   {
    "symbol": "CBIBF",
    "shortName": "Coris Bank International",
-   "close": 26500,
-   "change": 6,
-   "volume": 502
+   "close": 26490,
+   "change": 5.96,
+   "volume": 513
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 14495,
    "change": 5.8,
-   "volume": 1773
+   "volume": 1833
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
    "close": 37105,
    "change": 4.96,
-   "volume": 1213
-  },
-  {
-   "symbol": "SDSC",
-   "shortName": "Africa Global Logistics CI",
-   "close": 2515,
-   "change": 4.79,
-   "volume": 14896
+   "volume": 1247
   }
  ],
  "losers": [
@@ -72,9 +72,9 @@
   {
    "symbol": "BOAS",
    "shortName": "BOA Sénégal",
-   "close": 7640,
-   "change": -3.05,
-   "volume": 7287
+   "close": 7650,
+   "change": -2.92,
+   "volume": 7897
   },
   {
    "symbol": "FTSC",
@@ -86,39 +86,39 @@
  ],
  "mostActive": [
   {
+   "symbol": "BICB",
+   "shortName": "BIIC Bénin",
+   "close": 7000,
+   "change": -1.41,
+   "volume": 76066
+  },
+  {
    "symbol": "SNTS",
    "shortName": "Sonatel",
    "close": 3990,
    "change": -0.25,
-   "volume": 112448
-  },
-  {
-   "symbol": "BICB",
-   "shortName": "BIIC Bénin",
-   "close": 7050,
-   "change": -0.7,
-   "volume": 29773
+   "volume": 114371
   },
   {
    "symbol": "BOAN",
    "shortName": "BOA Niger",
    "close": 4700,
    "change": 4.44,
-   "volume": 35151
+   "volume": 35161
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
-   "close": 7175,
-   "change": -0.42,
-   "volume": 19512
+   "close": 7200,
+   "change": -0.07,
+   "volume": 19516
   },
   {
    "symbol": "BOAC",
    "shortName": "BOA Côte d’Ivoire",
    "close": 10950,
    "change": -0.45,
-   "volume": 9608
+   "volume": 9949
   }
  ]
 }
