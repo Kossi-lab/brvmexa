@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 28 décembre 2026
 
-> Script généré automatiquement le 2026-12-28 à 11:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (568 mots).
+> Script généré automatiquement le 2026-12-28 à 11:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (569 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 28 décembre 2026.
-Au programme ce soir : une BRVM en hausse, avec nettement plus de baisses que de hausses.
+Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
 Coris Bank International signe la meilleure performance du jour.
 Et à la une : BRVM : AGL CI affiche une belle résilience dans un marché en repli modéré.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en hausse de 0,4 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en hausse de 0,7 %.
-Sur l’ensemble de la séance, 9 actions ont progressé, 23 ont reculé et 16 sont restées stables.
-Côté activité, environ 509 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 1,1 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,2 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en hausse de 0,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,08 %, et le BRVM Prestige en hausse de 0,3 %.
+Sur l’ensemble de la séance, 13 actions ont progressé, 26 ont reculé et 9 sont restées stables.
+Côté activité, environ 623 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 0,5 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,1 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Coris Bank International gagne 6,0 % à 26 500 francs CFA.
 Suivent Société Générale CI, en hausse de 4,5 %, et BICI Côte d’Ivoire, en hausse de 4,3 %.
-En bas du tableau, SETAO CI cède 7,4 %, CFAO Motors CI 6,8 % et Erium CI 6,7 %.
-La valeur la plus échangée du jour est Sonatel, avec 43 412 titres, à 3 995 francs CFA, en baisse de 0,1 %.
+En bas du tableau, SETAO CI cède 7,4 %, Onatel Burkina Faso 7,4 % et CFAO Motors CI 6,8 %.
+La valeur la plus échangée du jour est Sonatel, avec 46 506 titres, à 3 995 francs CFA, en baisse de 0,1 %.
 À noter aussi : BOA Niger, très échangée, recule de 6,7 %.
 
 ## 2:00 · L’actualité du jour
