@@ -1,6 +1,34 @@
 {
- "updatedAt": "2026-12-28T12:00:36.686Z",
+ "updatedAt": "2026-12-28T12:15:37.677Z",
  "items": [
+  {
+   "id": "sika-66587",
+   "title": "Togo : Malgré les turbulences économiques mondiales, Lomé maintient sa croissance économique à plus de 6%",
+   "summary": "Dans un environnement économique international marqué par les tensions géopolitiques et les incertitudes sur les marché...",
+   "url": "https://www.sikafinance.com/marches/togo-malgre-les-turbulences-economiques-mondiales-lome-maintient-sa-croissance-economique-a-plus-de-6_66587",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T12:08:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66586",
+   "title": "Nigeria : Les datacenters passés au crible avant l’échéance de janvier 2027 sur l’hébergement local des données de paiement",
+   "summary": "En cette fin d'année 2026 à Lagos, la Banque centrale du Nigeria (CBN), épaulée par l'Agence nationale de développement...",
+   "url": "https://www.sikafinance.com/marches/nigeria-les-datacenters-passes-au-crible-avant-lecheance-de-janvier-2027-sur-lhebergement-local-des-donnees-de-paiement_66586",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T11:04:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66585",
    "title": "RDC : 475 millions USD pour relancer deux mines de cuivre et de cobalt avec l'appui de Washington",
@@ -4263,34 +4291,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-08T11:08:35.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66210",
-   "title": "Nigéria : La BAD entend structurer la filière tomate et soutenir 30 000 producteurs",
-   "summary": "La Banque africaine de développement (BAD) renforce son engagement en faveur de la transformation agricole au Nigéria. ...",
-   "url": "https://www.sikafinance.com/marches/nigeria-la-bad-entend-structurer-la-filiere-tomate-et-soutenir-30-000-producteurs_66210",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T10:45:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66208",
-   "title": "Dangote accélère sa conquête du marché africain avec plus de 410 000 barils/jour de carburant exportés en novembre",
-   "summary": "L'Afrique de l'Ouest tient peut-être avec la raffinerie de Dangote un instrument majeur de recomposition de son marché ...",
-   "url": "https://www.sikafinance.com/marches/dangote-accelere-sa-conquete-du-marche-africain-avec-plus-de-410-000-barilsjour-de-carburant-exportes-en-novembre_66208",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-12-08T10:31:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

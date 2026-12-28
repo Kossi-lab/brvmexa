@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T12:00:36.688Z",
+ "updatedAt": "2026-12-28T12:15:37.679Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,55 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66587",
+   "title": "Le Togo maintient une croissance robuste malgré un contexte économique mondial incertain",
+   "summary": "Malgré les tensions internationales et la hausse des cours du pétrole, l'économie togolaise affiche une progression solide en 2026, soutenue par des mesures gouvernementales de protection du pouvoir d'achat.",
+   "body": [
+    "En 2026, le Togo a démontré une résilience notable face aux turbulences mondiales, avec une croissance économique estimée entre 6% et 6,3%. Bien que la hausse de 32% des prix du pétrole ait pesé sur les finances publiques, provoquant un déficit budgétaire de 3,4% du PIB, les autorités ont privilégié le soutien aux ménages via des subventions aux carburants. L'inflation, maîtrisée à 1,3% en novembre, reste largement sous le seuil de 3% fixé par l'UEMOA.",
+    "Pour 2027, le budget de l'État est arrêté à 2 684,1 milliards de FCFA, avec pour objectif de ramener le déficit public à 3% du PIB. Cette stratégie s'articule autour de la feuille de route 2026-2031, incluant 855,2 milliards de FCFA pour des programmes prioritaires et un soutien de 60,9 milliards aux collectivités territoriales. Parallèlement, le pays poursuit ses efforts d'électrification rurale et mise sur le dynamisme du Port autonome de Lomé, qui a traité 2,4 millions d'EVP en 2025, pour consolider son rôle de hub logistique régional."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66587",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T12:08:00Z",
+   "writtenAt": "2026-12-28T12:15:28.940Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/togo-malgre-les-turbulences-economiques-mondiales-lome-maintient-sa-croissance-economique-a-plus-de-6_66587",
+    "title": "Togo : Malgré les turbulences économiques mondiales, Lomé maintient sa croissance économique à plus de 6%"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66586",
+   "title": "Nigeria : Contrôle des datacenters avant l'obligation d'hébergement local des données",
+   "summary": "À l'approche de l'échéance du 1er janvier 2027, les autorités nigérianes inspectent les infrastructures numériques pour garantir la souveraineté des données de paiement et sécuriser les transactions financières nationales.",
+   "body": [
+    "Depuis le 22 décembre 2026, la Banque centrale du Nigeria, accompagnée de la NITDA et du NIBSS, mène des audits dans les centres de données du pays. Cette initiative prépare le secteur financier à la directive du 1er janvier 2027, qui imposera aux banques et fintechs de traiter et stocker l'intégralité de leurs données de paiement sur le territoire national afin de limiter la dépendance aux infrastructures étrangères.",
+    "Les inspections ont notamment porté sur les installations d'acteurs majeurs comme Digital Realty, Equinix, 21st Century Technologies et MTN. Si les capacités d'hébergement à Lagos semblent suffisantes, le régulateur reste vigilant : une enquête d'octobre 2026 indiquait que, malgré une volonté de mise en conformité, seule une minorité d'institutions avait réellement entamé le processus de migration de leurs données.",
+    "Face aux risques systémiques liés à une éventuelle interruption des services, les autorités exigent également la mise en place de serveurs de secours en dehors de Lagos, notamment à Abuja ou Kano. Cette stratégie de résilience numérique fait suite aux perturbations des câbles sous-marins survenues en mars 2024, soulignant l'importance pour le Nigeria de sécuriser ses paiements contre les aléas géopolitiques et techniques."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66586",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T11:04:00Z",
+   "writtenAt": "2026-12-28T12:15:37.677Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/nigeria-les-datacenters-passes-au-crible-avant-lecheance-de-janvier-2027-sur-lhebergement-local-des-donnees-de-paiement_66586",
+    "title": "Nigeria : Les datacenters passés au crible avant l’échéance de janvier 2027 sur l’hébergement local des données de paiement"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66585",
@@ -3708,54 +3757,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-d-ivoire-une-centrale-a-biomasse-de-coton-de-25-mw-projetee-a-boundiali_66424",
     "title": "Côte d'Ivoire : Une centrale à biomasse de coton de 25 MW projetée à Boundiali"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66422",
-   "title": "Sénégal : L'État s'associe à l'IFC pour lancer le projet solaire Sunu Jant de 150 MW",
-   "summary": "Le Sénégal a officialisé un partenariat avec la Société Financière Internationale pour développer une centrale solaire photovoltaïque de 150 MW, pilier de la stratégie énergétique nationale à l'horizon 2029.",
-   "body": [
-    "Le 16 décembre 2026, le ministre de l'Énergie et du Pétrole, Dr El Hadji Abdourahmane Diouf, a acté la signature d'un mandat de conseil avec la Société Financière Internationale (IFC). Ce partenariat porte sur le projet « Sunu Jant », une infrastructure solaire de 150 MW visant à soutenir la transition énergétique du pays. Ce programme s'inscrit dans la Vision Sénégal 2050 et la politique énergétique 2025-2029, avec l'objectif de porter la part des renouvelables à 40 % du mix électrique d'ici 2030.",
-    "Cette initiative s'appuie sur le modèle du programme Scaling Solar de 2018. Parallèlement, le Sénégal poursuit ses efforts d'électrification, le taux d'accès national ayant progressé de 76 % en 2019 à 86,2 % en 2024. Grâce à un investissement de 855 milliards de FCfa réparti sur 53 projets, le gouvernement ambitionne d'atteindre une couverture universelle d'ici 2029, tout en diversifiant ses sources d'énergie malgré le début de l'exploitation pétrolière et gazière en juin 2024."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66422",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-17T09:35:00Z",
-   "writtenAt": "2026-12-17T10:00:41.955Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/senegal-un-partenariat-noue-avec-ifc-pour-la-realisation-dune-infrastructure-solaire-photovolta%C3%AFque-de-150-mw_66422",
-    "title": "Sénégal : Un partenariat noué avec IFC pour la réalisation d’une infrastructure solaire photovoltaïque de 150 MW"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66421",
-   "title": "Nigeria : La BAD débloque 400 millions USD pour l'électrification rurale",
-   "summary": "La Banque africaine de développement a approuvé un financement de 400 millions de dollars pour améliorer l'accès à l'électricité de 7,5 millions de Nigérians via le programme « Desert to Power ».",
-   "body": [
-    "Le 15 décembre dernier, le conseil d'administration de la Banque africaine de développement (BAD) a validé un prêt de 400 millions de dollars, équivalent à 237 milliards FCFA, destiné à renforcer l'infrastructure électrique au Nigeria. Ce projet, première étape de l'initiative « Desert to Power », cible prioritairement les zones mal desservies pour soutenir les ménages, les PME et les services publics essentiels comme les hôpitaux et les universités.",
-    "Au-delà de l'aide directe, le programme ambitionne de mobiliser 450 millions de dollars additionnels auprès d'investisseurs privés. L'objectif est de déployer des solutions solaires décentralisées et des mini-réseaux pour réduire la dépendance aux générateurs thermiques. Cette stratégie devrait permettre la création de 350 000 emplois et favoriser l'accès à l'énergie pour 86 millions de personnes actuellement privées de réseau fiable."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66421",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-17T08:56:00Z",
-   "writtenAt": "2026-12-17T09:15:35.123Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/nigeria-la-bad-mobilise-400-millions-usd-pour-electrifier-7-5-millions-de-personnes_66421",
-    "title": "Nigeria : La BAD mobilise 400 millions USD pour électrifier 7,5 millions de personnes"
    },
    "rewritten": true
   }
