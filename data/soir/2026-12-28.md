@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 28 décembre 2026
 
-> Script généré automatiquement le 2026-12-28 à 12:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (565 mots).
+> Script généré automatiquement le 2026-12-28 à 12:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (564 mots).
 
 ## 0:00 · Générique
 
@@ -17,11 +17,11 @@ Et à la une : BRVM : AGL CI affiche une belle résilience dans un marché en re
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en hausse de 0,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,5 %, et le BRVM Prestige en hausse de 0,9 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en hausse de 0,7 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,7 %, et le BRVM Prestige en hausse de 1,1 %.
 Sur l’ensemble de la séance, 13 actions ont progressé, 23 ont reculé et 12 sont restées stables.
-Côté activité, environ 920 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 1,1 %, tandis que les Services publics ferme la marche, en baisse de 4,5 %.
+Côté activité, environ 1,4 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 1,6 %, tandis que les Industriels ferme la marche, en baisse de 0,9 %.
 
 ## 1:15 · Le palmarès
 
