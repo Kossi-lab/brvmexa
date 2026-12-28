@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T08:30:30.885Z",
+ "updatedAt": "2026-12-28T08:45:42.993Z",
  "items": [
   {
    "id": "gn-ghsfex",
@@ -381,6 +381,22 @@
    "tries": 0
   },
   {
+   "id": "gn-1nvghjw",
+   "title": "Banque Internationale pour l'Industrie et le Commerce (BICB) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5TGpETHI1RGo5cDNEbTFVMzRDcUNiUGllY0RPejZuajhrMHZDWWNIbDhlQzhHdUlFZ09aRWg4UWota05fTXBWc1U2YkNvNnhuRVk4Y0ItTnRNZTVRUzF0TXZpdjEyQQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "BICB"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "gn-c25ulg",
    "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
    "summary": null,
@@ -459,22 +475,6 @@
    ],
    "status": "new",
    "tries": 0
-  },
-  {
-   "id": "gn-1nvghjw",
-   "title": "Banque Internationale pour l'Industrie et le Commerce (BICB) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5TGpETHI1RGo5cDNEbTFVMzRDcUNiUGllY0RPejZuajhrMHZDWWNIbDhlQzhHdUlFZ09aRWg4UWota05fTXBWc1U2YkNvNnhuRVk4Y0ItTnRNZTVRUzF0TXZpdjEyQQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "BICB"
-   ],
-   "status": "done",
-   "tries": 1
   },
   {
    "id": "gn-mfpk6q",
