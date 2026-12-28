@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-28T13:15:22.964Z",
+ "updatedAt": "2026-12-28T13:15:59.189Z",
  "sessionDate": "2026-12-28",
  "sessionTime": "13:01",
  "source": "brvm.org",
  "transactionsValue": 1516201724,
  "capitalisationActions": 18781744407420,
  "capitalisationBonds": 13570564348762,
- "advancing": 16,
- "declining": 21,
- "unchanged": 11,
- "totalVolume": 629048,
+ "advancing": 14,
+ "declining": 20,
+ "unchanged": 14,
+ "totalVolume": 669730,
  "gainers": [
   {
    "symbol": "CBIBF",
@@ -23,14 +23,14 @@
    "shortName": "Société Générale CI",
    "close": 36990,
    "change": 4.64,
-   "volume": 542
+   "volume": 552
   },
   {
    "symbol": "BICC",
    "shortName": "BICI Côte d’Ivoire",
-   "close": 28150,
-   "change": 4.26,
-   "volume": 376
+   "close": 28145,
+   "change": 4.24,
+   "volume": 377
   },
   {
    "symbol": "CABC",
@@ -53,14 +53,14 @@
    "shortName": "Servair Abidjan",
    "close": 2590,
    "change": -7.5,
-   "volume": 1622
+   "volume": 1753
   },
   {
-   "symbol": "SIVC",
-   "shortName": "Erium CI",
-   "close": 1385,
-   "change": -7.36,
-   "volume": 1730
+   "symbol": "TTLC",
+   "shortName": "TotalEnergies Marketing CI",
+   "close": 2735,
+   "change": -7.13,
+   "volume": 3690
   },
   {
    "symbol": "SOGC",
@@ -74,14 +74,14 @@
    "shortName": "BOA Sénégal",
    "close": 7650,
    "change": -2.92,
-   "volume": 5353
+   "volume": 7180
   },
   {
    "symbol": "BOAC",
    "shortName": "BOA Côte d’Ivoire",
    "close": 10750,
    "change": -2.27,
-   "volume": 8410
+   "volume": 8497
   }
  ],
  "mostActive": [
@@ -90,28 +90,28 @@
    "shortName": "Sonatel",
    "close": 3950,
    "change": -1.25,
-   "volume": 83642
+   "volume": 103998
   },
   {
    "symbol": "BOAN",
    "shortName": "BOA Niger",
-   "close": 4550,
-   "change": 1.11,
-   "volume": 34657
+   "close": 4555,
+   "change": 1.22,
+   "volume": 34706
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
    "close": 7145,
    "change": -0.83,
-   "volume": 19190
+   "volume": 19195
   },
   {
    "symbol": "BOAC",
    "shortName": "BOA Côte d’Ivoire",
    "close": 10750,
    "change": -2.27,
-   "volume": 8410
+   "volume": 8497
   },
   {
    "symbol": "BOAB",
