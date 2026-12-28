@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T09:15:32.294Z",
+ "updatedAt": "2026-12-28T09:30:31.877Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66580",
+   "title": "Bénin : Maroc Telecom et l'État s'associent pour créer un leader des télécoms",
+   "summary": "Maroc Telecom et l'État béninois fusionnent Moov Africa et la SBIN pour former un géant comptant plus de 11 millions d'abonnés mobiles.",
+   "body": [
+    "Le paysage des télécommunications au Bénin va connaître une transformation majeure. Maroc Telecom a conclu un accord avec les autorités béninoises pour fusionner sa filiale locale, Moov Africa Bénin, avec la Société béninoise d'infrastructures numériques (SBIN), connue sous la marque Celtiis. Cette opération, qui prévoit l'acquisition de la société publique par Moov Africa suivie d'une fusion-absorption, donnera naissance au premier opérateur du pays avec un portefeuille dépassant les 11 millions d'abonnements mobiles.",
+    "Dans cette nouvelle structure, le groupe marocain détiendra 61 % du capital, tandis que l'État béninois en conservera 39 %. Ce rapprochement vise à combiner les forces des deux entités : Moov Africa apporte son expertise en téléphonie mobile et services financiers, tandis que la SBIN enrichit l'ensemble avec ses infrastructures de fibre optique et de téléphonie fixe. Le montant financier de la transaction n'a pas été divulgué.",
+    "Cette stratégie s'inscrit dans la volonté de Maroc Telecom, soutenu par le groupe émirati e&, de renforcer sa présence en Afrique de l'Ouest. L'objectif est de mutualiser les investissements pour accélérer le déploiement du très haut débit et améliorer la qualité des services numériques. La finalisation de ce projet demeure toutefois soumise aux approbations réglementaires habituelles avant l'intégration complète du nouvel ensemble dans les comptes du groupe."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66580",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T09:20:00Z",
+   "writtenAt": "2026-12-28T09:30:31.875Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/benin-maroc-telecom-sallie-a-letat-pour-creer-un-geant-des-telecommunications-de-plus-de-11-millions-dabonnements_66580",
+    "title": "Bénin : Maroc Telecom s’allie à l’État pour créer un géant des télécommunications de plus de 11 millions d’abonnements"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66579",
@@ -3728,30 +3753,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/burkina-faso-40-experts-locaux-et-de-la-diaspora-mobilises-pour-concevoir-un-modele-dia-independant_66411",
     "title": "Burkina Faso : 40 experts locaux et de la diaspora mobilisés pour concevoir un modèle d’IA indépendant"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66412",
-   "title": "La SIR et l'américain GFB Consulting étudient le projet de raffinerie à San Pedro",
-   "summary": "La Société ivoirienne de raffinage a conclu un protocole d'accord non exclusif avec GFB Consulting pour explorer la construction d'une nouvelle raffinerie à San Pedro, estimée à 7 milliards de dollars.",
-   "body": [
-    "La Société ivoirienne de raffinage (SIR) a officialisé, le 15 décembre à Abidjan, la signature d'un mémorandum d'entente avec l'entreprise américaine GFB Consulting. Ce document cadre, valable pour une durée de trois mois, permet aux deux entités d'évaluer les modalités techniques et financières liées au projet de construction d'une seconde raffinerie située à San Pedro. Le directeur général de la SIR, Tiotioho Soro, a précisé que cet accord demeure non exclusif, laissant ainsi la possibilité à d'autres partenaires potentiels de se manifester.",
-    "Le projet prévoit une capacité de traitement de 170 000 barils de pétrole brut par jour, visant notamment à valoriser la production issue du champ Baleine. Avec un investissement estimé à 7 milliards de dollars, soit environ 4 000 milliards FCFA, cette infrastructure ambitionne de répondre à la demande croissante en produits pétroliers sur les marchés ivoirien et régional. À ce stade, les détails concernant le financement et le calendrier de réalisation restent à définir."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66412",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-16T16:45:00Z",
-   "writtenAt": "2026-12-16T17:16:11.173Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-lamericain-gfb-se-positionne-sur-le-projet-de-seconde-raffinerie_66412",
-    "title": "Côte d’Ivoire : L’américain GFB se positionne sur le projet de seconde raffinerie"
    },
    "rewritten": true
   }

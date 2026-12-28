@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-28T09:15:32.291Z",
+ "updatedAt": "2026-12-28T09:30:31.875Z",
  "items": [
+  {
+   "id": "sika-66580",
+   "title": "Bénin : Maroc Telecom s’allie à l’État pour créer un géant des télécommunications de plus de 11 millions d’abonnements",
+   "summary": "Le marché béninois des télécommunications s'apprête à connaître une importante recomposition de son paysage concu...",
+   "url": "https://www.sikafinance.com/marches/benin-maroc-telecom-sallie-a-letat-pour-creer-un-geant-des-telecommunications-de-plus-de-11-millions-dabonnements_66580",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T09:20:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66579",
    "title": "SIKA COMMODITIES WEEKLY 52 : Le Brent frôle 94 USD avant de rechuter, l'arabica bondit sur la sécheresse brésilienne",
@@ -476,22 +490,6 @@
    "tries": 0
   },
   {
-   "id": "gn-pfcddy",
-   "title": "Bridge Bank Group (BBGC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "BBGC"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
    "id": "gn-1lr0nmy",
    "title": "Onatel Burkina Faso (ONTBF) — BRVM",
    "summary": null,
@@ -503,6 +501,22 @@
    "publishedAt": "2026-12-24T08:00:00.000Z",
    "symbols": [
     "ONTBF"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-pfcddy",
+   "title": "Bridge Bank Group (BBGC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "BBGC"
    ],
    "status": "new",
    "tries": 0
@@ -4279,20 +4293,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-08T09:03:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1imgxj",
-   "title": "UEMOA : la BRVM lance une académie de formation",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlJYLVlWWHVZS2s1bm5lRTFGLXNKb3Vfbmhiem14blY5RGEwODhkZE1hS1R5b255aEo2OVZnOXFPY08tVUtwc0JwVl90c09sWEh1YVlVNTlHei1SZWJxMWEwa0x5UHNUSUx0QTJjdUhNZ25rR09hbDV5bW9qWldrbHRkOTFHTzJPM0E?oc=5",
-   "image": null,
-   "source": "APAnews - Agence de Presse Africaine",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
