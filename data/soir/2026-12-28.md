@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 28 décembre 2026
 
-> Script généré automatiquement le 2026-12-28 à 14:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (547 mots).
+> Script généré automatiquement le 2026-12-28 à 15:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (548 mots).
 
 ## 0:00 · Générique
 
@@ -17,17 +17,17 @@ Et à la une : BRVM : AGL CI affiche une belle résilience dans un marché en re
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 481 points, en hausse de 1,1 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,2 %, et le BRVM Prestige en hausse de 1,8 %.
-Sur l’ensemble de la séance, 17 actions ont progressé, 21 ont reculé et 10 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 481 points, en hausse de 1,0 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,2 %, et le BRVM Prestige en hausse de 1,7 %.
+Sur l’ensemble de la séance, 18 actions ont progressé, 20 ont reculé et 10 sont restées stables.
 Côté activité, environ 2,4 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Industriels, en hausse de 3,3 %, tandis que les Services publics ferme la marche, en baisse de 0,2 %.
+Du côté des secteurs, meilleur score pour les Industriels, en hausse de 3,8 %, tandis que les Services publics ferme la marche, en baisse de 0,2 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Africa Global Logistics CI gagne 6,9 % à 2 565 francs CFA.
 Suivent NEI-CEDA CI, en hausse de 6,3 %, et Coris Bank International, en hausse de 6,0 %.
-En bas du tableau, Servair Abidjan cède 7,5 %, Erium CI 7,4 % et Sucrivoire CI 4,2 %.
+En bas du tableau, TotalEnergies Marketing CI cède 4,9 %, BOA Sénégal 2,9 % et BOA Bénin 2,5 %.
 La valeur la plus échangée du jour est BIIC Bénin, avec 76 066 titres, à 7 000 francs CFA, en baisse de 1,4 %.
 
 ## 2:00 · L’actualité du jour
