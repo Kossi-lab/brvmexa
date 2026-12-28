@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-28T14:15:32.315Z",
+ "updatedAt": "2026-12-28T14:18:32.128Z",
  "sessionDate": "2026-12-28",
- "sessionTime": "14:01",
+ "sessionTime": "14:15",
  "source": "brvm.org",
  "items": [
   {
@@ -18,8 +18,8 @@
    "name": "BRVM Composite",
    "group": "main",
    "prevClose": 475.96,
-   "close": 481,
-   "change": 1.06,
+   "close": 480.98,
+   "change": 1.05,
    "ytd": 1.7
   },
   {
@@ -36,8 +36,8 @@
    "name": "BRVM Principal",
    "group": "main",
    "prevClose": 320.77,
-   "close": 322.57,
-   "change": 0.56,
+   "close": 322.54,
+   "change": 0.55,
    "ytd": 0.78
   },
   {
@@ -45,7 +45,7 @@
    "name": "BRVM Consommation de Base",
    "group": "main",
    "prevClose": 244.63,
-   "close": 244.78,
+   "close": 244.77,
    "change": 0.06,
    "ytd": 1.51
   },
@@ -72,8 +72,8 @@
    "name": "BRVM Industriels",
    "group": "main",
    "prevClose": 184.41,
-   "close": 188.78,
-   "change": 2.37,
+   "close": 188.37,
+   "change": 2.15,
    "ytd": 0.12
   },
   {
@@ -108,7 +108,7 @@
    "name": "BRVM Composite Total Return",
    "group": "total_return",
    "prevClose": 191.8,
-   "close": 193.84,
+   "close": 193.83,
    "change": 1.06,
    "ytd": 1.7
   }
