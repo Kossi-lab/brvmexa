@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-28T16:16:18.972Z",
+ "updatedAt": "2026-12-28T16:30:35.019Z",
  "items": [
+  {
+   "id": "sika-66593",
+   "title": "BRVM : Orange CI dynamise les indices avec 67 milliards FCFA de capitalisation",
+   "summary": "La BRVM a ouvert la semaine dans le vert ce lundi 28 décembre, effaçant le repli de la séance écourtée du 24 déc...",
+   "url": "https://www.sikafinance.com/marches/brvm-orange-ci-dynamise-les-indices-avec-67-milliards-fcfa-de-capitalisation_66593",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T16:26:00Z",
+   "symbols": [
+    "ORAC"
+   ],
+   "status": "new",
+   "tries": 1
+  },
   {
    "id": "gn-1kdm8or",
    "title": "BRVM : AGL Côte d’Ivoire bondit de 6,88 % et affiche 69,3 % de hausse en 2026",
@@ -4277,20 +4293,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-08T14:13:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-ut5vww",
-   "title": "Marché boursier : la SA2IF et la BRVM outillent des journalistes pour mieux informer",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS1BmMEo0dXJlVmNUUEhqblFreFc5SnNhMmlfdnZUUERYbWRmVEp3bGQ0SXdBMzNzcEtORHdIMG5KR2V6OW9qYlFNWHRyM2FnSklsZUFpbm1WTWhWUDFQMjQtbHoyNGdsWmZmUWVVTm9ZbkZJUW5zQWd2S05FcUFSX0RIcnpPaTlhaW1rTThac0VBakJfTW5PX25VYXBHVFZCYzlVOFRaUzk2ZFJNaW5VODl6akJYZnBoMVo0?oc=5",
-   "image": null,
-   "source": "Sidwaya",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T13:12:51.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
