@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T00:45:31.706Z",
+ "updatedAt": "2026-12-28T01:00:38.604Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -605,6 +605,32 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWFNIS3puU1RSY09PZGRsWkVIcnh4cHM3ZXFnd2lVbmR1OGU3dFRfMG92UENpbkdnVjNnNGpvckliaWthcXBZaVBjeVVFZXBodzNCZEpSU1hBN1FXbDlLSC0yb0Nvdw?oc=5",
     "title": "Bridge Bank Group (BBGC) — BRVM"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-1nvghjw",
+   "title": "Actualité de la Banque Internationale pour l'Industrie et le Commerce sur la BRVM",
+   "summary": "La Banque Internationale pour l'Industrie et le Commerce (BICB) fait l'objet d'une actualisation sur le marché financier régional ce 24 décembre 2026.",
+   "body": [
+    "La Banque Internationale pour l'Industrie et le Commerce, cotée à la Bourse régionale des valeurs mobilières (BRVM), est au cœur de l'actualité boursière en ce mardi 24 décembre 2026.",
+    "Les investisseurs et observateurs du marché suivent avec attention les informations relatives à cet établissement bancaire, dont les données sont mises à jour dans le cadre du suivi régulier des sociétés cotées sur la place financière ouest-africaine."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1nvghjw",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "writtenAt": "2026-12-28T01:00:38.602Z",
+   "symbols": [
+    "BICB"
+   ],
+   "origin": {
+    "name": "Dabafinance",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5TGpETHI1RGo5cDNEbTFVMzRDcUNiUGllY0RPejZuajhrMHZDWWNIbDhlQzhHdUlFZ09aRWg4UWota05fTXBWc1U2YkNvNnhuRVk4Y0ItTnRNZTVRUzF0TXZpdjEyQQ?oc=5",
+    "title": "Banque Internationale pour l'Industrie et le Commerce (BICB) — BRVM"
    },
    "rewritten": true
   },
@@ -3733,30 +3759,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/afrique-afreximbank-lance-un-mecanisme-pour-payer-les-importations-de-carburant-en-monnaies-locales_66406",
     "title": "Afrique : Afreximbank lance un mécanisme pour payer les importations de carburant en monnaies locales"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66405",
-   "title": "Le groupe L'Archer investit dans Ring Africa pour soutenir les start-ups en phase d'amorçage",
-   "summary": "Le groupe financier L'Archer a officialisé son entrée au capital de Ring Africa, le fonds de capital-risque piloté par Élisabeth Moreno, afin de stimuler l'innovation en Afrique centrale.",
-   "body": [
-    "Le 15 décembre 2026, à Brazzaville, le groupe L'Archer et Ring Africa ont scellé un partenariat stratégique. Cette opération marque une première pour un groupe financier d'Afrique centrale, qui s'associe à un fonds international de capital-risque à impact pour financer les jeunes pousses dès leur phase d'amorçage.",
-    "Ce rapprochement vise à lever les freins financiers rencontrés par les entrepreneurs locaux, alors que l'Afrique francophone ne représentait que 8 % des opérations de capital-investissement entre 2012 et juin 2024. En combinant l'expertise de Ring Capital et la connaissance des marchés de L'Archer, cet investissement ambitionne d'accélérer l'émergence de nouveaux champions économiques sur le continent."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66405",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-16T15:32:00Z",
-   "writtenAt": "2026-12-16T15:45:27.199Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/le-groupe-l-archer-investit-dans-ring-africa-pour-financer-les-start-ups-des-l-amorcage_66405",
-    "title": "Le groupe L'Archer investit dans Ring Africa pour financer les start-ups dès l'amorçage"
    },
    "rewritten": true
   }

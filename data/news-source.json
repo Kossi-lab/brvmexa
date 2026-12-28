@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T00:45:31.705Z",
+ "updatedAt": "2026-12-28T01:00:38.603Z",
  "items": [
   {
    "id": "sika-66572",
@@ -365,6 +365,22 @@
    ],
    "status": "new",
    "tries": 0
+  },
+  {
+   "id": "gn-1nvghjw",
+   "title": "Banque Internationale pour l'Industrie et le Commerce (BICB) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5TGpETHI1RGo5cDNEbTFVMzRDcUNiUGllY0RPejZuajhrMHZDWWNIbDhlQzhHdUlFZ09aRWg4UWota05fTXBWc1U2YkNvNnhuRVk4Y0ItTnRNZTVRUzF0TXZpdjEyQQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "BICB"
+   ],
+   "status": "done",
+   "tries": 1
   },
   {
    "id": "gn-c25ulg",
@@ -4276,20 +4292,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-07T19:30:22.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66192",
-   "title": "Sextorsion, migration clandestine, protection des mineurs : Meta et TikTok à l’épreuve de la régulation",
-   "summary": "Le 4 décembre, TikTok a annoncé avoir engagé le retrait de vidéos faisant la promotion de la migration irrégulière. Deu...",
-   "url": "https://www.sikafinance.com/marches/sextorsion-migration-clandestine-protection-des-mineurs-meta-et-tiktok-a-lepreuve-de-la-regulation_66192",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-07T17:31:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
