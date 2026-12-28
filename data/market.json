@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-28T12:19:26.316Z",
+ "updatedAt": "2026-12-28T12:30:26.883Z",
  "sessionDate": "2026-12-28",
  "sessionTime": "12:15",
  "source": "brvm.org",
  "transactionsValue": 920367759,
  "capitalisationActions": 18751886292700,
  "capitalisationBonds": 13572259665862,
- "advancing": 12,
- "declining": 24,
+ "advancing": 13,
+ "declining": 23,
  "unchanged": 12,
- "totalVolume": 573078,
+ "totalVolume": 578297,
  "gainers": [
   {
    "symbol": "CBIBF",
@@ -33,18 +33,18 @@
    "volume": 376
   },
   {
+   "symbol": "CABC",
+   "shortName": "Sicable CI",
+   "close": 2595,
+   "change": 4.01,
+   "volume": 662
+  },
+  {
    "symbol": "SMBC",
    "shortName": "SMB CI",
    "close": 17500,
    "change": 2.94,
    "volume": 241
-  },
-  {
-   "symbol": "ORAC",
-   "shortName": "Orange Côte d’Ivoire",
-   "close": 20495,
-   "change": 2.48,
-   "volume": 433
   }
  ],
  "losers": [
@@ -60,7 +60,7 @@
    "shortName": "SETAO CI",
    "close": 2140,
    "change": -7.36,
-   "volume": 195
+   "volume": 198
   },
   {
    "symbol": "SIVC",
@@ -70,18 +70,18 @@
    "volume": 1730
   },
   {
-   "symbol": "NEIC",
-   "shortName": "NEI-CEDA CI",
-   "close": 1500,
-   "change": -6.25,
-   "volume": 140
-  },
-  {
    "symbol": "SOGC",
    "shortName": "SOGB CI",
    "close": 7550,
    "change": -5.62,
    "volume": 97
+  },
+  {
+   "symbol": "BOAN",
+   "shortName": "BOA Niger",
+   "close": 4300,
+   "change": -4.44,
+   "volume": 34507
   }
  ],
  "mostActive": [
@@ -90,21 +90,21 @@
    "shortName": "Sonatel",
    "close": 3950,
    "change": -1.25,
-   "volume": 68469
+   "volume": 68645
   },
   {
    "symbol": "BOAN",
    "shortName": "BOA Niger",
-   "close": 4545,
-   "change": 1,
-   "volume": 34431
+   "close": 4300,
+   "change": -4.44,
+   "volume": 34507
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
    "close": 7100,
    "change": -1.46,
-   "volume": 17744
+   "volume": 17942
   },
   {
    "symbol": "BOAC",
@@ -118,7 +118,7 @@
    "shortName": "BOA Bénin",
    "close": 8000,
    "change": -1.23,
-   "volume": 6856
+   "volume": 6860
   }
  ]
 }
