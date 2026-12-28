@@ -1,18 +1,13 @@
 {
-<<<<<<< Updated upstream
- "lastPushAt": "2026-12-28T12:15:40.071Z",
+ "lastPushAt": null,
  "sent": [
+  "pin-analyse-annonces",
+  "pin-lemag-n2",
   "sika-66587",
   "sika-66586",
-=======
- "lastPushAt": "2026-12-28T12:04:02.784Z",
- "sent": [
->>>>>>> Stashed changes
   "sika-66585",
   "sika-66584",
   "sika-66583",
-  "pin-analyse-annonces",
-  "pin-lemag-n2",
   "sika-66582",
   "sika-66580",
   "sika-66579",
@@ -157,11 +152,6 @@
   "gn-1dzixrn",
   "sika-66426",
   "sika-66425",
-  "sika-66424",
-  "sika-66422",
-  "sika-66421",
-  "sika-66417",
-  "sika-66415",
-  "sika-66413"
+  "sika-66424"
  ]
 }
