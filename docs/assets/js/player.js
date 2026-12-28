@@ -66,7 +66,7 @@
   var done = function (slug) { return lus.indexOf(slug) > -1; };
   var tk = function (k) { return mods[k].key; };
   var best = function (k) { var t = tests[tk(k)]; return (t && t.best) || 0; };
-  var passed = function (k) { return best(k) >= PASS; };
+  var passed = function (k) { return !mods[k].notest && best(k) >= PASS; };
   var owned = false; // achat de la formation : branché au paiement SasPay lors de l’ouverture des ventes
   var paidLock = function (k) { return !!(C.paid && !mods[k].free && !owned); };
   var modOpen = function (k) { return !paidLock(k); }; // tests facultatifs : tous les modules achetés sont ouverts
