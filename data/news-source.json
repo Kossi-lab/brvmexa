@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-28T12:45:44.930Z",
+ "updatedAt": "2026-12-28T13:00:37.604Z",
  "items": [
+  {
+   "id": "sika-66588",
+   "title": "Tribune Wave : Comment éviter l’arnaque aux transferts prétendument envoyés par erreur",
+   "summary": "Rendre une somme reçue par mégarde est un geste de bonne foi. Des cas documentés en Afrique de l'Ouest montrent ...",
+   "url": "https://www.sikafinance.com/marches/tribune-wave-comment-eviter-larnaque-aux-transferts-pretendument-envoyes-par-erreur_66588",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T12:20:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66587",
    "title": "Togo : Malgré les turbulences économiques mondiales, Lomé maintient sa croissance économique à plus de 6%",
@@ -1706,20 +1720,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1n8jfco",
-   "title": "Finance. Trois places boursières africaines s’allient pour financer l’industrialisation | L'observateur",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSmNKTlJuRm53S2RlRUNuTTNQeU5uT0RHVGtDZ191cExQVWdVMVBMREZ6WF9kSGU5Zjl0bGRlVUdJRjZHUW1mZTVkX28tYW0tc2YwajJSeGR1N3U2WVV4Mjc4aDhLNUlwMHVKQWdSOXRPcVEtVjk5cEpZWURPejhlUmxoek9kSGV6UEpvalA1bGQ0UzAzN21HZlVUc2lzM1dLVmxETE1Zem40THJ4ZVduYnRVT0laVDRqbm94NVRmamd1Y09uYWtnamtGWk9KMmPSAVZBVV95cUxQblF5YjBFRTlFa0pTSXN1Q0x2VHpaNTg0bk9PdlA5dnB4U1l1V2g0R0lFVFc0NDFmNzJiTVotS2d1NFJmRmdVbkFuWUtWOTdzLWxFc0I5dw?oc=5",
-   "image": null,
-   "source": "L'observateur",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T18:37:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-uymiqt",
    "title": "La Bourse de Casablanca, la BRVM et la Bourse du Rwanda ouvrent la voie aux cotations simultanées",
    "summary": null,
@@ -1983,6 +1983,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-18T10:20:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1n8jfco",
+   "title": "Finance. Trois places boursières africaines s’allient pour financer l’industrialisation | L'observateur",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSmNKTlJuRm53S2RlRUNuTTNQeU5uT0RHVGtDZ191cExQVWdVMVBMREZ6WF9kSGU5Zjl0bGRlVUdJRjZHUW1mZTVkX28tYW0tc2YwajJSeGR1N3U2WVV4Mjc4aDhLNUlwMHVKQWdSOXRPcVEtVjk5cEpZWURPejhlUmxoek9kSGV6UEpvalA1bGQ0UzAzN21HZlVUc2lzM1dLVmxETE1Zem40THJ4ZVduYnRVT0laVDRqbm94NVRmamd1Y09uYWtnamtGWk9KMmPSAVZBVV95cUxQblF5YjBFRTlFa0pTSXN1Q0x2VHpaNTg0bk9PdlA5dnB4U1l1V2g0R0lFVFc0NDFmNzJiTVotS2d1NFJmRmdVbkFuWUtWOTdzLWxFc0I5dw?oc=5",
+   "image": null,
+   "source": "L'observateur",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4277,20 +4291,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-08T12:16:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-xcecbr",
-   "title": "Nairobi lance un ETF bancaire, test grandeur nature pour l’Afrique",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMlJsODJaSGFTOGhUV2xnX3FfazluRHpYY2ptNDdpQnBWNVV6dURJSHJBUFV3NS15a1hqbFc5QUEyR0hMUnNUa3AyRGVHSEk0MHhiSGZVRjVXMkp5Vmk5Yl9vSUJTSTA5Ry1sM3lhT3B2US1yZlhKam1XSDJuZUoxakFwdWZIbFVQWWtXVHgzcFA2WEFqa2RjeW1yQkxhUQ?oc=5",
-   "image": null,
-   "source": "Africtelegraph",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T11:08:35.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1

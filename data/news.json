@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T12:45:44.932Z",
+ "updatedAt": "2026-12-28T13:00:37.606Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66588",
+   "title": "Mobile Money : comment se protéger des arnaques aux faux transferts",
+   "summary": "Face à la recrudescence de fraudes basées sur de prétendus transferts d'argent erronés, la prudence est de mise. Voici les réflexes essentiels pour sécuriser vos transactions et éviter les pièges.",
+   "body": [
+    "Des escrocs utilisent désormais des techniques de manipulation bien rodées en envoyant de faux SMS de notification suivis d'appels téléphoniques. L'objectif est de convaincre la victime de rembourser une somme qui n'a, en réalité, jamais été créditée sur son compte. Ce mode opératoire, signalé par les autorités togolaises et ivoiriennes, exploite la bonne foi des utilisateurs en simulant une erreur de destinataire.",
+    "Pour se prémunir, il est impératif de vérifier systématiquement son solde via l'application officielle ou le menu de son opérateur de téléphonie mobile, plutôt que de se fier à une capture d'écran ou un SMS. Si un dépôt est réellement constaté, la procédure recommandée consiste à ne pas renvoyer les fonds soi-même, mais à solliciter le service client du prestataire. Enfin, ne communiquez jamais vos codes secrets ou de validation, ces derniers ne devant en aucun cas servir à régulariser une opération."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66588",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T12:20:00Z",
+   "writtenAt": "2026-12-28T13:00:37.603Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/tribune-wave-comment-eviter-larnaque-aux-transferts-pretendument-envoyes-par-erreur_66588",
+    "title": "Tribune Wave : Comment éviter l’arnaque aux transferts prétendument envoyés par erreur"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66587",
@@ -3733,30 +3757,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-d-ivoire-apres-abidjan-la-surete-du-port-de-san-pedro-confiee-au-francais-geos_66425",
     "title": "Côte d'Ivoire : Après Abidjan, la sûreté du port de San Pedro confiée au français GEOS"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66424",
-   "title": "Énergie : un projet de centrale à biomasse de 25 MW validé à Boundiali",
-   "summary": "Le gouvernement ivoirien a déclaré d'utilité publique un terrain de 20 hectares à Boundiali pour la construction d'une future centrale thermique utilisant les résidus de coton.",
-   "body": [
-    "Le projet ECOSTAR, d'une capacité de 25 MW, franchit une étape clé avec la sécurisation d'un foncier de 20 hectares dans le nord du pays. Ce site transformera les déchets issus de la culture cotonnière en électricité, s'inscrivant dans la stratégie nationale de valorisation des sous-produits agricoles. L'investissement est estimé à 31,3 milliards FCFA pour une production annuelle prévue de 213 GWh, avec une mise en service envisagée pour 2030.",
-    "Cette initiative complète le déploiement de la filière biomasse en Côte d'Ivoire, marquée par l'inauguration récente de la centrale BIOVEA à Ayébo. Avec une capacité cumulée de 71 MW une fois ECOSTAR opérationnel, le pays poursuit son objectif de diversification énergétique. CI-ENERGIES prévoit d'ailleurs le développement de dix unités supplémentaires à l'horizon 2030, visant une capacité totale de 265 MW pour renforcer la sécurité électrique nationale."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66424",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-17T10:26:00Z",
-   "writtenAt": "2026-12-17T11:00:26.798Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-d-ivoire-une-centrale-a-biomasse-de-coton-de-25-mw-projetee-a-boundiali_66424",
-    "title": "Côte d'Ivoire : Une centrale à biomasse de coton de 25 MW projetée à Boundiali"
    },
    "rewritten": true
   }
