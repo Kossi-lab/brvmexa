@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 28 décembre 2026
 
-> Script généré automatiquement le 2026-12-28 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (419 mots).
+> Script généré automatiquement le 2026-12-28 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (562 mots).
 
 ## 0:00 · Générique
 
@@ -10,17 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 28 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
+Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
+BICI Côte d’Ivoire signe la meilleure performance du jour.
 Et à la une : BRVM : AGL CI affiche une belle résilience dans un marché en repli modéré.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 476 points, stable.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
-Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en hausse de 0,3 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige en hausse de 0,5 %.
+Sur l’ensemble de la séance, 10 actions ont progressé, 17 ont reculé et 21 sont restées stables.
+Côté activité, environ 166 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,7 %, tandis que les Industriels ferme la marche, en baisse de 1,4 %.
 
 ## 1:15 · Le palmarès
+
+Dans le haut du tableau, BICI Côte d’Ivoire gagne 4,2 % à 28 145 francs CFA.
+Suivent Coris Bank International, en hausse de 4,0 %, et Société Générale CI, en hausse de 3,3 %.
+En bas du tableau, Bernabé CI cède 6,1 %, Africa Global Logistics CI 2,5 % et Sucrivoire CI 2,5 %.
+La valeur la plus échangée du jour est Sonatel, avec 17 577 titres, à 3 990 francs CFA, en baisse de 0,3 %.
 
 ## 2:00 · L’actualité du jour
 
