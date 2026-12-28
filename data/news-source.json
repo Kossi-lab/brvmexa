@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T21:45:28.046Z",
+ "updatedAt": "2026-12-28T22:00:31.933Z",
  "items": [
   {
    "id": "sika-66593",
@@ -572,22 +572,6 @@
    "tries": 1
   },
   {
-   "id": "gn-c25ulg",
-   "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWnZodnlzMzFOTjBpZDZnTGMwcTlQcndqaF9mbWlNN053QkRMRUlZMGtHUFVaM3Q2RGNQc3RjNzBXdk5VR2Y5OFgta0lidndUdGw5X3hMNUJKaXh1ejhtNkZkUXM1QQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "NSBC"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
    "id": "gn-cs5w6o",
    "title": "Ecobank Transnational Inc (ETIT) — BRVM",
    "summary": null,
@@ -631,6 +615,22 @@
    "publishedAt": "2026-12-24T08:00:00.000Z",
    "symbols": [
     "ONTBF"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-c25ulg",
+   "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWnZodnlzMzFOTjBpZDZnTGMwcTlQcndqaF9mbWlNN053QkRMRUlZMGtHUFVaM3Q2RGNQc3RjNzBXdk5VR2Y5OFgta0lidndUdGw5X3hMNUJKaXh1ejhtNkZkUXM1QQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "NSBC"
    ],
    "status": "new",
    "tries": 0
