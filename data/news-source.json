@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-28T09:45:25.762Z",
+ "updatedAt": "2026-12-28T10:00:43.810Z",
  "items": [
+  {
+   "id": "sika-66582",
+   "title": "e-Justice Côte d'Ivoire : 1,7 million de demandes validées sur un an, un bond spectaculaire de 305%",
+   "summary": "Avec un volume record de 1 718 097 demandes validées depuis sa mise en service, contre 424 170 sur la même période en 2...",
+   "url": "https://www.sikafinance.com/marches/e-justice-cote-d-ivoire-1-7-million-de-demandes-validees-sur-un-an-un-bond-spectaculaire-de-305_66582",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T09:56:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66580",
    "title": "Bénin : Maroc Telecom s’allie à l’État pour créer un géant des télécommunications de plus de 11 millions d’abonnements",
@@ -4279,20 +4293,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-08T09:06:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66201",
-   "title": "Bourses d’études : La Banque islamique de développement ouvre les candidatures pour l’année académique 2027-2028",
-   "summary": "La Banque islamique de développement (BID) a lancé son appel à candidatures pour ses programmes de bourses d'études au ...",
-   "url": "https://www.sikafinance.com/marches/bourses-detudes-la-banque-islamique-de-developpement-ouvre-les-candidatures-pour-lannee-academique-2027-2028_66201",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T09:03:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

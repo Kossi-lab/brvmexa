@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 28 décembre 2026
 
-> Script généré automatiquement le 2026-12-28 à 09:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (414 mots).
+> Script généré automatiquement le 2026-12-28 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,8 minutes (419 mots).
 
 ## 0:00 · Générique
 
@@ -29,8 +29,8 @@ La 52e semaine de l'année 2026 s'achève sur une tendance baissière contenue p
 Le BRVM-Composite, principal indicateur du marché, a cédé 0,19 % pour s'établir à 475,96 points, contre 476,88 points la semaine passée. De son côté, l'indice BRVM-30 a reculé de 0,30 % pour atteindre 231,14 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Côte d'Ivoire : la plateforme e-Justice enregistre une hausse de 305% de ses demandes. La plateforme e-Justice CI affiche une progression spectaculaire avec plus de 1,7 million de demandes validées en un an, marquant une étape majeure dans la dématérialisation des services judiciaires ivoiriens.
 Bénin : Maroc Telecom et l'État s'associent pour créer un leader des télécoms. Maroc Telecom et l'État béninois fusionnent Moov Africa et la SBIN pour former un géant comptant plus de 11 millions d'abonnés mobiles.
-Marchés des matières premières : volatilité pétrolière et tensions sur le café. Le pétrole Brent a connu une forte instabilité liée au climat géopolitique, tandis que les cours du café ont progressé sous l'effet de la sécheresse au Brésil.
 
 ## 3:15 · Le mot de la fin
 

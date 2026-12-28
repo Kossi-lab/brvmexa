@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T09:45:25.771Z",
+ "updatedAt": "2026-12-28T10:00:43.813Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66582",
+   "title": "Côte d'Ivoire : la plateforme e-Justice enregistre une hausse de 305% de ses demandes",
+   "summary": "La plateforme e-Justice CI affiche une progression spectaculaire avec plus de 1,7 million de demandes validées en un an, marquant une étape majeure dans la dématérialisation des services judiciaires ivoiriens.",
+   "body": [
+    "La plateforme e-Justice CI a franchi un cap significatif en validant 1 718 097 demandes sur l'année écoulée, contre 424 170 lors de la période précédente. Cette performance, annoncée le 27 décembre 2026 par Serge Assandé, directeur de la Transformation numérique de la justice, représente une croissance de 305 %. Parallèlement, le taux de rejet des dossiers a diminué de 6 %, s'établissant à 20 345 demandes.",
+    "L'outil, qui couvre désormais l'ensemble des 39 juridictions de première instance du pays, a permis d'accélérer la production mensuelle de documents : 104 502 certificats de nationalité (+22 %) et 38 521 casiers judiciaires (+122 %). Ce système, qui s'appuie sur le Cachet électronique visible pour garantir la sécurité des documents, facilite les échanges avec les institutions financières et réduit les délais de traitement à 72 heures."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66582",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T09:56:00Z",
+   "writtenAt": "2026-12-28T10:00:43.810Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/e-justice-cote-d-ivoire-1-7-million-de-demandes-validees-sur-un-an-un-bond-spectaculaire-de-305_66582",
+    "title": "e-Justice Côte d'Ivoire : 1,7 million de demandes validées sur un an, un bond spectaculaire de 305%"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66580",
@@ -3729,30 +3753,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-le-cepici-dissous-et-remplace-par-un-nouvel-etablissement-public-aux-pouvoirs-renforces_66413",
     "title": "Côte d’Ivoire : Le CEPICI dissous et remplacé par un nouvel établissement public aux pouvoirs renforcés"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66411",
-   "title": "Le Burkina Faso lance le développement d'un modèle d'intelligence artificielle souverain",
-   "summary": "Le ministère de la Transition digitale a mobilisé 40 experts pour concevoir une intelligence artificielle adaptée aux besoins et aux langues du Burkina Faso.",
-   "body": [
-    "Le 15 décembre 2026, le ministère de la Transition digitale, des Postes et des Communications électroniques a officialisé la création d'une task-force composée de 40 spécialistes, issus du pays et de la diaspora. Sélectionnés parmi 152 candidats, ces experts travaillent à l'adaptation d'un modèle de langage capable d'intégrer les réalités locales et les langues nationales, comme le mooré et le fulfuldé, afin de faciliter l'accès aux services publics.",
-    "Ce projet s'inscrit dans la Feuille de route nationale 2026-2030, qui prévoit un budget global de 30 milliards FCFA. Si les secteurs de la santé, de l'éducation et de l'agriculture sont ciblés, plusieurs zones d'ombre subsistent. Les autorités n'ont pas encore précisé le calendrier de déploiement, les infrastructures techniques retenues, ni les modalités d'accès pour le secteur privé."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66411",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-16T17:03:00Z",
-   "writtenAt": "2026-12-16T17:15:30.388Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/burkina-faso-40-experts-locaux-et-de-la-diaspora-mobilises-pour-concevoir-un-modele-dia-independant_66411",
-    "title": "Burkina Faso : 40 experts locaux et de la diaspora mobilisés pour concevoir un modèle d’IA indépendant"
    },
    "rewritten": true
   }
