@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-28T15:00:28.260Z",
+ "updatedAt": "2026-12-28T15:03:55.680Z",
  "sessionDate": "2026-12-28",
- "sessionTime": "14:45",
+ "sessionTime": "15:01",
  "source": "brvm.org",
- "transactionsValue": 2366365561,
+ "transactionsValue": 2367280071,
  "capitalisationActions": 18853943972355,
  "capitalisationBonds": 13570564348762,
  "advancing": 18,
  "declining": 20,
  "unchanged": 10,
- "totalVolume": 906256,
+ "totalVolume": 906465,
  "gainers": [
   {
    "symbol": "SDSC",
    "shortName": "Africa Global Logistics CI",
    "close": 2565,
    "change": 6.88,
-   "volume": 16883
+   "volume": 16946
   },
   {
    "symbol": "NEIC",
@@ -44,7 +44,7 @@
    "shortName": "Société Générale CI",
    "close": 37105,
    "change": 4.96,
-   "volume": 1247
+   "volume": 1250
   }
  ],
  "losers": [
@@ -60,7 +60,7 @@
    "shortName": "BOA Sénégal",
    "close": 7650,
    "change": -2.92,
-   "volume": 7897
+   "volume": 7907
   },
   {
    "symbol": "BOAB",
@@ -97,7 +97,7 @@
    "shortName": "Sonatel",
    "close": 3990,
    "change": -0.25,
-   "volume": 114371
+   "volume": 114396
   },
   {
    "symbol": "BOAN",
@@ -118,7 +118,7 @@
    "shortName": "BOA Côte d’Ivoire",
    "close": 10950,
    "change": -0.45,
-   "volume": 9949
+   "volume": 9962
   }
  ]
 }
