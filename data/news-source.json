@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-28T10:15:28.120Z",
+ "updatedAt": "2026-12-28T10:30:37.633Z",
  "items": [
+  {
+   "id": "sika-66583",
+   "title": "Sénégal : Les nouvelles taxations du code général des impôts se heurtent aux réserves et désaccords des députés",
+   "summary": "Au Sénégal, le gouvernement engage la réforme de son Code général des impôts. Le nouveau texte passe ce lundi 28 ...",
+   "url": "https://www.sikafinance.com/marches/senegal-les-nouvelles-taxations-du-code-general-des-impots-se-heurtent-aux-reserves-et-desaccords-des-deputes_66583",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T10:06:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66582",
    "title": "e-Justice Côte d'Ivoire : 1,7 million de demandes validées sur un an, un bond spectaculaire de 305%",
@@ -408,6 +422,22 @@
    "tries": 0
   },
   {
+   "id": "gn-mfpk6q",
+   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "SGBC"
+   ],
+   "status": "skip",
+   "tries": 1
+  },
+  {
    "id": "gn-1fn8wkf",
    "title": "Setao Côte d'Ivoire (STAC) — BRVM",
    "summary": null,
@@ -438,6 +468,22 @@
    ],
    "status": "new",
    "tries": 0
+  },
+  {
+   "id": "gn-1nvghjw",
+   "title": "Banque Internationale pour l'Industrie et le Commerce (BICB) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5TGpETHI1RGo5cDNEbTFVMzRDcUNiUGllY0RPejZuajhrMHZDWWNIbDhlQzhHdUlFZ09aRWg4UWota05fTXBWc1U2YkNvNnhuRVk4Y0ItTnRNZTVRUzF0TXZpdjEyQQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "BICB"
+   ],
+   "status": "done",
+   "tries": 1
   },
   {
    "id": "gn-c25ulg",
@@ -518,38 +564,6 @@
    ],
    "status": "new",
    "tries": 0
-  },
-  {
-   "id": "gn-1nvghjw",
-   "title": "Banque Internationale pour l'Industrie et le Commerce (BICB) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5TGpETHI1RGo5cDNEbTFVMzRDcUNiUGllY0RPejZuajhrMHZDWWNIbDhlQzhHdUlFZ09aRWg4UWota05fTXBWc1U2YkNvNnhuRVk4Y0ItTnRNZTVRUzF0TXZpdjEyQQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "BICB"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-mfpk6q",
-   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "SGBC"
-   ],
-   "status": "skip",
-   "tries": 1
   },
   {
    "id": "gn-vyoglt",
@@ -4280,20 +4294,6 @@
    "symbols": [
     "SNTS"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66202",
-   "title": "Nigeria : Une infrastructure de confiance numérique opérationnelle dès janvier 2027 pour sécuriser les échanges électroniques",
-   "summary": "La Commission nationale de gestion de l'identité du Nigeria (NIMC) a annoncé, le lundi 7 décembre à Abuja, par la voix ...",
-   "url": "https://www.sikafinance.com/marches/nigeria-une-infrastructure-de-confiance-numerique-operationnelle-des-janvier-2027-pour-securiser-les-echanges-electroniques_66202",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T09:06:00Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   }

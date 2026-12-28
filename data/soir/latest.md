@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 28 décembre 2026
 
-> Script généré automatiquement le 2026-12-28 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (562 mots).
+> Script généré automatiquement le 2026-12-28 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (566 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 28 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
+Au programme ce soir : une BRVM en hausse, avec nettement plus de baisses que de hausses.
 BICI Côte d’Ivoire signe la meilleure performance du jour.
 Et à la une : BRVM : AGL CI affiche une belle résilience dans un marché en repli modéré.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en hausse de 0,3 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige en hausse de 0,5 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en hausse de 0,4 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en hausse de 0,7 %.
 Sur l’ensemble de la séance, 10 actions ont progressé, 17 ont reculé et 21 sont restées stables.
-Côté activité, environ 166 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,7 %, tandis que les Industriels ferme la marche, en baisse de 1,4 %.
+Côté activité, environ 205 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 1,3 %, tandis que les Industriels ferme la marche, en baisse de 1,4 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, BICI Côte d’Ivoire gagne 4,2 % à 28 145 francs CFA.
 Suivent Coris Bank International, en hausse de 4,0 %, et Société Générale CI, en hausse de 3,3 %.
-En bas du tableau, Bernabé CI cède 6,1 %, Africa Global Logistics CI 2,5 % et Sucrivoire CI 2,5 %.
-La valeur la plus échangée du jour est Sonatel, avec 17 577 titres, à 3 990 francs CFA, en baisse de 0,3 %.
+En bas du tableau, Bernabé CI cède 6,1 %, Sucrivoire CI 3,7 % et BOA Niger 3,3 %.
+La valeur la plus échangée du jour est Sonatel, avec 23 562 titres, à 3 995 francs CFA, en baisse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ La 52e semaine de l'année 2026 s'achève sur une tendance baissière contenue p
 Le BRVM-Composite, principal indicateur du marché, a cédé 0,19 % pour s'établir à 475,96 points, contre 476,88 points la semaine passée. De son côté, l'indice BRVM-30 a reculé de 0,30 % pour atteindre 231,14 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Sénégal : La réforme du Code général des impôts face à l'opposition des députés. Le gouvernement sénégalais soumet ce lundi 28 décembre 2026 une réforme fiscale ambitieuse à l'Assemblée nationale, mais le projet fait face à une vive opposition des parlementaires.
 Côte d'Ivoire : la plateforme e-Justice enregistre une hausse de 305% de ses demandes. La plateforme e-Justice CI affiche une progression spectaculaire avec plus de 1,7 million de demandes validées en un an, marquant une étape majeure dans la dématérialisation des services judiciaires ivoiriens.
-Bénin : Maroc Telecom et l'État s'associent pour créer un leader des télécoms. Maroc Telecom et l'État béninois fusionnent Moov Africa et la SBIN pour former un géant comptant plus de 11 millions d'abonnés mobiles.
 
 ## 3:15 · Le mot de la fin
 

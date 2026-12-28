@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T10:15:28.123Z",
+ "updatedAt": "2026-12-28T10:30:37.635Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66583",
+   "title": "Sénégal : La réforme du Code général des impôts face à l'opposition des députés",
+   "summary": "Le gouvernement sénégalais soumet ce lundi 28 décembre 2026 une réforme fiscale ambitieuse à l'Assemblée nationale, mais le projet fait face à une vive opposition des parlementaires.",
+   "body": [
+    "Le projet de réforme fiscale prévoit l'introduction de nouvelles taxes touchant divers secteurs, notamment les plateformes de transport, la livraison, les droits d'auteur, les cliniques privées, les marchands ambulants, le sport et le foncier. Le texte propose également des prélèvements spécifiques pour les sociétés de transfert d'argent (8% du chiffre d'affaires), les entreprises numériques (3% des revenus annuels) et les compagnies minières (5% sur les profits exceptionnels).",
+    "Le texte a été rejeté en commission le 26 décembre, les députés dénonçant une pression accrue sur le pouvoir d'achat des citoyens et s'interrogeant sur la baisse de la fiscalité appliquée aux jeux de hasard. Le député Amadou Bâ a souligné qu'un rejet en séance plénière bloquerait l'application de ces mesures par décret. Cette situation politique pourrait, selon l'économiste Abou Kane, fragiliser les évaluations du Sénégal dans le cadre de ses accords avec le Fonds monétaire international."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66583",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T10:06:00Z",
+   "writtenAt": "2026-12-28T10:30:37.632Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/senegal-les-nouvelles-taxations-du-code-general-des-impots-se-heurtent-aux-reserves-et-desaccords-des-deputes_66583",
+    "title": "Sénégal : Les nouvelles taxations du code général des impôts se heurtent aux réserves et désaccords des députés"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66582",
@@ -3729,30 +3753,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/boad-100-milliards-fcfa-supplementaires-approuves-le-financement-du-metro-dabidjan-et-de-la-securite-energetique-renforce_66415",
     "title": "BOAD : 100 milliards FCFA supplémentaires approuvés, le financement du métro d’Abidjan et de la sécurité énergétique renforcé"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66413",
-   "title": "Côte d'Ivoire : Le CEPICI laisse place à une nouvelle structure pour les investissements",
-   "summary": "Le gouvernement ivoirien a acté la dissolution du CEPICI au profit d'un nouvel établissement public doté d'une autonomie accrue pour dynamiser l'investissement privé.",
-   "body": [
-    "Lors du Conseil des ministres du 16 décembre 2026, l'exécutif ivoirien a officialisé la suppression du Centre de promotion des investissements en Côte d'Ivoire (CEPICI). Cette entité, qui agissait comme guichet unique depuis 2012, est remplacée par un nouvel établissement public de type particulier. Ce dernier reprend l'intégralité des missions, du patrimoine et des activités de son prédécesseur, tout en bénéficiant de capacités de gestion et d'une autonomie financière renforcées.",
-    "Cette réforme vise à optimiser l'accompagnement des opérateurs économiques dans leurs démarches, de la création d'entreprises à l'obtention d'agréments au Code des investissements. Ce changement institutionnel s'inscrit dans le cadre du Plan national de développement 2026-2030, qui table sur une contribution du secteur privé à hauteur de 80 615 milliards de FCFA, soit 70,2 % des investissements globaux prévus pour la période."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66413",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-16T17:35:00Z",
-   "writtenAt": "2026-12-16T18:00:44.898Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-le-cepici-dissous-et-remplace-par-un-nouvel-etablissement-public-aux-pouvoirs-renforces_66413",
-    "title": "Côte d’Ivoire : Le CEPICI dissous et remplacé par un nouvel établissement public aux pouvoirs renforcés"
    },
    "rewritten": true
   }
