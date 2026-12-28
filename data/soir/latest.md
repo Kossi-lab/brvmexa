@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 25 décembre 2026
 
-> Script généré automatiquement le 2026-12-25 à 23:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (563 mots).
+> Script généré automatiquement le 2026-12-28 à 00:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (435 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 25 décembre 2026.
 Au programme ce soir : une BRVM en repli.
 Africa Global Logistics CI signe la meilleure performance du jour.
-Et à la une : Sucrivoire : un troisième trimestre difficile malgré une croissance du chiffre d'affaires.
+Et dans l’actualité : La BOAD confrontée à une cyberattaque par rançongiciel et une fuite de données.
 
 ## 0:30 · La séance
 
@@ -33,13 +33,8 @@ La valeur la plus échangée du jour est Société Générale CI, avec 9 141 tit
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : Sucrivoire : un troisième trimestre difficile malgré une croissance du chiffre d'affaires.
-À fin septembre 2026, Sucrivoire affiche une perte nette en augmentation. Cette contre-performance, marquée par une pression sur les marges, efface les avancées réalisées durant le premier semestre.
-En effet, la société a vu sa perte nette se creuser davantage. Ce résultat décevant, qui intervient malgré une baisse des dotations, témoigne de difficultés structurelles pesant sur la rentabilité de l'opérateur sucrier.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
-La Bourse Régionale des Valeurs Mobilières célèbre son trentième anniversaire. La BRVM marque ses trois décennies d'activité en rendant hommage aux personnalités ayant contribué à sa création et à son développement.
-Actualité de la valeur Coris Bank International sur le marché de la BRVM. La rédaction de BRVMexa fait le point sur les informations relatives au titre Coris Bank International coté à la Bourse régionale des valeurs mobilières.
+Dans l’actualité du jour :
+La BOAD confrontée à une cyberattaque par rançongiciel et une fuite de données. La Banque ouest-africaine de développement a révélé le 26 décembre 2026 avoir subi une cyberattaque.
 
 ## 3:15 · Le mot de la fin
 
