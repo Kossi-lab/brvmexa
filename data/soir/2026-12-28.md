@@ -1,6 +1,6 @@
 # BRVMexa Soir — lundi 28 décembre 2026
 
-> Script généré automatiquement le 2026-12-28 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-28 à 11:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (568 mots).
 
 ## 0:00 · Générique
@@ -17,18 +17,19 @@ Et à la une : BRVM : AGL CI affiche une belle résilience dans un marché en re
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en hausse de 0,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,5 %, et le BRVM Prestige en hausse de 1,1 %.
-Sur l’ensemble de la séance, 11 actions ont progressé, 27 ont reculé et 10 sont restées stables.
-Côté activité, environ 339 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,9 %, tandis que les Industriels ferme la marche, en baisse de 2,7 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en hausse de 0,4 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en hausse de 0,7 %.
+Sur l’ensemble de la séance, 9 actions ont progressé, 23 ont reculé et 16 sont restées stables.
+Côté activité, environ 509 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 1,1 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,2 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Coris Bank International gagne 6,0 % à 26 500 francs CFA.
-Suivent Société Générale CI, en hausse de 4,7 %, et BICI Côte d’Ivoire, en hausse de 4,2 %.
-En bas du tableau, SETAO CI cède 7,4 %, Erium CI 6,7 % et BOA Niger 6,7 %.
-La valeur la plus échangée du jour est BOA Niger, avec 27 774 titres, à 4 200 francs CFA, en baisse de 6,7 %.
+Suivent Société Générale CI, en hausse de 4,5 %, et BICI Côte d’Ivoire, en hausse de 4,3 %.
+En bas du tableau, SETAO CI cède 7,4 %, CFAO Motors CI 6,8 % et Erium CI 6,7 %.
+La valeur la plus échangée du jour est Sonatel, avec 43 412 titres, à 3 995 francs CFA, en baisse de 0,1 %.
+À noter aussi : BOA Niger, très échangée, recule de 6,7 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +38,8 @@ La 52e semaine de l'année 2026 s'achève sur une tendance baissière contenue p
 Le BRVM-Composite, principal indicateur du marché, a cédé 0,19 % pour s'établir à 475,96 points, contre 476,88 points la semaine passée. De son côté, l'indice BRVM-30 a reculé de 0,30 % pour atteindre 231,14 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-Sénégal : La réforme du Code général des impôts face à l'opposition des députés. Le gouvernement sénégalais soumet ce lundi 28 décembre 2026 une réforme fiscale ambitieuse à l'Assemblée nationale, mais le projet fait face à une vive opposition des parlementaires.
-Côte d'Ivoire : la plateforme e-Justice enregistre une hausse de 305% de ses demandes. La plateforme e-Justice CI affiche une progression spectaculaire avec plus de 1,7 million de demandes validées en un an, marquant une étape majeure dans la dématérialisation des services judiciaires ivoiriens.
+RDC : 475 millions USD pour relancer les mines de cuivre et de cobalt de Mutoshi et Étoile. Virtus Minerals a sécurisé un financement de 475 millions de dollars auprès de Gemcorp Capital pour redémarrer deux sites miniers en RDC, avec le soutien stratégique des États-Unis.
+Sanction de l'ARTP contre Sonatel : l'opérateur conteste la décision du régulateur. L'opérateur télécoms Sonatel a été sanctionné par l'ARTP suite à une offre promotionnelle.
 
 ## 3:15 · Le mot de la fin
 

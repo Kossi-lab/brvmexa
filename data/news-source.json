@@ -1,6 +1,36 @@
 {
- "updatedAt": "2026-12-28T10:45:29.204Z",
+ "updatedAt": "2026-12-28T11:00:47.710Z",
  "items": [
+  {
+   "id": "sika-66585",
+   "title": "RDC : 475 millions USD pour relancer deux mines de cuivre et de cobalt avec l'appui de Washington",
+   "summary": "La société américaine Virtus Minerals a obtenu un financement de 475 millions de dollars (291,6 milliards FCFA) auprès ...",
+   "url": "https://www.sikafinance.com/marches/rdc-475-millions-usd-pour-relancer-deux-mines-de-cuivre-et-de-cobalt-avec-l-appui-de-washington_66585",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T10:54:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66584",
+   "title": "Sénégal : Sonatel réagit à la sanction financière prononcée par l’ARTP",
+   "summary": "Sonatel a reçu notification de la décision n°2026-017 de l'Autorité de Régulation des Télécommunications et ...",
+   "url": "https://www.sikafinance.com/marches/senegal-sonatel-reagit-a-la-sanction-financiere-prononcee-par-lartp_66584",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T10:41:00Z",
+   "symbols": [
+    "SNTS"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66583",
    "title": "Sénégal : Les nouvelles taxations du code général des impôts se heurtent aux réserves et désaccords des députés",
@@ -4262,38 +4292,6 @@
    "premium": true,
    "publishedAt": "2026-12-08T10:31:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66204",
-   "title": "BOA Mali consolide ses performances avec un bénéfice en hausse de 27 % à fin septembre 2026",
-   "summary": "Dans un environnement économique toujours exigeant, BOA Mali poursuit sa progression et confirme la bonne orientation d...",
-   "url": "https://www.sikafinance.com/marches/boa-mali-consolide-ses-performances-avec-un-benefice-en-hausse-de-27-a-fin-septembre-2026_66204",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-12-08T09:18:00Z",
-   "symbols": [
-    "BOAM"
-   ],
-   "status": "new",
-   "tries": 3
-  },
-  {
-   "id": "sika-66203",
-   "title": "Télécoms : Sonatel acquiert 35 % de Comium Gambia et vise le contrôle total de l'opérateur",
-   "summary": "Le Groupe Sonatel a pris une participation de 35 % dans le capital de Comium Gambia Ltd., opérateur de télécommunicatio...",
-   "url": "https://www.sikafinance.com/marches/telecoms-sonatel-acquiert-35-de-comium-gambia-et-vise-le-controle-total-de-l-operateur_66203",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T09:12:00Z",
-   "symbols": [
-    "SNTS"
-   ],
    "status": "done",
    "tries": 1
   }
