@@ -1,6 +1,6 @@
 # BRVMexa Soir — lundi 28 décembre 2026
 
-> Script généré automatiquement le 2026-12-28 à 11:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-28 à 12:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (557 mots).
 
 ## 0:00 · Générique
@@ -19,16 +19,16 @@ Et à la une : BRVM : AGL CI affiche une belle résilience dans un marché en re
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 476 points, en baisse de 0,07 %.
 Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,1 %, et le BRVM Prestige en hausse de 0,1 %.
-Sur l’ensemble de la séance, 13 actions ont progressé, 26 ont reculé et 9 sont restées stables.
+Sur l’ensemble de la séance, 13 actions ont progressé, 25 ont reculé et 10 sont restées stables.
 Côté activité, environ 775 millions de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour les Services financiers, en hausse de 0,9 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,1 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Coris Bank International gagne 6,0 % à 26 500 francs CFA.
-Suivent BICI Côte d’Ivoire, en hausse de 4,3 %, et Société Générale CI, en hausse de 3,3 %.
+Suivent Société Générale CI, en hausse de 4,6 %, et BICI Côte d’Ivoire, en hausse de 4,3 %.
 En bas du tableau, SETAO CI cède 7,4 %, Onatel Burkina Faso 7,4 % et TotalEnergies Marketing CI 7,3 %.
-La valeur la plus échangée du jour est Sonatel, avec 53 696 titres, à 3 950 francs CFA, en baisse de 1,3 %.
+La valeur la plus échangée du jour est Sonatel, avec 60 570 titres, à 3 950 francs CFA, en baisse de 1,3 %.
 
 ## 2:00 · L’actualité du jour
 
