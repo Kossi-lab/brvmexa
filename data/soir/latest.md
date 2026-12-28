@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 28 décembre 2026
 
-> Script généré automatiquement le 2026-12-28 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (566 mots).
+> Script généré automatiquement le 2026-12-28 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (568 mots).
 
 ## 0:00 · Générique
 
@@ -11,24 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 28 décembre 2026.
 Au programme ce soir : une BRVM en hausse, avec nettement plus de baisses que de hausses.
-BICI Côte d’Ivoire signe la meilleure performance du jour.
+Coris Bank International signe la meilleure performance du jour.
 Et à la une : BRVM : AGL CI affiche une belle résilience dans un marché en repli modéré.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en hausse de 0,4 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en hausse de 0,7 %.
-Sur l’ensemble de la séance, 10 actions ont progressé, 17 ont reculé et 21 sont restées stables.
-Côté activité, environ 205 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 1,3 %, tandis que les Industriels ferme la marche, en baisse de 1,4 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en hausse de 0,5 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,5 %, et le BRVM Prestige en hausse de 1,1 %.
+Sur l’ensemble de la séance, 11 actions ont progressé, 27 ont reculé et 10 sont restées stables.
+Côté activité, environ 339 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 0,9 %, tandis que les Industriels ferme la marche, en baisse de 2,7 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, BICI Côte d’Ivoire gagne 4,2 % à 28 145 francs CFA.
-Suivent Coris Bank International, en hausse de 4,0 %, et Société Générale CI, en hausse de 3,3 %.
-En bas du tableau, Bernabé CI cède 6,1 %, Sucrivoire CI 3,7 % et BOA Niger 3,3 %.
-La valeur la plus échangée du jour est Sonatel, avec 23 562 titres, à 3 995 francs CFA, en baisse de 0,1 %.
+Dans le haut du tableau, Coris Bank International gagne 6,0 % à 26 500 francs CFA.
+Suivent Société Générale CI, en hausse de 4,7 %, et BICI Côte d’Ivoire, en hausse de 4,2 %.
+En bas du tableau, SETAO CI cède 7,4 %, Erium CI 6,7 % et BOA Niger 6,7 %.
+La valeur la plus échangée du jour est BOA Niger, avec 27 774 titres, à 4 200 francs CFA, en baisse de 6,7 %.
 
 ## 2:00 · L’actualité du jour
 
