@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T08:45:42.995Z",
+ "updatedAt": "2026-12-28T09:00:44.027Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,33 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66575",
+   "title": "Bilan hebdomadaire de la BRVM : AGL CI en hausse et Tractafric Motors en difficulté",
+   "summary": "La Bourse régionale des valeurs mobilières clôture la 52e semaine de l'année sur une tendance baissière modérée, marquée par des performances contrastées entre AGL CI et Tractafric Motors.",
+   "body": [
+    "Le marché financier régional a achevé la 52e semaine de l'année 2026 sur une note globalement négative. Cette clôture confirme une dynamique de repli qui se poursuit, bien que l'intensité de ce mouvement soit en ralentissement.",
+    "Au sein de cette séance marquée par l'indécision des investisseurs, le titre AGL CI parvient à se distinguer par un rebond notable. À l'inverse, l'action Tractafric Motors subit une pression vendeuse, illustrant les disparités de comportement observées sur les différentes valeurs cotées."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66575",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T08:30:00Z",
+   "writtenAt": "2026-12-28T09:00:44.024Z",
+   "symbols": [
+    "PRSC",
+    "SDSC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-semaine-52-agl-ci-rebondit-tractafric-motors-sous-pression-dans-un-marche-hesitant_66575",
+    "title": "BRVM / Semaine 52 : AGL CI rebondit, Tractafric Motors sous pression dans un marché hésitant"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-ghsfex",
@@ -3734,30 +3761,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-tractafric-motors-ci-resiste-a-la-baisse-generalisee-du-marche_66409",
     "title": "BRVM : Tractafric Motors CI résiste à la baisse généralisée du marché"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1rd3am1",
-   "title": "Le MASI clôture en baisse sur la Bourse de Casablanca ce 16 décembre",
-   "summary": "L'indice de référence du marché boursier marocain, le MASI, a enregistré un recul lors de la séance du 16 décembre dans un contexte de faible activité.",
-   "body": [
-    "La séance boursière du 16 décembre à Casablanca a été marquée par une tendance baissière pour le MASI. L'indice principal du marché a poursuivi son repli au terme de la journée.",
-    "Cette performance s'inscrit dans un environnement caractérisé par un volume d'échanges limité, témoignant d'un marché peu animé par les investisseurs."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1rd3am1",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-16T16:06:19.000Z",
-   "writtenAt": "2026-12-19T09:15:20.070Z",
-   "symbols": [],
-   "origin": {
-    "name": "Boursenews.ma",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRXNpYVBac3cwcDhSUDl5azhCd1hKY3lWa2xrRVhBN3VYYS1OUzhjbmpGcTdQV19qYWhxOG5NS1J3WFZtR0R2QUwwcVJMdGpXQXY3d2NqSnR5Wnp3N2duVVN2MnBrZkpLZlEwcnhrSlJsNFRvWkx3VTFURjg1dlRzcms0Nk1zanV6bUwza0xkTlBNWTFYdXc?oc=5",
-    "title": "Bourse de Casablanca: Le MASI poursuit son repli dans un marché peu animé"
    },
    "rewritten": true
   }
