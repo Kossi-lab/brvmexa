@@ -1,29 +1,29 @@
 {
- "updatedAt": "2026-12-28T11:00:29.656Z",
+ "updatedAt": "2026-12-28T11:03:53.072Z",
  "sessionDate": "2026-12-28",
- "sessionTime": "10:45",
+ "sessionTime": "11:01",
  "source": "brvm.org",
- "transactionsValue": 508764221,
- "capitalisationActions": 18733498797795,
+ "transactionsValue": 623365675,
+ "capitalisationActions": 18725893339583,
  "capitalisationBonds": 13572259665862,
- "advancing": 9,
- "declining": 23,
- "unchanged": 16,
- "totalVolume": 320770,
+ "advancing": 13,
+ "declining": 26,
+ "unchanged": 9,
+ "totalVolume": 343676,
  "gainers": [
   {
    "symbol": "CBIBF",
    "shortName": "Coris Bank International",
    "close": 26500,
    "change": 6,
-   "volume": 104
+   "volume": 134
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
    "close": 36950,
    "change": 4.53,
-   "volume": 200
+   "volume": 260
   },
   {
    "symbol": "BICC",
@@ -42,9 +42,9 @@
   {
    "symbol": "STBC",
    "shortName": "SITAB CI",
-   "close": 20450,
-   "change": 2.25,
-   "volume": 61
+   "close": 20430,
+   "change": 2.15,
+   "volume": 63
   }
  ],
  "losers": [
@@ -56,18 +56,25 @@
    "volume": 130
   },
   {
+   "symbol": "ONTBF",
+   "shortName": "Onatel Burkina Faso",
+   "close": 2585,
+   "change": -7.35,
+   "volume": 432
+  },
+  {
    "symbol": "CFAC",
    "shortName": "CFAO Motors CI",
    "close": 1100,
    "change": -6.78,
-   "volume": 1377
+   "volume": 4627
   },
   {
    "symbol": "SIVC",
    "shortName": "Erium CI",
    "close": 1395,
    "change": -6.69,
-   "volume": 140
+   "volume": 158
   },
   {
    "symbol": "BOAN",
@@ -75,13 +82,6 @@
    "close": 4200,
    "change": -6.67,
    "volume": 27936
-  },
-  {
-   "symbol": "BNBC",
-   "shortName": "Bernabé CI",
-   "close": 1705,
-   "change": -6.06,
-   "volume": 31
   }
  ],
  "mostActive": [
@@ -90,7 +90,7 @@
    "shortName": "Sonatel",
    "close": 3995,
    "change": -0.12,
-   "volume": 43412
+   "volume": 46506
   },
   {
    "symbol": "BOAN",
@@ -100,25 +100,25 @@
    "volume": 27936
   },
   {
-   "symbol": "BOAC",
-   "shortName": "BOA Côte d’Ivoire",
-   "close": 10950,
-   "change": -0.45,
-   "volume": 3997
-  },
-  {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
    "close": 7100,
    "change": -1.46,
-   "volume": 4002
+   "volume": 15002
   },
   {
-   "symbol": "BOAB",
-   "shortName": "BOA Bénin",
-   "close": 7990,
-   "change": -1.36,
-   "volume": 3163
+   "symbol": "BOAC",
+   "shortName": "BOA Côte d’Ivoire",
+   "close": 10900,
+   "change": -0.91,
+   "volume": 4138
+  },
+  {
+   "symbol": "BOAS",
+   "shortName": "BOA Sénégal",
+   "close": 7700,
+   "change": -2.28,
+   "volume": 4334
   }
  ]
 }
