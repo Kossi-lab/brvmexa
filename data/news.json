@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T16:30:35.021Z",
+ "updatedAt": "2026-12-28T16:45:34.268Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,38 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66593",
+   "title": "La BRVM reprend des couleurs ce lundi grâce à la performance d'Orange CI",
+   "summary": "La Bourse régionale a clôturé la séance du 28 décembre en hausse, portée par une forte progression des indices principaux malgré une activité contrastée sur les différents titres.",
+   "body": [
+    "La séance du lundi 28 décembre marque un retour à la hausse pour la BRVM, effaçant ainsi les pertes enregistrées lors de la précédente séance écourtée du 24 décembre. Le BRVM-Composite progresse de 1,01 % pour atteindre 480,78 points, tandis que le BRVM-30 et le BRVM-Prestige enregistrent respectivement des gains de 1,15 % et 1,74 %. Cette dynamique positive est largement soutenue par Orange CI, dont la capitalisation boursière a bondi de 67,04 milliards FCFA.",
+    "Le marché affiche toutefois une tendance sélective, avec 20 valeurs en recul contre 18 en progression. Parmi les meilleures performances, Africa Global Logistics CI (+6,88 %), NEI-CEDA CI (+6,25 %) et Coris Bank International BF (+5,96 %) se distinguent. À l'opposé, TotalEnergies Marketing CI subit une baisse de 4,92 %, suivie par Bank of Africa Sénégal et Bank of Africa Bénin. Au total, les échanges ont atteint 1,92 milliard FCFA, dont plus du quart a été concentré sur le titre BIIC Bénin, totalisant 532,53 millions FCFA."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66593",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T16:26:00Z",
+   "writtenAt": "2026-12-28T16:45:34.265Z",
+   "symbols": [
+    "BICB",
+    "BOAB",
+    "BOAS",
+    "CBIBF",
+    "NEIC",
+    "ORAC",
+    "SDSC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-orange-ci-dynamise-les-indices-avec-67-milliards-fcfa-de-capitalisation_66593",
+    "title": "BRVM : Orange CI dynamise les indices avec 67 milliards FCFA de capitalisation"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1kdm8or",
@@ -3733,30 +3765,6 @@
     "name": "Opinion Internationale",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTkVMSmsxRm8weVVmdlRSQkNwWXg3b0p5bmdLbHNvUEdpanFxR3ZvUnZuaWpvWHB3b0V5dmhRRHllYWRwOEx2eWw5T18yTFdGbDVGWWxtZzNnbDgzNkp3Rk0xZWh1ZEFnRndoMWg2ekMyclVLQl9POHRMaFM1b0tDZkJYSHBvM01YRHJuZVZTcENoTlY2b0Jrb2dzM0FXR1oyZ3FhUWZkSllLeElOWEVWdHFsaXcwb2VmRXVUOVprcGc0Ylg5VzgtQzRucVczUGRtN0hjbFFuUQ?oc=5",
     "title": "UEMOA : les acteurs de la finance régionale débattent des limites de leur modèle"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66426",
-   "title": "Côte d’Ivoire : sept nouveaux permis de recherche minière attribués à trois entreprises",
-   "summary": "Le gouvernement ivoirien a validé l'octroi de sept permis d'exploration minière à la SODEMI, Vertu Metals et Ecominier, ciblant principalement l'or, le fer, l'ilménite et le manganèse.",
-   "body": [
-    "Lors du conseil des ministres du 16 décembre, les autorités ivoiriennes ont officialisé l'attribution de sept autorisations de recherche minière. Ces titres, valables pour une période de quatre ans, concernent la SODEMI, Vertu Metals Sarl et Ecominier Sarl. Les travaux porteront sur l'or, le fer, l'ilménite et le manganèse à travers divers départements, dont Sassandra, Issia, Soubré et Daoukro.",
-    "La SODEMI, société publique, se voit confier cinq de ces permis, principalement axés sur l'or et le manganèse. De leur côté, Vertu Metals Sarl explorera le fer, l'ilménite et l'or dans le département de Sassandra, tandis qu'Ecominier Sarl se concentrera sur la recherche aurifère à Bocanda, Bongouanou et M'Batto. Cette phase d'exploration est essentielle pour évaluer le potentiel minéral des zones désignées dans le respect des normes environnementales."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66426",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-17T11:56:00Z",
-   "writtenAt": "2026-12-17T12:15:25.574Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-7-nouveaux-permis-de-recherche-miniere-accordes-a-3-societes_66426",
-    "title": "Côte d’Ivoire : 7 nouveaux permis de recherche minière accordés à 3 sociétés"
    },
    "rewritten": true
   }

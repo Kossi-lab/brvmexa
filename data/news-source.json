@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T16:30:35.019Z",
+ "updatedAt": "2026-12-28T16:45:34.266Z",
  "items": [
   {
    "id": "sika-66593",
@@ -14,8 +14,8 @@
    "symbols": [
     "ORAC"
    ],
-   "status": "new",
-   "tries": 1
+   "status": "done",
+   "tries": 2
   },
   {
    "id": "gn-1kdm8or",
