@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 28 décembre 2026
 
-> Script généré automatiquement le 2026-12-28 à 16:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (548 mots).
+> Script généré automatiquement le 2026-12-28 à 16:16 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (541 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La 52e semaine de l'année 2026 s'achève sur une tendance baissière contenue p
 Le BRVM-Composite, principal indicateur du marché, a cédé 0,19 % pour s'établir à 475,96 points, contre 476,88 points la semaine passée. De son côté, l'indice BRVM-30 a reculé de 0,30 % pour atteindre 231,14 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+AGL Côte d’Ivoire clôture l'année 2026 avec une performance boursière marquée. Le titre AGL Côte d’Ivoire termine l'année 2026 sur une note positive à la BRVM, enregistrant une progression annuelle significative de 69,3 %.
 Mobile Money : comment se protéger des arnaques aux faux transferts. Face à la recrudescence de fraudes basées sur de prétendus transferts d'argent erronés, la prudence est de mise.
-Le Togo maintient une croissance robuste malgré un contexte économique mondial incertain. Malgré les tensions internationales et la hausse des cours du pétrole, l'économie togolaise affiche une progression solide en 2026, soutenue par des mesures gouvernementales de protection du pouvoir d'achat.
 
 ## 3:15 · Le mot de la fin
 

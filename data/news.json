@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T16:00:38.843Z",
+ "updatedAt": "2026-12-28T16:16:18.975Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1kdm8or",
+   "title": "AGL Côte d’Ivoire clôture l'année 2026 avec une performance boursière marquée",
+   "summary": "Le titre AGL Côte d’Ivoire termine l'année 2026 sur une note positive à la BRVM, enregistrant une progression annuelle significative de 69,3 %.",
+   "body": [
+    "La séance de cotation du 28 décembre 2026 a été marquée par une dynamique haussière pour l'action AGL Côte d’Ivoire. Le titre a en effet connu une appréciation de 6,88 % au cours de la journée.",
+    "Cette progression journalière s'inscrit dans une tendance annuelle très favorable pour la valeur. Sur l'ensemble de l'année 2026, AGL Côte d’Ivoire affiche une performance globale en hausse de 69,3 %."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1kdm8or",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-28T16:00:22.000Z",
+   "writtenAt": "2026-12-28T16:16:18.971Z",
+   "symbols": [],
+   "origin": {
+    "name": "Financial Afrik",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZVRZbXJIR3htblNDSUE3Z3Q4V1dLSzJadDhjM1d6NVowNmgyMFpUYmYzSERrdXlQYjk1STJWdVRJWG9XYWNkbWhkTW9ZVkxsUGlIMHAwb1B3Y1dlQ09fTVhLczlQa2daM3Vxem5yeDYya3l2eEFjTHIzYkp0TmRiRWp3UmZJcURaeDFzUl9RdGt6OWZSSG5nQWlaN0ZmVmg1bExncFZB?oc=5",
+    "title": "BRVM : AGL Côte d’Ivoire bondit de 6,88 % et affiche 69,3 % de hausse en 2026"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66588",
@@ -3733,30 +3757,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-7-nouveaux-permis-de-recherche-miniere-accordes-a-3-societes_66426",
     "title": "Côte d’Ivoire : 7 nouveaux permis de recherche minière accordés à 3 sociétés"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66425",
-   "title": "Le groupe français GEOS va piloter la sûreté du Port autonome de San Pedro",
-   "summary": "Le gouvernement ivoirien a officialisé la concession de la sûreté du port de San Pedro au groupe GEOS, visant à moderniser ses infrastructures et à s'aligner sur les standards internationaux.",
-   "body": [
-    "À la suite du Conseil des ministres du 16 décembre 2026, l'État ivoirien a validé la convention de concession confiée à la société Ivoire Sûreté Portuaire San Pedro, filiale du groupe français GEOS. Ce contrat prévoit l'installation de dispositifs de sécurité avancés, incluant une signalétique normalisée, des systèmes de vidéoprotection par drones et caméras, ainsi qu'un contrôle renforcé des zones d'accès restreint.",
-    "Cette initiative stratégique, portée par plusieurs ministères, ambitionne d'harmoniser les mesures de protection de San Pedro avec celles du Port autonome d'Abidjan. Premier port mondial pour l'exportation de cacao, San Pedro a traité près de 7,8 millions de tonnes de marchandises en 2025. Avec cette nouvelle mission, GEOS consolide sa présence en Côte d'Ivoire, où il assure déjà la gestion sécuritaire du port d'Abidjan depuis 2024."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66425",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-17T11:40:00Z",
-   "writtenAt": "2026-12-17T11:45:39.383Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-d-ivoire-apres-abidjan-la-surete-du-port-de-san-pedro-confiee-au-francais-geos_66425",
-    "title": "Côte d'Ivoire : Après Abidjan, la sûreté du port de San Pedro confiée au français GEOS"
    },
    "rewritten": true
   }
