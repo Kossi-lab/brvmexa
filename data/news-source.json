@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-28T08:00:33.053Z",
+ "updatedAt": "2026-12-28T08:15:48.040Z",
  "items": [
+  {
+   "id": "gn-ghsfex",
+   "title": "La BAD appelle à renforcer l’intégration des marchés financiers africains",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMjg2M2VFMU1XYVVCY2JwVHNiSGNMcFoxY2hOTjZDbjdtZGxJdjUwZnEybFRfb2ZzYzRNN1oxMUVzaHg4dmVyMDBQQkxYUnJITTVpMWpkUTRmemVjWnp1S1FNSlVCQ3RtQm1VOV92TGJxdUV1SmwyTDhMdDRlc3hDQWM0V1YzVUp0U000aXN0T0NpQVF0Q3hyMlhNcDg4OUxOSEFZdw?oc=5",
+   "image": null,
+   "source": "Infomédiaire",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-28T07:08:21.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66572",
    "title": "La BOAD victime d’une cyberattaque par rançongiciel et d’une fuite de données",
@@ -367,6 +381,22 @@
    "tries": 0
   },
   {
+   "id": "gn-1nvghjw",
+   "title": "Banque Internationale pour l'Industrie et le Commerce (BICB) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5TGpETHI1RGo5cDNEbTFVMzRDcUNiUGllY0RPejZuajhrMHZDWWNIbDhlQzhHdUlFZ09aRWg4UWota05fTXBWc1U2YkNvNnhuRVk4Y0ItTnRNZTVRUzF0TXZpdjEyQQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "BICB"
+   ],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "gn-c25ulg",
    "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
    "summary": null,
@@ -460,22 +490,6 @@
     "SGBC"
    ],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "gn-1nvghjw",
-   "title": "Banque Internationale pour l'Industrie et le Commerce (BICB) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5TGpETHI1RGo5cDNEbTFVMzRDcUNiUGllY0RPejZuajhrMHZDWWNIbDhlQzhHdUlFZ09aRWg4UWota05fTXBWc1U2YkNvNnhuRVk4Y0ItTnRNZTVRUzF0TXZpdjEyQQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "BICB"
-   ],
-   "status": "done",
    "tries": 1
   },
   {
@@ -4280,20 +4294,6 @@
     "SIVC"
    ],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "gn-1flkopz",
-   "title": "Bourses africaines : « Le manque de visibilité d'un marché ne doit pas être confondu avec une absence de potentiel »",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONFh3OEJlU0s5THhmMkpndmpxT2YyWGo5d3J4SEhJbHAtUjFwVmdGSzlfelg0MzFjQThUdFRtWThDcUd0MUFFbXBad2gzZ0ZJbTNHNy04V0hQb1R1THE2Tk9HOG56N3JpWmxWWDZsSVFlV2xEa2tabTgzQUZGNkppOElyMEticmFXaDN3NUtBUzJOQXNpN1BVcmtKZmFYQkVlNGRaUUtaVldUMVBZUzlURG9LQnhGZDU1NGRmQ3kwcHhWQ2lYcXJCZXZPbnI?oc=5",
-   "image": null,
-   "source": "Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-07T19:30:22.000Z",
-   "symbols": [],
-   "status": "done",
    "tries": 1
   }
  ]

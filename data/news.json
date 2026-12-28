@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T08:00:33.055Z",
+ "updatedAt": "2026-12-28T08:15:48.042Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-ghsfex",
+   "title": "La Banque africaine de développement plaide pour une meilleure intégration financière",
+   "summary": "La BAD souligne l'importance de consolider les marchés financiers sur le continent pour stimuler la croissance économique régionale.",
+   "body": [
+    "Dans une déclaration publiée le 28 décembre 2026, la Banque africaine de développement (BAD) a mis en avant la nécessité de renforcer l'intégration des places boursières et des systèmes financiers à travers l'Afrique.",
+    "Cette initiative vise à favoriser une meilleure synergie entre les marchés nationaux et régionaux, afin de soutenir le développement économique et d'accroître l'efficacité des flux de capitaux sur le continent."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-ghsfex",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-28T07:08:21.000Z",
+   "writtenAt": "2026-12-28T08:15:48.040Z",
+   "symbols": [],
+   "origin": {
+    "name": "Infomédiaire",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMjg2M2VFMU1XYVVCY2JwVHNiSGNMcFoxY2hOTjZDbjdtZGxJdjUwZnEybFRfb2ZzYzRNN1oxMUVzaHg4dmVyMDBQQkxYUnJITTVpMWpkUTRmemVjWnp1S1FNSlVCQ3RtQm1VOV92TGJxdUV1SmwyTDhMdDRlc3hDQWM0V1YzVUp0U000aXN0T0NpQVF0Q3hyMlhNcDg4OUxOSEFZdw?oc=5",
+    "title": "La BAD appelle à renforcer l’intégration des marchés financiers africains"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66572",
@@ -3734,31 +3758,6 @@
     "name": "Boursenews.ma",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRXNpYVBac3cwcDhSUDl5azhCd1hKY3lWa2xrRVhBN3VYYS1OUzhjbmpGcTdQV19qYWhxOG5NS1J3WFZtR0R2QUwwcVJMdGpXQXY3d2NqSnR5Wnp3N2duVVN2MnBrZkpLZlEwcnhrSlJsNFRvWkx3VTFURjg1dlRzcms0Nk1zanV6bUwza0xkTlBNWTFYdXc?oc=5",
     "title": "Bourse de Casablanca: Le MASI poursuit son repli dans un marché peu animé"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66406",
-   "title": "Afreximbank facilite le paiement des importations de carburant en monnaies locales",
-   "summary": "Afreximbank déploie un nouveau mécanisme permettant aux pays africains de régler leurs achats de pétrole en monnaies nationales, visant à réduire la pression sur les réserves de change.",
-   "body": [
-    "Afreximbank a lancé une facilité de financement, adossée au Programme d'intervention face à la crise du Golfe de 10 milliards de dollars, pour permettre aux États africains de payer leurs importations de carburant en monnaies locales. Ce dispositif ambitionne de diminuer de 75 % les besoins en devises étrangères pour ces transactions, protégeant ainsi les réserves de change nationales face à la volatilité des cours pétroliers.",
-    "Les importations de carburant représentent jusqu'à 41 % de la facture totale des importations dans certains pays, pour un coût annuel cumulé de 127,5 milliards de dollars pour les 24 économies étudiées. Le mécanisme, conçu avec Marob Strategies et Lilium Capital Group, s'appuiera sur la raffinerie Dangote au Nigeria et la coordination d'ATMIN, filiale d'Afreximbank, pour sécuriser les approvisionnements.",
-    "Ce projet, soutenu également par des institutions comme Vista Bank France, vise à stimuler les échanges intra-africains et à réduire la dépendance extérieure. Le Secrétariat de la ZLECAf participera au suivi de l'initiative, qui cherche à conserver une plus grande valeur ajoutée sur le continent tout en stabilisant les coûts énergétiques pour les économies africaines."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66406",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-16T15:51:00Z",
-   "writtenAt": "2026-12-16T16:00:31.085Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/afrique-afreximbank-lance-un-mecanisme-pour-payer-les-importations-de-carburant-en-monnaies-locales_66406",
-    "title": "Afrique : Afreximbank lance un mécanisme pour payer les importations de carburant en monnaies locales"
    },
    "rewritten": true
   }

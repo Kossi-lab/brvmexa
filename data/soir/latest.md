@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 25 décembre 2026
 
-> Script généré automatiquement le 2026-12-28 à 08:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (435 mots).
+> Script généré automatiquement le 2026-12-28 à 08:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (462 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 25 décembre 2026.
 Au programme ce soir : une BRVM en repli.
 Africa Global Logistics CI signe la meilleure performance du jour.
-Et dans l’actualité : La BOAD confrontée à une cyberattaque par rançongiciel et une fuite de données.
+Et dans l’actualité : La Banque africaine de développement plaide pour une meilleure intégration financière.
 
 ## 0:30 · La séance
 
@@ -34,6 +34,7 @@ La valeur la plus échangée du jour est Société Générale CI, avec 9 141 tit
 ## 2:00 · L’actualité du jour
 
 Dans l’actualité du jour :
+La Banque africaine de développement plaide pour une meilleure intégration financière. La BAD souligne l'importance de consolider les marchés financiers sur le continent pour stimuler la croissance économique régionale.
 La BOAD confrontée à une cyberattaque par rançongiciel et une fuite de données. La Banque ouest-africaine de développement a révélé le 26 décembre 2026 avoir subi une cyberattaque.
 
 ## 3:15 · Le mot de la fin
