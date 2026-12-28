@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-28T09:00:44.025Z",
+ "updatedAt": "2026-12-28T09:15:32.291Z",
  "items": [
+  {
+   "id": "sika-66579",
+   "title": "SIKA COMMODITIES WEEKLY 52 : Le Brent frôle 94 USD avant de rechuter, l'arabica bondit sur la sécheresse brésilienne",
+   "summary": "Le pétrole a connu une nouvelle semaine de forte volatilité, passant par un sommet de 94 dollars le baril avant de rend...",
+   "url": "https://www.sikafinance.com/marches/sika-commodities-weekly-52-le-brent-frole-94-usd-avant-de-rechuter-l-arabica-bondit-sur-la-secheresse-bresilienne_66579",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T09:07:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66575",
    "title": "BRVM / Semaine 52 : AGL CI rebondit, Tractafric Motors sous pression dans un marché hésitant",
@@ -366,22 +380,6 @@
    "tries": 0
   },
   {
-   "id": "gn-mfpk6q",
-   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "SGBC"
-   ],
-   "status": "skip",
-   "tries": 1
-  },
-  {
    "id": "gn-1fn8wkf",
    "title": "Setao Côte d'Ivoire (STAC) — BRVM",
    "summary": null,
@@ -412,6 +410,22 @@
    ],
    "status": "new",
    "tries": 0
+  },
+  {
+   "id": "gn-1nvghjw",
+   "title": "Banque Internationale pour l'Industrie et le Commerce (BICB) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5TGpETHI1RGo5cDNEbTFVMzRDcUNiUGllY0RPejZuajhrMHZDWWNIbDhlQzhHdUlFZ09aRWg4UWota05fTXBWc1U2YkNvNnhuRVk4Y0ItTnRNZTVRUzF0TXZpdjEyQQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "BICB"
+   ],
+   "status": "done",
+   "tries": 1
   },
   {
    "id": "gn-c25ulg",
@@ -494,19 +508,19 @@
    "tries": 0
   },
   {
-   "id": "gn-1nvghjw",
-   "title": "Banque Internationale pour l'Industrie et le Commerce (BICB) — BRVM",
+   "id": "gn-mfpk6q",
+   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
    "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5TGpETHI1RGo5cDNEbTFVMzRDcUNiUGllY0RPejZuajhrMHZDWWNIbDhlQzhHdUlFZ09aRWg4UWota05fTXBWc1U2YkNvNnhuRVk4Y0ItTnRNZTVRUzF0TXZpdjEyQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
    "image": null,
    "source": "Dabafinance",
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-24T08:00:00.000Z",
    "symbols": [
-    "BICB"
+    "SGBC"
    ],
-   "status": "done",
+   "status": "skip",
    "tries": 1
   },
   {
@@ -4281,20 +4295,6 @@
    "publishedAt": "2026-12-08T08:00:00.000Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-pkphr",
-   "title": "Forum africain des investisseurs souverains Archives",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc3drYk5iTG1hR1BuVU5MLV9WNWVSZFpGM1d5SExGMVlKMUZlazZKaDdGYXFnMjUzY2J4V2FXQkNabTBCY24wRWo0bWY4UlhTSmhyVUdmUy05Zkw2MXNCUU5jRUhpU0ZYbFZRODBYZnhGckJoUEVmVVhtQVhOVy1keG5XTTA1UQ?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T07:14:43.000Z",
-   "symbols": [],
-   "status": "skip",
    "tries": 1
   }
  ]

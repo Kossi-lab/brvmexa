@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T09:00:44.027Z",
+ "updatedAt": "2026-12-28T09:15:32.294Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66579",
+   "title": "Marchés des matières premières : volatilité pétrolière et tensions sur le café",
+   "summary": "Le pétrole Brent a connu une forte instabilité liée au climat géopolitique, tandis que les cours du café ont progressé sous l'effet de la sécheresse au Brésil.",
+   "body": [
+    "Le marché pétrolier a été marqué par une volatilité intense cette semaine. Après avoir atteint un pic à 94 dollars le baril en raison des tensions au Moyen-Orient et d'attaques contre des infrastructures énergétiques, le Brent a finalement clôturé à 88,22 dollars, soit un repli hebdomadaire de 2,7 %. Ce retournement s'explique par les déclarations apaisantes de Donald Trump concernant l'Iran et par une hausse inattendue des stocks de brut aux États-Unis.",
+    "Sur le segment agricole, l'arabica a progressé de 2,4 % pour atteindre 293,15 cents la livre, porté par des prévisions météorologiques sèches au Brésil. Le robusta a suivi la tendance avec une hausse de 4 % à 2 889 dollars la tonne. De son côté, le cacao a gagné 2,1 %, atteignant 5 692 dollars la tonne, soutenu par des craintes climatiques en Afrique de l'Ouest. En revanche, le coton et le sucre ont reculé, les investisseurs procédant à des prises de bénéfices avant les fêtes de fin d'année."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66579",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-28T09:07:00Z",
+   "writtenAt": "2026-12-28T09:15:32.290Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/sika-commodities-weekly-52-le-brent-frole-94-usd-avant-de-rechuter-l-arabica-bondit-sur-la-secheresse-bresilienne_66579",
+    "title": "SIKA COMMODITIES WEEKLY 52 : Le Brent frôle 94 USD avant de rechuter, l'arabica bondit sur la sécheresse brésilienne"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66575",
@@ -3728,39 +3752,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-lamericain-gfb-se-positionne-sur-le-projet-de-seconde-raffinerie_66412",
     "title": "Côte d’Ivoire : L’américain GFB se positionne sur le projet de seconde raffinerie"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66409",
-   "title": "BRVM : repli général du marché malgré la résistance de Tractafric Motors CI",
-   "summary": "Après deux séances positives, la BRVM a basculé dans le rouge. La chute de Sonatel a pesé sur les indices, malgré quelques hausses notables.",
-   "body": [
-    "Après deux journées consécutives de hausse, la place boursière régionale a clôturé dans le rouge. L'indice de référence, le BRVM-Composite, a lâché 0,57 % pour se fixer à 482,45 points, pendant que le BRVM-30 s'est effrité de 0,44 % à 234,07 points. La baisse a été plus modérée sur le BRVM-Prestige, en retrait de 0,19 % à 181,05 points. Cette orientation vendeuse s'est nettement ressentie sur l'ensemble de la cote, avec 25 titres en repli face à seulement 12 lignes dans le vert.",
-    "Le marché a notamment pâti de la baisse de Sonatel, dont l'action a fléchi de 1,30 % à 3 800 FCFA, réduisant sa capitalisation d'environ 50 milliards de FCFA. D'autres titres ont essuyé des pertes encore plus prononcées, à l'image d'Erium qui a dégringolé de 6,67 % à 1 400 FCFA, suivi par la BICICI (-6,14 % à 28 150 FCFA) et Filtisac (-4,15 % à 1 500 FCFA).",
-    "En sens inverse, quelques sociétés se sont distinguées par de solides performances. Tractafric Motors CI a dominé le tableau des hausses avec une progression de 6,44 % à 3 885 FCFA, talonnée par Servair Abidjan CI (+6,43 % à 2 980 FCFA) et Onatel BF (+3,92 % à 2 785 FCFA). Enfin, le montant global des transactions s'est établi à 939,32 millions de FCFA, en léger recul comparé aux 985,32 millions de la veille. Sonatel est restée la valeur la plus négociée en captant 291,95 millions de FCFA, soit 31,08 % des flux de la journée."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66409",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-16T16:20:00Z",
-   "writtenAt": "2026-12-16T16:34:49.272Z",
-   "symbols": [
-    "ABJC",
-    "BICC",
-    "FTSC",
-    "ONTBF",
-    "PRSC",
-    "SIVC",
-    "SNTS"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-tractafric-motors-ci-resiste-a-la-baisse-generalisee-du-marche_66409",
-    "title": "BRVM : Tractafric Motors CI résiste à la baisse généralisée du marché"
    },
    "rewritten": true
   }

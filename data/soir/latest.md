@@ -1,7 +1,7 @@
-# BRVMexa Soir — vendredi 25 décembre 2026
+# BRVMexa Soir — lundi 28 décembre 2026
 
-> Script généré automatiquement le 2026-12-28 à 09:02 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (462 mots).
+> Script généré automatiquement le 2026-12-28 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,7 minutes (408 mots).
 
 ## 0:00 · Générique
 
@@ -9,37 +9,32 @@
 
 ## 0:10 · Les titres
 
-Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 25 décembre 2026.
-Au programme ce soir : une BRVM en repli.
-Africa Global Logistics CI signe la meilleure performance du jour.
-Et dans l’actualité : La Banque africaine de développement plaide pour une meilleure intégration financière.
+Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 28 décembre 2026.
+Au programme ce soir : une BRVM quasiment stable.
+Et à la une : BRVM : AGL CI affiche une belle résilience dans un marché en repli modéré.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 476 points, en baisse de 0,7 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,8 %, et le BRVM Prestige en baisse de 1,2 %.
-Sur l’ensemble de la séance, 21 actions ont progressé, 16 ont reculé et 11 sont restées stables.
-Côté activité, environ 4,8 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 5,2 %, tandis que les Services financiers ferme la marche, en baisse de 1,5 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 476 points, stable.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
+Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Africa Global Logistics CI gagne 6,9 % à 2 400 francs CFA.
-Suivent NEI-CEDA CI, en hausse de 6,7 %, et SODECI, en hausse de 6,2 %.
-En bas du tableau, Coris Bank International cède 7,4 %, Sucrivoire CI 7,3 % et Ecobank Côte d’Ivoire 5,1 %.
-La valeur la plus échangée du jour est Société Générale CI, avec 9 141 titres, à 35 350 francs CFA, en baisse de 4,2 %.
-À noter aussi : Ecobank Côte d’Ivoire, très échangée, recule de 5,1 %.
-
 ## 2:00 · L’actualité du jour
 
-Dans l’actualité du jour :
+Notre sujet principal ce soir : BRVM : AGL CI affiche une belle résilience dans un marché en repli modéré.
+La 52e semaine de l'année 2026 s'achève sur une tendance baissière contenue pour la Bourse régionale. Malgré ce climat d'indécision, le titre AGL CI se démarque par une performance haussière notable.
+Le BRVM-Composite, principal indicateur du marché, a cédé 0,19 % pour s'établir à 475,96 points, contre 476,88 points la semaine passée. De son côté, l'indice BRVM-30 a reculé de 0,30 % pour atteindre 231,14 points.
+Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
+En bref :
+Marchés des matières premières : volatilité pétrolière et tensions sur le café. Le pétrole Brent a connu une forte instabilité liée au climat géopolitique, tandis que les cours du café ont progressé sous l'effet de la sécheresse au Brésil.
 La Banque africaine de développement plaide pour une meilleure intégration financière. La BAD souligne l'importance de consolider les marchés financiers sur le continent pour stimuler la croissance économique régionale.
-La BOAD confrontée à une cyberattaque par rançongiciel et une fuite de données. La Banque ouest-africaine de développement a révélé le 26 décembre 2026 avoir subi une cyberattaque.
 
 ## 3:15 · Le mot de la fin
 
-Le mot du jour : « PER ». Le PER compare le prix d’une action au bénéfice qu’elle rapporte. Un PER de 10 signifie que l’on paie l’action dix fois le bénéfice annuel par action. Il se compare surtout entre sociétés d’un même secteur.
+Le mot du jour : « volume ». C’est le nombre de titres échangés pendant la séance. Un volume faible signifie qu’il peut être difficile d’acheter ou de vendre rapidement une action.
 
 ## 3:35 · BRVMexa, partout avec vous
 
