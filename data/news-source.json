@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-29T12:15:33.851Z",
+ "updatedAt": "2026-12-29T12:30:38.114Z",
  "items": [
+  {
+   "id": "sika-66609",
+   "title": "Burkina Faso : Une centrale solaire de 27 MWc mise en service pour près de 30 milliards FCFA",
+   "summary": "Le Burkina Faso dispose d'une nouvelle infrastructure de production électrique. D'une capacité de 27 mégawatts-crête (M...",
+   "url": "https://www.sikafinance.com/marches/burkina-faso-une-centrale-solaire-de-27-mwc-mise-en-service-pour-pres-de-30-milliards-fcfa_66609",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-29T12:14:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66607",
    "title": "Burkina Faso : Six nouvelles procédures dématérialisées dans les secteurs de l’énergie et des mines",
@@ -4280,20 +4294,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1imgxj",
-   "title": "UEMOA : la BRVM lance une académie de formation",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlJYLVlWWHVZS2s1bm5lRTFGLXNKb3Vfbmhiem14blY5RGEwODhkZE1hS1R5b255aEo2OVZnOXFPY08tVUtwc0JwVl90c09sWEh1YVlVNTlHei1SZWJxMWEwa0x5UHNUSUx0QTJjdUhNZ25rR09hbDV5bW9qWldrbHRkOTFHTzJPM0E?oc=5",
-   "image": null,
-   "source": "APAnews - Agence de Presse Africaine",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }

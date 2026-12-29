@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T12:15:33.852Z",
+ "updatedAt": "2026-12-29T12:30:38.117Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66609",
+   "title": "Burkina Faso : mise en service de la centrale solaire de Donsin pour 30 milliards FCFA",
+   "summary": "Le Burkina Faso a inauguré le 28 décembre 2026 la centrale solaire de Donsin. Ce projet de 27 MWc vise à renforcer la souveraineté énergétique et la stabilité du réseau national.",
+   "body": [
+    "Située à 35 km de Ouagadougou, la centrale de Donsin est entrée en service après 13 mois de travaux, soit deux mois avant le délai contractuel. Cet investissement de 29,93 milliards FCFA hors taxes se compose de 38 360 panneaux photovoltaïques bifaciaux montés sur des structures mobiles. Le site intègre également un système de stockage d'énergie, des onduleurs et des robots de nettoyage à sec pour optimiser son rendement.",
+    "Ce projet s'inscrit dans une dynamique nationale de renforcement des capacités électriques, avec environ 170 MW injectés dans le réseau en 2026. Le ministre de l'Énergie, Yacouba Zabré Gouba, a souligné que ces infrastructures, incluant une ligne électrique de huit kilomètres, sont essentielles pour répondre à la demande croissante des ménages et soutenir l'industrialisation du pays, tout en précisant que les investissements se poursuivront en 2027."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66609",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-29T12:14:00Z",
+   "writtenAt": "2026-12-29T12:30:38.113Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/burkina-faso-une-centrale-solaire-de-27-mwc-mise-en-service-pour-pres-de-30-milliards-fcfa_66609",
+    "title": "Burkina Faso : Une centrale solaire de 27 MWc mise en service pour près de 30 milliards FCFA"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66607",
@@ -3735,30 +3759,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/la-boad-annonce-un-decaissement-de-25-milliards-fcfa-pour-le-metro-dabidjan_66432",
     "title": "La BOAD annonce un décaissement de 25 milliards FCFA pour le Métro d’Abidjan"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66430",
-   "title": "Cybersécurité : L'Inde impose le SIM Binding aux messageries dès 2027",
-   "summary": "À compter du 1er janvier 2027, l'Inde rendra obligatoire la liaison entre les comptes de messagerie et les cartes SIM pour renforcer la sécurité numérique et limiter les fraudes.",
-   "body": [
-    "Le ministère indien des Communications a officialisé l'instauration du « SIM Binding » pour huit plateformes de messagerie, dont WhatsApp, Telegram et Signal. Cette mesure, dont les premières directives remontent au 28 novembre 2025, contraint les applications à vérifier la présence effective de la carte SIM associée au numéro de téléphone lors de l'utilisation du compte.",
-    "Dès le 1er janvier 2027, cette obligation s'appliquera aux nouveaux utilisateurs, tandis qu'une transition progressive est prévue pour les comptes existants. L'objectif est de contrer l'usage frauduleux de numéros locaux par des cybercriminels opérant à distance, tout en facilitant le travail d'identification des autorités compétentes en cas d'enquête."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66430",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-17T16:13:00Z",
-   "writtenAt": "2026-12-17T16:30:38.050Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cybersecurite-linde-impose-le-sim-binding-a-whatsapp-telegram-et-autres-applications-de-messagerie_66430",
-    "title": "Cybersécurité : L’Inde impose le \"SIM Binding\" à WhatsApp, Telegram et autres applications de messagerie"
    },
    "rewritten": true
   }
