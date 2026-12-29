@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T05:00:27.889Z",
+ "updatedAt": "2026-12-29T05:15:36.193Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-dq1y1b",
+   "title": "Orange Côte d’Ivoire propulse la capitalisation boursière de la BRVM",
+   "summary": "L'action Orange Côte d'Ivoire a enregistré une progression notable, contribuant directement à la hausse des indices boursiers régionaux ce 29 décembre 2026.",
+   "body": [
+    "La séance de cotation du 29 décembre 2026 a été marquée par une performance significative d'Orange Côte d'Ivoire. La valeur a vu sa capitalisation boursière s'apprécier de 67 milliards FCFA.",
+    "Cette dynamique haussière sur le titre a exercé une influence positive sur l'ensemble des indices de la Bourse régionale des valeurs mobilières, soutenant ainsi la tendance globale du marché financier ouest-africain."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-dq1y1b",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-29T02:04:00.000Z",
+   "writtenAt": "2026-12-29T05:15:36.190Z",
+   "symbols": [
+    "ORAC"
+   ],
+   "origin": {
+    "name": "Capmad",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaEttbEd6R3pZTEZSdVJJU3U1RC1oSkROUTY3X3RyUW0tUnNUTTNwTjd4MVpLUmprN2RNa2VUMzlKbzE3WnFIX0tmWGJnY0ZrOWdTSGd4d3dNRkhiQkpsUG5ZVHZpWlBJMHNSN3lCYzdXdThBUXI0d0NvMGJqYy0xbFhZS2l2M2R6VEdsb0ZQdk55cTQwUURKTDJIOTA2b3VOSE04VzJXT3FMMVVMVm9Fa19ERWpSOUNBZkNvRWlMcm5FaEZQ?oc=5",
+    "title": "Orange Côte d’Ivoire ajoute 67 milliards FCFA à sa capitalisation et tire les indices de la BRVM"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66593",
@@ -3741,30 +3767,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-119-milliards-fcfa-mobilises-aupres-de-la-banque-mondiale-pour-renforcer-les-filets-sociaux_66427",
     "title": "Côte d’Ivoire : 119 milliards FCFA mobilisés auprès de la Banque mondiale pour renforcer les filets sociaux"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1dzixrn",
-   "title": "UEMOA : réflexion sur les défis du modèle financier régional",
-   "summary": "Le 17 décembre 2026, les professionnels de la finance au sein de l'UEMOA se sont réunis pour analyser les contraintes actuelles de leur écosystème économique.",
-   "body": [
-    "Dans le cadre d'une rencontre organisée ce 17 décembre 2026, les experts et acteurs du secteur financier de l'UEMOA ont ouvert un dialogue sur les limites structurelles de leur modèle opérationnel.",
-    "Ces échanges visent à identifier les obstacles rencontrés par les institutions financières régionales, afin de mieux appréhender les enjeux de performance et de développement du marché dans la zone."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1dzixrn",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-17T12:23:00.000Z",
-   "writtenAt": "2026-12-17T12:30:29.426Z",
-   "symbols": [],
-   "origin": {
-    "name": "Opinion Internationale",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTkVMSmsxRm8weVVmdlRSQkNwWXg3b0p5bmdLbHNvUEdpanFxR3ZvUnZuaWpvWHB3b0V5dmhRRHllYWRwOEx2eWw5T18yTFdGbDVGWWxtZzNnbDgzNkp3Rk0xZWh1ZEFnRndoMWg2ekMyclVLQl9POHRMaFM1b0tDZkJYSHBvM01YRHJuZVZTcENoTlY2b0Jrb2dzM0FXR1oyZ3FhUWZkSllLeElOWEVWdHFsaXcwb2VmRXVUOVprcGc0Ylg5VzgtQzRucVczUGRtN0hjbFFuUQ?oc=5",
-    "title": "UEMOA : les acteurs de la finance régionale débattent des limites de leur modèle"
    },
    "rewritten": true
   }

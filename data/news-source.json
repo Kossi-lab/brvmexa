@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-29T05:00:27.887Z",
+ "updatedAt": "2026-12-29T05:15:36.191Z",
  "items": [
+  {
+   "id": "gn-dq1y1b",
+   "title": "Orange Côte d’Ivoire ajoute 67 milliards FCFA à sa capitalisation et tire les indices de la BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaEttbEd6R3pZTEZSdVJJU3U1RC1oSkROUTY3X3RyUW0tUnNUTTNwTjd4MVpLUmprN2RNa2VUMzlKbzE3WnFIX0tmWGJnY0ZrOWdTSGd4d3dNRkhiQkpsUG5ZVHZpWlBJMHNSN3lCYzdXdThBUXI0d0NvMGJqYy0xbFhZS2l2M2R6VEdsb0ZQdk55cTQwUURKTDJIOTA2b3VOSE04VzJXT3FMMVVMVm9Fa19ERWpSOUNBZkNvRWlMcm5FaEZQ?oc=5",
+   "image": null,
+   "source": "Capmad",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-29T02:04:00.000Z",
+   "symbols": [
+    "ORAC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66593",
    "title": "BRVM : Orange CI dynamise les indices avec 67 milliards FCFA de capitalisation",
@@ -519,6 +535,22 @@
    "publishedAt": "2026-12-24T08:00:00.000Z",
    "symbols": [
     "BOABF"
+   ],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-1bkqz72",
+   "title": "Saph Côte d'Ivoire (SPHC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVWZyMmlqQ1JyNjFwRnlINzU3WEp4VDh1Ykszano4RXU1TzJSa3RTaklKVWN1UTZDNllocVY4d05fcDNXdVN1M0pyWDE1RU9zS2xLSzN0UEtuZVE5RExzR1N5amN3QQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "SPHC"
    ],
    "status": "new",
    "tries": 0
@@ -4266,34 +4298,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "sika-66218",
-   "title": "Cybersécurité bancaire dans l’UMOA : Quelle autorité pour le RSSI, quelle protection pour le client ?",
-   "summary": "Par Gaëlle Koanda, CISA, CISM, CCA — Experte en cybersécurité* Le 29 novembre 2026, la Banque du Ghana confi...",
-   "url": "https://www.sikafinance.com/marches/cybersecurite-bancaire-dans-lumoa-quelle-autorite-pour-le-rssi-quelle-protection-pour-le-client-_66218",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T14:13:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1imgxj",
-   "title": "UEMOA : la BRVM lance une académie de formation",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlJYLVlWWHVZS2s1bm5lRTFGLXNKb3Vfbmhiem14blY5RGEwODhkZE1hS1R5b255aEo2OVZnOXFPY08tVUtwc0JwVl90c09sWEh1YVlVNTlHei1SZWJxMWEwa0x5UHNUSUx0QTJjdUhNZ25rR09hbDV5bW9qWldrbHRkOTFHTzJPM0E?oc=5",
-   "image": null,
-   "source": "APAnews - Agence de Presse Africaine",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
