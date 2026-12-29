@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 29 décembre 2026
 
-> Script généré automatiquement le 2026-12-29 à 13:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (593 mots).
+> Script généré automatiquement le 2026-12-29 à 13:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (581 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 29 décembre 2026.
-Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
+Au programme ce soir : une BRVM en repli.
 Filtisac CI signe la meilleure performance du jour.
 Et à la une : Orange Côte d'Ivoire : 67 milliards FCFA de valeur ajoutée pour la BRVM.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en baisse de 0,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,6 %, et le BRVM Prestige en baisse de 0,9 %.
-Sur l’ensemble de la séance, 17 actions ont progressé, 26 ont reculé et 5 sont restées stables.
-Côté activité, environ 953 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,6 %, tandis que les Industriels ferme la marche, en baisse de 4,1 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en baisse de 0,3 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,5 %, et le BRVM Prestige en baisse de 0,8 %.
+Sur l’ensemble de la séance, 18 actions ont progressé, 25 ont reculé et 5 sont restées stables.
+Côté activité, environ 3,4 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,6 %, tandis que les Industriels ferme la marche, en baisse de 4,5 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Filtisac CI gagne 6,7 % à 1 440 francs CFA.
+Dans le haut du tableau, Filtisac CI gagne 6,3 % à 1 435 francs CFA.
 Suivent BICI Côte d’Ivoire, en hausse de 4,0 %, et Bernabé CI, en hausse de 3,0 %.
-En bas du tableau, SETAO CI cède 7,4 %, Sicable CI 7,3 % et BOA Niger 7,0 %.
-La valeur la plus échangée du jour est Sonatel, avec 73 768 titres, à 3 995 francs CFA, en hausse de 0,1 %.
+En bas du tableau, SETAO CI cède 7,4 %, Sicable CI 7,3 % et Africa Global Logistics CI 6,4 %.
+La valeur la plus échangée du jour est Sonatel, avec 74 825 titres, à 3 995 francs CFA, en hausse de 0,1 %.
 À noter aussi : Ecobank Côte d’Ivoire, très échangée, recule de 5,3 %.
 
 ## 2:00 · L’actualité du jour
@@ -38,8 +38,8 @@ Le titre Orange Côte d'Ivoire a marqué la séance du 29 décembre 2026 par une
 Cette appréciation du cours de l'action ne s'est pas limitée à une simple hausse de prix. Elle s'est traduite par une augmentation concrète de la capitalisation boursière de l'entreprise, qui s'est enrichie de 67 milliards FCFA en une seule journée de transactions.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Inclusion financière dans l'UEMOA : le mobile money franchit un cap historique. En une décennie, le mobile money a propulsé l'inclusion financière de 37 % à 74 % dans l'UEMOA, avec 156 889 milliards FCFA de transactions enregistrées en 2024.
 Burkina Faso : numérisation de six procédures dans les secteurs minier et énergétique. Le gouvernement burkinabè modernise son administration en dématérialisant six démarches clés liées aux mines et à l'énergie pour simplifier les interactions avec les usagers.
-Sénégal : le projet de cession des parts de l'État dans la BRM bloqué par l'Assemblée. Le gouvernement sénégalais a essuyé un refus parlementaire concernant le transfert de ses parts dans la Banque régionale des marchés (BRM) au Fonsis, un dossier marqué par d'importantes difficultés financières.
 
 ## 3:15 · Le mot de la fin
 

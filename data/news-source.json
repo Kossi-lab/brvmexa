@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-29T13:15:29.556Z",
+ "updatedAt": "2026-12-29T13:30:38.892Z",
  "items": [
+  {
+   "id": "sika-66611",
+   "title": "De 37 à 74% d'inclusion financière : L'onde de choc des 156 889 milliards FCFA de flux de mobile money",
+   "summary": "En une décennie, le mobile money a doublé l'inclusion financière dans l'UEMOA, drainant un volume vertigineux de 156 889...",
+   "url": "https://www.sikafinance.com/marches/de-37-a-74-d-inclusion-financiere-l-onde-de-choc-des-156-889-milliards-fcfa-de-flux-de-mobile-money_66611",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-29T13:16:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66610",
    "title": "Orange Côte d’Ivoire réaffirme son engagement en faveur d’un usage responsable et maîtrisé des services Internet",
@@ -4281,20 +4295,6 @@
    "publishedAt": "2026-12-08T16:28:00Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66222",
-   "title": "Côte d’Ivoire : Ces entreprises à capitaux locaux qui ont généré le plus de richesse en 2025",
-   "summary": "Le produit intérieur brut (PIB) fait la une des rapports et les institutions financières internationales en ont fait le...",
-   "url": "https://www.sikafinance.com/marches/cote-divoire-ces-entreprises-a-capitaux-locaux-qui-ont-genere-le-plus-de-richesse-en-2025_66222",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-12-08T16:03:00Z",
-   "symbols": [],
-   "status": "skip",
    "tries": 1
   }
  ]

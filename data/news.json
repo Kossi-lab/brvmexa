@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T13:15:29.558Z",
+ "updatedAt": "2026-12-29T13:30:38.894Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66611",
+   "title": "Inclusion financière dans l'UEMOA : le mobile money franchit un cap historique",
+   "summary": "En une décennie, le mobile money a propulsé l'inclusion financière de 37 % à 74 % dans l'UEMOA, avec 156 889 milliards FCFA de transactions enregistrées en 2024.",
+   "body": [
+    "Le paysage financier ouest-africain a connu une transformation majeure entre 2014 et 2024. Portée par le développement du mobile money, l'inclusion financière a doublé, atteignant 74 % de la population. Cette dynamique s'appuie sur un réseau de 249 millions de comptes ouverts, dont 77 millions sont actifs, générant un volume de transactions atteignant 156 889 milliards FCFA sur l'année 2024.",
+    "Cette croissance s'accompagne d'une régulation renforcée par la BCEAO via l'Instruction N°001-01-2024. Ce cadre met fin à l'absence de règles strictes en imposant aux acteurs des licences spécifiques et des seuils de capital social allant de 10 millions à 300 millions FCFA selon la nature des services. Si ces exigences garantissent une meilleure sécurité des fonds et une protection accrue des utilisateurs, elles imposent également des coûts de conformité élevés qui pourraient favoriser une concentration du marché au profit des plus grandes structures.",
+    "Parallèlement, la souveraineté numérique reste un enjeu central. La sous-région présente des disparités marquées en matière d'infrastructures de données : si le Nigeria domine avec près de 30 centres de données, des pays comme la Côte d'Ivoire, le Sénégal et le Ghana s'affirment comme des hubs intermédiaires. Pour les acteurs du paiement, l'accès aux réseaux publics sécurisés et l'interopérabilité, notamment via la plateforme PI-SPI de la BCEAO, sont désormais indispensables pour garantir la continuité des services financiers, y compris dans les zones les plus reculées."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66611",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-29T13:16:00Z",
+   "writtenAt": "2026-12-29T13:30:38.892Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/de-37-a-74-d-inclusion-financiere-l-onde-de-choc-des-156-889-milliards-fcfa-de-flux-de-mobile-money_66611",
+    "title": "De 37 à 74% d'inclusion financière : L'onde de choc des 156 889 milliards FCFA de flux de mobile money"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66610",
@@ -3735,32 +3760,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-lansut-etend-le-reseau-de-centres-numeriques-jusque-dans-le-nord_66434",
     "title": "Côte d’Ivoire : L’ANSUT étend le réseau de centres numériques jusque dans le Nord"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66433",
-   "title": "NSIA Banque Côte d'Ivoire finance les projets de développement du Groupe DUVAL",
-   "summary": "Le 8 décembre 2026, NSIA Banque Côte d'Ivoire et le Groupe DUVAL ont officialisé un accord de financement pour soutenir les investissements du groupe en Côte d'Ivoire.",
-   "body": [
-    "La convention de crédit a été paraphée au siège de NSIA Banque Côte d'Ivoire, situé à l'Immeuble Acacia à Abidjan. Cet accord, signé par le Directeur Général de la banque, Benito FADO, et le Président Fondateur du Groupe DUVAL, Éric DUVAL, vise à soutenir les ambitions de croissance du groupe dans plusieurs secteurs clés, notamment l'immobilier, la microfinance et l'hôtellerie.",
-    "Cette collaboration souligne la stratégie de NSIA Banque Côte d'Ivoire de se positionner comme un partenaire financier privilégié pour les entreprises internationales. En proposant des solutions de financement sur mesure, l'établissement bancaire entend renforcer son rôle dans la réalisation de projets structurants qui génèrent de la valeur au sein de l'économie ivoirienne."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66433",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-17T17:05:00Z",
-   "writtenAt": "2026-12-17T17:30:36.114Z",
-   "symbols": [
-    "NSBC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/nsia-banque-cote-d-ivoire-accompagne-le-groupe-duval-dans-le-financement-de-son-developpement-en-cote-d-ivoire_66433",
-    "title": "NSIA Banque Côte d'Ivoire accompagne le Groupe DUVAL dans le financement de son développement en Côte d'Ivoire"
    },
    "rewritten": true
   }
