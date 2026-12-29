@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 29 décembre 2026
 
-> Script généré automatiquement le 2026-12-29 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (579 mots).
+> Script généré automatiquement le 2026-12-29 à 10:31 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (569 mots).
 
 ## 0:00 · Générique
 
@@ -11,24 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 29 décembre 2026.
 Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
-Coris Bank International signe la meilleure performance du jour.
+Filtisac CI signe la meilleure performance du jour.
 Et à la une : Orange Côte d'Ivoire : 67 milliards FCFA de valeur ajoutée pour la BRVM.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en baisse de 0,4 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,2 %, et le BRVM Prestige en baisse de 0,6 %.
-Sur l’ensemble de la séance, 8 actions ont progressé, 17 ont reculé et 23 sont restées stables.
-Côté activité, environ 103 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 0,3 %, tandis que les Industriels ferme la marche, en baisse de 1,9 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,4 %, et le BRVM Prestige en baisse de 0,5 %.
+Sur l’ensemble de la séance, 9 actions ont progressé, 22 ont reculé et 17 sont restées stables.
+Côté activité, environ 249 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, les Industriels recule le plus, en baisse de 3,2 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Coris Bank International gagne 3,8 % à 27 495 francs CFA.
-Suivent BIIC Bénin, en hausse de 1,7 %, et BOA Bénin, en hausse de 1,2 %.
+Dans le haut du tableau, Filtisac CI gagne 7,4 % à 1 450 francs CFA.
+Suivent Coris Bank International, en hausse de 3,8 %, et BIIC Bénin, en hausse de 1,7 %.
 En bas du tableau, Unilever CI cède 7,5 %, Onatel Burkina Faso 7,4 % et Sicable CI 7,3 %.
-La valeur la plus échangée du jour est Sonatel, avec 8 342 titres, à 3 990 francs CFA, stable.
+La valeur la plus échangée du jour est Sonatel, avec 14 540 titres, à 3 995 francs CFA, en hausse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 
