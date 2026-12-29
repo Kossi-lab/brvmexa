@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-29T16:15:28.144Z",
+ "updatedAt": "2026-12-29T16:28:04.259Z",
  "items": [
+  {
+   "id": "sika-66616",
+   "title": "BRVM : L'automobile vole la vedette dans une séance largement haussière",
+   "summary": "La BRVM prolonge le rebond amorcé la veille, cette fois avec une participation plus large des valeurs de la cote...",
+   "url": "https://www.sikafinance.com/marches/brvm-l-automobile-vole-la-vedette-dans-une-seance-largement-haussiere_66616",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-29T16:09:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66615",
    "title": "Fraude au mobile money : Comment sécuriser l’épargne des ménages et des petits commerçants",
@@ -4278,22 +4292,6 @@
    "premium": false,
    "publishedAt": "2026-12-08T16:59:00Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66226",
-   "title": "BRVM : Solibra soutient un marché en quête d'élan",
-   "summary": "Une séance sans véritable élan s'est dessinée à la BRVM ce mardi, les indices phares parvenant à se maintenir dans le v...",
-   "url": "https://www.sikafinance.com/marches/brvm-solibra-soutient-un-marche-en-quete-d-elan_66226",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T16:39:00Z",
-   "symbols": [
-    "SLBC"
-   ],
    "status": "done",
    "tries": 1
   }

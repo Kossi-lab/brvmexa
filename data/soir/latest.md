@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 29 décembre 2026
 
-> Script généré automatiquement le 2026-12-29 à 16:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (584 mots).
+> Script généré automatiquement le 2026-12-29 à 16:28 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (577 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Le titre Orange Côte d'Ivoire a marqué la séance du 29 décembre 2026 par une
 Cette appréciation du cours de l'action ne s'est pas limitée à une simple hausse de prix. Elle s'est traduite par une augmentation concrète de la capitalisation boursière de l'entreprise, qui s'est enrichie de 67 milliards FCFA en une seule journée de transactions.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+La BRVM poursuit sa progression avec une dynamique étendue à plusieurs secteurs. La Bourse régionale des valeurs mobilières confirme sa tendance haussière ce 29 décembre, portée par une participation accrue des titres cotés.
 Mobile money : comment protéger les petits commerçants face aux cyber-arnaques. Face à la montée des fraudes numériques, les experts préconisent une éducation aux réflexes de sécurité pour protéger les commerçants et les ménages, maillons les plus vulnérables du système.
-Inclusion financière dans l'UEMOA : le mobile money franchit un cap historique. En une décennie, le mobile money a propulsé l'inclusion financière de 37 % à 74 % dans l'UEMOA, avec 156 889 milliards FCFA de transactions enregistrées en 2024.
 
 ## 3:15 · Le mot de la fin
 

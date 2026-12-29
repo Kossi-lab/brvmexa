@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T16:15:28.146Z",
+ "updatedAt": "2026-12-29T16:28:04.262Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66616",
+   "title": "La BRVM poursuit sa progression avec une dynamique étendue à plusieurs secteurs",
+   "summary": "La Bourse régionale des valeurs mobilières confirme sa tendance haussière ce 29 décembre, portée par une participation accrue des titres cotés.",
+   "body": [
+    "Le marché financier régional a maintenu son élan positif ce mardi 29 décembre, prolongeant ainsi le rebond initié lors de la séance précédente. Cette dynamique se distingue par une implication plus marquée d'un grand nombre de valeurs inscrites à la cote.",
+    "Le secteur automobile s'est particulièrement illustré au cours de cette journée de cotation, contribuant activement à la performance globale du marché. Cette tendance haussière généralisée témoigne d'un regain d'intérêt des investisseurs pour une diversité de titres après la clôture de la veille."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66616",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-29T16:09:00Z",
+   "writtenAt": "2026-12-29T16:28:04.259Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-l-automobile-vole-la-vedette-dans-une-seance-largement-haussiere_66616",
+    "title": "BRVM : L'automobile vole la vedette dans une séance largement haussière"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66615",
@@ -3737,30 +3761,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWnZodnlzMzFOTjBpZDZnTGMwcTlQcndqaF9mbWlNN053QkRMRUlZMGtHUFVaM3Q2RGNQc3RjNzBXdk5VR2Y5OFgta0lidndUdGw5X3hMNUJKaXh1ejhtNkZkUXM1QQ?oc=5",
     "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66435",
-   "title": "La RDC franchit une étape clé pour accéder aux financements du Millennium Challenge Corporation",
-   "summary": "La République démocratique du Congo a été retenue par le MCC pour initier un programme Seuil, ouvrant la voie à de potentiels dons américains destinés à soutenir ses réformes structurelles.",
-   "body": [
-    "Le 8 décembre 2026, le conseil d'administration du Millennium Challenge Corporation (MCC) a officiellement sélectionné la RDC pour le lancement d'un programme Seuil. Cette phase préparatoire, annoncée par le ministère congolais des Finances le 16 décembre, vise à identifier les freins à la croissance et à renforcer les institutions nationales sur une période de deux à quatre ans.",
-    "Le MCC, agence publique américaine, conditionne ses aides à des critères stricts de bonne gouvernance et de lutte contre la corruption. Si cette étape est franchie avec succès, Kinshasa pourrait accéder au programme Compact, permettant d'obtenir des dons pour des projets d'infrastructures sans alourdir la dette publique. Ce processus s'inscrit dans le cadre du partenariat stratégique signé entre les deux pays en décembre 2025, visant à dynamiser les investissements dans des secteurs clés comme l'énergie et les transports."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66435",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-17T18:10:00Z",
-   "writtenAt": "2026-12-17T18:15:46.676Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/la-rdc-se-rapproche-des-financements-de-lagence-americaine-millennium-challenge-corporation_66435",
-    "title": "La RDC se rapproche des financements de l’agence américaine Millennium Challenge Corporation"
    },
    "rewritten": true
   }
