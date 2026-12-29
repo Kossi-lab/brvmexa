@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T16:30:42.851Z",
+ "updatedAt": "2026-12-29T16:45:31.560Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66617",
+   "title": "Cybersécurité bancaire : les pays émergents face à une vulnérabilité accrue",
+   "summary": "Un rapport de la Banque mondiale alerte sur la faible protection numérique des banques dans les pays émergents, alors que les fraudes et les cyberattaques se multiplient à travers le monde.",
+   "body": [
+    "Selon le rapport « Finance and Prosperity 2026 » de la Banque mondiale, 77 % des pays émergents les plus exposés aux risques bancaires présentent une cybersécurité jugée défaillante. Ce constat contraste nettement avec les pays développés, où ce taux de vulnérabilité se limite à 12 %. Cette fragilité informatique s'ajoute à des défis structurels préexistants, tels que la dépendance des banques envers le financement des États et la volatilité des marchés financiers.",
+    "L'essor des paiements numériques, en hausse de 29 % en 2023, et l'usage croissant de l'intelligence artificielle par les cybercriminels intensifient les menaces. Face à ce risque, les autorités de régulation renforcent leurs exigences. Dans l'UMOA, une nouvelle circulaire sur la cybersécurité entrera en vigueur le 1er janvier 2027, imposant aux établissements financiers des normes strictes de gouvernance et de continuité d'activité, avec une période de mise en conformité de 18 mois."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66617",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-29T16:26:00Z",
+   "writtenAt": "2026-12-29T16:45:31.556Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/77-des-pays-emergents-les-plus-exposes-au-risque-bancaire-sont-mal-proteges-contre-les-cyberattaques-banque-mondiale_66617",
+    "title": "77% des pays émergents les plus exposés au risque bancaire sont mal protégés contre les cyberattaques (Banque mondiale)"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66616",
@@ -3735,32 +3759,6 @@
     "name": "APAnews - Agence de Presse Africaine",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT0ptWEZoUXlOZlliOTEwNjZKQUtHRS1oMlp3elNESHgtcE1vUzE5RVV1dkRoQ2V4NzI1dU9VZVRiYmtWUnJnb1pESlpUekxTUlo2a3laNVVWemE5bFcxODJ4aU5xOFpWVUs2OE1wNkRuNmozYUU3b3ZEQXE4TDYwTlVlbjNIVllpZ2lMSlJULWtYYUctTDF4d29BcUw?oc=5",
     "title": "Au village de la Bourse, Orange CI expose ses solutions tech"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-c25ulg",
-   "title": "Actualité de la valeur Nsia Banque Côte d'Ivoire sur le marché boursier",
-   "summary": "La rédaction fait le point sur la situation de la société Nsia Banque Côte d'Ivoire cotée à la Bourse régionale des valeurs mobilières.",
-   "body": [
-    "La valeur Nsia Banque Côte d'Ivoire, identifiée sous le mnémonique NSBC, fait l'objet d'un suivi au sein de la Bourse régionale des valeurs mobilières (BRVM).",
-    "Cette note intervient dans un contexte de mise à jour des informations relatives aux sociétés cotées sur le marché financier régional en cette fin d'année 2026."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-c25ulg",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-17T19:49:07.000Z",
-   "writtenAt": "2026-12-17T22:45:21.039Z",
-   "symbols": [
-    "NSBC"
-   ],
-   "origin": {
-    "name": "Dabafinance",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWnZodnlzMzFOTjBpZDZnTGMwcTlQcndqaF9mbWlNN053QkRMRUlZMGtHUFVaM3Q2RGNQc3RjNzBXdk5VR2Y5OFgta0lidndUdGw5X3hMNUJKaXh1ejhtNkZkUXM1QQ?oc=5",
-    "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM"
    },
    "rewritten": true
   }
