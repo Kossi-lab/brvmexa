@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 28 décembre 2026
 
-> Script généré automatiquement le 2026-12-29 à 05:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (544 mots).
+> Script généré automatiquement le 2026-12-29 à 06:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (545 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ La 52e semaine de l'année 2026 s'achève sur une tendance baissière contenue p
 Le BRVM-Composite, principal indicateur du marché, a cédé 0,19 % pour s'établir à 475,96 points, contre 476,88 points la semaine passée. De son côté, l'indice BRVM-30 a reculé de 0,30 % pour atteindre 231,14 points.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Dynamiques boursières divergentes entre Abidjan, Lusaka et Johannesburg. Alors que le marché de Johannesburg affiche une tendance baissière, les places boursières d'Abidjan et de Lusaka se distinguent par une trajectoire opposée en cette fin d'année.
 Orange Côte d’Ivoire propulse la capitalisation boursière de la BRVM. L'action Orange Côte d'Ivoire a enregistré une progression notable, contribuant directement à la hausse des indices boursiers régionaux ce 29 décembre 2026.
-AGL Côte d’Ivoire clôture l'année 2026 avec une performance boursière marquée. Le titre AGL Côte d’Ivoire termine l'année 2026 sur une note positive à la BRVM, enregistrant une progression annuelle significative de 69,3 %.
 
 ## 3:15 · Le mot de la fin
 

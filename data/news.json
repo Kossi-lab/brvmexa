@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T05:45:33.789Z",
+ "updatedAt": "2026-12-29T06:00:48.586Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1rq2wcl",
+   "title": "Dynamiques boursières divergentes entre Abidjan, Lusaka et Johannesburg",
+   "summary": "Alors que le marché de Johannesburg affiche une tendance baissière, les places boursières d'Abidjan et de Lusaka se distinguent par une trajectoire opposée en cette fin d'année.",
+   "body": [
+    "Le paysage financier africain présente des résultats contrastés en cette fin décembre 2026. Tandis que la Bourse de Johannesburg subit un repli, les places d'Abidjan et de Lusaka évoluent dans une direction contraire.",
+    "Cette situation illustre les disparités de performance entre les grands centres financiers du continent. Les investisseurs observent ainsi des dynamiques de marché distinctes selon les régions au cours de cette séance du 29 décembre 2026."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1rq2wcl",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-29T05:57:52.000Z",
+   "writtenAt": "2026-12-29T06:00:48.584Z",
+   "symbols": [],
+   "origin": {
+    "name": "Financial Afrik",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU3BZRjBMZUxYY1RYMGdzM2VkR1NCUmNjcFNGU21GVlZVV2hTODlacHN3UU5DZmcxUkR0Mk11ajl3LS1oSjlmNGw2WkNxajl4X3pIVFFrVjJLdG40VmlOWEJYNEU3TF90R0xYbnRLVzV4M2VBOU52aTBlcjZ6b2ZEeWI1M3ZtTXhNX0xqQlo3dEp4YlQ4c3pscnplQ3R6bnk4WC16SU0xdnVDazZSTUNyXw?oc=5",
+    "title": "Bourses africaines : Lusaka et Abidjan à contre-courant de Johannesburg"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-dq1y1b",
@@ -3743,30 +3767,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/afrique-de-louest-la-bidc-et-la-bei-mettent-150-millions-deuros-a-la-disposition-des-projets-verts_66431",
     "title": "Afrique de l’Ouest : La BIDC et la BEI mettent 150 millions d’euros à la disposition des projets verts"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66427",
-   "title": "Côte d'Ivoire : 119 milliards FCFA de la Banque mondiale pour la protection sociale",
-   "summary": "Le gouvernement ivoirien a acté la réception d'un financement de 119 milliards FCFA de la Banque mondiale pour consolider son programme de filets sociaux et soutenir les ménages vulnérables.",
-   "body": [
-    "Lors du conseil des ministres du 16 décembre 2026, l'État ivoirien a officialisé la ratification de deux accords de financement conclus le 9 octobre dernier avec le groupe de la Banque mondiale. Cette enveloppe globale de 119 milliards FCFA se compose d'un prêt de 113,15 milliards FCFA octroyé par l'Association internationale de développement (AID) et d'un don de 5,85 milliards FCFA via la BIRD et l'AID.",
-    "Ces fonds visent à pérenniser le Programme de Renforcement du Système des Filets Sociaux. L'objectif est d'optimiser les transferts monétaires destinés aux familles précaires, tout en renforçant les infrastructures de proximité. Le dispositif prévoit également une augmentation des effectifs de travailleurs sociaux pour assurer un meilleur suivi opérationnel des bénéficiaires sur l'ensemble du territoire."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66427",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-17T12:44:00Z",
-   "writtenAt": "2026-12-17T13:00:28.108Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-119-milliards-fcfa-mobilises-aupres-de-la-banque-mondiale-pour-renforcer-les-filets-sociaux_66427",
-    "title": "Côte d’Ivoire : 119 milliards FCFA mobilisés auprès de la Banque mondiale pour renforcer les filets sociaux"
    },
    "rewritten": true
   }
