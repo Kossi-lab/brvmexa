@@ -1,6 +1,6 @@
 # BRVMexa Soir — mardi 29 décembre 2026
 
-> Script généré automatiquement le 2026-12-29 à 14:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-29 à 15:04 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (581 mots).
 
 ## 0:00 · Générique
@@ -11,24 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 29 décembre 2026.
 Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
-CFAO Motors CI signe la meilleure performance du jour.
+Tractafric Motors CI signe la meilleure performance du jour.
 Et à la une : Orange Côte d'Ivoire : 67 milliards FCFA de valeur ajoutée pour la BRVM.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en hausse de 0,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,5 %, et le BRVM Prestige en hausse de 0,07 %.
-Sur l’ensemble de la séance, 26 actions ont progressé, 14 ont reculé et 8 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 1,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,2 %, et le BRVM Prestige en hausse de 1,1 %.
+Sur l’ensemble de la séance, 28 actions ont progressé, 12 ont reculé et 8 sont restées stables.
 Côté activité, environ 3,8 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Industriels, en hausse de 3,8 %, tandis que la Consommation de base ferme la marche, en baisse de 0,09 %.
+Du côté des secteurs, meilleur score pour les Industriels, en hausse de 3,8 %, tandis que la Consommation de base ferme la marche, en baisse de 0,06 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, CFAO Motors CI gagne 6,8 % à 1 260 francs CFA.
-Suivent Filtisac CI, en hausse de 6,7 %, et Africa Global Logistics CI, en hausse de 6,2 %.
-En bas du tableau, Unilever CI cède 7,4 %, Sicable CI 7,3 % et Ecobank Transnational (ETI) 2,0 %.
-La valeur la plus échangée du jour est Sonatel, avec 79 615 titres, à 3 995 francs CFA, en hausse de 0,1 %.
+Dans le haut du tableau, Tractafric Motors CI gagne 7,0 % à 3 650 francs CFA.
+Suivent CFAO Motors CI, en hausse de 6,8 %, et Filtisac CI, en hausse de 6,7 %.
+En bas du tableau, Unilever CI cède 7,4 %, Sicable CI 7,3 % et Loterie Nationale du Bénin 6,1 %.
+La valeur la plus échangée du jour est Sonatel, avec 79 620 titres, à 3 995 francs CFA, en hausse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 
