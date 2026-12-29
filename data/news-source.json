@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T06:00:48.584Z",
+ "updatedAt": "2026-12-29T06:15:30.898Z",
  "items": [
   {
    "id": "gn-1rq2wcl",
@@ -536,6 +536,22 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-27sa5h",
+   "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "BOABF"
+   ],
+   "status": "new",
+   "tries": 0
   },
   {
    "id": "gn-mfpk6q",
@@ -4280,20 +4296,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1imgxj",
-   "title": "UEMOA : la BRVM lance une académie de formation",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlJYLVlWWHVZS2s1bm5lRTFGLXNKb3Vfbmhiem14blY5RGEwODhkZE1hS1R5b255aEo2OVZnOXFPY08tVUtwc0JwVl90c09sWEh1YVlVNTlHei1SZWJxMWEwa0x5UHNUSUx0QTJjdUhNZ25rR09hbDV5bW9qWldrbHRkOTFHTzJPM0E?oc=5",
-   "image": null,
-   "source": "APAnews - Agence de Presse Africaine",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
