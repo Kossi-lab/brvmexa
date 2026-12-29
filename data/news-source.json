@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T07:15:24.275Z",
+ "updatedAt": "2026-12-29T07:30:33.133Z",
  "items": [
   {
    "id": "gn-1rq2wcl",
@@ -536,38 +536,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-27sa5h",
-   "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "BOABF"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
-   "id": "gn-1bkqz72",
-   "title": "Saph Côte d'Ivoire (SPHC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVWZyMmlqQ1JyNjFwRnlINzU3WEp4VDh1Ykszano4RXU1TzJSa3RTaklKVWN1UTZDNllocVY4d05fcDNXdVN1M0pyWDE1RU9zS2xLSzN0UEtuZVE5RExzR1N5amN3QQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "SPHC"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "gn-mfpk6q",
@@ -4298,6 +4266,34 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1imgxj",
+   "title": "UEMOA : la BRVM lance une académie de formation",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlJYLVlWWHVZS2s1bm5lRTFGLXNKb3Vfbmhiem14blY5RGEwODhkZE1hS1R5b255aEo2OVZnOXFPY08tVUtwc0JwVl90c09sWEh1YVlVNTlHei1SZWJxMWEwa0x5UHNUSUx0QTJjdUhNZ25rR09hbDV5bW9qWldrbHRkOTFHTzJPM0E?oc=5",
+   "image": null,
+   "source": "APAnews - Agence de Presse Africaine",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-08T08:00:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-u8sf2t",
+   "title": "Point Boursier Hebdomadaire : La BRVM progresse de +7.76% soutenue par de fortes dynamiques",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY1hxTXdUNlBYQTJwd2lQVHpnakMxdE9pT2tjaVY1cnhHYWwydTdqUG5ZNWFVelVUTlV0M2RVUG9OQWREdmRLZ0tjZ2UxUUtlTXdzT18zNE1mbWFQNTBuVnNZdjZoQ0Fqb211Z0xkT1g0T1pXVXllT3ZGN1RNRjg4XzJtd0xZVzVZMHZPRzNjby1PRWkz?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-06T15:59:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   }
  ]
 }
