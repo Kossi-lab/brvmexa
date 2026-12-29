@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T10:00:44.085Z",
+ "updatedAt": "2026-12-29T10:15:31.896Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66598",
+   "title": "Sénégal : le projet de cession des parts de l'État dans la BRM bloqué par l'Assemblée",
+   "summary": "Le gouvernement sénégalais a essuyé un refus parlementaire concernant le transfert de ses parts dans la Banque régionale des marchés (BRM) au Fonsis, un dossier marqué par d'importantes difficultés financières.",
+   "body": [
+    "Le projet de loi n° 20/2026, visant à céder les 54,46 % de parts détenues par l'État dans la Banque régionale des marchés (BRM) au Fonds souverain d'investissement stratégique (Fonsis), a été rejeté par les députés. Le président de l'Assemblée nationale, Ousmane Sonko, a justifié cette opposition en évoquant des zones d'ombre et un manque de transparence sur cette opération, dont la participation est valorisée à 58,17 milliards de FCFA.",
+    "La BRM traverse une phase critique depuis 2017, marquée par des pertes cumulées de 119 milliards de FCFA entre 2007 et 2022. Cette situation, liée à une expansion excessive du crédit, a conduit à des fonds propres négatifs et à des injonctions de la Commission bancaire de l'Uemoa. En 2023, l'État était intervenu au capital pour stabiliser l'établissement et garantir les dépôts du public.",
+    "Le ministre de l'Économie, Cheikh Diba, a mis en garde contre les risques d'une liquidation, qui entraînerait un déficit de 123,8 milliards de FCFA. Selon ses projections, l'exposition financière totale de l'État, incluant les dépôts publics non couverts, pourrait atteindre 224,7 milliards de FCFA. L'objectif du gouvernement était de transférer le redressement de la banque au secteur privé pour assurer sa survie et sa conformité prudentielle."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66598",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-29T09:32:00Z",
+   "writtenAt": "2026-12-29T10:15:31.893Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/senegal-pourquoi-letat-veut-ceder-la-banque-regionale-des-marches-brm-quil-detient-a-54-46-_66598",
+    "title": "Sénégal : Pourquoi l’État veut céder la Banque régionale des marchés (BRM) qu’il détient à 54,46% ?"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1rq2wcl",
@@ -3743,30 +3768,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-seulement-4-valeurs-echappent-a-la-vague-de-baisses_66429",
     "title": "BRVM : Seulement 4 valeurs échappent à la vague de baisses"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66431",
-   "title": "La BIDC et la BEI débloquent 150 millions d'euros pour la transition écologique en Afrique de l'Ouest",
-   "summary": "La BIDC et la BEI lancent une facilité de financement de 150 millions d'euros destinée à soutenir les projets durables et climatiques dans les secteurs public et privé ouest-africains.",
-   "body": [
-    "La Banque d'investissement et de développement de la CEDEAO (BIDC) et la Banque européenne d'investissement (BEI) ont mis en place une enveloppe de 150 millions d'euros, équivalant à 95,5 milliards FCFA. Ce dispositif vise à fournir des ressources à long terme pour accompagner les économies de la région face aux impératifs climatiques et aux besoins en infrastructures énergétiques.",
-    "Le financement cible des domaines variés tels que les énergies renouvelables, l'efficacité énergétique, l'agriculture durable, ainsi que les infrastructures de santé et d'éducation. Cette initiative, qui s'aligne sur les Objectifs de développement durable des Nations unies, est ouverte aux promoteurs publics et privés disposant de projets viables et bancables dans les pays éligibles."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66431",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-17T16:07:00Z",
-   "writtenAt": "2026-12-17T16:31:04.682Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/afrique-de-louest-la-bidc-et-la-bei-mettent-150-millions-deuros-a-la-disposition-des-projets-verts_66431",
-    "title": "Afrique de l’Ouest : La BIDC et la BEI mettent 150 millions d’euros à la disposition des projets verts"
    },
    "rewritten": true
   }
