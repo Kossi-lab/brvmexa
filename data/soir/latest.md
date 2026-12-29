@@ -1,7 +1,7 @@
-# BRVMexa Soir — lundi 28 décembre 2026
+# BRVMexa Soir — mardi 29 décembre 2026
 
-> Script généré automatiquement le 2026-12-29 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (444 mots).
+> Script généré automatiquement le 2026-12-29 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (567 mots).
 
 ## 0:00 · Générique
 
@@ -9,10 +9,10 @@
 
 ## 0:10 · Les titres
 
-Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 28 décembre 2026.
+Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 29 décembre 2026.
 Au programme ce soir : une BRVM en hausse.
 Africa Global Logistics CI signe la meilleure performance du jour.
-Et dans l’actualité : Dynamiques boursières divergentes entre Abidjan, Lusaka et Johannesburg.
+Et à la une : Orange Côte d'Ivoire : 67 milliards FCFA de valeur ajoutée pour la BRVM.
 
 ## 0:30 · La séance
 
@@ -32,13 +32,17 @@ La valeur la plus échangée du jour est BIIC Bénin, avec 76 066 titres, à 7 0
 
 ## 2:00 · L’actualité du jour
 
-Dans l’actualité du jour :
+Notre sujet principal ce soir : Orange Côte d'Ivoire : 67 milliards FCFA de valeur ajoutée pour la BRVM.
+Le titre Orange Côte d'Ivoire a marqué la séance du 29 décembre 2026 par une progression notable. Cette performance a dynamisé la capitalisation boursière globale de la place financière régionale.
+Cette appréciation du cours de l'action ne s'est pas limitée à une simple hausse de prix. Elle s'est traduite par une augmentation concrète de la capitalisation boursière de l'entreprise, qui s'est enrichie de 67 milliards FCFA en une seule journée de transactions.
+Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
+En bref :
 Dynamiques boursières divergentes entre Abidjan, Lusaka et Johannesburg. Alors que le marché de Johannesburg affiche une tendance baissière, les places financières d'Abidjan et de Lusaka se distinguent par une évolution inverse en cette fin d'année 2026.
-Orange Côte d’Ivoire propulse la capitalisation boursière de la BRVM. L'action Orange Côte d'Ivoire a enregistré une progression notable, contribuant directement à la hausse des indices boursiers régionaux ce 29 décembre 2026.
+AGL Côte d’Ivoire clôture l'année 2026 avec une performance boursière marquée. Le titre AGL Côte d’Ivoire termine l'année 2026 sur une note positive à la BRVM, enregistrant une progression annuelle significative de 69,3 %.
 
 ## 3:15 · Le mot de la fin
 
-Le mot du jour : « volume ». C’est le nombre de titres échangés pendant la séance. Un volume faible signifie qu’il peut être difficile d’acheter ou de vendre rapidement une action.
+Le mot du jour : « ordre à cours limité ». C’est un ordre d’achat ou de vente avec un prix maximum ou minimum fixé à l’avance. Il protège du prix, mais il peut ne pas être exécuté. Vous pouvez vous entraîner gratuitement dans le simulateur BRVMexa.
 
 ## 3:35 · BRVMexa, partout avec vous
 
