@@ -1,6 +1,6 @@
 # BRVMexa Soir — mardi 29 décembre 2026
 
-> Script généré automatiquement le 2026-12-29 à 10:31 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-29 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (569 mots).
 
 ## 0:00 · Générique
@@ -19,16 +19,16 @@ Et à la une : Orange Côte d'Ivoire : 67 milliards FCFA de valeur ajoutée pour
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en baisse de 0,4 %.
 Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,4 %, et le BRVM Prestige en baisse de 0,5 %.
-Sur l’ensemble de la séance, 9 actions ont progressé, 22 ont reculé et 17 sont restées stables.
+Sur l’ensemble de la séance, 11 actions ont progressé, 27 ont reculé et 10 sont restées stables.
 Côté activité, environ 249 millions de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, les Industriels recule le plus, en baisse de 3,2 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Filtisac CI gagne 7,4 % à 1 450 francs CFA.
-Suivent Coris Bank International, en hausse de 3,8 %, et BIIC Bénin, en hausse de 1,7 %.
-En bas du tableau, Unilever CI cède 7,5 %, Onatel Burkina Faso 7,4 % et Sicable CI 7,3 %.
-La valeur la plus échangée du jour est Sonatel, avec 14 540 titres, à 3 995 francs CFA, en hausse de 0,1 %.
+Suivent Bernabé CI, en hausse de 3,0 %, et Coris Bank International, en hausse de 1,9 %.
+En bas du tableau, SETAO CI cède 7,4 %, Sicable CI 7,3 % et Onatel Burkina Faso 7,2 %.
+La valeur la plus échangée du jour est Sonatel, avec 17 046 titres, à 3 995 francs CFA, en hausse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 
