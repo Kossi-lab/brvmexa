@@ -1,16 +1,124 @@
 {
- "updatedAt": "2026-12-29T09:45:32.834Z",
+ "updatedAt": "2026-12-29T09:46:11.195Z",
  "sessionDate": "2026-12-29",
  "sessionTime": "09:30",
  "source": "brvm.org",
  "transactionsValue": 0,
  "capitalisationActions": 18853943972355,
  "capitalisationBonds": 13908766988762,
- "advancing": 0,
- "declining": 0,
- "unchanged": 48,
- "totalVolume": 0,
- "gainers": [],
- "losers": [],
- "mostActive": []
+ "advancing": 8,
+ "declining": 9,
+ "unchanged": 31,
+ "totalVolume": 27267,
+ "gainers": [
+  {
+   "symbol": "BICB",
+   "shortName": "BIIC Bénin",
+   "close": 7100,
+   "change": 1.43,
+   "volume": 67
+  },
+  {
+   "symbol": "BOAB",
+   "shortName": "BOA Bénin",
+   "close": 7990,
+   "change": 1.14,
+   "volume": 9
+  },
+  {
+   "symbol": "NTLC",
+   "shortName": "Nestlé CI",
+   "close": 11485,
+   "change": 0.75,
+   "volume": 2
+  },
+  {
+   "symbol": "SMBC",
+   "shortName": "SMB CI",
+   "close": 17750,
+   "change": 0.57,
+   "volume": 13
+  },
+  {
+   "symbol": "BBGC",
+   "shortName": "Bridge Bank Group CI",
+   "close": 7975,
+   "change": 0.38,
+   "volume": 485
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "ETIT",
+   "shortName": "Ecobank Transnational (ETI)",
+   "close": 49,
+   "change": -2,
+   "volume": 18406
+  },
+  {
+   "symbol": "CFAC",
+   "shortName": "CFAO Motors CI",
+   "close": 1160,
+   "change": -1.69,
+   "volume": 30
+  },
+  {
+   "symbol": "ECOC",
+   "shortName": "Ecobank Côte d’Ivoire",
+   "close": 14300,
+   "change": -1.35,
+   "volume": 61
+  },
+  {
+   "symbol": "ORGT",
+   "shortName": "Oragroup Togo",
+   "close": 2550,
+   "change": -1.16,
+   "volume": 30
+  },
+  {
+   "symbol": "SDSC",
+   "shortName": "Africa Global Logistics CI",
+   "close": 2550,
+   "change": -0.58,
+   "volume": 73
+  }
+ ],
+ "mostActive": [
+  {
+   "symbol": "SNTS",
+   "shortName": "Sonatel",
+   "close": 3990,
+   "change": 0,
+   "volume": 5872
+  },
+  {
+   "symbol": "SGBC",
+   "shortName": "Société Générale CI",
+   "close": 37100,
+   "change": -0.01,
+   "volume": 139
+  },
+  {
+   "symbol": "BOAC",
+   "shortName": "BOA Côte d’Ivoire",
+   "close": 10950,
+   "change": 0,
+   "volume": 363
+  },
+  {
+   "symbol": "BBGC",
+   "shortName": "Bridge Bank Group CI",
+   "close": 7975,
+   "change": 0.38,
+   "volume": 485
+  },
+  {
+   "symbol": "BOAS",
+   "shortName": "BOA Sénégal",
+   "close": 7650,
+   "change": 0,
+   "volume": 396
+  }
+ ]
 }
