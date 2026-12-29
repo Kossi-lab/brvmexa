@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T12:03:12.729Z",
+ "updatedAt": "2026-12-29T12:15:19.855Z",
  "sessionDate": "2026-12-29",
  "sessionTime": "12:01",
  "source": "brvm.org",
@@ -9,8 +9,8 @@
    "name": "BRVM 30",
    "group": "main",
    "prevClose": 233.79,
-   "close": 231.95,
-   "change": -0.79,
+   "close": 232.9,
+   "change": -0.38,
    "ytd": 1.97
   },
   {
@@ -18,8 +18,8 @@
    "name": "BRVM Composite",
    "group": "main",
    "prevClose": 480.78,
-   "close": 477.46,
-   "change": -0.69,
+   "close": 479.64,
+   "change": -0.24,
    "ytd": 1.7
   },
   {
@@ -27,8 +27,8 @@
    "name": "BRVM Prestige",
    "group": "main",
    "prevClose": 182.86,
-   "close": 181.37,
-   "change": -0.81,
+   "close": 182.09,
+   "change": -0.42,
    "ytd": 1.47
   },
   {
@@ -36,8 +36,8 @@
    "name": "BRVM Principal",
    "group": "main",
    "prevClose": 322.41,
-   "close": 320.78,
-   "change": -0.51,
+   "close": 321.96,
+   "change": -0.14,
    "ytd": 0.78
   },
   {
@@ -54,8 +54,8 @@
    "name": "BRVM Consommation Discrétionnaire",
    "group": "main",
    "prevClose": 155.49,
-   "close": 151.16,
-   "change": -2.78,
+   "close": 150.52,
+   "change": -3.2,
    "ytd": -0.87
   },
   {
@@ -72,8 +72,8 @@
    "name": "BRVM Industriels",
    "group": "main",
    "prevClose": 191.32,
-   "close": 183.25,
-   "change": -4.22,
+   "close": 183.46,
+   "change": -4.11,
    "ytd": 0.12
   },
   {
@@ -81,8 +81,8 @@
    "name": "BRVM Services Financiers",
    "group": "main",
    "prevClose": 209.5,
-   "close": 208.5,
-   "change": -0.48,
+   "close": 209.31,
+   "change": -0.09,
    "ytd": 0.56
   },
   {
@@ -99,8 +99,8 @@
    "name": "BRVM Télécommunications",
    "group": "main",
    "prevClose": 139.81,
-   "close": 138.34,
-   "change": -1.05,
+   "close": 139.43,
+   "change": -0.27,
    "ytd": 3.44
   },
   {
@@ -108,8 +108,8 @@
    "name": "BRVM Composite Total Return",
    "group": "total_return",
    "prevClose": 193.75,
-   "close": 192.41,
-   "change": -0.69,
+   "close": 193.29,
+   "change": -0.24,
    "ytd": 1.7
   }
  ]

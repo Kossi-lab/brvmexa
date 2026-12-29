@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 29 décembre 2026
 
-> Script généré automatiquement le 2026-12-29 à 12:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (577 mots).
+> Script généré automatiquement le 2026-12-29 à 12:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (579 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 29 décembre 2026.
-Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
+Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
 Filtisac CI signe la meilleure performance du jour.
 Et à la une : Orange Côte d'Ivoire : 67 milliards FCFA de valeur ajoutée pour la BRVM.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en baisse de 0,7 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,8 %, et le BRVM Prestige en baisse de 0,8 %.
-Sur l’ensemble de la séance, 11 actions ont progressé, 26 ont reculé et 11 sont restées stables.
-Côté activité, environ 380 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 0,3 %, tandis que les Industriels ferme la marche, en baisse de 4,2 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en baisse de 0,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,4 %, et le BRVM Prestige en baisse de 0,4 %.
+Sur l’ensemble de la séance, 13 actions ont progressé, 25 ont reculé et 10 sont restées stables.
+Côté activité, environ 417 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 0,3 %, tandis que les Industriels ferme la marche, en baisse de 4,1 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Filtisac CI gagne 6,7 % à 1 440 francs CFA.
-Suivent Bernabé CI, en hausse de 3,0 %, et Nestlé CI, en hausse de 2,2 %.
-En bas du tableau, SETAO CI cède 7,4 %, Sicable CI 7,3 % et BOA Niger 7,2 %.
-La valeur la plus échangée du jour est Sonatel, avec 22 428 titres, à 3 990 francs CFA, stable.
+Suivent BICI Côte d’Ivoire, en hausse de 4,1 %, et Bernabé CI, en hausse de 3,0 %.
+En bas du tableau, SETAO CI cède 7,4 %, Sicable CI 7,3 % et Onatel Burkina Faso 6,8 %.
+La valeur la plus échangée du jour est Sonatel, avec 26 554 titres, à 3 990 francs CFA, stable.
 
 ## 2:00 · L’actualité du jour
 
