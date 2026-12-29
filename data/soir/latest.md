@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 29 décembre 2026
 
-> Script généré automatiquement le 2026-12-29 à 11:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (581 mots).
+> Script généré automatiquement le 2026-12-29 à 12:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (577 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Orange Côte d'Ivoire : 67 milliards FCFA de valeur ajoutée pour
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en baisse de 0,7 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,8 %, et le BRVM Prestige en baisse de 0,6 %.
-Sur l’ensemble de la séance, 11 actions ont progressé, 27 ont reculé et 10 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 477 points, en baisse de 0,7 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,8 %, et le BRVM Prestige en baisse de 0,8 %.
+Sur l’ensemble de la séance, 11 actions ont progressé, 26 ont reculé et 11 sont restées stables.
 Côté activité, environ 380 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Services publics, en hausse de 0,3 %, tandis que les Industriels ferme la marche, en baisse de 4,1 %.
+Du côté des secteurs, meilleur score pour les Services publics, en hausse de 0,3 %, tandis que les Industriels ferme la marche, en baisse de 4,2 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Filtisac CI gagne 7,0 % à 1 445 francs CFA.
+Dans le haut du tableau, Filtisac CI gagne 6,7 % à 1 440 francs CFA.
 Suivent Bernabé CI, en hausse de 3,0 %, et Nestlé CI, en hausse de 2,2 %.
-En bas du tableau, Sicable CI cède 7,3 %, BOA Niger 7,2 % et SETAO CI 6,5 %.
-La valeur la plus échangée du jour est Sonatel, avec 21 216 titres, à 3 985 francs CFA, en baisse de 0,1 %.
+En bas du tableau, SETAO CI cède 7,4 %, Sicable CI 7,3 % et BOA Niger 7,2 %.
+La valeur la plus échangée du jour est Sonatel, avec 22 428 titres, à 3 990 francs CFA, stable.
 
 ## 2:00 · L’actualité du jour
 
