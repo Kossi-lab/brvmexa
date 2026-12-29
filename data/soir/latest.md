@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 29 décembre 2026
 
-> Script généré automatiquement le 2026-12-29 à 09:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 2,9 minutes (429 mots).
+> Script généré automatiquement le 2026-12-29 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,7 minutes (558 mots).
 
 ## 0:00 · Générique
 
@@ -11,16 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 29 décembre 2026.
 Au programme ce soir : une BRVM quasiment stable.
+BIIC Bénin signe la meilleure performance du jour.
 Et à la une : Orange Côte d'Ivoire : 67 milliards FCFA de valeur ajoutée pour la BRVM.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 481 points, stable.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
-Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en baisse de 0,09 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,1 %, et le BRVM Prestige en baisse de 0,1 %.
+Sur l’ensemble de la séance, 8 actions ont progressé, 9 ont reculé et 31 sont restées stables.
+Côté activité, environ 56 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,2 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 0,8 %.
 
 ## 1:15 · Le palmarès
+
+Dans le haut du tableau, BIIC Bénin gagne 1,4 % à 7 100 francs CFA.
+Suivent BOA Bénin, en hausse de 1,1 %, et Nestlé CI, en hausse de 0,8 %.
+En bas du tableau, Ecobank Transnational (ETI) cède 2,0 %, CFAO Motors CI 1,7 % et Ecobank Côte d’Ivoire 1,4 %.
+La valeur la plus échangée du jour est Sonatel, avec 5 872 titres, à 3 990 francs CFA, stable.
 
 ## 2:00 · L’actualité du jour
 
