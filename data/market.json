@@ -1,22 +1,29 @@
 {
- "updatedAt": "2026-12-29T11:00:31.125Z",
+ "updatedAt": "2026-12-29T11:03:41.431Z",
  "sessionDate": "2026-12-29",
- "sessionTime": "10:45",
+ "sessionTime": "11:01",
  "source": "brvm.org",
- "transactionsValue": 282402918,
- "capitalisationActions": 18763070113928,
+ "transactionsValue": 314704340,
+ "capitalisationActions": 18786119255778,
  "capitalisationBonds": 13908766988762,
- "advancing": 11,
- "declining": 27,
+ "advancing": 12,
+ "declining": 26,
  "unchanged": 10,
- "totalVolume": 81205,
+ "totalVolume": 90419,
  "gainers": [
   {
    "symbol": "FTSC",
    "shortName": "Filtisac CI",
-   "close": 1450,
-   "change": 7.41,
-   "volume": 51
+   "close": 1445,
+   "change": 7.04,
+   "volume": 53
+  },
+  {
+   "symbol": "BICC",
+   "shortName": "BICI Côte d’Ivoire",
+   "close": 28150,
+   "change": 4.07,
+   "volume": 90
   },
   {
    "symbol": "BNBC",
@@ -38,13 +45,6 @@
    "close": 27000,
    "change": 1.93,
    "volume": 104
-  },
-  {
-   "symbol": "NTLC",
-   "shortName": "Nestlé CI",
-   "close": 11485,
-   "change": 0.75,
-   "volume": 42
   }
  ],
  "losers": [
@@ -53,14 +53,14 @@
    "shortName": "SETAO CI",
    "close": 2130,
    "change": -7.39,
-   "volume": 52
+   "volume": 61
   },
   {
    "symbol": "CABC",
    "shortName": "Sicable CI",
    "close": 2400,
    "change": -7.34,
-   "volume": 1055
+   "volume": 1090
   },
   {
    "symbol": "BOAN",
@@ -90,35 +90,35 @@
    "shortName": "Sonatel",
    "close": 3995,
    "change": 0.13,
-   "volume": 17756
+   "volume": 18945
   },
   {
    "symbol": "BOAC",
    "shortName": "BOA Côte d’Ivoire",
-   "close": 10800,
-   "change": -1.37,
-   "volume": 3529
+   "close": 10950,
+   "change": 0,
+   "volume": 3575
   },
   {
    "symbol": "ECOC",
    "shortName": "Ecobank Côte d’Ivoire",
    "close": 14300,
    "change": -1.35,
-   "volume": 1744
+   "volume": 1820
   },
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
-   "close": 7945,
-   "change": 0,
-   "volume": 1810
+   "close": 7940,
+   "change": -0.06,
+   "volume": 1900
   },
   {
    "symbol": "SGBC",
    "shortName": "Société Générale CI",
    "close": 37000,
    "change": -0.28,
-   "volume": 321
+   "volume": 401
   }
  ]
 }
