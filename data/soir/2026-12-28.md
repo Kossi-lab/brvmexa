@@ -1,7 +1,7 @@
 # BRVMexa Soir — lundi 28 décembre 2026
 
-> Script généré automatiquement le 2026-12-29 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,6 minutes (546 mots).
+> Script généré automatiquement le 2026-12-29 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,0 minutes (444 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le lundi 28 décembre 2026.
 Au programme ce soir : une BRVM en hausse.
 Africa Global Logistics CI signe la meilleure performance du jour.
-Et à la une : BRVM : AGL CI affiche une belle résilience dans un marché en repli modéré.
+Et dans l’actualité : Dynamiques boursières divergentes entre Abidjan, Lusaka et Johannesburg.
 
 ## 0:30 · La séance
 
@@ -32,11 +32,7 @@ La valeur la plus échangée du jour est BIIC Bénin, avec 76 066 titres, à 7 0
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : BRVM : AGL CI affiche une belle résilience dans un marché en repli modéré.
-La 52e semaine de l'année 2026 s'achève sur une tendance baissière contenue pour la Bourse régionale. Malgré ce climat d'indécision, le titre AGL CI se démarque par une performance haussière notable.
-Le BRVM-Composite, principal indicateur du marché, a cédé 0,19 % pour s'établir à 475,96 points, contre 476,88 points la semaine passée. De son côté, l'indice BRVM-30 a reculé de 0,30 % pour atteindre 231,14 points.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
 Dynamiques boursières divergentes entre Abidjan, Lusaka et Johannesburg. Alors que le marché de Johannesburg affiche une tendance baissière, les places financières d'Abidjan et de Lusaka se distinguent par une évolution inverse en cette fin d'année 2026.
 Orange Côte d’Ivoire propulse la capitalisation boursière de la BRVM. L'action Orange Côte d'Ivoire a enregistré une progression notable, contribuant directement à la hausse des indices boursiers régionaux ce 29 décembre 2026.
 
