@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-29T15:45:37.635Z",
+ "updatedAt": "2026-12-29T16:00:40.514Z",
  "items": [
+  {
+   "id": "sika-66615",
+   "title": "Fraude au mobile money : Comment sécuriser l’épargne des ménages et des petits commerçants",
+   "summary": "Face à la prolifération des arnaques visant les ménages, les commerçants et les très petites entreprises, le mobi...",
+   "url": "https://www.sikafinance.com/marches/fraude-au-mobile-money-comment-securiser-lepargne-des-menages-et-des-petits-commercants_66615",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-29T15:41:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66611",
    "title": "De 37 à 74% d'inclusion financière : L'onde de choc des 156 889 milliards FCFA de flux de mobile money",
@@ -4282,20 +4296,6 @@
    ],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1imgxj",
-   "title": "UEMOA : la BRVM lance une académie de formation",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlJYLVlWWHVZS2s1bm5lRTFGLXNKb3Vfbmhiem14blY5RGEwODhkZE1hS1R5b255aEo2OVZnOXFPY08tVUtwc0JwVl90c09sWEh1YVlVNTlHei1SZWJxMWEwa0x5UHNUSUx0QTJjdUhNZ25rR09hbDV5bW9qWldrbHRkOTFHTzJPM0E?oc=5",
-   "image": null,
-   "source": "APAnews - Agence de Presse Africaine",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }

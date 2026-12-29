@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T15:45:37.637Z",
+ "updatedAt": "2026-12-29T16:00:40.534Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66615",
+   "title": "Mobile money : comment protéger les petits commerçants face aux cyber-arnaques",
+   "summary": "Face à la montée des fraudes numériques, les experts préconisent une éducation aux réflexes de sécurité pour protéger les commerçants et les ménages, maillons les plus vulnérables du système.",
+   "body": [
+    "Le mobile money est devenu une infrastructure économique incontournable en Afrique subsaharienne. Selon la GSMA, le volume des transactions a atteint 2 000 milliards USD en 2025, un chiffre ayant doublé en quatre ans. Cette adoption massive, confirmée par la Banque mondiale, transforme le téléphone portable en un outil de gestion quotidien pour les artisans et les petits entrepreneurs.",
+    "Toutefois, cette transition numérique expose les utilisateurs à des risques accrus. Brice Ossohou M'Bodi, de Wave Côte d'Ivoire, souligne que 60 % des incidents financiers découlent de facteurs humains plutôt que de failles techniques. Les fraudeurs exploitent le stress et l'urgence pour manipuler les victimes, les poussant à divulguer leurs codes secrets ou à valider des transactions frauduleuses.",
+    "Pour contrer ces menaces, les acteurs du secteur misent sur une éducation aux réflexes concrets plutôt que sur des consignes vagues. Les campagnes de sensibilisation rappellent des règles fondamentales : ne jamais partager son code secret, se méfier des sollicitations urgentes et éviter les applications provenant de sources douteuses. Le réseau d'agents de proximité joue ici un rôle déterminant dans la transmission de ces bonnes pratiques."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66615",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-29T15:41:00Z",
+   "writtenAt": "2026-12-29T16:00:40.513Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/fraude-au-mobile-money-comment-securiser-lepargne-des-menages-et-des-petits-commercants_66615",
+    "title": "Fraude au mobile money : Comment sécuriser l’épargne des ménages et des petits commerçants"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66611",
@@ -3736,30 +3761,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/la-rdc-se-rapproche-des-financements-de-lagence-americaine-millennium-challenge-corporation_66435",
     "title": "La RDC se rapproche des financements de l’agence américaine Millennium Challenge Corporation"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66434",
-   "title": "L'ANSUT accélère le déploiement de ses centres numériques en Côte d'Ivoire",
-   "summary": "L'ANSUT renforce son maillage territorial avec l'ouverture de huit nouveaux centres d'innovation numérique, visant à réduire la fracture technologique et favoriser l'inclusion socioéconomique dans les zones rurales.",
-   "body": [
-    "Dans le cadre de sa campagne « ANSUT sur les territoires », l'Agence nationale du service universel des télécommunications/TIC a inauguré plusieurs Centres d'innovation et de culture numérique (CICN). Après une étape à Ferkessédougou le 12 décembre, en présence du ministre Djibril Ouattara, un nouveau centre a été ouvert le 14 décembre au Lycée Moderne 1 d'Odienné. Ces infrastructures, déployées également à Kouto, Sakassou, Katiola, Bongouanou, Djékanou et Dabou, visent à offrir aux élèves un accès performant aux outils informatiques et à la recherche documentaire.",
-    "Ce déploiement s'inscrit dans le Plan stratégique 2026-2030 de l'agence, qui cherche à pallier le manque d'accès à Internet touchant près de 70 % des ménages ruraux. Pour le directeur général Gilles Thierry Beugré, ces centres constituent un levier d'équité essentiel pour le développement socioéconomique. Au-delà de l'équipement, l'initiative propose des formations gratuites aux populations locales afin de préparer la jeunesse aux mutations de l'économie mondiale et de garantir un accès universel aux services numériques."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66434",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-17T17:47:00Z",
-   "writtenAt": "2026-12-17T18:00:34.272Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-lansut-etend-le-reseau-de-centres-numeriques-jusque-dans-le-nord_66434",
-    "title": "Côte d’Ivoire : L’ANSUT étend le réseau de centres numériques jusque dans le Nord"
    },
    "rewritten": true
   }
