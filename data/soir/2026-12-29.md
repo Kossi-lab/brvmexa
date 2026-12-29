@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 29 décembre 2026
 
-> Script généré automatiquement le 2026-12-29 à 14:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (580 mots).
+> Script généré automatiquement le 2026-12-29 à 14:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (581 mots).
 
 ## 0:00 · Générique
 
@@ -19,7 +19,7 @@ Et à la une : Orange Côte d'Ivoire : 67 milliards FCFA de valeur ajoutée pour
 Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en hausse de 0,5 %.
 Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,5 %, et le BRVM Prestige en hausse de 0,07 %.
-Sur l’ensemble de la séance, 25 actions ont progressé, 13 ont reculé et 10 sont restées stables.
+Sur l’ensemble de la séance, 26 actions ont progressé, 14 ont reculé et 8 sont restées stables.
 Côté activité, environ 3,8 milliards de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour les Industriels, en hausse de 3,8 %, tandis que la Consommation de base ferme la marche, en baisse de 0,09 %.
 
@@ -27,8 +27,8 @@ Du côté des secteurs, meilleur score pour les Industriels, en hausse de 3,8 %,
 
 Dans le haut du tableau, CFAO Motors CI gagne 6,8 % à 1 260 francs CFA.
 Suivent Filtisac CI, en hausse de 6,7 %, et Africa Global Logistics CI, en hausse de 6,2 %.
-En bas du tableau, Unilever CI cède 7,4 %, Sicable CI 7,3 % et Servair Abidjan 1,8 %.
-La valeur la plus échangée du jour est Sonatel, avec 78 013 titres, à 3 995 francs CFA, en hausse de 0,1 %.
+En bas du tableau, Unilever CI cède 7,4 %, Sicable CI 7,3 % et Ecobank Transnational (ETI) 2,0 %.
+La valeur la plus échangée du jour est Sonatel, avec 79 615 titres, à 3 995 francs CFA, en hausse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 
