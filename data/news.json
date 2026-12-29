@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T13:00:32.292Z",
+ "updatedAt": "2026-12-29T13:15:29.558Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66610",
+   "title": "Orange Côte d'Ivoire : conseils pour optimiser la consommation de données mobiles",
+   "summary": "L'opérateur Orange Côte d'Ivoire sensibilise ses abonnés à une gestion maîtrisée de leur connexion internet tout en rappelant les règles d'usage responsable sur les plateformes numériques.",
+   "body": [
+    "Dans un contexte de forte progression des usages numériques, Orange Côte d'Ivoire propose plusieurs recommandations techniques pour optimiser la consommation de données mobiles. L'entreprise suggère notamment de privilégier le Wi-Fi pour les mises à jour et les téléchargements lourds, d'activer le mode « économie de données » ou encore de limiter la lecture automatique des vidéos.",
+    "Parallèlement, l'opérateur insiste sur l'importance d'un comportement responsable sur les réseaux sociaux. Tout en valorisant le dialogue, la société prévient qu'elle pourrait engager des poursuites judiciaires en cas de diffamation ou de propagation de fausses informations. Les clients peuvent solliciter une assistance via le 0707, l'application Max it ou le service Djingo."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66610",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-29T13:00:00Z",
+   "writtenAt": "2026-12-29T13:15:29.556Z",
+   "symbols": [
+    "ORAC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/orange-cote-divoire-reaffirme-son-engagement-en-faveur-dun-usage-responsable-et-maitrise-des-services-internet_66610",
+    "title": "Orange Côte d’Ivoire réaffirme son engagement en faveur d’un usage responsable et maîtrisé des services Internet"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66609",
@@ -3735,30 +3761,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/nsia-banque-cote-d-ivoire-accompagne-le-groupe-duval-dans-le-financement-de-son-developpement-en-cote-d-ivoire_66433",
     "title": "NSIA Banque Côte d'Ivoire accompagne le Groupe DUVAL dans le financement de son développement en Côte d'Ivoire"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66432",
-   "title": "Métro d'Abidjan : la BOAD débloque 25 milliards FCFA pour soutenir le chantier",
-   "summary": "La Banque ouest-africaine de développement accorde un nouveau financement de 25 milliards FCFA à l'État ivoirien pour garantir la poursuite des travaux de la ligne 1 du métro d'Abidjan.",
-   "body": [
-    "Le conseil d'administration de la BOAD a validé, le 16 décembre 2026, le renouvellement d'une facilité de caisse de 25 milliards FCFA au profit de la Côte d'Ivoire. Ce soutien financier vise à assurer la continuité opérationnelle du projet de la ligne 1 du métro abidjanais, un chantier dont l'avancement global atteignait 66 % à la mi-novembre.",
-    "Le projet, qui s'étend sur 37,5 kilomètres, progresse avec des niveaux d'exécution variables selon les segments techniques. Si le viaduc reliant le Plateau à Treichville est désormais achevé, d'autres étapes comme la pose des voies et l'installation des équipements se poursuivent. La mise en service commerciale est programmée pour janvier 2029, avec une capacité de transport estimée à 540 000 passagers quotidiens grâce à une flotte de 25 à 30 trains."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66432",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-17T16:34:00Z",
-   "writtenAt": "2026-12-17T17:16:01.338Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/la-boad-annonce-un-decaissement-de-25-milliards-fcfa-pour-le-metro-dabidjan_66432",
-    "title": "La BOAD annonce un décaissement de 25 milliards FCFA pour le Métro d’Abidjan"
    },
    "rewritten": true
   }
