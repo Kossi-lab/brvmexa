@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 29 décembre 2026
 
-> Script généré automatiquement le 2026-12-29 à 11:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (579 mots).
+> Script généré automatiquement le 2026-12-29 à 11:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (581 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Orange Côte d'Ivoire : 67 milliards FCFA de valeur ajoutée pour
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 478 points, en baisse de 0,5 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 479 points, en baisse de 0,4 %.
 Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,5 %, et le BRVM Prestige en baisse de 0,5 %.
-Sur l’ensemble de la séance, 11 actions ont progressé, 27 ont reculé et 10 sont restées stables.
-Côté activité, environ 282 millions de francs CFA ont été échangés aujourd’hui.
+Sur l’ensemble de la séance, 12 actions ont progressé, 26 ont reculé et 10 sont restées stables.
+Côté activité, environ 315 millions de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,2 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 4,7 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Filtisac CI gagne 7,4 % à 1 450 francs CFA.
-Suivent Bernabé CI, en hausse de 3,0 %, et BIIC Bénin, en hausse de 2,1 %.
+Dans le haut du tableau, Filtisac CI gagne 7,0 % à 1 445 francs CFA.
+Suivent BICI Côte d’Ivoire, en hausse de 4,1 %, et Bernabé CI, en hausse de 3,0 %.
 En bas du tableau, SETAO CI cède 7,4 %, Sicable CI 7,3 % et BOA Niger 7,2 %.
-La valeur la plus échangée du jour est Sonatel, avec 17 756 titres, à 3 995 francs CFA, en hausse de 0,1 %.
+La valeur la plus échangée du jour est Sonatel, avec 18 945 titres, à 3 995 francs CFA, en hausse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ Le titre Orange Côte d'Ivoire a marqué la séance du 29 décembre 2026 par une
 Cette appréciation du cours de l'action ne s'est pas limitée à une simple hausse de prix. Elle s'est traduite par une augmentation concrète de la capitalisation boursière de l'entreprise, qui s'est enrichie de 67 milliards FCFA en une seule journée de transactions.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Burkina Faso : numérisation de six procédures dans les secteurs minier et énergétique. Le gouvernement burkinabè modernise son administration en dématérialisant six démarches clés liées aux mines et à l'énergie pour simplifier les interactions avec les usagers.
 Sénégal : le projet de cession des parts de l'État dans la BRM bloqué par l'Assemblée. Le gouvernement sénégalais a essuyé un refus parlementaire concernant le transfert de ses parts dans la Banque régionale des marchés (BRM) au Fonsis, un dossier marqué par d'importantes difficultés financières.
-Dynamiques boursières divergentes entre Abidjan, Lusaka et Johannesburg. Alors que le marché de Johannesburg affiche une tendance baissière, les places financières d'Abidjan et de Lusaka se distinguent par une évolution inverse en cette fin d'année 2026.
 
 ## 3:15 · Le mot de la fin
 

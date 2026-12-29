@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T11:00:38.579Z",
+ "updatedAt": "2026-12-29T11:15:26.753Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66607",
+   "title": "Burkina Faso : numérisation de six procédures dans les secteurs minier et énergétique",
+   "summary": "Le gouvernement burkinabè modernise son administration en dématérialisant six démarches clés liées aux mines et à l'énergie pour simplifier les interactions avec les usagers.",
+   "body": [
+    "Le Burkina Faso franchit une nouvelle étape dans la modernisation de ses services publics. Depuis le 29 décembre 2026, six procédures administratives essentielles aux secteurs de l'énergie et des mines sont désormais accessibles via des plateformes numériques.",
+    "Cette initiative vise à fluidifier les échanges entre les acteurs économiques et l'administration. En optant pour la dématérialisation, les autorités cherchent à optimiser la gestion des dossiers dans ces deux piliers stratégiques de l'économie nationale."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66607",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-29T11:11:00Z",
+   "writtenAt": "2026-12-29T11:15:26.750Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/burkina-faso-six-nouvelles-procedures-dematerialisees-dans-les-secteurs-de-lenergie-et-des-mines_66607",
+    "title": "Burkina Faso : Six nouvelles procédures dématérialisées dans les secteurs de l’énergie et des mines"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66598",
@@ -3735,39 +3759,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cybersecurite-linde-impose-le-sim-binding-a-whatsapp-telegram-et-autres-applications-de-messagerie_66430",
     "title": "Cybersécurité : L’Inde impose le \"SIM Binding\" à WhatsApp, Telegram et autres applications de messagerie"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66429",
-   "title": "BRVM : Une séance sous forte pression baissière marquée par 33 replis",
-   "summary": "Le marché financier régional a connu une séance difficile ce 17 décembre 2026, marquée par un recul généralisé des indices et une domination nette des titres en baisse.",
-   "body": [
-    "La journée de cotation du 17 décembre 2026 a été marquée par une tendance baissière généralisée sur la BRVM. Les principaux indicateurs de performance ont tous clôturé en repli : le BRVM-Composite a cédé 1,40 % pour s'établir à 475,71 points, le BRVM-30 a reculé de 1,28 % à 231,08 points et le BRVM-Prestige a perdu 1,23 % pour finir à 178,82 points. Cette dynamique a été illustrée par une balance des variations très déséquilibrée, avec 33 titres en baisse contre seulement 4 en progression.",
-    "Parmi les replis les plus significatifs, Onatel BF a chuté de 7,36 % à 2 580 FCFA, suivie par Servair Abidjan CI (-7,34 %) et CIE (-6,98 %). Orange CI a également pesé sur le marché avec une perte de capitalisation de 150,66 milliards de FCFA. À l'inverse, Erium (+6,79 %), Sicable (+5 %), Sonatel (+2,63 %) et Total CI (+1,61 %) ont réussi à terminer la séance dans le vert.",
-    "Le volume total des transactions s'est élevé à 963,43 millions de FCFA. Le titre Sonatel s'est particulièrement distingué en concentrant 307,66 millions de FCFA d'échanges, représentant ainsi près de 31,93 % du volume global de la séance."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66429",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-17T16:13:00Z",
-   "writtenAt": "2026-12-17T16:30:48.705Z",
-   "symbols": [
-    "ABJC",
-    "CABC",
-    "ONTBF",
-    "ORAC",
-    "SIVC",
-    "SNTS",
-    "TTLC"
-   ],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/brvm-seulement-4-valeurs-echappent-a-la-vague-de-baisses_66429",
-    "title": "BRVM : Seulement 4 valeurs échappent à la vague de baisses"
    },
    "rewritten": true
   }
