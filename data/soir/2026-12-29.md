@@ -1,6 +1,6 @@
 # BRVMexa Soir — mardi 29 décembre 2026
 
-> Script généré automatiquement le 2026-12-29 à 14:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-29 à 14:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (580 mots).
 
 ## 0:00 · Générique
@@ -17,11 +17,11 @@ Et à la une : Orange Côte d'Ivoire : 67 milliards FCFA de valeur ajoutée pour
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 482 points, en hausse de 0,3 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,4 %, et le BRVM Prestige en hausse de 0,05 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en hausse de 0,5 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,5 %, et le BRVM Prestige en hausse de 0,07 %.
 Sur l’ensemble de la séance, 25 actions ont progressé, 13 ont reculé et 10 sont restées stables.
-Côté activité, environ 3,7 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour les Industriels, en hausse de 3,9 %, tandis que la Consommation de base ferme la marche, en baisse de 0,4 %.
+Côté activité, environ 3,8 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Industriels, en hausse de 3,8 %, tandis que la Consommation de base ferme la marche, en baisse de 0,09 %.
 
 ## 1:15 · Le palmarès
 
