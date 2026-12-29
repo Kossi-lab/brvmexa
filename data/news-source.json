@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T18:15:31.274Z",
+ "updatedAt": "2026-12-29T18:30:32.065Z",
  "items": [
   {
    "id": "sika-66617",
@@ -2931,20 +2931,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1e8bphq",
-   "title": "BRVM Academy : la Bourse régionale mise sur la formation",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCcjZjd3BmT3RIT0NlMnkwX1NFOGJxRGpZcFlhUkd1Z05oMFlxVXBsT3hTa2JpQnpsTDRJLTA5SnFUNGFPT0dEU2xJNVBLXzV5UlhMUmE0YXVidExQdUdmaWF1dzJZWVFxWDBUam5Qa0s4R0o4?oc=5",
-   "image": null,
-   "source": "Afrimag",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-14T20:06:50.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "sika-66355",
    "title": "Arnold Yao, Chef de Département chez GNA Côte d’Ivoire/Cyber-risques : ‘’L'élément n°1 à vérifier dans son contrat d'assurance’’",
    "summary": "Arnold Yao, Chef de Département Courtage et Réassurance chez GNA Côte d'Ivoire/Cyber-risques : L'élément n&de...",
@@ -3215,6 +3201,20 @@
    "symbols": [
     "SLBC"
    ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1e8bphq",
+   "title": "BRVM Academy : la Bourse régionale mise sur la formation",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCcjZjd3BmT3RIT0NlMnkwX1NFOGJxRGpZcFlhUkd1Z05oMFlxVXBsT3hTa2JpQnpsTDRJLTA5SnFUNGFPT0dEU2xJNVBLXzV5UlhMUmE0YXVidExQdUdmaWF1dzJZWVFxWDBUam5Qa0s4R0o4?oc=5",
+   "image": null,
+   "source": "Afrimag",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-14T08:00:00.000Z",
+   "symbols": [],
    "status": "done",
    "tries": 1
   },
