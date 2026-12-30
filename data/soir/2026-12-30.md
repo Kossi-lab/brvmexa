@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 30 décembre 2026
 
-> Script généré automatiquement le 2026-12-30 à 10:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (575 mots).
+> Script généré automatiquement le 2026-12-30 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (602 mots).
 
 ## 0:00 · Générique
 
@@ -10,24 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 30 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
-SAFCA CI signe la meilleure performance du jour.
+Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
+Loterie Nationale du Bénin signe la meilleure performance du jour.
 Et à la une : Orange Côte d’Ivoire : entre maîtrise des usages numériques et vigilance juridique.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en baisse de 0,08 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,08 %, et le BRVM Prestige en baisse de 0,01 %.
-Sur l’ensemble de la séance, 2 actions ont progressé, 12 ont reculé et 34 sont restées stables.
-Côté activité, environ 168 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, les Industriels recule le plus, en baisse de 0,6 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en baisse de 1,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 1,3 %, et le BRVM Prestige en baisse de 1,7 %.
+Sur l’ensemble de la séance, 5 actions ont progressé, 21 ont reculé et 22 sont restées stables.
+Côté activité, environ 558 millions de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, la Consommation discrétionnaire recule le plus, en baisse de 2,8 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, SAFCA CI gagne 0,8 % à 2 550 francs CFA.
-En bas du tableau, Solibra CI cède 1,3 %, Sucrivoire CI 1,3 % et Africa Global Logistics CI 0,9 %.
-La valeur la plus échangée du jour est Sonatel, avec 20 657 titres, à 3 995 francs CFA, stable.
+Dans le haut du tableau, Loterie Nationale du Bénin gagne 6,3 % à 3 740 francs CFA.
+Suivent SAFCA CI, en hausse de 0,8 %, et NSIA Banque CI, en hausse de 0,6 %.
+En bas du tableau, Ecobank Côte d’Ivoire cède 6,7 %, Tractafric Motors CI 6,6 % et NEI-CEDA CI 5,6 %.
+La valeur la plus échangée du jour est BOA Bénin, avec 22 596 titres, à 8 000 francs CFA, en baisse de 0,6 %.
 
 ## 2:00 · L’actualité du jour
 
