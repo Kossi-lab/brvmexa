@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-30T15:45:25.831Z",
+ "updatedAt": "2026-12-30T15:59:17.536Z",
  "items": [
+  {
+   "id": "sika-66634",
+   "title": "Cofina Côte d’Ivoire et OeEB signent un financement de 12 millions d’euros pour les MPME ivoiriennes",
+   "summary": "Avec la Banque Autrichienne de Développement, un partenariat pour soutenir la croissance et l'inclusion financière COFI...",
+   "url": "https://www.sikafinance.com/marches/cofina-cote-divoire-et-oeeb-signent-un-financement-de-12-millions-deuros-pour-les-mpme-ivoiriennes_66634",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-30T15:48:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66632",
    "title": "CDC-CI : Pourquoi la Côte d'Ivoire a choisi de créer son investisseur public de long terme",
@@ -792,22 +806,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1nvghjw",
-   "title": "Banque Internationale pour l'Industrie et le Commerce (BICB) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5TGpETHI1RGo5cDNEbTFVMzRDcUNiUGllY0RPejZuajhrMHZDWWNIbDhlQzhHdUlFZ09aRWg4UWota05fTXBWc1U2YkNvNnhuRVk4Y0ItTnRNZTVRUzF0TXZpdjEyQQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "BICB"
-   ],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-1fn8wkf",
    "title": "Setao Côte d'Ivoire (STAC) — BRVM",
    "summary": null,
@@ -821,6 +819,22 @@
     "STAC"
    ],
    "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "gn-1nvghjw",
+   "title": "Banque Internationale pour l'Industrie et le Commerce (BICB) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5TGpETHI1RGo5cDNEbTFVMzRDcUNiUGllY0RPejZuajhrMHZDWWNIbDhlQzhHdUlFZ09aRWg4UWota05fTXBWc1U2YkNvNnhuRVk4Y0ItTnRNZTVRUzF0TXZpdjEyQQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "BICB"
+   ],
+   "status": "done",
    "tries": 1
   },
   {
@@ -4273,20 +4287,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-09T07:19:58.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1kmhrmz",
-   "title": "Côte d’Ivoire-AIP/La BRVM lance une plateforme de formation aux métiers des marchés financiers",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQUR4eHlTQkloQW01U3FzREt0dXR6OVBoQUExaWI3cEZjcnFEXzZzQlp6S01GeXpQend1WW94bk9MQVJuZFh5VGV3TkJDVTJkeFN5eHhBZGFNT0pJbkFIR0k1MV9mUk5JZVpvMFpLNHR5QzN6bGlFeTh6MU1xMC1zNmZYLXJraDNJb0ZUU29TaGM3MlNMbXlYNTRwb0RBVmdPeVFMVzJsSkRmUzBkRlpUMGZWOA?oc=5",
-   "image": null,
-   "source": "AIP - Agence Ivoirienne de Presse",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T07:01:31.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1

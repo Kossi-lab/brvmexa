@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T15:45:25.833Z",
+ "updatedAt": "2026-12-30T15:59:17.538Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66634",
+   "title": "Cofina Côte d'Ivoire décroche 12 millions d'euros auprès de la Banque autrichienne",
+   "summary": "COFINA Côte d'Ivoire et la Banque autrichienne de développement (OeEB) unissent leurs forces pour injecter 7,87 milliards de FCFA dans le soutien aux MPME locales.",
+   "body": [
+    "Un accord de partenariat portant sur une enveloppe de 12 millions d'euros, soit 7,87 milliards de FCFA, a été scellé entre COFINA Côte d'Ivoire et l'institution autrichienne OeEB. Cette dotation vise à élargir l'offre de crédit destinée aux micro, petites et moyennes entreprises (MPME) sur le marché ivoirien, en soutenant leurs projets de modernisation, de création et d'expansion.",
+    "Le dispositif cible prioritairement le secteur dit du « missing middle », une frange d'entrepreneurs souvent délaissée par les circuits bancaires classiques et la microfinance. De surcroît, une part minimale de 30 %, équivalant à 2,36 milliards de FCFA, sera spécifiquement allouée aux initiatives favorisant l'autonomisation économique des femmes, l'entrepreneuriat féminin et le leadership.",
+    "Cette initiative conjointe bénéficie également du soutien du Fonds européen pour le développement durable Plus (EFSD+), intégré à la stratégie Global Gateway de l'Union européenne. Pour OeEB, il s'agit d'une première implantation en Côte d'Ivoire, tandis que COFINA consolide son positionnement d'acteur de la mésofinance active dans le pays depuis 2014."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66634",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-30T15:48:00Z",
+   "writtenAt": "2026-12-30T15:59:17.535Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cofina-cote-divoire-et-oeeb-signent-un-financement-de-12-millions-deuros-pour-les-mpme-ivoiriennes_66634",
+    "title": "Cofina Côte d’Ivoire et OeEB signent un financement de 12 millions d’euros pour les MPME ivoiriennes"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66632",
@@ -3726,30 +3751,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/togo-le-gouvernement-ratifie-laccord-de-creation-du-feda-pour-renforcer-le-financement-des-entreprises-et-les-exportations_66446",
     "title": "Togo : Le gouvernement ratifie l’accord de création du FEDA pour renforcer le financement des entreprises et les exportations"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66444",
-   "title": "Le déploiement du haut débit en Afrique : des câbles sous-marins aux zones rurales",
-   "summary": "L'expansion du haut débit en Afrique repose sur une infrastructure complexe reliant les câbles sous-marins aux zones rurales, un processus nécessitant des investissements massifs et une coopération accrue.",
-   "body": [
-    "Le voyage de la donnée commence dans les profondeurs océaniques via des réseaux de fibre optique capables de transporter 300 terabits par seconde. Cette infrastructure mondiale, qui achemine 99 % du trafic intercontinental, a permis une croissance annuelle de la bande passante africaine de 44 % entre 2019 et 2023. Cette dynamique a entraîné une baisse significative des coûts de gros, illustrée par le cas de la Guinée où le prix du mégabit a chuté de 4 000 USD à moins de 5 USD suite à l'arrivée du câble ACE.",
-    "Sur le continent, le maillage progresse grâce au réseau dorsal national. En Côte d'Ivoire, 5 207 km de fibre sont déjà déployés sur un objectif de 6 632 km, couvrant une large partie du territoire. Ce réseau permet d'acheminer les données vers les zones reculées, comme Dikodougou, via des antennes-relais. Toutefois, le secteur fait face à des défis majeurs : un besoin d'investissement estimé à 100 milliards USD d'ici 2030, une rentabilité complexe en milieu rural et une vulnérabilité aux pannes, 71 % des incidents sur les câbles étant liés à l'activité humaine."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66444",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-18T11:34:00Z",
-   "writtenAt": "2026-12-18T11:45:32.639Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/haut-debit-la-longue-odyssee-de-la-donnee-des-profondeurs-de-locean-jusqu-au-smartphone-de-dikodougou-dans-le-nord-de-la-cote-divoire_66444",
-    "title": "Haut débit : la longue odyssée de la donnée, des profondeurs de l’océan jusqu'au smartphone de Dikodougou, dans le nord de la Côte d’Ivoire"
    },
    "rewritten": true
   }

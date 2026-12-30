@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 30 décembre 2026
 
-> Script généré automatiquement le 2026-12-30 à 15:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (604 mots).
+> Script généré automatiquement le 2026-12-30 à 15:59 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (599 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Face à la hausse des consommations de données, Orange Côte d’Ivoire guide s
 Parmi les solutions techniques suggérées, l'opérateur encourage le recours systématique au Wi-Fi pour les tâches gourmandes en bande passante, telles que les mises à jour logicielles ou le téléchargement de fichiers volumineux. L'activation du mode « économie de données » et la désactivation de la lecture automatique des vidéos sont également présentées comme des leviers efficaces pour mieux maîtriser sa consommation au quotidien.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Cofina Côte d'Ivoire décroche 12 millions d'euros auprès de la Banque autrichienne. COFINA Côte d'Ivoire et la Banque autrichienne de développement (OeEB) unissent leurs forces pour injecter 7,87 milliards de FCFA dans le soutien aux MPME locales.
 CDC-CI : le rôle stratégique de l'investisseur public de long terme en Côte d'Ivoire. Créée en juin 2018, la Caisse des Dépôts et Consignations de Côte d'Ivoire vise à transformer l'épargne domestique en capital productif pour soutenir les projets structurants du pays.
-Cyberattaques : une recrudescence mondiale qui fragilise le secteur financier. La fin d'année 2026 est marquée par une multiplication des cyberattaques visant des institutions financières et technologiques, portées par l'automatisation via l'intelligence artificielle et une vigilance accrue des entreprises face aux rançons.
 
 ## 3:15 · Le mot de la fin
 
