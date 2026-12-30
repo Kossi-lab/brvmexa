@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-30T10:30:35.120Z",
+ "updatedAt": "2026-12-30T10:45:29.268Z",
  "items": [
+  {
+   "id": "sika-66625",
+   "title": "Santé, éducation, administration : L’ANSUT prône une infrastructure partagée pour réduire les coûts de connectivité rurale",
+   "summary": "Face à des coûts d'infrastructure trop lourds pour le seul secteur de la santé, l'ANSUT propose de mutualiser la c...",
+   "url": "https://www.sikafinance.com/marches/sante-education-administration-lansut-prone-une-infrastructure-partagee-pour-reduire-les-couts-de-connectivite-rurale_66625",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-30T10:21:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66623",
    "title": "RDC : 58 millions USD pour transformer les inventions locales en opportunités industrielles et commerciales",
@@ -4276,20 +4290,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-1imgxj",
-   "title": "UEMOA : la BRVM lance une académie de formation",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlJYLVlWWHVZS2s1bm5lRTFGLXNKb3Vfbmhiem14blY5RGEwODhkZE1hS1R5b255aEo2OVZnOXFPY08tVUtwc0JwVl90c09sWEh1YVlVNTlHei1SZWJxMWEwa0x5UHNUSUx0QTJjdUhNZ25rR09hbDV5bW9qWldrbHRkOTFHTzJPM0E?oc=5",
-   "image": null,
-   "source": "APAnews - Agence de Presse Africaine",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }

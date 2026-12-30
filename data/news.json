@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T10:30:35.134Z",
+ "updatedAt": "2026-12-30T10:45:29.270Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66625",
+   "title": "L'ANSUT préconise une infrastructure numérique mutualisée pour les zones rurales",
+   "summary": "Pour optimiser les coûts de connectivité, l'ANSUT propose de partager les infrastructures numériques entre les secteurs de la santé, de l'éducation et de l'administration.",
+   "body": [
+    "Présentée lors du forum INTECH SANTÉ en juin 2026, la stratégie de l'Agence nationale du service universel des télécommunications (ANSUT) vise à rompre avec l'approche sectorielle. Face à des coûts d'installation et de maintenance élevés dans les zones rurales, où la rentabilité commerciale est faible, l'agence suggère de mutualiser les réseaux de données. Cette intégration permettrait de desservir simultanément les centres de santé, les écoles et les services administratifs, optimisant ainsi les dépenses publiques.",
+    "Le programme d'urgence de connectivité rurale, qui a déjà raccordé 500 villages en 2025 avec un objectif de 300 localités supplémentaires pour 2026, s'appuie sur le Réseau National à Haut Débit (RNHD). Pour garantir la pérennité de ces investissements, l'ANSUT insiste sur l'anticipation des coûts d'exploitation, l'usage de l'énergie solaire pour pallier les carences électriques et le développement d'outils numériques adaptés. L'objectif final est de stimuler l'usage des services en ligne par les populations rurales, notamment via les Centres d'innovation et de culture numérique, afin d'assurer la viabilité économique de ces infrastructures."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66625",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-30T10:21:00Z",
+   "writtenAt": "2026-12-30T10:45:29.267Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/sante-education-administration-lansut-prone-une-infrastructure-partagee-pour-reduire-les-couts-de-connectivite-rurale_66625",
+    "title": "Santé, éducation, administration : L’ANSUT prône une infrastructure partagée pour réduire les coûts de connectivité rurale"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66623",
@@ -3731,32 +3755,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZUtjYXhXV041LTR6dVZsNkFvNzVIUXFtWlBibk55VUdnOV9OcEVSQzY3N1EzMGlhbEVJRFdBaUdPZ3dXLUpSUWppRXZZT1JTU29NeVJibE5XQU9UMkdLTWMyNEhzdw?oc=5",
     "title": "Sogb Côte d'Ivoire (SOGC) — BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1fn8wkf",
-   "title": "Actualité de la société Setao Côte d'Ivoire sur le marché financier régional",
-   "summary": "La rédaction fait le point sur les informations concernant la valeur Setao Côte d'Ivoire (STAC) cotée à la Bourse régionale des valeurs mobilières.",
-   "body": [
-    "La société Setao Côte d'Ivoire, identifiée sous le mnémonique STAC, fait l'objet d'un suivi au sein de la cote officielle de la Bourse régionale des valeurs mobilières (BRVM).",
-    "Ce suivi s'inscrit dans le cadre de la veille informationnelle assurée par notre rédaction sur les entreprises opérant au sein de l'espace économique ouest-africain."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1fn8wkf",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T07:56:06.000Z",
-   "writtenAt": "2026-12-19T12:15:31.391Z",
-   "symbols": [
-    "STAC"
-   ],
-   "origin": {
-    "name": "Dabafinance",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
-    "title": "Setao Côte d'Ivoire (STAC) — BRVM"
    },
    "rewritten": true
   }
