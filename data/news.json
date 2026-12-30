@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T12:30:35.611Z",
+ "updatedAt": "2026-12-30T12:45:27.187Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-1otg0og",
+   "title": "Le Sénégal fait son entrée à la BRVM avec des emprunts de 338 milliards FCFA",
+   "summary": "La Bourse régionale des valeurs mobilières a officiellement accueilli de nouveaux titres de créance émis par l'État du Sénégal, totalisant une valeur supérieure à 338 milliards de francs CFA.",
+   "body": [
+    "Ce 30 décembre 2026, la séance de cotation a été marquée par l'introduction de nouveaux emprunts souverains du Sénégal sur le marché financier régional. Cette opération porte sur un volume financier global dépassant les 338 milliards de francs CFA.",
+    "Cette arrivée de titres publics sur la plateforme boursière témoigne de la poursuite des activités de financement de l'État sénégalais via la BRVM. Les investisseurs peuvent désormais suivre l'évolution de ces instruments financiers dans le cadre des échanges quotidiens."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1otg0og",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-30T12:26:54.000Z",
+   "writtenAt": "2026-12-30T12:45:27.185Z",
+   "symbols": [],
+   "origin": {
+    "name": "LeQuotidien.sn",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVEFzeHY2SGJxRzFVZlhiSklKejFud1JWMWdhV2pHWlNNREI4V0EwXzFqWXRlZmJBR0RoUWJKS2VrSk1pdWhHaV8xa0VzS0F6T0ptUzd1TEZPVXM0TWhBQXIzRmdMZHpvYWhhZDF6a0dlQV9yV0hiOG9xUGI4WWxGbzdJeW5TZkpXdGhWSjNLMGpsS25IamMxeGQ4c0lvUENIaGRjMGYyYTc2UQ?oc=5",
+    "title": "Cotation des emprunts du Sénégal à la Brvm : Plus de 338 milliards sonnent la cloche"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-bqvnym",
@@ -3725,30 +3749,6 @@
     "name": "Bénin Web TV",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY20wam9vdHVGRjhsaDM0elg0bG4tclNsZnNNbDd6TDVib3p4ek16Q0JfQ3MwdHdCQlFuZFFOUkt2SERoNl9uTFRzMXlFTms1LXE1NDN1S2tDVU4zZEZGLWVSdmJUV0dLZzR0T1BsYVRKRGJKLV9vWHZjSkhnYWxjeW9QUHlGM01fOHl1eDZ1Rk42NVJXMlVoUW1WSnM5UQ?oc=5",
     "title": "Bénin: une forte délégation officielle à Abidjan pour les 30 ans de la BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66440",
-   "title": "Le Niger investit 24 milliards FCFA pour moderniser 1 749 hectares de périmètres irrigués",
-   "summary": "Le Niger lance le projet PAHA-AIC, financé à hauteur de 24 milliards FCFA, pour développer l'irrigation et renforcer la souveraineté alimentaire nationale face aux enjeux climatiques.",
-   "body": [
-    "Le 17 décembre dernier, le ministre nigérien de l'Agriculture et de l'Élevage, le colonel Bilaly Elhadji Gambobo, a officiellement inauguré le Projet d'aménagements hydro-agricoles avec des pratiques d'Agriculture intelligente et résiliente au changement climatique (PAHA-AIC). Ce programme bénéficie d'une enveloppe globale de près de 24 milliards FCFA, mobilisée grâce à une collaboration entre l'État nigérien, la Banque ouest-africaine de développement (BOAD) et le Fonds vert pour le climat.",
-    "L'objectif principal est de transformer 1 749 hectares de terres agricoles réparties sur cinq régions : Agadez, Diffa, Maradi, Tahoua et Zinder. Cette opération se décompose en la création de 1 000 hectares de nouveaux périmètres et la remise en état de 749 hectares déjà existants. S'inscrivant dans le Programme de Refondation de la République 2025-2029, cette initiative vise à sécuriser la production locale et à renforcer la résilience des exploitants face aux aléas climatiques."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66440",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-18T10:20:00Z",
-   "writtenAt": "2026-12-18T10:45:36.242Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/niger-pres-de-24-milliards-fcfa-mobilises-pour-developper-1-749-hectares-de-perimetres-irrigues_66440",
-    "title": "Niger : Près de 24 milliards FCFA mobilisés pour développer 1 749 hectares de périmètres irrigués"
    },
    "rewritten": true
   }

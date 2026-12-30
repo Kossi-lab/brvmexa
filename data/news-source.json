@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-30T12:30:35.609Z",
+ "updatedAt": "2026-12-30T12:45:27.186Z",
  "items": [
+  {
+   "id": "gn-1otg0og",
+   "title": "Cotation des emprunts du Sénégal à la Brvm : Plus de 338 milliards sonnent la cloche",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVEFzeHY2SGJxRzFVZlhiSklKejFud1JWMWdhV2pHWlNNREI4V0EwXzFqWXRlZmJBR0RoUWJKS2VrSk1pdWhHaV8xa0VzS0F6T0ptUzd1TEZPVXM0TWhBQXIzRmdMZHpvYWhhZDF6a0dlQV9yV0hiOG9xUGI4WWxGbzdJeW5TZkpXdGhWSjNLMGpsS25IamMxeGQ4c0lvUENIaGRjMGYyYTc2UQ?oc=5",
+   "image": null,
+   "source": "LeQuotidien.sn",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-30T12:26:54.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-bqvnym",
    "title": "BRVM : 338,2 milliards FCFA d’obligations sénégalaises entrent à la cote",
@@ -4273,20 +4287,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-08T17:57:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66231",
-   "title": "Google muscle son IA générative avec Nano Banana 3, son nouveau modèle de création d’images",
-   "summary": "Créer une image par intelligence artificielle ne suffit plus. L'enjeu consiste désormais à pouvoir la retoucher avec pr...",
-   "url": "https://www.sikafinance.com/marches/google-muscle-son-ia-generative-avec-nano-banana-3-son-nouveau-modele-de-creation-dimages_66231",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T17:45:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1
