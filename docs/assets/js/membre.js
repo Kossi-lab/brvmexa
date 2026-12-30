@@ -231,6 +231,8 @@
   var back = safeBack(params.get('retour'));
   var offre = params.get('offre');
   if (offre && PLANS[offre]) store.set('bx-plan', offre);
+  // Lien « payer directement » (page Nos offres) : on ouvre SasPay dès que le compte est prêt (valable 30 minutes)
+  if (offre && PLANS[offre] && params.get('payer') === '1') store.set('bx-pay-now', offre + '|' + Date.now());
   if (back) store.set('bx-back', back); else back = safeBack(store.get('bx-back'));
   // Retour École de la Bourse : on ouvre sur « Créer un compte » et on revient à la leçon une fois connecté
   var lget = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
@@ -420,7 +422,16 @@
       if (!st.user && store.get('bx-pending-email')) return pendingEmailView(store.get('bx-pending-email'), false);
       if (!st.user) return loginView();
       if (!st.unverified && ecole) { store.set('bx-back', null); lset('bx-ecole-back', null); location.replace(location.origin + back); return; }
-      if (!st.unverified) return accountView(st);
+      if (!st.unverified) {
+        var pn = /^(m1|m3|m6|m12)\|(\d+)$/.exec(store.get('bx-pay-now') || '');
+        store.set('bx-pay-now', null);
+        var out = accountView(st);
+        if (pn && Date.now() - Number(pn[2]) < 18e5) {
+          box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          setTimeout(function () { checkout(pn[1], box.querySelector('[data-plan="' + pn[1] + '"]')); }, 300);
+        }
+        return out;
+      }
       if (amr(st.session).some(function (m) { return m === 'otp' || m === 'magiclink'; })) {
         box.innerHTML = '<div class="mb-card mb-paycheck"><div class="mb-spin" aria-hidden="true"></div><h2>Confirmation de votre adresse…</h2></div>';
         return confirmFromLink(st).catch(function () { notice = 'La confirmation a échoué. Renvoyez l’e-mail et réessayez.'; verifyView(st, false); });
