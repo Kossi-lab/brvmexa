@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 30 décembre 2026
 
-> Script généré automatiquement le 2026-12-30 à 10:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (602 mots).
+> Script généré automatiquement le 2026-12-30 à 10:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,1 minutes (612 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Orange Côte d’Ivoire : entre maîtrise des usages numériques 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en baisse de 1,2 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 1,3 %, et le BRVM Prestige en baisse de 1,7 %.
-Sur l’ensemble de la séance, 5 actions ont progressé, 21 ont reculé et 22 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 481 points, en baisse de 1,0 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 1,1 %, et le BRVM Prestige en baisse de 1,7 %.
+Sur l’ensemble de la séance, 8 actions ont progressé, 17 ont reculé et 23 sont restées stables.
 Côté activité, environ 558 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, la Consommation discrétionnaire recule le plus, en baisse de 2,8 %.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 0,4 %, tandis que les Télécommunications ferme la marche, en baisse de 1,8 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Loterie Nationale du Bénin gagne 6,3 % à 3 740 francs CFA.
-Suivent SAFCA CI, en hausse de 0,8 %, et NSIA Banque CI, en hausse de 0,6 %.
+Suivent Vivo Energy CI, en hausse de 1,8 %, et BOA Sénégal, en hausse de 1,3 %.
 En bas du tableau, Ecobank Côte d’Ivoire cède 6,7 %, Tractafric Motors CI 6,6 % et NEI-CEDA CI 5,6 %.
-La valeur la plus échangée du jour est BOA Bénin, avec 22 596 titres, à 8 000 francs CFA, en baisse de 0,6 %.
+La valeur la plus échangée du jour est BOA Bénin, avec 32 078 titres, à 8 000 francs CFA, en baisse de 0,6 %.
 
 ## 2:00 · L’actualité du jour
 
