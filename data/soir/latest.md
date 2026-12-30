@@ -1,6 +1,6 @@
 # BRVMexa Soir — mercredi 30 décembre 2026
 
-> Script généré automatiquement le 2026-12-30 à 12:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-30 à 12:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (599 mots).
 
 ## 0:00 · Générique
@@ -17,18 +17,18 @@ Et à la une : Orange Côte d’Ivoire : entre maîtrise des usages numériques 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 483 points, en baisse de 0,6 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,7 %, et le BRVM Prestige en baisse de 0,9 %.
-Sur l’ensemble de la séance, 8 actions ont progressé, 27 ont reculé et 13 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 482 points, en baisse de 0,8 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,8 %, et le BRVM Prestige en baisse de 1,0 %.
+Sur l’ensemble de la séance, 6 actions ont progressé, 31 ont reculé et 11 sont restées stables.
 Côté activité, environ 2,0 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 1,3 %, tandis que les Industriels ferme la marche, en baisse de 4,0 %.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 1,3 %, tandis que les Industriels ferme la marche, en baisse de 4,3 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, BOA Sénégal gagne 3,9 % à 7 900 francs CFA.
 Suivent TotalEnergies Marketing CI, en hausse de 3,0 %, et Servair Abidjan, en hausse de 1,9 %.
 En bas du tableau, NEI-CEDA CI cède 7,5 %, Erium CI 6,7 % et Ecobank Côte d’Ivoire 6,6 %.
-La valeur la plus échangée du jour est Sonatel, avec 163 718 titres, à 3 985 francs CFA, en baisse de 0,3 %.
+La valeur la plus échangée du jour est Sonatel, avec 164 863 titres, à 3 985 francs CFA, en baisse de 0,3 %.
 
 ## 2:00 · L’actualité du jour
 
