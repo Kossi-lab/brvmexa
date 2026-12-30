@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-30T14:30:47.243Z",
+ "updatedAt": "2026-12-30T14:31:12.139Z",
  "sessionDate": "2026-12-30",
  "sessionTime": "14:15",
  "source": "brvm.org",
- "transactionsValue": 2705065874,
- "capitalisationActions": 19114646126870,
+ "transactionsValue": 2755791144,
+ "capitalisationActions": 19073927154370,
  "capitalisationBonds": 13890665708762,
- "advancing": 13,
- "declining": 25,
- "unchanged": 10,
- "totalVolume": 736542,
+ "advancing": 12,
+ "declining": 23,
+ "unchanged": 13,
+ "totalVolume": 743827,
  "gainers": [
   {
    "symbol": "PRSC",
@@ -26,13 +26,6 @@
    "volume": 150
   },
   {
-   "symbol": "TTLC",
-   "shortName": "TotalEnergies Marketing CI",
-   "close": 2935,
-   "change": 4.63,
-   "volume": 3891
-  },
-  {
    "symbol": "CABC",
    "shortName": "Sicable CI",
    "close": 2500,
@@ -40,11 +33,18 @@
    "volume": 2185
   },
   {
-   "symbol": "ORAC",
-   "shortName": "Orange Côte d’Ivoire",
-   "close": 21700,
-   "change": 3.33,
-   "volume": 9157
+   "symbol": "TTLC",
+   "shortName": "TotalEnergies Marketing CI",
+   "close": 2900,
+   "change": 3.39,
+   "volume": 4214
+  },
+  {
+   "symbol": "NEIC",
+   "shortName": "NEI-CEDA CI",
+   "close": 1850,
+   "change": 2.78,
+   "volume": 470
   }
  ],
  "losers": [
@@ -58,16 +58,9 @@
   {
    "symbol": "SIVC",
    "shortName": "Erium CI",
-   "close": 1400,
-   "change": -6.67,
-   "volume": 2048
-  },
-  {
-   "symbol": "SCRC",
-   "shortName": "Sucrivoire CI",
-   "close": 1120,
-   "change": -3.86,
-   "volume": 6472
+   "close": 1390,
+   "change": -7.33,
+   "volume": 3148
   },
   {
    "symbol": "ABJC",
@@ -77,11 +70,18 @@
    "volume": 485
   },
   {
-   "symbol": "UNXC",
-   "shortName": "Uniwax CI",
-   "close": 1630,
-   "change": -3.26,
-   "volume": 23359
+   "symbol": "BOAB",
+   "shortName": "BOA Bénin",
+   "close": 7800,
+   "change": -3.11,
+   "volume": 47533
+  },
+  {
+   "symbol": "SCRC",
+   "shortName": "Sucrivoire CI",
+   "close": 1135,
+   "change": -2.58,
+   "volume": 7467
   }
  ],
  "mostActive": [
@@ -102,23 +102,23 @@
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
-   "close": 7960,
-   "change": -0.25,
-   "volume": 35075
+   "close": 7955,
+   "change": -0.31,
+   "volume": 36199
   },
   {
    "symbol": "ORAC",
    "shortName": "Orange Côte d’Ivoire",
-   "close": 21700,
-   "change": 3.33,
-   "volume": 9157
+   "close": 21300,
+   "change": 1.43,
+   "volume": 9187
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
    "close": 7180,
    "change": 0,
-   "volume": 25686
+   "volume": 25756
   }
  ]
 }
