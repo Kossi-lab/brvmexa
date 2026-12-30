@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 30 décembre 2026
 
-> Script généré automatiquement le 2026-12-30 à 14:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,1 minutes (621 mots).
+> Script généré automatiquement le 2026-12-30 à 14:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,1 minutes (620 mots).
 
 ## 0:00 · Générique
 
@@ -17,17 +17,17 @@ Et à la une : Orange Côte d’Ivoire : entre maîtrise des usages numériques 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 487 points, en hausse de 0,3 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,3 %, et le BRVM Prestige en hausse de 0,8 %.
-Sur l’ensemble de la séance, 13 actions ont progressé, 25 ont reculé et 10 sont restées stables.
-Côté activité, environ 2,7 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 1,8 %, tandis que la Consommation de base ferme la marche, en baisse de 1,1 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 0,08 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,1 %, et le BRVM Prestige en hausse de 0,3 %.
+Sur l’ensemble de la séance, 12 actions ont progressé, 23 ont reculé et 13 sont restées stables.
+Côté activité, environ 2,8 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 1,4 %, tandis que la Consommation de base ferme la marche, en baisse de 0,8 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Tractafric Motors CI gagne 6,9 % à 3 900 francs CFA.
-Suivent Loterie Nationale du Bénin, en hausse de 6,0 %, et TotalEnergies Marketing CI, en hausse de 4,6 %.
-En bas du tableau, BOA Burkina Faso cède 7,5 %, Erium CI 6,7 % et Sucrivoire CI 3,9 %.
+Suivent Loterie Nationale du Bénin, en hausse de 6,0 %, et Sicable CI, en hausse de 4,2 %.
+En bas du tableau, BOA Burkina Faso cède 7,5 %, Erium CI 7,3 % et Servair Abidjan 3,7 %.
 La valeur la plus échangée du jour est Sonatel, avec 177 465 titres, à 3 985 francs CFA, en baisse de 0,3 %.
 
 ## 2:00 · L’actualité du jour
