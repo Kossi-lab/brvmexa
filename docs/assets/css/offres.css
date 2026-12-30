@@ -106,3 +106,17 @@
 .of-card--wide .of-body{justify-content:center}
 .of-card--wide .of-actions{margin-top:6px;max-width:320px}
 @media (max-width:620px){.of-card--wide{flex-direction:column}.of-card--wide .of-art{min-height:190px}}
+/* Bandeau compact : les forfaits apparaissent dès l'ouverture de la page */
+.of-top{position:relative;overflow:hidden;padding:34px 0 26px;background:radial-gradient(900px 300px at 85% 0%,rgba(242,179,61,.14),transparent 60%),radial-gradient(800px 300px at 0% 100%,rgba(22,196,127,.14),transparent 60%),#0A0F1A;color:#F3F6FB;border-bottom:1px solid var(--border)}
+.of-top-in{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.of-top h1{font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.08;letter-spacing:-.02em;margin:12px 0 8px;color:#fff}
+.of-top h1 em{font-style:normal;background:linear-gradient(90deg,#16C47F,#F2B33D,#16C47F);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:of-shine 6s linear infinite}
+.of-top-lead{margin:0;color:#C5CEDD;max-width:640px}
+.of-top .btn--ghost{color:#F3F6FB;border-color:rgba(255,255,255,.28)}
+.of-content{padding-top:8px}
+.of-content .pm-offers{margin-top:18px}
+.of-content .pm-grid{margin-top:0}
+@media (prefers-reduced-motion:reduce){.of-top h1 em{animation:none}}
+.of-tiers li{padding:0;background:none}
+.of-tier{display:flex;justify-content:space-between;gap:10px;width:100%;padding:9px 12px;border-radius:12px;background:var(--surface-2);color:var(--text);text-decoration:none;border:1px solid transparent;transition:border-color .2s,transform .2s}
+.of-tier:hover{border-color:var(--accent);transform:translateX(3px)}

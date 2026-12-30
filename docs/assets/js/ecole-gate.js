@@ -232,6 +232,8 @@
       if (!logged) open('masterclass', '/apprendre/#masterclass');
       else if (ownedList.indexOf('masterclass') < 0) buyModal('masterclass');
     });
+    // Lien direct depuis une autre page (ex. « Nos offres ») : /apprendre/#coaching ouvre la demande de devis
+    if (location.hash === '#coaching') setTimeout(coachModal, 400);
     document.addEventListener('keydown', function (e) {
       var t = e.target.closest && e.target.closest('div[data-ep-open]');
       if (t && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); t.click(); }
