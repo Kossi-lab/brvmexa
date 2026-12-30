@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-30T15:00:48.937Z",
+ "updatedAt": "2026-12-30T15:15:46.843Z",
  "items": [
+  {
+   "id": "sika-66632",
+   "title": "CDC-CI : Pourquoi la Côte d'Ivoire a choisi de créer son investisseur public de long terme",
+   "summary": "Pendant longtemps, la question ne s'est pas posée. Avec une croissance parmi les plus soutenues d'Afrique, un secteur b...",
+   "url": "https://www.sikafinance.com/marches/cdc-ci-pourquoi-la-cote-d-ivoire-a-choisi-de-creer-son-investisseur-public-de-long-terme_66632",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-30T15:00:00Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 1
+  },
   {
    "id": "sika-66630",
    "title": "Nigeria : Bola Tinubu dévoile un budget de 50 milliards USD pour 2027 et mise sur des baisses d’impôts pour relancer la croissance",
@@ -4273,20 +4287,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-08T21:12:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-msnqb7",
-   "title": "Côte d’Ivoire-AIP/ Le véritable défi est désormais de faire entrer les Africains dans la Bourse (DG de la BRVM)",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSjIyTTAtUVM5X1lmTnNHU0ZLTFZzQVJ6OUpCN1puSU9fdVZrM0ZnYkdYejZkQjk2cWdTdUY5UUN0RmdFdUxSWktONk1Gbm15Mk04bFUxLW5WYkpEMzhVNm9QaFI4T2lvMzNMRnlEbjc5Z25BSjQtcjFzZElQRnRqUlFncDNCenRraTM0ZDdJTjFqRUx5dUIwQnkwTmxIMThFVzM2QmhZbURzS2g3VG0wVjhLSGR4N2I1enJ1Q0UzZ1o2WGo0b0E?oc=5",
-   "image": null,
-   "source": "AIP - Agence Ivoirienne de Presse",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T20:51:55.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
