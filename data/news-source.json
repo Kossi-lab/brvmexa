@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T15:15:46.843Z",
+ "updatedAt": "2026-12-30T15:30:49.974Z",
  "items": [
   {
    "id": "sika-66632",
@@ -12,7 +12,21 @@
    "premium": false,
    "publishedAt": "2026-12-30T15:00:00Z",
    "symbols": [],
-   "status": "new",
+   "status": "done",
+   "tries": 2
+  },
+  {
+   "id": "sika-66633",
+   "title": "Cyberattaques : Pourquoi explosent-elles en cette fin d'année ?",
+   "summary": "En Afrique de l'Ouest, des incidents majeurs ont perturbé des applications de paiement et des services en ligne au Ghan...",
+   "url": "https://www.sikafinance.com/marches/cyberattaques-pourquoi-explosent-elles-en-cette-fin-d-annee-_66633",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-30T14:54:00Z",
+   "symbols": [],
+   "status": "done",
    "tries": 1
   },
   {
@@ -4273,20 +4287,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-09T07:01:31.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66234",
-   "title": "Le Congo fait face à un remboursement de 617 milliards FCFA pour boucler son programme annuel de service de la dette",
-   "summary": "Entre octobre et décembre 2026, l'État congolais doit assurer le paiement de 617,1 milliards FCFA au titre du se...",
-   "url": "https://www.sikafinance.com/marches/le-congo-fait-face-a-un-remboursement-de-617-milliards-fcfa-pour-boucler-son-programme-annuel-de-service-de-la-dette_66234",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T21:12:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

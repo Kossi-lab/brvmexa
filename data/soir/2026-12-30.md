@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 30 décembre 2026
 
-> Script généré automatiquement le 2026-12-30 à 15:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,1 minutes (613 mots).
+> Script généré automatiquement le 2026-12-30 à 15:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (604 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Face à la hausse des consommations de données, Orange Côte d’Ivoire guide s
 Parmi les solutions techniques suggérées, l'opérateur encourage le recours systématique au Wi-Fi pour les tâches gourmandes en bande passante, telles que les mises à jour logicielles ou le téléchargement de fichiers volumineux. L'activation du mode « économie de données » et la désactivation de la lecture automatique des vidéos sont également présentées comme des leviers efficaces pour mieux maîtriser sa consommation au quotidien.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-Nigeria : un budget 2027 de 50 milliards USD axé sur la relance et la baisse des impôts. Le président nigérian Bola Tinubu a dévoilé un projet de budget 2027 de 50 milliards de dollars, misant sur des allègements fiscaux pour stimuler la croissance et soutenir le pouvoir d'achat.
-Le Sénégal fait son entrée à la BRVM avec des emprunts de 338 milliards FCFA. La Bourse régionale des valeurs mobilières a officiellement accueilli de nouveaux titres de créance émis par l'État du Sénégal, totalisant une valeur supérieure à 338 milliards de francs CFA.
+CDC-CI : le rôle stratégique de l'investisseur public de long terme en Côte d'Ivoire. Créée en juin 2018, la Caisse des Dépôts et Consignations de Côte d'Ivoire vise à transformer l'épargne domestique en capital productif pour soutenir les projets structurants du pays.
+Cyberattaques : une recrudescence mondiale qui fragilise le secteur financier. La fin d'année 2026 est marquée par une multiplication des cyberattaques visant des institutions financières et technologiques, portées par l'automatisation via l'intelligence artificielle et une vigilance accrue des entreprises face aux rançons.
 
 ## 3:15 · Le mot de la fin
 
