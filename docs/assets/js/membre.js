@@ -175,6 +175,131 @@
     return sb.auth.signInWithOAuth({ provider: 'google', options: o });
   }
 
+
+  // ───────── Paiement direct (page « Nos offres ») : SasPay sans passer par l'Espace membre ─────────
+  // Pas encore connecté : une fenêtre de connexion / création de compte s'ouvre sur la page, fond flouté.
+  var PAYKEY = 'bx-pay-now', PAYTTL = 72e5; // forfait à payer, mémorisé 2 heures (le temps de confirmer son e-mail)
+  var lsGet = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  var lsSet = function (k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { /* stockage indisponible */ } };
+  var remember = function (plan) { lsSet(PAYKEY, plan + '|' + Date.now()); };
+  var MEMBER = '/membre/';
+  var trG = function (m) {
+    m = String(m || '');
+    if (/invalid login/i.test(m)) return 'E-mail ou mot de passe incorrect.';
+    if (/not confirmed/i.test(m)) return 'Confirmez d’abord votre adresse e-mail avec le lien reçu par e-mail.';
+    if (/already registered|already exists/i.test(m)) return 'Un compte existe déjà avec cet e-mail : connectez-vous.';
+    if (/password.*(6|8|short|weak)/i.test(m)) return 'Mot de passe trop faible : 8 caractères minimum, avec des lettres et des chiffres.';
+    if (/rate|too many|security purposes/i.test(m)) return 'Trop de tentatives. Patientez quelques minutes puis réessayez.';
+    if (/fetch|network/i.test(m)) return 'Connexion impossible. Vérifiez votre accès à Internet.';
+    return m || 'Une erreur est survenue. Réessayez.';
+  };
+  var GICON = '<svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>';
+
+  function payNow(plan, btn) {
+    var old = btn ? btn.innerHTML : '';
+    if (btn) { btn.setAttribute('aria-busy', 'true'); btn.style.pointerEvents = 'none'; btn.textContent = 'Ouverture du paiement…'; }
+    return call({ action: 'checkout', plan: plan }).then(function (r) {
+      lsSet(PAYKEY, null);
+      location.href = r.url; // page de paiement sécurisée SasPay (Mobile Money, carte)
+    }).catch(function (e) {
+      if (btn) { btn.removeAttribute('aria-busy'); btn.style.pointerEvents = ''; btn.innerHTML = old; }
+      throw e;
+    });
+  }
+  function shell(html) {
+    closeModal();
+    lastFocus = document.activeElement;
+    modal = document.createElement('div');
+    modal.className = 'nx-reader pw au';
+    modal.innerHTML = '<div class="nx-dialog pw-dialog au-dialog mb-login" role="dialog" aria-modal="true" aria-labelledby="au-title" tabindex="-1"><button type="button" class="nx-close" aria-label="Fermer">×</button>' + html + '</div>';
+    document.body.appendChild(modal);
+    document.body.classList.add('nx-open');
+    modal.addEventListener('click', function (e) { if (e.target === modal || e.target.closest('.nx-close')) closeModal(); });
+    setTimeout(function () { var f = modal && modal.querySelector('input, .mb-google'); (f || modal.querySelector('.au-dialog')).focus(); }, 30);
+    return modal;
+  }
+  function payError(msg) {
+    shell('<p class="nx-cat">Paiement sécurisé SasPay</p><h2 id="au-title">Le paiement n’a pas pu s’ouvrir</h2><p class="mb-msg err">' + esc(msg) + '</p><div class="pw-actions"><button type="button" class="btn btn--primary au-close">Fermer</button></div>');
+    modal.querySelector('.au-close').addEventListener('click', closeModal);
+  }
+  function authModal(plan, mode) {
+    mode = mode || 'login';
+    var P = PLANS[plan];
+    var signup = mode === 'signup';
+    shell('<p class="nx-cat">Paiement sécurisé SasPay</p>' +
+      '<h2 id="au-title">' + (signup ? 'Créez votre compte BRVMexa' : 'Connectez-vous pour payer') + '</h2>' +
+      '<p class="au-plan">Offre choisie : <b>Premium ' + esc(P.label) + ' – ' + money(P.price) + '</b></p>' +
+      '<div class="au-tabs" role="tablist"><button type="button" role="tab" data-au-mode="login" aria-selected="' + !signup + '">J’ai un compte</button><button type="button" role="tab" data-au-mode="signup" aria-selected="' + signup + '">Créer un compte</button></div>' +
+      '<button type="button" class="mb-google" data-au-google>' + GICON + '<span>Continuer avec Google</span></button>' +
+      '<div class="mb-or"><span>ou avec votre e-mail</span></div>' +
+      '<form data-au-form novalidate>' +
+      (signup ? '<label>Nom complet<input name="name" type="text" autocomplete="name"></label>' : '') +
+      '<label>Adresse e-mail<input name="email" type="email" autocomplete="email" required></label>' +
+      '<label>Mot de passe<input name="password" type="password" minlength="8" autocomplete="' + (signup ? 'new-password' : 'current-password') + '" required></label>' +
+      '<button class="btn btn--primary mb-submit" type="submit">' + (signup ? 'Créer mon compte et payer' : 'Se connecter et payer') + '</button></form>' +
+      '<p class="mb-msg" data-au-msg role="status" aria-live="polite"></p>' +
+      (signup ? '' : '<div class="mb-links"><a class="mb-link" href="' + MEMBER + '">Mot de passe oublié ?</a></div>') +
+      '<p class="au-note">Ensuite, la page de paiement SasPay s’ouvre directement : Mobile Money ou carte bancaire. Un seul compte pour le site et l’application.</p>');
+    var m = modal, msg = m.querySelector('[data-au-msg]');
+    var say = function (t, k) { msg.textContent = t || ''; msg.className = 'mb-msg ' + (k || ''); };
+    m.querySelectorAll('[data-au-mode]').forEach(function (b) {
+      b.addEventListener('click', function () { if (b.getAttribute('data-au-mode') !== mode) authModal(plan, b.getAttribute('data-au-mode')); });
+    });
+    m.querySelector('[data-au-google]').addEventListener('click', function (e) {
+      var b = e.currentTarget; b.disabled = true;
+      remember(plan); // au retour de Google, l'Espace membre ouvre SasPay tout seul
+      google(location.origin + MEMBER, '').then(function (r) { if (r && r.error) { b.disabled = false; say(trG(r.error.message), 'err'); } });
+    });
+    var form = m.querySelector('[data-au-form]');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = function (n) { var f = form.querySelector('[name=' + n + ']'); return f ? f.value.trim() : ''; };
+      var email = v('email'), pw = form.querySelector('[name=password]').value;
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return say('Saisissez une adresse e-mail valide.', 'err');
+      if (pw.length < 8) return say('Le mot de passe doit contenir au moins 8 caractères.', 'err');
+      var lock = function (on) { form.querySelectorAll('button, input').forEach(function (x) { x.disabled = on; }); };
+      lock(true); say('Patientez…');
+      var go = function () {
+        return window.BxMember.refresh().then(function (st) {
+          if (st.user && !st.unverified) { say('Connexion réussie. Ouverture du paiement SasPay…', 'ok'); return payNow(plan); }
+          remember(plan); location.href = MEMBER; // adresse à confirmer : l'Espace membre s'en charge puis ouvre SasPay
+        });
+      };
+      var p;
+      if (!signup) {
+        p = sb.auth.signInWithPassword({ email: email, password: pw }).then(function (r) {
+          if (r.error) throw r.error;
+          return go();
+        });
+      } else {
+        p = methods(email).then(function (info) {
+          if (taken(info)) { var x = existing(info); throw new Error(x.text); }
+          remember(plan);
+          return sb.auth.signUp({ email: email, password: pw, options: { data: { full_name: v('name') }, emailRedirectTo: location.origin + MEMBER } }).then(function (r) {
+            if (r.error) throw r.error;
+            if (signupHitExisting(r)) throw new Error('Un compte existe déjà avec cette adresse e-mail : connectez-vous.');
+            if (r.data && r.data.session) return go();
+            lock(false);
+            m.querySelector('.au-dialog').innerHTML = '<button type="button" class="nx-close" aria-label="Fermer">×</button><p class="nx-cat">Dernière étape</p><h2 id="au-title">Confirmez votre adresse e-mail</h2>' +
+              '<p>Nous venons d’envoyer un lien à <b>' + esc(email) + '</b>. Ouvrez cet e-mail et cliquez sur le lien : votre compte sera confirmé et la page de paiement SasPay de l’offre <b>' + esc(P.label) + ' – ' + money(P.price) + '</b> s’ouvrira automatiquement.</p>' +
+              '<p class="au-note">Pensez à regarder dans les dossiers Promotions ou Spam.</p>';
+          });
+        });
+      }
+      p.catch(function (err) { lock(false); say(trG(err && err.message), 'err'); });
+    });
+  }
+  // Point d'entrée : bouton « Choisir » d'un forfait
+  function buy(plan, btn) {
+    if (!PLANS[plan]) return;
+    if (!sb) { location.href = MEMBER + '?offre=' + plan + '&payer=1#compte'; return; }
+    window.BxMember.ready().then(function (st) {
+      if (st.user && !st.unverified) return payNow(plan, btn).catch(function (e) { payError(e.message); });
+      if (st.user) { remember(plan); location.href = MEMBER; return; } // adresse à confirmer d'abord
+      authModal(plan);
+    });
+  }
+
   window.BxMember = {
     ready: function () { return ready; },
     methods: methods,
@@ -185,6 +310,7 @@
     refresh: function () { ready = load(); return ready; },
     client: function () { return sb; },
     paywall: paywall,
+    buy: buy,
     url: memberUrl,
     // Données réservées aux membres Premium (protégées côté serveur : refusées aux autres comptes)
     data: function (key) {
@@ -232,7 +358,7 @@
   var offre = params.get('offre');
   if (offre && PLANS[offre]) store.set('bx-plan', offre);
   // Lien « payer directement » (page Nos offres) : on ouvre SasPay dès que le compte est prêt (valable 30 minutes)
-  if (offre && PLANS[offre] && params.get('payer') === '1') store.set('bx-pay-now', offre + '|' + Date.now());
+  if (offre && PLANS[offre] && params.get('payer') === '1') remember(offre);
   if (back) store.set('bx-back', back); else back = safeBack(store.get('bx-back'));
   // Retour École de la Bourse : on ouvre sur « Créer un compte » et on revient à la leçon une fois connecté
   var lget = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
@@ -423,10 +549,10 @@
       if (!st.user) return loginView();
       if (!st.unverified && ecole) { store.set('bx-back', null); lset('bx-ecole-back', null); location.replace(location.origin + back); return; }
       if (!st.unverified) {
-        var pn = /^(m1|m3|m6|m12)\|(\d+)$/.exec(store.get('bx-pay-now') || '');
-        store.set('bx-pay-now', null);
+        var pn = /^(m1|m3|m6|m12)\|(\d+)$/.exec(lsGet(PAYKEY) || '');
+        lsSet(PAYKEY, null);
         var out = accountView(st);
-        if (pn && Date.now() - Number(pn[2]) < 18e5) {
+        if (pn && Date.now() - Number(pn[2]) < PAYTTL) {
           box.scrollIntoView({ behavior: 'smooth', block: 'start' });
           setTimeout(function () { checkout(pn[1], box.querySelector('[data-plan="' + pn[1] + '"]')); }, 300);
         }

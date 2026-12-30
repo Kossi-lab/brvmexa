@@ -10,6 +10,15 @@
       cards.forEach(function (c) { c.classList.toggle('is-hidden', f !== 'all' && c.getAttribute('data-kind') !== f); });
     });
   });
+  // Forfaits Premium : paiement SasPay direct (fenêtre de connexion sur la page si besoin)
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="payer=1"]');
+    if (!a || !window.BxMember || !window.BxMember.buy) return;
+    var m = /offre=(m1|m3|m6|m12)/.exec(a.getAttribute('href'));
+    if (!m) return;
+    e.preventDefault();
+    window.BxMember.buy(m[1], a);
+  });
   var rv = document.querySelectorAll('.of-rv');
   if (calm || !('IntersectionObserver' in window)) { rv.forEach(function (e) { e.classList.add('is-in'); }); }
   else {
