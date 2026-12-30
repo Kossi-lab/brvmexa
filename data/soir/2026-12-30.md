@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 30 décembre 2026
 
-> Script généré automatiquement le 2026-12-30 à 11:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,1 minutes (610 mots).
+> Script généré automatiquement le 2026-12-30 à 11:16 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,2 minutes (623 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,19 @@ Et à la une : Orange Côte d’Ivoire : entre maîtrise des usages numériques 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en baisse de 1,2 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 1,2 %, et le BRVM Prestige en baisse de 1,3 %.
-Sur l’ensemble de la séance, 6 actions ont progressé, 28 ont reculé et 14 sont restées stables.
-Côté activité, environ 1,1 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 0,6 %, tandis que les Industriels ferme la marche, en baisse de 3,0 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 476 points, en baisse de 2,1 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 2,2 %, et le BRVM Prestige en baisse de 2,9 %.
+Sur l’ensemble de la séance, 7 actions ont progressé, 29 ont reculé et 12 sont restées stables.
+Côté activité, environ 1,6 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 0,5 %, tandis que les Télécommunications ferme la marche, en baisse de 3,4 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Loterie Nationale du Bénin gagne 6,0 % à 3 730 francs CFA.
-Suivent Servair Abidjan, en hausse de 1,9 %, et BOA Sénégal, en hausse de 0,5 %.
-En bas du tableau, NEI-CEDA CI cède 7,5 %, SODECI 7,5 % et Ecobank Côte d’Ivoire 6,7 %.
-La valeur la plus échangée du jour est Sonatel, avec 76 905 titres, à 3 925 francs CFA, en baisse de 1,8 %.
+Suivent Servair Abidjan, en hausse de 1,9 %, et Filtisac CI, en hausse de 0,7 %.
+En bas du tableau, NEI-CEDA CI cède 7,5 %, SODECI 7,3 % et Onatel Burkina Faso 7,2 %.
+La valeur la plus échangée du jour est Sonatel, avec 152 835 titres, à 3 950 francs CFA, en baisse de 1,1 %.
+À noter aussi : Orange Côte d’Ivoire, très échangée, recule de 6,1 %.
 
 ## 2:00 · L’actualité du jour
 

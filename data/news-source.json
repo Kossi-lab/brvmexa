@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T11:00:56.877Z",
+ "updatedAt": "2026-12-30T11:16:06.020Z",
  "items": [
   {
    "id": "sika-66627",
@@ -752,8 +752,8 @@
    "symbols": [
     "SOGC"
    ],
-   "status": "new",
-   "tries": 0
+   "status": "done",
+   "tries": 1
   },
   {
    "id": "gn-mfpk6q",

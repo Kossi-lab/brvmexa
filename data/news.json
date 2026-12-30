@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T11:00:56.879Z",
+ "updatedAt": "2026-12-30T11:16:06.022Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -1303,6 +1303,32 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5TGpETHI1RGo5cDNEbTFVMzRDcUNiUGllY0RPejZuajhrMHZDWWNIbDhlQzhHdUlFZ09aRWg4UWota05fTXBWc1U2YkNvNnhuRVk4Y0ItTnRNZTVRUzF0TXZpdjEyQQ?oc=5",
     "title": "Banque Internationale pour l'Industrie et le Commerce (BICB) — BRVM"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-1gfad7o",
+   "title": "Actualité de la valeur Sogb Côte d'Ivoire sur le marché financier régional",
+   "summary": "La société Sogb Côte d'Ivoire fait l'objet d'un suivi sur la Bourse régionale des valeurs mobilières en ce 24 décembre 2026.",
+   "body": [
+    "La séance de cotation de ce 24 décembre 2026 met en lumière la société Sogb Côte d'Ivoire, identifiée sous le mnémonique SOGC au sein de la BRVM.",
+    "Les investisseurs et les observateurs du marché peuvent suivre l'évolution de ce titre dans le cadre des activités boursières de la journée."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1gfad7o",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "writtenAt": "2026-12-30T11:16:06.018Z",
+   "symbols": [
+    "SOGC"
+   ],
+   "origin": {
+    "name": "Dabafinance",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZUtjYXhXV041LTR6dVZsNkFvNzVIUXFtWlBibk55VUdnOV9OcEVSQzY3N1EzMGlhbEVJRFdBaUdPZ3dXLUpSUWppRXZZT1JTU29NeVJibE5XQU9UMkdLTWMyNEhzdw?oc=5",
+    "title": "Sogb Côte d'Ivoire (SOGC) — BRVM"
    },
    "rewritten": true
   },
@@ -3725,32 +3751,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BalBJM2VTZWRpMEI5ZTJpRnFHTkJCXzhRQjFGZVhlY2lUcGFSbjhjbC1WUTB3ZWUwNDVhZ09CellTVnpUWk5lcGdTRmRWT2g1ejRucTBrSjFUMUtqMWlkY3ctc2x1QQ?oc=5",
     "title": "Ecobank Transnational Inc (ETIT) — BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1lr0nmy",
-   "title": "Actualité de la société Onatel Burkina Faso sur le marché boursier régional",
-   "summary": "La rédaction de BRVMexa fait le point sur la situation de l'émetteur Onatel Burkina Faso (ONTBF) coté à la Bourse régionale des valeurs mobilières en ce 18 décembre 2026.",
-   "body": [
-    "Ce 18 décembre 2026, l'attention des investisseurs se porte sur la valeur Onatel Burkina Faso, identifiée sous le mnémonique ONTBF au sein de la cote de la BRVM.",
-    "Les intervenants du marché suivent avec intérêt l'évolution de ce titre, acteur majeur du secteur des télécommunications dans la zone UEMOA, dans un contexte de séance boursière marquée par les échanges habituels sur les titres de la place financière régionale."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1lr0nmy",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "writtenAt": "2026-12-20T21:17:27.008Z",
-   "symbols": [
-    "ONTBF"
-   ],
-   "origin": {
-    "name": "Dabafinance",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
-    "title": "Onatel Burkina Faso (ONTBF) — BRVM"
    },
    "rewritten": true
   }
