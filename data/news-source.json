@@ -1,6 +1,36 @@
 {
- "updatedAt": "2026-12-30T19:30:34.468Z",
+ "updatedAt": "2026-12-30T19:45:39.810Z",
  "items": [
+  {
+   "id": "gn-1ycurrw",
+   "title": "BRVM : Bank of Africa Burkina Faso a plus que doublé en 2026",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZlFiUGxtYl8wenVMbGtwRnJfSVFkNW1sNTJqUDA1ZHpsWnRzbnk0bnhEQ3JQZ1VvdzdtZ0ZaVWROVTM0MDlIVlNqc19Bd2lDRk95QUc1YmpfaUdQVFdHLTM1UGllMDJqWGhiMGNtcV9jcTJJeXpMX1dHQkw4QlZVeHg0c3pHd1hTWFhyeFcySU91UkYzRGlNcjVvamRSaXRqakE?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-30T19:35:10.000Z",
+   "symbols": [
+    "BOABF"
+   ],
+   "status": "new",
+   "tries": 1
+  },
+  {
+   "id": "gn-tg3bt",
+   "title": "Niger : 58,85 milliards de FCFA levés, dont 86,75 % sur le marché domestique",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdWNfOGlKTXIyd1h6ejdSRWc2ZWdKZ1VHaWVuVEU2RGxFUHlYbDFoTGlKclNfTk5ORmQ4VFBsLVBPWjdjZGZwMF9lbFZCZi1XeVV4Vm1kSnpPT2Fzc0U0SGpnMmplNl9HRkpLNmF6Sk0ycUdpUVcxd1RRZXA0Tldjb2FWNEQ4emlsOG9KU3RZN1NDYmYwTlp5aTE1R0ZRaEFpM2c0WTlkaw?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-30T19:31:29.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66635",
    "title": "BRVM : Sonatel propulse les indices, Tractafric Motors CI conserve le top",
@@ -302,14 +332,14 @@
   },
   {
    "id": "gn-dq1y1b",
-   "title": "Orange Côte d’Ivoire ajoute 67 milliards FCFA à sa capitalisation et tire les indices de la BRVM",
+   "title": "Orange Côte d’Ivoire ajoute 67 milliards FCFA à sa capitalisation et tire les indices de la BRVM | Actualités",
    "summary": null,
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaEttbEd6R3pZTEZSdVJJU3U1RC1oSkROUTY3X3RyUW0tUnNUTTNwTjd4MVpLUmprN2RNa2VUMzlKbzE3WnFIX0tmWGJnY0ZrOWdTSGd4d3dNRkhiQkpsUG5ZVHZpWlBJMHNSN3lCYzdXdThBUXI0d0NvMGJqYy0xbFhZS2l2M2R6VEdsb0ZQdk55cTQwUURKTDJIOTA2b3VOSE04VzJXT3FMMVVMVm9Fa19ERWpSOUNBZkNvRWlMcm5FaEZQ?oc=5",
    "image": null,
    "source": "Capmad",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-29T02:04:00.000Z",
+   "publishedAt": "2026-12-28T21:01:00.000Z",
    "symbols": [
     "ORAC"
    ],
@@ -4265,34 +4295,6 @@
    "symbols": [],
    "status": "new",
    "tries": 0
-  },
-  {
-   "id": "gn-nzh7yi",
-   "title": "Marché financier ouest-africain : la BRVM crée six parcours spécialisés pour les professionnels",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSFhySXBsOHdDSjJHVHktUFhEYWwwSjV2dlNXVTBWLXJoTnlYOFVNbmF6LUpZbktHaEZMU0NtdEZGN3BpSEFtTFVEQmZuWmwtTDd3UmtqVVQxWTVvVGwxS19SRmUwMkRMR0hMMmo4ek5sVnJQT2J1WVRVSDBoMEJCQS0wdXJ4Q0wtV3ROVEtSekk?oc=5",
-   "image": null,
-   "source": "BENIN WEB TV",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T07:44:49.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1toa9x1",
-   "title": "UEMOA: BRVM opens registration to train individuals on the stock exchange",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOanE2ZW5YdVZKNFVIeFo1Rk5JWmxFUEVoY2l5dlZQTWsySkdLaTF5UEhHcTRzdFRSUUVBNUJ6SDVmYWsyaDJlUE1CNDYxdTcxY2NhS3ZqVlFqeXJBcjNKNE1Dd3M3T0hDZ1IxVmhpYnVnRVlic05VcXRySTlra2h1c1RjclJSeWZvRFMxVThkUzE4ZHVsS1FwN1NfWFVPREE?oc=5",
-   "image": null,
-   "source": "Bénin Web TV",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T07:20:42.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
   }
  ]
 }

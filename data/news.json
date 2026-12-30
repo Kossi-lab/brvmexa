@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T19:30:34.470Z",
+ "updatedAt": "2026-12-30T19:45:39.812Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-tg3bt",
+   "title": "Le Niger mobilise 58,85 milliards de FCFA sur le marché financier",
+   "summary": "Le Trésor public nigérien a réussi à lever près de 59 milliards de FCFA, en privilégiant majoritairement les ressources issues du marché financier local.",
+   "body": [
+    "Le Niger a clôturé une opération de levée de fonds totalisant 58,85 milliards de FCFA. Cette ressource financière a été obtenue grâce à une stratégie axée prioritairement sur les investisseurs nationaux.",
+    "Les données indiquent que 86,75 % de cette enveloppe globale proviennent directement du marché domestique. Ce résultat souligne la capacité du pays à solliciter ses propres mécanismes de financement pour soutenir ses besoins budgétaires."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-tg3bt",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-30T19:31:29.000Z",
+   "writtenAt": "2026-12-30T19:45:39.810Z",
+   "symbols": [],
+   "origin": {
+    "name": "Financial Afrik",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdWNfOGlKTXIyd1h6ejdSRWc2ZWdKZ1VHaWVuVEU2RGxFUHlYbDFoTGlKclNfTk5ORmQ4VFBsLVBPWjdjZGZwMF9lbFZCZi1XeVV4Vm1kSnpPT2Fzc0U0SGpnMmplNl9HRkpLNmF6Sk0ycUdpUVcxd1RRZXA0Tldjb2FWNEQ4emlsOG9KU3RZN1NDYmYwTlp5aTE1R0ZRaEFpM2c0WTlkaw?oc=5",
+    "title": "Niger : 58,85 milliards de FCFA levés, dont 86,75 % sur le marché domestique"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66635",
@@ -3732,31 +3756,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/ghana-les-frais-de-diffusion-de-la-tnt-fixes-a-4-200-dollars-par-mois-des-2027_66451",
     "title": "Ghana : Les frais de diffusion de la TNT fixés à 4 200 dollars par mois dès 2027"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66448",
-   "title": "Google lance Gemini Titanium, une IA spécialisée dans la cybersécurité",
-   "summary": "Google présente Gemini Titanium, un modèle d'intelligence artificielle conçu pour détecter les vulnérabilités informatiques. Son accès est strictement réservé aux partenaires stratégiques et aux entreprises.",
-   "body": [
-    "Gemini Titanium affiche des performances supérieures aux modèles précédents, identifiant en dix heures des failles logicielles restées invisibles après 400 heures d'analyse par Gemini 4 Neon. Lors de tests indépendants, plus de 100 vulnérabilités critiques ont été découvertes en deux jours au sein d'infrastructures web et de logiciels libres.",
-    "Alphabet, la maison mère de Google, a décidé de limiter l'usage de cette technologie, notamment via l'intégration de la société Wiz, acquise pour 32 milliards USD. Si l'accès direct est restreint à des partenaires sélectionnés, les entreprises pourront utiliser des outils dérivés comme Red Agent pour automatiser la détection et la correction de failles.",
-    "Ce déploiement intervient dans un contexte de tensions technologiques mondiales, marqué par des pannes majeures chez plusieurs acteurs du secteur. Cette stratégie de verrouillage, partagée par d'autres géants de l'IA, suscite toutefois la controverse au sein de la communauté scientifique, plus de 300 chercheurs demandant une levée des restrictions d'accès."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66448",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-18T12:15:00Z",
-   "writtenAt": "2026-12-18T12:30:37.976Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cybersecurite-google-devoile-gemini-titanium-une-ia-puissante-reservee-aux-partenaires-et-entreprises_66448",
-    "title": "Cybersécurité : Google dévoile Gemini Titanium, une IA puissante réservée aux partenaires et entreprises"
    },
    "rewritten": true
   }
