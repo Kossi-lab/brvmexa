@@ -2,6 +2,27 @@
 (function () {
   'use strict';
 
+  // Jours fériés de la BRVM (pas de séance). Dates des fêtes musulmanes estimées :
+  // à corriger ici dès l'annonce officielle (même liste dans l'application : app/src/lib/holidays.ts).
+  var FERIES = {
+    '2027-01-01': 'Fête du Jour de l’an',
+    '2027-03-06': 'Lendemain de la nuit du destin',
+    '2027-03-09': 'Fête du Ramadan',
+    '2027-03-29': 'Lundi de Pâques',
+    '2027-05-01': 'Fête du Travail',
+    '2027-05-06': 'Jour de l’Ascension',
+    '2027-05-16': 'Fête de Tabaski',
+    '2027-05-17': 'Lundi de Pentecôte',
+    '2027-08-07': 'Fête de l’Indépendance de Côte d’Ivoire',
+    '2027-08-14': 'Fête de Maouloud',
+    '2027-12-26': 'Lendemain de la Noël'
+  };
+  // Heure d'Abidjan = GMT : la date UTC est la date de la séance
+  var ferie = function (d) { return FERIES[(d || new Date()).toISOString().slice(0, 10)] || null; };
+  var weekEnd = function (d) { var j = (d || new Date()).getUTCDay(); return j === 0 || j === 6; };
+  window.BX_FERIE = ferie;
+  window.BX_SEANCE_FERMEE = function (d) { return weekEnd(d) || !!ferie(d); };
+
   var cfg = window.BRVMEXA || {};
   var base = (cfg.dataUrl || '').replace(/\/$/, '');
   if (!base) return;
@@ -49,7 +70,7 @@
   // Pendant la séance (jours ouvrés, 8 h 50 – 15 h 40 GMT) : nouveaux cours affichés sans recharger la page
   var inSession = function () {
     var d = new Date(), j = d.getUTCDay(), m = d.getUTCHours() * 60 + d.getUTCMinutes();
-    return j >= 1 && j <= 5 && m >= 530 && m <= 940;
+    return j >= 1 && j <= 5 && !ferie(d) && m >= 530 && m <= 940;
   };
   setInterval(function () { if (!document.hidden && inSession()) load().catch(function () {}); }, 30000);
   document.addEventListener('visibilitychange', function () { if (!document.hidden && inSession()) load().catch(function () {}); });
@@ -74,10 +95,12 @@
     }).concat(stocks.map(function (q) {
       return '<span class="ticker-item"><b>' + esc(q.symbol) + '</b><span class="num">' + price(q.close) + '</span><span class="num ' + tone(q.change) + '">' + pct(q.change) + '</span></span>';
     })).join('');
-    // Samedi et dimanche (heure d'Abidjan = GMT) : la Bourse est fermée
-    var ferme = [0, 6].indexOf(new Date().getUTCDay()) !== -1;
+    // Week-end et jours fériés (heure d'Abidjan = GMT) : la Bourse est fermée
+    var fete = ferie();
+    var ferme = weekEnd() || !!fete;
+    var fermeTxt = 'Séance fermée' + (fete ? ' · ' + fete : '');
     document.querySelectorAll('[data-bx-ticker]').forEach(function (el) {
-      el.innerHTML = (ferme ? '<div class="ticker-closed"><span>Séance fermée</span></div>' : '') +
+      el.innerHTML = (ferme ? '<div class="ticker-closed"><span>' + esc(fermeTxt) + '</span></div>' : '') +
         '<div class="ticker-track">' + tickerItems + tickerItems + '</div>';
     });
 
@@ -96,7 +119,7 @@
     document.querySelectorAll('[data-bx-market]').forEach(function (box) {
       var session = box.querySelector('[data-bx-session]');
       if (session) {
-        session.textContent = ferme ? 'Séance fermée' : 'Séance du ' + sessionLabel(quotes.sessionDate);
+        session.textContent = ferme ? fermeTxt : 'Séance du ' + sessionLabel(quotes.sessionDate);
         session.classList.toggle('is-closed', ferme);
       }
 

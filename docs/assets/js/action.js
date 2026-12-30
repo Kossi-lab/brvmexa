@@ -30,7 +30,7 @@
   // Pendant la séance (jours ouvrés, 8 h 50 – 15 h 40 GMT) : le cours se met à jour sans recharger la page
   setInterval(function () {
     var d = new Date(), j = d.getUTCDay(), m = d.getUTCHours() * 60 + d.getUTCMinutes();
-    if (!document.hidden && j >= 1 && j <= 5 && m >= 530 && m <= 940) load();
+    if (!document.hidden && j >= 1 && j <= 5 && !(window.BX_FERIE && window.BX_FERIE(d)) && m >= 530 && m <= 940) load();
   }, 30000);
 })();
 

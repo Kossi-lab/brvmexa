@@ -43,14 +43,14 @@
   var isoD = function (t) { return new Date(t).toISOString().slice(0, 10); };
   var addYear = function (d) { return ((Number(d.slice(0, 4)) + 1) + d.slice(4)).replace(/-02-29$/, '-02-28'); };
   var frDate = function (d) { return d ? new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(d + 'T00:00:00Z')) : '—'; };
-  var prevBusinessDay = function (d) { // séance précédant la date (samedi et dimanche exclus)
+  var prevBusinessDay = function (d) { // séance précédant la date (week-ends et jours fériés exclus)
     var t = new Date(d + 'T00:00:00Z');
-    do { t.setUTCDate(t.getUTCDate() - 1); } while (t.getUTCDay() === 0 || t.getUTCDay() === 6);
+    do { t.setUTCDate(t.getUTCDate() - 1); } while (t.getUTCDay() === 0 || t.getUTCDay() === 6 || (window.BX_FERIE && window.BX_FERIE(t)));
     return t.toISOString().slice(0, 10);
   };
-  var tradingDay = function (d) { // pas de séance le week-end : on reporte au lundi
+  var tradingDay = function (d) { // pas de séance le week-end ni les jours fériés : on reporte à la séance suivante
     var t = new Date(d + 'T00:00:00Z');
-    while (t.getUTCDay() === 0 || t.getUTCDay() === 6) t.setUTCDate(t.getUTCDate() + 1);
+    while (t.getUTCDay() === 0 || t.getUTCDay() === 6 || (window.BX_FERIE && window.BX_FERIE(t))) t.setUTCDate(t.getUTCDate() + 1);
     return t.toISOString().slice(0, 10);
   };
   function nextDividend(info, price, today) {
