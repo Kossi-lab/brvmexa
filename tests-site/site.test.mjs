@@ -35,6 +35,7 @@ const PAGES = [
   ['/lexique/', /./],
   ['/membre/', /Premium/],
   ['/application/', /./],
+  ['/offres/', /offres/],
 ];
 
 for (const [chemin, titre] of PAGES) {

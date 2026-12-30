@@ -30,7 +30,7 @@
       { kind: 'intro', title: 'Bonjour, je suis Alice',
         text: 'Je suis votre guide sur BRVMexa. En une minute, je vous montre où trouver les cours de la BRVM, les analyses, l’actualité et le magazine.' },
       { sel: function () { return mobile() ? q('[data-bx-menu]') : q('.main-nav ul'); }, title: 'Le menu',
-        text: function () { return mobile() ? 'Touchez ce bouton pour ouvrir le menu : <b>Marchés</b>, <b>Analyse</b>, <b>Application</b>, <b>Actualités</b>, <b>Le Mag</b> et <b>Le livre</b>.' : 'Toutes les rubriques sont ici. Je vous présente les plus utiles.'; } },
+        text: function () { return mobile() ? 'Touchez ce bouton pour ouvrir le menu : <b>Marchés</b>, <b>Analyse</b>, <b>Application</b>, <b>Actualités</b>, <b>Le Mag</b> et <b>Nos offres</b>.' : 'Toutes les rubriques sont ici. Je vous présente les plus utiles.'; } },
       { sel: desk(function () { return navLink('marches/'); }), title: 'Marchés', icon: '📈',
         text: 'Les cours de la BRVM en direct : les <b>48 sociétés cotées</b>, les indices <b>BRVM Composite</b>, <b>BRVM 30</b> et <b>Prestige</b>, les plus fortes hausses et baisses de la séance.' },
       { sel: desk(function () { return navLink('fondamentaux/'); }), title: 'Analyse', icon: '🔍',
