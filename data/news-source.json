@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T00:30:49.872Z",
+ "updatedAt": "2026-12-30T00:45:30.514Z",
  "items": [
   {
    "id": "sika-66617",
@@ -778,22 +778,6 @@
    ],
    "status": "new",
    "tries": 0
-  },
-  {
-   "id": "gn-vyoglt",
-   "title": "CIE Côte d'Ivoire (CIEC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52QmFSNGNGUXZlQUlaOGFWckF0UkVKMzZZbkdCQjZJM0REang4LWFsRzkwal81VGt6bUR2OWlDcy1ZdlpZQS00R0ZQMDFVemlEdWFiZmh3bnh1SjdYMnpYQmdMaXE1QQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "CIEC"
-   ],
-   "status": "skip",
-   "tries": 1
   },
   {
    "id": "gn-1jvwupc",
@@ -4294,6 +4278,20 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-1imgxj",
+   "title": "UEMOA : la BRVM lance une académie de formation",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlJYLVlWWHVZS2s1bm5lRTFGLXNKb3Vfbmhiem14blY5RGEwODhkZE1hS1R5b255aEo2OVZnOXFPY08tVUtwc0JwVl90c09sWEh1YVlVNTlHei1SZWJxMWEwa0x5UHNUSUx0QTJjdUhNZ25rR09hbDV5bW9qWldrbHRkOTFHTzJPM0E?oc=5",
+   "image": null,
+   "source": "APAnews - Agence de Presse Africaine",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-08T08:00:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   }
  ]
 }
