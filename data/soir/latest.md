@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 30 décembre 2026
 
-> Script généré automatiquement le 2026-12-30 à 09:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (458 mots).
+> Script généré automatiquement le 2026-12-30 à 09:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (467 mots).
 
 ## 0:00 · Générique
 
@@ -29,8 +29,8 @@ Face à la hausse des consommations de données, Orange Côte d’Ivoire guide s
 Parmi les solutions techniques suggérées, l'opérateur encourage le recours systématique au Wi-Fi pour les tâches gourmandes en bande passante, telles que les mises à jour logicielles ou le téléchargement de fichiers volumineux. L'activation du mode « économie de données » et la désactivation de la lecture automatique des vidéos sont également présentées comme des leviers efficaces pour mieux maîtriser sa consommation au quotidien.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+RDC : 58 millions USD pour industrialiser les inventions locales d'ici 2030. Le Centre d'appui à la technologie et à l'innovation (CATI-RDC) a lancé un plan stratégique doté de 58 millions USD pour transformer les recherches locales en projets industriels et commerciaux.
 Cybersécurité bancaire : les pays émergents face à une vulnérabilité accrue. Un rapport de la Banque mondiale alerte sur la faible protection numérique des banques dans les pays émergents, alors que les fraudes et les cyberattaques se multiplient à travers le monde.
-La BRVM poursuit sa progression avec une dynamique étendue à plusieurs secteurs. La Bourse régionale des valeurs mobilières confirme sa tendance haussière ce 29 décembre, portée par une participation accrue des titres cotés.
 
 ## 3:15 · Le mot de la fin
 

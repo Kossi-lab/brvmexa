@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T09:30:35.030Z",
+ "updatedAt": "2026-12-30T09:45:40.852Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66623",
+   "title": "RDC : 58 millions USD pour industrialiser les inventions locales d'ici 2030",
+   "summary": "Le Centre d'appui à la technologie et à l'innovation (CATI-RDC) a lancé un plan stratégique doté de 58 millions USD pour transformer les recherches locales en projets industriels et commerciaux.",
+   "body": [
+    "Présenté le 30 décembre 2026 à Kinshasa, le plan stratégique 2026-2030 du CATI-RDC ambitionne de lever les obstacles freinant la commercialisation des innovations congolaises. Ce programme, soutenu par une enveloppe de 58 millions USD, vise à transformer les prototypes issus des laboratoires et des inventeurs indépendants en solutions industrielles concrètes, tout en favorisant les transferts technologiques.",
+    "Dès 2027, le centre déploiera des équipes en province pour recenser les talents et cartographier les projets à fort potentiel. Parallèlement, l'organisme renforce l'écosystème local en facilitant l'accès aux bases de données internationales de brevets comme PATENTSCOPE et Espacenet, tout en assurant un accompagnement juridique pour la protection des créations. Une première session de formation a déjà permis de sensibiliser 300 acteurs du monde scientifique et académique aux enjeux de la valorisation technologique."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66623",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-30T09:17:00Z",
+   "writtenAt": "2026-12-30T09:45:40.849Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/rdc-58-millions-usd-pour-transformer-les-inventions-locales-en-opportunites-industrielles-et-commerciales_66623",
+    "title": "RDC : 58 millions USD pour transformer les inventions locales en opportunités industrielles et commerciales"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66617",
@@ -3733,32 +3757,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
     "title": "Setao Côte d'Ivoire (STAC) — BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-myg7ng",
-   "title": "Orange Côte d'Ivoire présente ses innovations numériques au Village de la Bourse",
-   "summary": "L'opérateur Orange Côte d'Ivoire a profité du Village de la Bourse pour mettre en avant son expertise technologique.",
-   "body": [
-    "Dans le cadre de l'événement baptisé le Village de la Bourse, Orange Côte d'Ivoire a tenu à exposer ses différentes solutions technologiques.",
-    "Cette participation, datée du 17 décembre 2026, a permis à l'entreprise de faire découvrir ses outils et services numériques aux visiteurs présents sur place."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-myg7ng",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-17T23:50:47.000Z",
-   "writtenAt": "2026-12-18T00:00:29.505Z",
-   "symbols": [
-    "ORAC"
-   ],
-   "origin": {
-    "name": "APAnews - Agence de Presse Africaine",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT0ptWEZoUXlOZlliOTEwNjZKQUtHRS1oMlp3elNESHgtcE1vUzE5RVV1dkRoQ2V4NzI1dU9VZVRiYmtWUnJnb1pESlpUekxTUlo2a3laNVVWemE5bFcxODJ4aU5xOFpWVUs2OE1wNkRuNmozYUU3b3ZEQXE4TDYwTlVlbjNIVllpZ2lMSlJULWtYYUctTDF4d29BcUw?oc=5",
-    "title": "Au village de la Bourse, Orange CI expose ses solutions tech"
    },
    "rewritten": true
   }

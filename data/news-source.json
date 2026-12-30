@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-30T09:30:35.028Z",
+ "updatedAt": "2026-12-30T09:45:40.849Z",
  "items": [
+  {
+   "id": "sika-66623",
+   "title": "RDC : 58 millions USD pour transformer les inventions locales en opportunités industrielles et commerciales",
+   "summary": "Le 30 décembre 2026, à Kinshasa, à l'occasion du lancement du plan stratégique 2026-2030 du Centre d'appui à la ...",
+   "url": "https://www.sikafinance.com/marches/rdc-58-millions-usd-pour-transformer-les-inventions-locales-en-opportunites-industrielles-et-commerciales_66623",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-30T09:17:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66617",
    "title": "77% des pays émergents les plus exposés au risque bancaire sont mal protégés contre les cyberattaques (Banque mondiale)",
@@ -4274,22 +4288,6 @@
    "premium": false,
    "publishedAt": "2026-12-08T08:00:00.000Z",
    "symbols": [],
-   "status": "new",
-   "tries": 0
-  },
-  {
-   "id": "gn-foxs5q",
-   "title": "Sonatel porte la BRVM, Dangote Refinery pèse sur la NGX",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXhwZHNHZ3lvblpUTjhTeDhSbEpBTks0LVMtVHQ5U1VfWVB0RG05MmlsOTN3TXZ6a1luU0dRcHViWnBLcFltZTB2MTNZQ0QtSFhkM0lxeDg4eFY1ZGxucWtobU5pQ0FRc2ZwVEVIOXYzejhhLTRBcGd0Y2t2ek9KeG1fYzVjN0N2RV8xMmNHTjI?oc=5",
-   "image": null,
-   "source": "Africtelegraph",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-05T08:00:00.000Z",
-   "symbols": [
-    "SNTS"
-   ],
    "status": "new",
    "tries": 0
   }
