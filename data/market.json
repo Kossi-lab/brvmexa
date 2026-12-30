@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T12:45:18.443Z",
+ "updatedAt": "2026-12-30T12:46:11.127Z",
  "sessionDate": "2026-12-30",
  "sessionTime": "12:30",
  "source": "brvm.org",
@@ -7,9 +7,9 @@
  "capitalisationActions": 18948118599078,
  "capitalisationBonds": 13888223802962,
  "advancing": 8,
- "declining": 31,
- "unchanged": 9,
- "totalVolume": 458481,
+ "declining": 29,
+ "unchanged": 11,
+ "totalVolume": 470208,
  "gainers": [
   {
    "symbol": "BOAS",
@@ -44,7 +44,7 @@
    "shortName": "NSIA Banque CI",
    "close": 16000,
    "change": 0.63,
-   "volume": 3637
+   "volume": 3667
   }
  ],
  "losers": [
@@ -67,7 +67,7 @@
    "shortName": "Africa Global Logistics CI",
    "close": 2565,
    "change": -5.87,
-   "volume": 287
+   "volume": 502
   },
   {
    "symbol": "STAC",
@@ -90,28 +90,28 @@
    "shortName": "Sonatel",
    "close": 3980,
    "change": -0.38,
-   "volume": 165372
+   "volume": 166213
   },
   {
    "symbol": "BOAB",
    "shortName": "BOA Bénin",
    "close": 7900,
    "change": -1.86,
-   "volume": 46682
+   "volume": 46818
   },
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
-   "close": 7850,
-   "change": -1.63,
-   "volume": 25928
+   "close": 7700,
+   "change": -3.51,
+   "volume": 33297
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
-   "close": 7000,
-   "change": -2.51,
-   "volume": 25151
+   "close": 7180,
+   "change": 0,
+   "volume": 25159
   },
   {
    "symbol": "ORAC",
