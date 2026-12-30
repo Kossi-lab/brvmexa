@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T13:15:30.430Z",
+ "updatedAt": "2026-12-30T13:30:51.013Z",
  "items": [
   {
    "id": "sika-66630",
@@ -97,6 +97,20 @@
    "publishedAt": "2026-12-30T09:17:00Z",
    "symbols": [],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-370nrb",
+   "title": "Bourses africaines",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSng2VktJcWJqUHdLelhzVDNPT0xLMGZjaFVud2tQd0p6bkowMnZ3djRkS2ZXMHZ6ZGFkOHRENmdiOUQ1Y2lGX1QybVdqaVdfN1ZRUW4xMjB6QklONExIWGRWcDk2eHh4UU5VWi15MVNhUFloODF6cDlqNmJ6c2FZc0Frd3FMdGs?oc=5",
+   "image": null,
+   "source": "Le360 Afrique",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-30T05:10:00.000Z",
+   "symbols": [],
+   "status": "skip",
    "tries": 1
   },
   {
@@ -4275,20 +4289,6 @@
    "publishedAt": "2026-12-08T20:51:55.000Z",
    "symbols": [],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-179224q",
-   "title": "Browsing: Bourse régionale des valeurs mobilières-BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yenZucjBXYXc0a1dldXhwWU1wN2hCVkt3N0N2RGRMYmtpUFVDWklQZGlrN0dvR2h6MEpZTE4xQk9RaUFWczE5TjEzcGxWQ3dORmc1OXR3OTBwTklPWmVPSjNodUZaQlpCUXhjdldEZVBaOU0wYWNrYUJNUTg?oc=5",
-   "image": null,
-   "source": "APAnews - Agence de Presse Africaine",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T19:11:21.000Z",
-   "symbols": [],
-   "status": "skip",
    "tries": 1
   }
  ]
