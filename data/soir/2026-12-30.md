@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 30 décembre 2026
 
-> Script généré automatiquement le 2026-12-30 à 14:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,1 minutes (620 mots).
+> Script généré automatiquement le 2026-12-30 à 15:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,1 minutes (613 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 30 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
+Au programme ce soir : une BRVM en hausse.
 Tractafric Motors CI signe la meilleure performance du jour.
 Et à la une : Orange Côte d’Ivoire : entre maîtrise des usages numériques et vigilance juridique.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 0,08 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,1 %, et le BRVM Prestige en hausse de 0,3 %.
-Sur l’ensemble de la séance, 12 actions ont progressé, 23 ont reculé et 13 sont restées stables.
-Côté activité, environ 2,8 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 1,4 %, tandis que la Consommation de base ferme la marche, en baisse de 0,8 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 492 points, en hausse de 1,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,4 %, et le BRVM Prestige en hausse de 1,3 %.
+Sur l’ensemble de la séance, 17 actions ont progressé, 19 ont reculé et 12 sont restées stables.
+Côté activité, environ 3,2 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 2,0 %, tandis que la Consommation de base ferme la marche, en baisse de 0,8 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Tractafric Motors CI gagne 6,9 % à 3 900 francs CFA.
-Suivent Loterie Nationale du Bénin, en hausse de 6,0 %, et Sicable CI, en hausse de 4,2 %.
-En bas du tableau, BOA Burkina Faso cède 7,5 %, Erium CI 7,3 % et Servair Abidjan 3,7 %.
-La valeur la plus échangée du jour est Sonatel, avec 177 465 titres, à 3 985 francs CFA, en baisse de 0,3 %.
+Suivent Loterie Nationale du Bénin, en hausse de 6,0 %, et BOA Côte d’Ivoire, en hausse de 4,0 %.
+En bas du tableau, Erium CI cède 7,3 %, Sicable CI 4,2 % et Sucrivoire CI 2,6 %.
+La valeur la plus échangée du jour est Sonatel, avec 275 290 titres, à 4 100 francs CFA, en hausse de 2,6 %.
 
 ## 2:00 · L’actualité du jour
 
