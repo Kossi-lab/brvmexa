@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-30T13:45:23.217Z",
+ "updatedAt": "2026-12-30T13:45:41.875Z",
  "sessionDate": "2026-12-30",
  "sessionTime": "13:30",
  "source": "brvm.org",
  "transactionsValue": 2494525444,
  "capitalisationActions": 18884213536098,
  "capitalisationBonds": 13890665708762,
- "advancing": 8,
- "declining": 35,
- "unchanged": 5,
- "totalVolume": 510080,
+ "advancing": 9,
+ "declining": 32,
+ "unchanged": 7,
+ "totalVolume": 520671,
  "gainers": [
   {
    "symbol": "LNBB",
@@ -19,11 +19,18 @@
    "volume": 150
   },
   {
+   "symbol": "CABC",
+   "shortName": "Sicable CI",
+   "close": 2500,
+   "change": 4.17,
+   "volume": 2185
+  },
+  {
    "symbol": "TTLC",
    "shortName": "TotalEnergies Marketing CI",
    "close": 2880,
    "change": 2.67,
-   "volume": 2624
+   "volume": 2636
   },
   {
    "symbol": "BOAS",
@@ -37,14 +44,7 @@
    "shortName": "Vivo Energy CI",
    "close": 1980,
    "change": 1.54,
-   "volume": 5346
-  },
-  {
-   "symbol": "BICB",
-   "shortName": "BIIC Bénin",
-   "close": 7165,
-   "change": 0.42,
-   "volume": 598
+   "volume": 5376
   }
  ],
  "losers": [
@@ -53,21 +53,21 @@
    "shortName": "CFAO Motors CI",
    "close": 1170,
    "change": -7.14,
-   "volume": 915
+   "volume": 962
   },
   {
    "symbol": "SIVC",
    "shortName": "Erium CI",
    "close": 1400,
    "change": -6.67,
-   "volume": 2026
+   "volume": 2046
   },
   {
-   "symbol": "STAC",
-   "shortName": "SETAO CI",
-   "close": 2250,
-   "change": -5.66,
-   "volume": 61
+   "symbol": "ORAC",
+   "shortName": "Orange Côte d’Ivoire",
+   "close": 20100,
+   "change": -4.29,
+   "volume": 7012
   },
   {
    "symbol": "ABJC",
@@ -88,9 +88,9 @@
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3970,
-   "change": -0.63,
-   "volume": 175504
+   "close": 3985,
+   "change": -0.25,
+   "volume": 176471
   },
   {
    "symbol": "BOAB",
@@ -102,23 +102,23 @@
   {
    "symbol": "BBGC",
    "shortName": "Bridge Bank Group CI",
-   "close": 7705,
-   "change": -3.45,
-   "volume": 34518
+   "close": 7960,
+   "change": -0.25,
+   "volume": 35050
   },
   {
    "symbol": "SIBC",
    "shortName": "Société Ivoirienne de Banque",
-   "close": 7120,
-   "change": -0.84,
-   "volume": 25360
+   "close": 7180,
+   "change": 0,
+   "volume": 25685
   },
   {
    "symbol": "ORAC",
    "shortName": "Orange Côte d’Ivoire",
-   "close": 20700,
-   "change": -1.43,
-   "volume": 6785
+   "close": 20100,
+   "change": -4.29,
+   "volume": 7012
   }
  ]
 }
