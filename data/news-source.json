@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-30T11:45:33.301Z",
+ "updatedAt": "2026-12-30T12:00:55.928Z",
  "items": [
+  {
+   "id": "gn-bqvnym",
+   "title": "BRVM : 338,2 milliards FCFA d’obligations sénégalaises entrent à la cote",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUHZJY0syeFoxa2RpakZaN1NESWZab1FDUEF6UGdORHVWb1hWamh3UVRyZ20xR0JHLXo3LXY5VV96eFBBMWhvOGN0VlVGazEtcWprSWhmVzJGZ3ZqU3hYM0tpN0lPYjZfQkN4cGtZTTJZNk91SE1mZTNPQXRzTF9COS04R1pMMlV3R2VWd0pVUXA3UHk0cWFLUllqMVZHVnhHOTBna3lXUTd4TXo0LUgyVGNB?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-30T11:59:31.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66627",
    "title": "Cyberattaque : Google confirme le vol de code de deux modèles d'IA Gemini",
@@ -4273,20 +4287,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-08T17:45:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66230",
-   "title": "Ghana : 500 millions USD prévus pour moderniser le réseau électrique entre 2027 et 2030",
-   "summary": "Le Ghana prévoit de consacrer 500 millions de dollars, soit 290 milliards FCFA, à la modernisation de son réseau électr...",
-   "url": "https://www.sikafinance.com/marches/ghana-500-millions-usd-prevus-pour-moderniser-le-reseau-electrique-entre-2027-et-2030_66230",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T17:33:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

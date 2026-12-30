@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T11:45:33.303Z",
+ "updatedAt": "2026-12-30T12:00:55.930Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-bqvnym",
+   "title": "La BRVM enregistre l'admission de 338,2 milliards FCFA d'obligations du Sénégal",
+   "summary": "Le marché obligataire de la Bourse régionale des valeurs mobilières s'élargit avec l'introduction de nouveaux titres souverains émis par l'État du Sénégal.",
+   "body": [
+    "Le marché financier régional a franchi une nouvelle étape ce 30 décembre 2026. La cote officielle de la BRVM accueille désormais des obligations émises par le Sénégal pour un montant total de 338,2 milliards FCFA.",
+    "Cette opération renforce la profondeur du compartiment obligataire de la place boursière ouest-africaine. Ces nouveaux titres sont désormais accessibles aux investisseurs opérant sur le marché financier de l'UEMOA."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-bqvnym",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-30T11:59:31.000Z",
+   "writtenAt": "2026-12-30T12:00:55.928Z",
+   "symbols": [],
+   "origin": {
+    "name": "Financial Afrik",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUHZJY0syeFoxa2RpakZaN1NESWZab1FDUEF6UGdORHVWb1hWamh3UVRyZ20xR0JHLXo3LXY5VV96eFBBMWhvOGN0VlVGazEtcWprSWhmVzJGZ3ZqU3hYM0tpN0lPYjZfQkN4cGtZTTJZNk91SE1mZTNPQXRzTF9COS04R1pMMlV3R2VWd0pVUXA3UHk0cWFLUllqMVZHVnhHOTBna3lXUTd4TXo0LUgyVGNB?oc=5",
+    "title": "BRVM : 338,2 milliards FCFA d’obligations sénégalaises entrent à la cote"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66627",
@@ -3725,32 +3749,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/niger-pres-de-24-milliards-fcfa-mobilises-pour-developper-1-749-hectares-de-perimetres-irrigues_66440",
     "title": "Niger : Près de 24 milliards FCFA mobilisés pour développer 1 749 hectares de périmètres irrigués"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-khm6q7",
-   "title": "Actualités boursières : focus sur la valeur BICI Côte d'Ivoire à la BRVM",
-   "summary": "La rédaction de BRVMexa fait le point sur la situation de l'action BICI Côte d'Ivoire (BICC) cotée sur le marché financier régional ce 18 décembre 2026.",
-   "body": [
-    "Ce vendredi 18 décembre 2026, l'attention des investisseurs se porte sur le titre BICI Côte d'Ivoire, identifié sous le mnémonique BICC au sein de la Bourse régionale des valeurs mobilières.",
-    "Cette séance de cotation permet aux acteurs du marché de suivre l'évolution de cette valeur bancaire, alors que les échanges se poursuivent sur la place financière ouest-africaine."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-khm6q7",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "writtenAt": "2026-12-20T05:15:24.236Z",
-   "symbols": [
-    "BICC"
-   ],
-   "origin": {
-    "name": "Dabafinance",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yRVJ2dDZLUmxnWnhVYzlCaWloTE1iTjE3c1lpSjdIYUJTX2lEV0RGbTZ6aFZRT1dfMXhHdDFZd1diblFBMVMyaWdGb2lSWGFnNEV0TGhoOFFOQVBXVUFtclN6eGc1dw?oc=5",
-    "title": "BICI Côte d'Ivoire (BICC) — BRVM"
    },
    "rewritten": true
   }
