@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 30 décembre 2026
 
-> Script généré automatiquement le 2026-12-30 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (563 mots).
+> Script généré automatiquement le 2026-12-30 à 09:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (458 mots).
 
 ## 0:00 · Générique
 
@@ -10,24 +10,17 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 30 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable, avec nettement plus de hausses que de baisses.
-Tractafric Motors CI signe la meilleure performance du jour.
+Au programme ce soir : une BRVM quasiment stable.
 Et à la une : Orange Côte d’Ivoire : entre maîtrise des usages numériques et vigilance juridique.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 0 points, stable.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, stable.
 Le BRVM 30, l’indice des trente valeurs les plus actives, est stable, et le BRVM Prestige stable.
-Sur l’ensemble de la séance, 28 actions ont progressé, 12 ont reculé et 8 sont restées stables.
-Côté activité, environ 3,8 milliards de francs CFA ont été échangés aujourd’hui.
+Sur l’ensemble de la séance, 0 actions ont progressé, 0 ont reculé et 48 sont restées stables.
 
 ## 1:15 · Le palmarès
-
-Dans le haut du tableau, Tractafric Motors CI gagne 7,0 % à 3 650 francs CFA.
-Suivent CFAO Motors CI, en hausse de 6,8 %, et Filtisac CI, en hausse de 6,7 %.
-En bas du tableau, Unilever CI cède 7,4 %, Sicable CI 7,3 % et Loterie Nationale du Bénin 6,1 %.
-La valeur la plus échangée du jour est Sonatel, avec 79 620 titres, à 3 995 francs CFA, en hausse de 0,1 %.
 
 ## 2:00 · L’actualité du jour
 
