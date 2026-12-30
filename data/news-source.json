@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-30T12:45:27.186Z",
+ "updatedAt": "2026-12-30T13:02:33.812Z",
  "items": [
+  {
+   "id": "sika-66630",
+   "title": "Nigeria : Bola Tinubu dévoile un budget de 50 milliards USD pour 2027 et mise sur des baisses d’impôts pour relancer la croissance",
+   "summary": "Le Nigeria prépare une nouvelle impulsion budgétaire pour soutenir son économie en 2027. En effet, le président Bola Ti...",
+   "url": "https://www.sikafinance.com/marches/nigeria-bola-tinubu-devoile-un-budget-de-50-milliards-usd-pour-2027-et-mise-sur-des-baisses-dimpots-pour-relancer-la-croissance_66630",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-30T12:48:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-1otg0og",
    "title": "Cotation des emprunts du Sénégal à la Brvm : Plus de 338 milliards sonnent la cloche",
@@ -4275,20 +4289,6 @@
    "publishedAt": "2026-12-08T19:11:21.000Z",
    "symbols": [],
    "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "sika-66232",
-   "title": "Tech : Les startups africaines ont levé 281 millions USD en novembre 2026",
-   "summary": "En novembre 2026, 46 startups africaines du numérique ont récolté 281 millions USD. C'est beaucoup mieux qu'en octobre,...",
-   "url": "https://www.sikafinance.com/marches/tech-les-startups-africaines-ont-leve-281-millions-usd-en-novembre-2026_66232",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T17:57:00Z",
-   "symbols": [],
-   "status": "done",
    "tries": 1
   }
  ]

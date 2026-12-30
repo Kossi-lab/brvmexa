@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T12:45:27.187Z",
+ "updatedAt": "2026-12-30T13:02:33.815Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,31 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66630",
+   "title": "Nigeria : un budget 2027 de 50 milliards USD axé sur la relance et la baisse des impôts",
+   "summary": "Le président nigérian Bola Tinubu a dévoilé un projet de budget 2027 de 50 milliards de dollars, misant sur des allègements fiscaux pour stimuler la croissance et soutenir le pouvoir d'achat.",
+   "body": [
+    "Le gouvernement nigérian a présenté un projet de budget pour 2027 s'élevant à 69 400 milliards de nairas, soit environ 50 milliards de dollars. Ce montant, en hausse par rapport aux 48 milliards de dollars de l'exercice précédent, vise à consolider les réformes économiques engagées. Le texte prévoit un déficit budgétaire de 20 milliards de dollars, soit 4,95 % du PIB, tandis que le service de la dette devrait mobiliser 19 500 milliards de nairas.",
+    "Pour dynamiser l'économie, l'exécutif propose de réduire le taux d'imposition des sociétés cotées de 30 % à 25 %, sous condition d'un flottant d'au moins 20 %. Parallèlement, le seuil d'exonération fiscale pour les revenus personnels sera relevé de 50 %, passant à 1,2 million de nairas. Ces mesures cherchent à favoriser l'investissement privé et à soulager les ménages face à l'inflation.",
+    "Les prévisions budgétaires reposent sur un prix du baril de pétrole fixé à 74 dollars et une production quotidienne de 1,9 million de barils. L'administration Tinubu table sur une croissance économique de 4,8 % pour 2027. Ces orientations interviennent dans un contexte politique clé, à quelques semaines de l'élection présidentielle prévue le 16 janvier."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66630",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-30T12:48:00Z",
+   "writtenAt": "2026-12-30T13:02:33.812Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/nigeria-bola-tinubu-devoile-un-budget-de-50-milliards-usd-pour-2027-et-mise-sur-des-baisses-dimpots-pour-relancer-la-croissance_66630",
+    "title": "Nigeria : Bola Tinubu dévoile un budget de 50 milliards USD pour 2027 et mise sur des baisses d’impôts pour relancer la croissance"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1otg0og",
@@ -3725,30 +3750,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/nigeria-la-production-petroliere-attendue-a-1-91-million-de-barils-par-jour-en-2027_66442",
     "title": "Nigeria : La production pétrolière attendue à 1,91 million de barils par jour en 2027"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1tfua46",
-   "title": "Une délégation béninoise à Abidjan pour célébrer les 30 ans de la BRVM",
-   "summary": "Le Bénin a dépêché une importante délégation officielle à Abidjan afin de participer aux festivités marquant le trentième anniversaire de la Bourse régionale des valeurs mobilières.",
-   "body": [
-    "Une délégation officielle de haut rang représentant le Bénin s'est rendue à Abidjan ce 18 décembre 2026. Ce déplacement s'inscrit dans le cadre des célébrations du trentième anniversaire de la Bourse régionale des valeurs mobilières (BRVM).",
-    "Cette présence souligne l'implication des autorités béninoises dans les activités de l'institution financière sous-régionale, alors que celle-ci franchit une étape symbolique majeure de son existence."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1tfua46",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T11:06:51.000Z",
-   "writtenAt": "2026-12-18T15:45:29.594Z",
-   "symbols": [],
-   "origin": {
-    "name": "Bénin Web TV",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY20wam9vdHVGRjhsaDM0elg0bG4tclNsZnNNbDd6TDVib3p4ek16Q0JfQ3MwdHdCQlFuZFFOUkt2SERoNl9uTFRzMXlFTms1LXE1NDN1S2tDVU4zZEZGLWVSdmJUV0dLZzR0T1BsYVRKRGJKLV9vWHZjSkhnYWxjeW9QUHlGM01fOHl1eDZ1Rk42NVJXMlVoUW1WSnM5UQ?oc=5",
-    "title": "Bénin: une forte délégation officielle à Abidjan pour les 30 ans de la BRVM"
    },
    "rewritten": true
   }
