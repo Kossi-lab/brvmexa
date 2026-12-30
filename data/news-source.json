@@ -1,6 +1,34 @@
 {
- "updatedAt": "2026-12-30T10:45:29.268Z",
+ "updatedAt": "2026-12-30T11:00:56.877Z",
  "items": [
+  {
+   "id": "sika-66627",
+   "title": "Cyberattaque : Google confirme le vol de code de deux modèles d'IA Gemini",
+   "summary": "Google a annoncé le 29 décembre avoir été victime d'une cyberattaque les 24 et 25 décembre. L'intrusion a visé un envir...",
+   "url": "https://www.sikafinance.com/marches/cyberattaque-google-confirme-le-vol-de-code-de-deux-modeles-d-ia-gemini_66627",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-30T10:50:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "sika-66626",
+   "title": "Côte d’Ivoire : Kadiatou Dembélé promue Directrice Générale de SUNU Assurances IARD",
+   "summary": "Le secteur ivoirien des assurances enregistre un changement à la tête de l'une de ses compagnies. En effet, SUNU Assura...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-kadiatou-dembele-promue-directrice-generale-de-sunu-assurances-iard_66626",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-30T10:46:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66625",
    "title": "Santé, éducation, administration : L’ANSUT prône une infrastructure partagée pour réduire les coûts de connectivité rurale",
@@ -692,8 +720,8 @@
    "symbols": [
     "STAC"
    ],
-   "status": "new",
-   "tries": 0
+   "status": "skip",
+   "tries": 1
   },
   {
    "id": "gn-1nvghjw",
@@ -4259,34 +4287,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-08T17:33:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1ob71gy",
-   "title": "Casablanca : WATEC prépare son entrée en Bourse avec une levée équivalente à 77,3 millions de dollars",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQnE5MFBselZUWHZEdUl2WEVPeVV3Y2VMbklTM3hXcmVRYWdGdFNMR0VCZ2VOWmk4N2Q3T191dUNZRm5VMFl6N2g2UERoYjBpTDQ1T2NMSlc2anVyb3YwUWRkYU9MRy1sNnd2SmZoUkhUVzFmUjhHYk5pa3E3YURodlpvLTBMa0RIOGdtaGJtSFIwQ0h0WVkxQWQ0bWR4Q1JqcDktLXVtQ21rd08tNTM5REtLRFdlY1FtUW84T3dwMzJnX2dlTEhOU1h2YllTT3Q5NnRxMU1LN2s?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-08T17:16:34.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66229",
-   "title": "La BOAD organise un programme de formation au leadership féminin en partenariat avec HEC Paris",
-   "summary": "La Banque ouest-africaine de développement (BOAD) mise sur le renforcement du leadership féminin pour accompagner sa tr...",
-   "url": "https://www.sikafinance.com/marches/la-boad-organise-un-programme-de-formation-au-leadership-feminin-en-partenariat-avec-hec-paris_66229",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-08T17:10:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 30 décembre 2026
 
-> Script généré automatiquement le 2026-12-30 à 10:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (600 mots).
+> Script généré automatiquement le 2026-12-30 à 11:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,1 minutes (610 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Orange Côte d’Ivoire : entre maîtrise des usages numériques 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 484 points, en baisse de 0,3 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,3 %, et le BRVM Prestige en baisse de 0,4 %.
-Sur l’ensemble de la séance, 5 actions ont progressé, 25 ont reculé et 18 sont restées stables.
-Côté activité, environ 691 millions de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 0,6 %, tandis que les Services publics ferme la marche, en baisse de 2,2 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en baisse de 1,2 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 1,2 %, et le BRVM Prestige en baisse de 1,3 %.
+Sur l’ensemble de la séance, 6 actions ont progressé, 28 ont reculé et 14 sont restées stables.
+Côté activité, environ 1,1 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation discrétionnaire, en hausse de 0,6 %, tandis que les Industriels ferme la marche, en baisse de 3,0 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Loterie Nationale du Bénin gagne 6,0 % à 3 730 francs CFA.
-Suivent Servair Abidjan, en hausse de 1,9 %, et BOA Sénégal, en hausse de 0,6 %.
-En bas du tableau, NEI-CEDA CI cède 7,5 %, Onatel Burkina Faso 6,5 % et SODECI 5,9 %.
-La valeur la plus échangée du jour est BOA Bénin, avec 33 231 titres, à 8 050 francs CFA, stable.
+Suivent Servair Abidjan, en hausse de 1,9 %, et BOA Sénégal, en hausse de 0,5 %.
+En bas du tableau, NEI-CEDA CI cède 7,5 %, SODECI 7,5 % et Ecobank Côte d’Ivoire 6,7 %.
+La valeur la plus échangée du jour est Sonatel, avec 76 905 titres, à 3 925 francs CFA, en baisse de 1,8 %.
 
 ## 2:00 · L’actualité du jour
 
@@ -37,8 +37,8 @@ Face à la hausse des consommations de données, Orange Côte d’Ivoire guide s
 Parmi les solutions techniques suggérées, l'opérateur encourage le recours systématique au Wi-Fi pour les tâches gourmandes en bande passante, telles que les mises à jour logicielles ou le téléchargement de fichiers volumineux. L'activation du mode « économie de données » et la désactivation de la lecture automatique des vidéos sont également présentées comme des leviers efficaces pour mieux maîtriser sa consommation au quotidien.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
-L'ANSUT préconise une infrastructure numérique mutualisée pour les zones rurales. Pour optimiser les coûts de connectivité, l'ANSUT propose de partager les infrastructures numériques entre les secteurs de la santé, de l'éducation et de l'administration.
-RDC : 58 millions USD pour industrialiser les inventions locales d'ici 2030. Le Centre d'appui à la technologie et à l'innovation (CATI-RDC) a lancé un plan stratégique doté de 58 millions USD pour transformer les recherches locales en projets industriels et commerciaux.
+Google victime d'un vol de code source sur ses modèles d'intelligence artificielle Gemini. Google a confirmé le vol de code lié à deux modèles Gemini suite à une cyberattaque survenue fin décembre, un incident qui survient peu après une intrusion similaire chez Mistral AI.
+Kadiatou Dembélé nommée Directrice Générale de SUNU Assurances IARD Côte d'Ivoire. Le groupe SUNU a officialisé la nomination de Kadiatou Dembélé au poste de Directrice Générale de sa filiale ivoirienne IARD, une prise de fonction effective au 1er janvier 2027.
 
 ## 3:15 · Le mot de la fin
 

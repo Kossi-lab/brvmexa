@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T10:45:29.270Z",
+ "updatedAt": "2026-12-30T11:00:56.879Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,54 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66627",
+   "title": "Google victime d'un vol de code source sur ses modèles d'intelligence artificielle Gemini",
+   "summary": "Google a confirmé le vol de code lié à deux modèles Gemini suite à une cyberattaque survenue fin décembre, un incident qui survient peu après une intrusion similaire chez Mistral AI.",
+   "body": [
+    "Le 29 décembre, Google a révélé avoir subi une intrusion informatique les 24 et 25 décembre. L'attaque a ciblé un environnement de test isolé, permettant à un pirate de dérober le code source des modèles d'IA Gemini 4 Hydrogen et Gemini 4 Carbon via des identifiants d'employé compromis. La firme précise que les données personnelles de ses clients et les systèmes en production n'ont pas été affectés.",
+    "Cet événement fait écho à une cyberattaque subie par la société française Mistral AI en novembre dernier, touchant ses outils Vibe Code et Vibe Work. Des experts en cybersécurité, tels que John Watters et Evan Peña, alertent sur les risques liés à la récupération des paramètres d'entraînement des modèles, qui pourraient être détournés à des fins malveillantes. Google collabore actuellement avec les autorités fédérales et le FBI pour mener l'enquête."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66627",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-30T10:50:00Z",
+   "writtenAt": "2026-12-30T11:00:40.097Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cyberattaque-google-confirme-le-vol-de-code-de-deux-modeles-d-ia-gemini_66627",
+    "title": "Cyberattaque : Google confirme le vol de code de deux modèles d'IA Gemini"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "sika-66626",
+   "title": "Kadiatou Dembélé nommée Directrice Générale de SUNU Assurances IARD Côte d'Ivoire",
+   "summary": "Le groupe SUNU a officialisé la nomination de Kadiatou Dembélé au poste de Directrice Générale de sa filiale ivoirienne IARD, une prise de fonction effective au 1er janvier 2027.",
+   "body": [
+    "Ancienne directrice générale adjointe, Kadiatou Dembélé succède à Gildas N'Zouba à la tête de SUNU Assurances IARD Côte d'Ivoire. Cette nomination, validée par le Conseil d'administration le 17 novembre dernier, marque une volonté de continuité managériale au sein de la structure. La nouvelle dirigeante, qui a rejoint le groupe en 2019, apportera sa connaissance interne des enjeux stratégiques et du marché local pour piloter les activités de la compagnie.",
+    "Diplômée de l'INP-HB de Yamoussoukro et de l'École supérieure de la Banque de Paris, cette actuaire ivoirienne cumule deux décennies d'expérience dans le secteur, acquises notamment chez AXA et AMSA. Son parcours, marqué par des responsabilités en développement commercial et en bancassurance, lui confère une expertise technique solide pour poursuivre les objectifs de croissance et de proximité de la filiale auprès de ses assurés et partenaires économiques."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66626",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-30T10:46:00Z",
+   "writtenAt": "2026-12-30T11:00:48.982Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/cote-divoire-kadiatou-dembele-promue-directrice-generale-de-sunu-assurances-iard_66626",
+    "title": "Côte d’Ivoire : Kadiatou Dembélé promue Directrice Générale de SUNU Assurances IARD"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66625",
@@ -3703,58 +3751,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
     "title": "Onatel Burkina Faso (ONTBF) — BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-27sa5h",
-   "title": "Actualité de l'action Bank of Africa Burkina Faso sur le marché financier régional",
-   "summary": "La rédaction de BRVMexa fait le point sur les informations concernant la valeur Bank of Africa Burkina Faso (BOABF) cotée à la Bourse régionale des valeurs mobilières.",
-   "body": [
-    "La banque Bank of Africa Burkina Faso, identifiée sous le mnémonique BOABF, fait l'objet d'un suivi régulier sur la place boursière de l'UEMOA.",
-    "Cette note d'information, datée du 18 décembre 2026, rappelle la présence de cet établissement bancaire au sein des titres négociables sur le marché financier régional."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-27sa5h",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "writtenAt": "2026-12-21T01:30:29.841Z",
-   "symbols": [
-    "BOABF"
-   ],
-   "origin": {
-    "name": "Dabafinance",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVWttTXJDR2d1QVk1TFdsQUhGeG9kMXZ3eFUwaHl2dXBkdlBLb1EwTjdMLWw2VjVzbU9vblZxTkpiS29CZGwzNkhteE4zTTFwcXVDUWhrME9vQjFGd1ZJMEtIUGJGS2M?oc=5",
-    "title": "Bank of Africa - Burkina Faso (BOABF) — BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1gfad7o",
-   "title": "Actualité de la société SOGB Côte d'Ivoire sur le marché de la BRVM",
-   "summary": "La société SOGB Côte d'Ivoire fait l'objet d'une actualité sur la Bourse régionale des valeurs mobilières en ce jeudi 18 décembre 2026.",
-   "body": [
-    "La place boursière régionale a mis à jour les informations relatives à la valeur SOGB Côte d'Ivoire ce 18 décembre 2026. Cette communication s'inscrit dans le suivi régulier des sociétés cotées au sein du marché financier de l'UEMOA.",
-    "Les investisseurs et les observateurs du marché peuvent désormais consulter les données actualisées concernant cette entreprise sur le portail de la BRVM."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1gfad7o",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "writtenAt": "2026-12-21T12:00:53.690Z",
-   "symbols": [
-    "SOGC"
-   ],
-   "origin": {
-    "name": "Dabafinance",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZUtjYXhXV041LTR6dVZsNkFvNzVIUXFtWlBibk55VUdnOV9OcEVSQzY3N1EzMGlhbEVJRFdBaUdPZ3dXLUpSUWppRXZZT1JTU29NeVJibE5XQU9UMkdLTWMyNEhzdw?oc=5",
-    "title": "Sogb Côte d'Ivoire (SOGC) — BRVM"
    },
    "rewritten": true
   }
