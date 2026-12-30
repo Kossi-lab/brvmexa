@@ -1,6 +1,6 @@
 # BRVMexa Soir — mercredi 30 décembre 2026
 
-> Script généré automatiquement le 2026-12-30 à 14:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-30 à 14:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,1 minutes (621 mots).
 
 ## 0:00 · Générique
@@ -10,25 +10,25 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 30 décembre 2026.
-Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
+Au programme ce soir : une BRVM quasiment stable, avec nettement plus de baisses que de hausses.
 Loterie Nationale du Bénin signe la meilleure performance du jour.
 Et à la une : Orange Côte d’Ivoire : entre maîtrise des usages numériques et vigilance juridique.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en baisse de 1,3 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 1,5 %, et le BRVM Prestige en baisse de 1,5 %.
-Sur l’ensemble de la séance, 9 actions ont progressé, 32 ont reculé et 7 sont restées stables.
-Côté activité, environ 2,5 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 1,0 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 3,3 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 486 points, en hausse de 0,07 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,1 %, et le BRVM Prestige en hausse de 0,7 %.
+Sur l’ensemble de la séance, 12 actions ont progressé, 26 ont reculé et 10 sont restées stables.
+Côté activité, environ 2,7 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 1,8 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 3,2 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Loterie Nationale du Bénin gagne 6,0 % à 3 730 francs CFA.
-Suivent Sicable CI, en hausse de 4,2 %, et TotalEnergies Marketing CI, en hausse de 2,7 %.
-En bas du tableau, CFAO Motors CI cède 7,1 %, Erium CI 6,7 % et Orange Côte d’Ivoire 4,3 %.
-La valeur la plus échangée du jour est Sonatel, avec 176 471 titres, à 3 985 francs CFA, en baisse de 0,3 %.
+Suivent TotalEnergies Marketing CI, en hausse de 4,6 %, et Sicable CI, en hausse de 4,2 %.
+En bas du tableau, BOA Burkina Faso cède 7,5 %, CFAO Motors CI 7,1 % et Erium CI 6,7 %.
+La valeur la plus échangée du jour est Sonatel, avec 177 465 titres, à 3 985 francs CFA, en baisse de 0,3 %.
 
 ## 2:00 · L’actualité du jour
 
