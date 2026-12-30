@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T07:15:28.884Z",
+ "updatedAt": "2026-12-30T07:30:31.873Z",
  "items": [
   {
    "id": "sika-66617",
@@ -652,22 +652,6 @@
    "tries": 1
   },
   {
-   "id": "gn-mfpk6q",
-   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "SGBC"
-   ],
-   "status": "skip",
-   "tries": 1
-  },
-  {
    "id": "gn-1fn8wkf",
    "title": "Setao Côte d'Ivoire (STAC) — BRVM",
    "summary": null,
@@ -716,6 +700,22 @@
    "tries": 0
   },
   {
+   "id": "gn-mfpk6q",
+   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "SGBC"
+   ],
+   "status": "skip",
+   "tries": 1
+  },
+  {
    "id": "gn-1lr0nmy",
    "title": "Onatel Burkina Faso (ONTBF) — BRVM",
    "summary": null,
@@ -727,22 +727,6 @@
    "publishedAt": "2026-12-24T08:00:00.000Z",
    "symbols": [
     "ONTBF"
-   ],
-   "status": "new",
-   "tries": 0
-  },
-  {
-   "id": "gn-cs5w6o",
-   "title": "Ecobank Transnational Inc (ETIT) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BalBJM2VTZWRpMEI5ZTJpRnFHTkJCXzhRQjFGZVhlY2lUcGFSbjhjbC1WUTB3ZWUwNDVhZ09CellTVnpUWk5lcGdTRmRWT2g1ejRucTBrSjFUMUtqMWlkY3ctc2x1QQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "ETIT"
    ],
    "status": "new",
    "tries": 0
@@ -1678,20 +1662,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1cvii6e",
-   "title": "BRVM : après 30 ans de croissance, trois révolutions pour bâtir la bourse africaine de demain",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRDB0QkRYSURDUkY2YWFVWlJ6YlJ1bHRxa0Q5THFVQ1IyX3VEaDUtZzFaQXh5cDk5dk00YmRKXzhnZm5yUl9EeHc2UXk2RmllNng0SUdpekxoUkZMNlF2cHZRWDhWRzdsUHZ6ZGVvdHZzVXV1RG1LZmdyUjM4eUQ1N1UxWnJIV3FKN1VyUXg2NkEwcjBNOTRtVDBQSUtqVVUwYkFkRjZsdVpWR0pGdFRKa1I2TVNyd2U4NVNWcVpfYUV4ZV9IY2F6QVRyRlF1dw?oc=5",
-   "image": null,
-   "source": "Financial Afrik",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-19T12:45:57.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "sika-66462",
    "title": "La RDC obtient 755 millions USD auprès du FMI pour soutenir l’économie et la riposte contre Ebola",
    "summary": "La République démocratique du Congo (RDC) va bénéficier d'environ 755 millions de dollars de financements du Fon...",
@@ -1715,6 +1685,20 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-19T10:31:14.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1cvii6e",
+   "title": "BRVM : après 30 ans de croissance, trois révolutions pour bâtir la bourse africaine de demain",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRDB0QkRYSURDUkY2YWFVWlJ6YlJ1bHRxa0Q5THFVQ1IyX3VEaDUtZzFaQXh5cDk5dk00YmRKXzhnZm5yUl9EeHc2UXk2RmllNng0SUdpekxoUkZMNlF2cHZRWDhWRzdsUHZ6ZGVvdHZzVXV1RG1LZmdyUjM4eUQ1N1UxWnJIV3FKN1VyUXg2NkEwcjBNOTRtVDBQSUtqVVUwYkFkRjZsdVpWR0pGdFRKa1I2TVNyd2U4NVNWcVpfYUV4ZV9IY2F6QVRyRlF1dw?oc=5",
+   "image": null,
+   "source": "Financial Afrik",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-19T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4290,6 +4274,22 @@
    "premium": false,
    "publishedAt": "2026-12-08T08:00:00.000Z",
    "symbols": [],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-foxs5q",
+   "title": "Sonatel porte la BRVM, Dangote Refinery pèse sur la NGX",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXhwZHNHZ3lvblpUTjhTeDhSbEpBTks0LVMtVHQ5U1VfWVB0RG05MmlsOTN3TXZ6a1luU0dRcHViWnBLcFltZTB2MTNZQ0QtSFhkM0lxeDg4eFY1ZGxucWtobU5pQ0FRc2ZwVEVIOXYzejhhLTRBcGd0Y2t2ek9KeG1fYzVjN0N2RV8xMmNHTjI?oc=5",
+   "image": null,
+   "source": "Africtelegraph",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-05T08:00:00.000Z",
+   "symbols": [
+    "SNTS"
+   ],
    "status": "new",
    "tries": 0
   }
