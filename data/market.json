@@ -1,124 +1,16 @@
 {
- "updatedAt": "2026-12-30T09:15:23.185Z",
+ "updatedAt": "2026-12-30T09:15:36.224Z",
  "sessionDate": "2026-12-30",
  "sessionTime": "09:01",
  "source": "brvm.org",
  "transactionsValue": 3784957697,
  "capitalisationActions": 19058076329828,
  "capitalisationBonds": 13909344432662,
- "advancing": 28,
- "declining": 12,
- "unchanged": 8,
- "totalVolume": 1583973,
- "gainers": [
-  {
-   "symbol": "PRSC",
-   "shortName": "Tractafric Motors CI",
-   "close": 3650,
-   "change": 7.04,
-   "volume": 160
-  },
-  {
-   "symbol": "CFAC",
-   "shortName": "CFAO Motors CI",
-   "close": 1260,
-   "change": 6.78,
-   "volume": 398
-  },
-  {
-   "symbol": "FTSC",
-   "shortName": "Filtisac CI",
-   "close": 1440,
-   "change": 6.67,
-   "volume": 321
-  },
-  {
-   "symbol": "SDSC",
-   "shortName": "Africa Global Logistics CI",
-   "close": 2725,
-   "change": 6.24,
-   "volume": 9074
-  },
-  {
-   "symbol": "NEIC",
-   "shortName": "NEI-CEDA CI",
-   "close": 1800,
-   "change": 5.88,
-   "volume": 1058
-  }
- ],
- "losers": [
-  {
-   "symbol": "UNLC",
-   "shortName": "Unilever CI",
-   "close": 41200,
-   "change": -7.42,
-   "volume": 10
-  },
-  {
-   "symbol": "CABC",
-   "shortName": "Sicable CI",
-   "close": 2400,
-   "change": -7.34,
-   "volume": 2143
-  },
-  {
-   "symbol": "LNBB",
-   "shortName": "Loterie Nationale du Bénin",
-   "close": 3520,
-   "change": -6.13,
-   "volume": 1769
-  },
-  {
-   "symbol": "ETIT",
-   "shortName": "Ecobank Transnational (ETI)",
-   "close": 49,
-   "change": -2,
-   "volume": 1395373
-  },
-  {
-   "symbol": "ABJC",
-   "shortName": "Servair Abidjan",
-   "close": 2700,
-   "change": -1.82,
-   "volume": 951
-  }
- ],
- "mostActive": [
-  {
-   "symbol": "SNTS",
-   "shortName": "Sonatel",
-   "close": 3995,
-   "change": 0.13,
-   "volume": 79620
-  },
-  {
-   "symbol": "SGBC",
-   "shortName": "Société Générale CI",
-   "close": 37135,
-   "change": 0.08,
-   "volume": 5981
-  },
-  {
-   "symbol": "BOAC",
-   "shortName": "BOA Côte d’Ivoire",
-   "close": 11100,
-   "change": 1.37,
-   "volume": 8977
-  },
-  {
-   "symbol": "ECOC",
-   "shortName": "Ecobank Côte d’Ivoire",
-   "close": 15000,
-   "change": 3.48,
-   "volume": 5986
-  },
-  {
-   "symbol": "STBC",
-   "shortName": "SITAB CI",
-   "close": 21000,
-   "change": 2.69,
-   "volume": 3651
-  }
- ]
+ "advancing": 0,
+ "declining": 0,
+ "unchanged": 48,
+ "totalVolume": 0,
+ "gainers": [],
+ "losers": [],
+ "mostActive": []
 }
