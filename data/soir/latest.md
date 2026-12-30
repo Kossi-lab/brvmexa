@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 30 décembre 2026
 
-> Script généré automatiquement le 2026-12-30 à 13:02 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,1 minutes (616 mots).
+> Script généré automatiquement le 2026-12-30 à 13:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (606 mots).
 
 ## 0:00 · Générique
 
@@ -11,24 +11,24 @@
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 30 décembre 2026.
 Au programme ce soir : une BRVM en repli, avec nettement plus de baisses que de hausses.
-BOA Sénégal signe la meilleure performance du jour.
+Vivo Energy CI signe la meilleure performance du jour.
 Et à la une : Orange Côte d’Ivoire : entre maîtrise des usages numériques et vigilance juridique.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 484 points, en baisse de 0,5 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,5 %, et le BRVM Prestige en baisse de 0,2 %.
-Sur l’ensemble de la séance, 8 actions ont progressé, 29 ont reculé et 11 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 482 points, en baisse de 0,9 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,9 %, et le BRVM Prestige en baisse de 0,6 %.
+Sur l’ensemble de la séance, 7 actions ont progressé, 34 ont reculé et 7 sont restées stables.
 Côté activité, environ 2,2 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 1,2 %, tandis que les Industriels ferme la marche, en baisse de 4,3 %.
+Du côté des secteurs, la Consommation discrétionnaire recule le plus, en baisse de 4,6 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, BOA Sénégal gagne 3,9 % à 7 900 francs CFA.
-Suivent Servair Abidjan, en hausse de 3,5 %, et TotalEnergies Marketing CI, en hausse de 2,5 %.
-En bas du tableau, NEI-CEDA CI cède 7,5 %, Erium CI 6,7 % et Africa Global Logistics CI 5,9 %.
-La valeur la plus échangée du jour est Sonatel, avec 166 213 titres, à 3 980 francs CFA, en baisse de 0,4 %.
+Dans le haut du tableau, Vivo Energy CI gagne 1,5 % à 1 980 francs CFA.
+Suivent BOA Sénégal, en hausse de 0,7 %, et NSIA Banque CI, en hausse de 0,6 %.
+En bas du tableau, SODECI cède 7,2 %, NEI-CEDA CI 7,2 % et CFAO Motors CI 7,1 %.
+La valeur la plus échangée du jour est Sonatel, avec 167 554 titres, à 3 960 francs CFA, en baisse de 0,9 %.
 
 ## 2:00 · L’actualité du jour
 
