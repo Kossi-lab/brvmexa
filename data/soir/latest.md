@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 30 décembre 2026
 
-> Script généré automatiquement le 2026-12-30 à 13:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,1 minutes (620 mots).
+> Script généré automatiquement le 2026-12-30 à 14:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,1 minutes (621 mots).
 
 ## 0:00 · Générique
 
@@ -17,18 +17,18 @@ Et à la une : Orange Côte d’Ivoire : entre maîtrise des usages numériques 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 482 points, en baisse de 0,9 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 0,9 %, et le BRVM Prestige en baisse de 0,6 %.
-Sur l’ensemble de la séance, 8 actions ont progressé, 35 ont reculé et 5 sont restées stables.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 480 points, en baisse de 1,3 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en baisse de 1,5 %, et le BRVM Prestige en baisse de 1,5 %.
+Sur l’ensemble de la séance, 9 actions ont progressé, 32 ont reculé et 7 sont restées stables.
 Côté activité, environ 2,5 milliards de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour l’Énergie, en hausse de 1,0 %, tandis que la Consommation discrétionnaire ferme la marche, en baisse de 3,3 %.
 
 ## 1:15 · Le palmarès
 
 Dans le haut du tableau, Loterie Nationale du Bénin gagne 6,0 % à 3 730 francs CFA.
-Suivent TotalEnergies Marketing CI, en hausse de 2,7 %, et BOA Sénégal, en hausse de 2,5 %.
-En bas du tableau, CFAO Motors CI cède 7,1 %, Erium CI 6,7 % et SETAO CI 5,7 %.
-La valeur la plus échangée du jour est Sonatel, avec 175 504 titres, à 3 970 francs CFA, en baisse de 0,6 %.
+Suivent Sicable CI, en hausse de 4,2 %, et TotalEnergies Marketing CI, en hausse de 2,7 %.
+En bas du tableau, CFAO Motors CI cède 7,1 %, Erium CI 6,7 % et Orange Côte d’Ivoire 4,3 %.
+La valeur la plus échangée du jour est Sonatel, avec 176 471 titres, à 3 985 francs CFA, en baisse de 0,3 %.
 
 ## 2:00 · L’actualité du jour
 
