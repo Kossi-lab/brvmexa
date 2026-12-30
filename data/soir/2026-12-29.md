@@ -1,7 +1,7 @@
 # BRVMexa Soir — mardi 29 décembre 2026
 
-> Script généré automatiquement le 2026-12-30 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (579 mots).
+> Script généré automatiquement le 2026-12-30 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (476 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mardi 29 décembre 2026.
 Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
 Tractafric Motors CI signe la meilleure performance du jour.
-Et à la une : Orange Côte d'Ivoire : 67 milliards FCFA de valeur ajoutée pour la BRVM.
+Et dans l’actualité : Cybersécurité bancaire : les pays émergents face à une vulnérabilité accrue.
 
 ## 0:30 · La séance
 
@@ -32,11 +32,7 @@ La valeur la plus échangée du jour est Sonatel, avec 79 620 titres, à 3 995 f
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : Orange Côte d'Ivoire : 67 milliards FCFA de valeur ajoutée pour la BRVM.
-Le titre Orange Côte d'Ivoire a marqué la séance du 29 décembre 2026 par une progression notable. Cette performance a dynamisé la capitalisation boursière globale de la place financière régionale.
-Cette appréciation du cours de l'action ne s'est pas limitée à une simple hausse de prix. Elle s'est traduite par une augmentation concrète de la capitalisation boursière de l'entreprise, qui s'est enrichie de 67 milliards FCFA en une seule journée de transactions.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
 Cybersécurité bancaire : les pays émergents face à une vulnérabilité accrue. Un rapport de la Banque mondiale alerte sur la faible protection numérique des banques dans les pays émergents, alors que les fraudes et les cyberattaques se multiplient à travers le monde.
 La BRVM poursuit sa progression avec une dynamique étendue à plusieurs secteurs. La Bourse régionale des valeurs mobilières confirme sa tendance haussière ce 29 décembre, portée par une participation accrue des titres cotés.
 
