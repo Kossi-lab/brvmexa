@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-30T14:45:25.271Z",
+ "updatedAt": "2026-12-30T14:48:59.421Z",
  "sessionDate": "2026-12-30",
- "sessionTime": "14:30",
+ "sessionTime": "14:45",
  "source": "brvm.org",
- "transactionsValue": 2755791144,
- "capitalisationActions": 19073927154370,
+ "transactionsValue": 3210612784,
+ "capitalisationActions": 19285719861770,
  "capitalisationBonds": 13890665708762,
- "advancing": 12,
- "declining": 23,
- "unchanged": 13,
- "totalVolume": 743827,
+ "advancing": 17,
+ "declining": 19,
+ "unchanged": 12,
+ "totalVolume": 846991,
  "gainers": [
   {
    "symbol": "PRSC",
@@ -26,35 +26,28 @@
    "volume": 150
   },
   {
-   "symbol": "CABC",
-   "shortName": "Sicable CI",
-   "close": 2500,
-   "change": 4.17,
-   "volume": 2185
+   "symbol": "BOAC",
+   "shortName": "BOA Côte d’Ivoire",
+   "close": 11540,
+   "change": 3.96,
+   "volume": 7520
   },
-  {
-   "symbol": "TTLC",
-   "shortName": "TotalEnergies Marketing CI",
-   "close": 2900,
-   "change": 3.39,
-   "volume": 4214
-  },
-  {
-   "symbol": "NEIC",
-   "shortName": "NEI-CEDA CI",
-   "close": 1850,
-   "change": 2.78,
-   "volume": 470
-  }
- ],
- "losers": [
   {
    "symbol": "BOABF",
    "shortName": "BOA Burkina Faso",
-   "close": 7030,
-   "change": -7.5,
-   "volume": 9980
+   "close": 7900,
+   "change": 3.95,
+   "volume": 11692
   },
+  {
+   "symbol": "ABJC",
+   "shortName": "Servair Abidjan",
+   "close": 2795,
+   "change": 3.52,
+   "volume": 517
+  }
+ ],
+ "losers": [
   {
    "symbol": "SIVC",
    "shortName": "Erium CI",
@@ -63,18 +56,11 @@
    "volume": 3148
   },
   {
-   "symbol": "ABJC",
-   "shortName": "Servair Abidjan",
-   "close": 2600,
-   "change": -3.7,
-   "volume": 485
-  },
-  {
-   "symbol": "BOAB",
-   "shortName": "BOA Bénin",
-   "close": 7800,
-   "change": -3.11,
-   "volume": 47533
+   "symbol": "CABC",
+   "shortName": "Sicable CI",
+   "close": 2300,
+   "change": -4.17,
+   "volume": 2507
   },
   {
    "symbol": "SCRC",
@@ -82,22 +68,36 @@
    "close": 1135,
    "change": -2.58,
    "volume": 7467
+  },
+  {
+   "symbol": "NTLC",
+   "shortName": "Nestlé CI",
+   "close": 11455,
+   "change": -1.88,
+   "volume": 616
+  },
+  {
+   "symbol": "BOAM",
+   "shortName": "BOA Mali",
+   "close": 5300,
+   "change": -1.85,
+   "volume": 10187
   }
  ],
  "mostActive": [
   {
    "symbol": "SNTS",
    "shortName": "Sonatel",
-   "close": 3985,
-   "change": -0.25,
-   "volume": 177465
+   "close": 4100,
+   "change": 2.63,
+   "volume": 275290
   },
   {
    "symbol": "BOAB",
    "shortName": "BOA Bénin",
-   "close": 7800,
-   "change": -3.11,
-   "volume": 47533
+   "close": 8100,
+   "change": 0.62,
+   "volume": 48253
   },
   {
    "symbol": "BBGC",
