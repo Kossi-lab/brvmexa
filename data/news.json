@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T16:15:34.110Z",
+ "updatedAt": "2026-12-30T16:30:33.378Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,36 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66635",
+   "title": "La BRVM termine en hausse ce 30 décembre portée par la performance de Sonatel",
+   "summary": "La Bourse régionale a clôturé la séance du 30 décembre en progression, soutenue par le poids boursier de Sonatel malgré un marché aux résultats mitigés.",
+   "body": [
+    "La séance du mercredi 30 décembre a été marquée par une dynamique positive pour les trois indices de référence de la BRVM. Le BRVM-Composite a progressé de 1,19 % pour atteindre 491,79 points, le BRVM-30 a gagné 1,38 % à 239,91 points, et le BRVM-Prestige a clôturé à 187,34 points, soit une hausse de 1,31 %. Cette embellie globale masque toutefois une certaine disparité, avec 19 titres en repli contre 17 en progression sur un total de 36 valeurs ayant varié.",
+    "L'opérateur Sonatel a joué un rôle moteur en contribuant à hauteur de 105 milliards FCFA à la capitalisation boursière totale. Le titre a également dominé les échanges avec 1,10 milliard FCFA de transactions, représentant 37,21 % du volume global de 2,96 milliards FCFA. Au classement des meilleures performances, Tractafric Motors CI arrive en tête (+6,85 % à 3 900 FCFA), devant la Loterie Nationale du Bénin (+5,97 %) et Bank of Africa CI (+3,96 %). À l'inverse, Erium CI a subi la plus forte baisse de la journée, reculant de 7,33 % à 1 390 FCFA."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66635",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-30T16:10:00Z",
+   "writtenAt": "2026-12-30T16:30:33.374Z",
+   "symbols": [
+    "BOAC",
+    "LNBB",
+    "PRSC",
+    "SIVC",
+    "SNTS"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-sonatel-propulse-les-indices-tractafric-motors-ci-conserve-le-top_66635",
+    "title": "BRVM : Sonatel propulse les indices, Tractafric Motors CI conserve le top"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66634",
@@ -3727,30 +3757,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cybersecurite-google-devoile-gemini-titanium-une-ia-puissante-reservee-aux-partenaires-et-entreprises_66448",
     "title": "Cybersécurité : Google dévoile Gemini Titanium, une IA puissante réservée aux partenaires et entreprises"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66446",
-   "title": "Le Togo officialise son adhésion au FEDA pour stimuler le financement des entreprises locales",
-   "summary": "Le gouvernement togolais a adopté un projet de loi pour ratifier l'accord de création du Fonds pour le développement des exportations en Afrique, visant à soutenir l'industrialisation et les exportations nationales.",
-   "body": [
-    "Lors du Conseil des ministres du 17 décembre 2026, le Togo a franchi une étape clé en autorisant la ratification de l'accord fondateur du Fonds pour le développement des exportations en Afrique (FEDA). Cette institution, portée par Afreximbank, a pour vocation d'accompagner les entreprises locales dans leur croissance, notamment par l'acquisition d'équipements, le renforcement des capacités de production et la transformation de matières premières destinées aux marchés extérieurs.",
-    "Ce mécanisme financier doit permettre aux opérateurs économiques togolais de mieux s'implanter sur les marchés africains et de favoriser l'exportation de produits à haute valeur ajoutée. Déjà adhérent depuis juin 2021, le Togo consolide ainsi son cadre juridique pour s'intégrer pleinement à cet outil panafricain. À terme, cette démarche ambitionne d'accélérer l'industrialisation du pays et de renforcer son attractivité en tant que hub commercial et logistique en Afrique de l'Ouest."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66446",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-18T11:52:00Z",
-   "writtenAt": "2026-12-18T12:15:35.859Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/togo-le-gouvernement-ratifie-laccord-de-creation-du-feda-pour-renforcer-le-financement-des-entreprises-et-les-exportations_66446",
-    "title": "Togo : Le gouvernement ratifie l’accord de création du FEDA pour renforcer le financement des entreprises et les exportations"
    },
    "rewritten": true
   }
