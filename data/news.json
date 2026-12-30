@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T11:16:06.022Z",
+ "updatedAt": "2026-12-30T11:30:32.589Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -1329,6 +1329,32 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZUtjYXhXV041LTR6dVZsNkFvNzVIUXFtWlBibk55VUdnOV9OcEVSQzY3N1EzMGlhbEVJRFdBaUdPZ3dXLUpSUWppRXZZT1JTU29NeVJibE5XQU9UMkdLTWMyNEhzdw?oc=5",
     "title": "Sogb Côte d'Ivoire (SOGC) — BRVM"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-1lr0nmy",
+   "title": "Actualité de l'émetteur Onatel Burkina Faso sur le marché de la BRVM",
+   "summary": "La rédaction fait le point sur la situation de la société Onatel Burkina Faso, cotée sur la Bourse régionale des valeurs mobilières, en cette fin d'année 2026.",
+   "body": [
+    "La société Onatel Burkina Faso, identifiée sous le mnémonique ONTBF, demeure une valeur suivie sur la Bourse régionale des valeurs mobilières (BRVM).",
+    "Ce rappel intervient en date du 24 décembre 2026, alors que les investisseurs continuent d'observer les activités des entreprises cotées au sein de l'espace financier régional."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-1lr0nmy",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "writtenAt": "2026-12-30T11:30:32.587Z",
+   "symbols": [
+    "ONTBF"
+   ],
+   "origin": {
+    "name": "Dabafinance",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tMVRXdFVBdDhJeEhBSUhIMjdZS2RaWXZtX2F3YUNaV0lJczZDRnVPa19OeE41Rm9BcjE2N0ZGc3FONVpfX1VTVzdJRkpMLVR1V0JFNUZtR3Q3czN1dVVaTlZRYTgtdDg?oc=5",
+    "title": "Onatel Burkina Faso (ONTBF) — BRVM"
    },
    "rewritten": true
   },
@@ -3725,32 +3751,6 @@
     "name": "Dabafinance",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yRVJ2dDZLUmxnWnhVYzlCaWloTE1iTjE3c1lpSjdIYUJTX2lEV0RGbTZ6aFZRT1dfMXhHdDFZd1diblFBMVMyaWdGb2lSWGFnNEV0TGhoOFFOQVBXVUFtclN6eGc1dw?oc=5",
     "title": "BICI Côte d'Ivoire (BICC) — BRVM"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-cs5w6o",
-   "title": "Actualité de la valeur Ecobank Transnational Inc sur le marché de la BRVM",
-   "summary": "La rédaction de BRVMexa fait le point sur la situation boursière de la société Ecobank Transnational Inc (ETIT) en ce 18 décembre 2026.",
-   "body": [
-    "Le titre Ecobank Transnational Inc, identifié sous le mnémonique ETIT, fait l'objet d'un suivi particulier sur la Bourse régionale des valeurs mobilières en ce vendredi 18 décembre 2026.",
-    "Les investisseurs et observateurs du marché financier régional peuvent désormais consulter les dernières données relatives à cette valeur bancaire pour affiner leur compréhension de son évolution sur la place boursière."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-cs5w6o",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "writtenAt": "2026-12-20T21:17:19.011Z",
-   "symbols": [
-    "ETIT"
-   ],
-   "origin": {
-    "name": "Dabafinance",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BalBJM2VTZWRpMEI5ZTJpRnFHTkJCXzhRQjFGZVhlY2lUcGFSbjhjbC1WUTB3ZWUwNDVhZ09CellTVnpUWk5lcGdTRmRWT2g1ejRucTBrSjFUMUtqMWlkY3ctc2x1QQ?oc=5",
-    "title": "Ecobank Transnational Inc (ETIT) — BRVM"
    },
    "rewritten": true
   }
