@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-31T16:00:34.526Z",
+ "updatedAt": "2026-12-31T16:15:38.142Z",
  "items": [
+  {
+   "id": "gn-w731oc",
+   "title": "BRVM : la Bourse régionale gagne 42 % en 2026 et pèse 31 milliards $",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaTRKdDlPbi1zdUd2eFVOMm9rdjhpbWtTdWZ2RWxzX3NUd25sdE1kbzNBYmRYZkM0UEw1b2xxT2I2YndxVmJpWmU0ZFZWVkx2UWVPVzBxaG11WUV6bGYxZmNOaktIVE0xMDh6TGw3WVUtUUV3RzRZaHotTHBEbGtEdEpjaW5OeXRCbmxhWXowZlJZZ3h1V3NKMDF3?oc=5",
+   "image": null,
+   "source": "Africa News Agency",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-31T16:01:16.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66648",
    "title": "BRVM : Le Composite repasse les 500 points, Coris Bank BF et BOA Niger brillent pour l'ultime séance de 2026",
@@ -4280,20 +4294,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-ozv1wb",
-   "title": "Afrique de l'Ouest: La Bourse régionale des valeurs mobilières lance BRVM Academy",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zRGdJanJ5S3A0Q19qNEZOd1VQaFJ0VGNtY2RRZmlxQldEN3EzT1ozUkdQQk5kdWg0TWVQOFZhSkFpOW0wVENPbk1iQW1MUFZ2RE5lYjFYMHNHZEpfNUhr?oc=5",
-   "image": null,
-   "source": "allAfrica.fr",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
