@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-31T19:45:29.863Z",
+ "updatedAt": "2026-12-31T20:00:33.827Z",
  "items": [
+  {
+   "id": "gn-dyyc8y",
+   "title": "La BRVM en 2026 : un bond de 44,93 % et un record d’échanges",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQUdXeU9DN09TVDZCZmVKTVh0UHE3TFBQN05uUEk1ZmpETlhKNzNqS241ZkllSDZtejVfcnpfOUxnLTRVb3d3RHVDanZ5QkdLYnJscE1xTm1XLTE0ZjE0MXdTcWdXaVBnVmlRb3ZZLXYzRF85OEF0amZxMTd0clgtQi1XMXJkLVY2aGxVWTRBRk1vdmFiRkE?oc=5",
+   "image": null,
+   "source": "APAnews - Agence de Presse Africaine",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-31T19:19:44.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66651",
    "title": "Changement d’échelle pour la BRVM en 2026 : Un bond de 44,93% et un record historique d’échanges",
@@ -4282,20 +4296,6 @@
    "symbols": [],
    "status": "new",
    "tries": 0
-  },
-  {
-   "id": "sika-66238",
-   "title": "Bénin : Le budget de l’État 2027 arrêté à 4 757 milliards FCFA, en hausse de 15 %",
-   "summary": "Le Bénin disposera d'un budget de 4 757 milliards FCFA en 2027, contre 4 148,4 milliards FCFA dans la loi de finances r...",
-   "url": "https://www.sikafinance.com/marches/benin-le-budget-de-letat-2027-arrete-a-4-757-milliards-fcfa-en-hausse-de-15-_66238",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-09T09:26:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
   }
  ]
 }
