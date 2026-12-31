@@ -1,6 +1,6 @@
 # BRVMexa Soir — jeudi 31 décembre 2026
 
-> Script généré automatiquement le 2026-12-31 à 11:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> Script généré automatiquement le 2026-12-31 à 11:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
 > **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (568 mots).
 
 ## 0:00 · Générique
@@ -20,7 +20,7 @@ Commençons par le marché.
 L’indice BRVM Composite, qui regroupe toutes les actions, termine à 492 points, en hausse de 1,2 %.
 Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 1,4 %, et le BRVM Prestige en hausse de 1,3 %.
 Sur l’ensemble de la séance, 17 actions ont progressé, 19 ont reculé et 12 sont restées stables.
-Côté activité, environ 3,2 milliards de francs CFA ont été échangés aujourd’hui.
+Côté activité, environ 1,3 milliards de francs CFA ont été échangés aujourd’hui.
 Du côté des secteurs, meilleur score pour les Télécommunications, en hausse de 2,0 %, tandis que la Consommation de base ferme la marche, en baisse de 0,8 %.
 
 ## 1:15 · Le palmarès
