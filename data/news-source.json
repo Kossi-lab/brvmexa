@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T03:45:29.440Z",
+ "updatedAt": "2026-12-31T04:00:32.248Z",
  "items": [
   {
    "id": "gn-wlw5cj",
@@ -849,22 +849,6 @@
    "premium": false,
    "publishedAt": "2026-12-24T08:05:26.000Z",
    "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1nvghjw",
-   "title": "Banque Internationale pour l'Industrie et le Commerce (BICB) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5TGpETHI1RGo5cDNEbTFVMzRDcUNiUGllY0RPejZuajhrMHZDWWNIbDhlQzhHdUlFZ09aRWg4UWota05fTXBWc1U2YkNvNnhuRVk4Y0ItTnRNZTVRUzF0TXZpdjEyQQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "BICB"
-   ],
    "status": "done",
    "tries": 1
   },
@@ -1913,7 +1897,7 @@
    "source": "Africtelegraph",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-19T08:00:00.000Z",
+   "publishedAt": "2026-12-19T05:07:44.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4292,6 +4276,20 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-09T08:00:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-1imgxj",
+   "title": "UEMOA : la BRVM lance une académie de formation",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlJYLVlWWHVZS2s1bm5lRTFGLXNKb3Vfbmhiem14blY5RGEwODhkZE1hS1R5b255aEo2OVZnOXFPY08tVUtwc0JwVl90c09sWEh1YVlVNTlHei1SZWJxMWEwa0x5UHNUSUx0QTJjdUhNZ25rR09hbDV5bW9qWldrbHRkOTFHTzJPM0E?oc=5",
+   "image": null,
+   "source": "APAnews - Agence de Presse Africaine",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-08T08:00:00.000Z",
    "symbols": [],
    "status": "new",
    "tries": 0
