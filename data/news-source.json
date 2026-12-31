@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T01:00:33.494Z",
+ "updatedAt": "2026-12-31T01:15:27.598Z",
  "items": [
   {
    "id": "gn-wlw5cj",
@@ -853,22 +853,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1fn8wkf",
-   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "STAC"
-   ],
-   "status": "skip",
-   "tries": 1
-  },
-  {
    "id": "gn-1nvghjw",
    "title": "Banque Internationale pour l'Industrie et le Commerce (BICB) — BRVM",
    "summary": null,
@@ -882,6 +866,22 @@
     "BICB"
    ],
    "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1fn8wkf",
+   "title": "Setao Côte d'Ivoire (STAC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TYV9XSEVDd0FKeFl0dHgxNm85ell2S1FiTkRQS0d5N1FQOTBoMEllZGljMFVjR0tUV0NVUlozLTFfR1RuaFM0dWo4c1dhdVZ5OU5UUXVRWVVQZEM4RldJRXNBeV9JQQ?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "symbols": [
+    "STAC"
+   ],
+   "status": "skip",
    "tries": 1
   },
   {
