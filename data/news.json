@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T18:00:30.657Z",
+ "updatedAt": "2026-12-31T18:15:30.862Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,34 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66651",
+   "title": "Performance historique pour la BRVM en 2026 avec un bond de 44,93% de son indice phare",
+   "summary": "Pour son 30e anniversaire, la Bourse régionale a enregistré des résultats records en 2026, portés par une dynamique de croissance généralisée et une activité boursière sans précédent.",
+   "body": [
+    "L'année 2026 marque un tournant majeur pour la Bourse Régionale des Valeurs Mobilières (BRVM). L'indice BRVM Composite a clôturé l'exercice sur une progression annuelle de 44,93 %, atteignant 501,11 points. Cette performance, la sixième consécutive, constitue un record sur les quinze dernières années. Cette dynamique a été largement partagée, six des sept indices sectoriels terminant l'année dans le vert, avec une mention spéciale pour les Services publics (+72,82 %) et les Télécommunications (+55,21 %).",
+    "Sur le plan financier, la capitalisation globale du marché a franchi la barre des 33 500 milliards de FCFA, en hausse de 35,44 %. L'activité a également atteint des sommets, avec un volume de transactions s'élevant à 779,48 milliards de FCFA, dépassant ainsi le précédent record de 2021. Parallèlement, la cote s'est enrichie avec l'arrivée de Bridge Bank Group CI, portant à 48 le nombre de sociétés cotées, tandis que le marché obligataire a vu l'admission de 56 nouvelles lignes.",
+    "L'année a aussi été marquée par des avancées stratégiques, notamment le lancement de la plateforme éducative BRVM Academy et la signature du Pacte de l'Épargne Africaine avec les bourses de Casablanca et du Rwanda. Tournée vers l'avenir, la place boursière prépare activement l'introduction en bourse de Coris Bank International Côte d'Ivoire et Bénin pour 2027, tout en poursuivant ses projets de développement sur les produits dérivés et les fonds indiciels."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66651",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-31T18:00:00Z",
+   "writtenAt": "2026-12-31T18:15:30.859Z",
+   "symbols": [
+    "BBGC",
+    "CBIBF"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/changement-dechelle-pour-la-brvm-en-2026-un-bond-de-44-93-et-un-record-historique-dechanges_66651",
+    "title": "Changement d’échelle pour la BRVM en 2026 : Un bond de 44,93% et un record historique d’échanges"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66650",
@@ -3732,30 +3760,6 @@
     "name": "Finances News Hebdo",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa25BTFVxWHpKMFR4VEh0WnlnYUFhaFdtTU80YzZ2d2lUWmJNNnI0T2h1VG1WWkJ5RVhVVWFFNmVFOXZqQnAwMG5ROEtOWjdOZmxKd2RqTW5TVmJRZ2UtZy1mWWt3MWJuQ1RaZnBIR2NWX0dKX2s2U0hpREFKVk9vc3A1Z0Z6OGNfRDY2NVR5MHVCSXhIVmp4d0RlMXV4emVxS3A2bVAzc2EzZzdvOGdwdw?oc=5",
     "title": "Marchés financiers : Casablanca, Abidjan et Kigali lancent l’initiative « African Markets 30 »"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66459",
-   "title": "S&P Global renforce son empreinte sur le marché africain avec le rachat d'Agusto & Co",
-   "summary": "Le géant américain S&P Global a finalisé le 14 décembre l'acquisition d'une participation majoritaire dans l'agence de notation panafricaine Agusto & Co, présente au Nigeria, au Kenya, au Rwanda et au Ghana.",
-   "body": [
-    "Cette opération stratégique permet à S&P Global de s'implanter durablement sur le continent en s'appuyant sur l'expertise trentenaire d'Agusto & Co. En échange, l'agence africaine, qui a réalisé plus de 4 000 notations depuis sa création, profitera des outils analytiques et du rayonnement mondial de la branche S&P Global Ratings. Cette collaboration vise à accroître la transparence des marchés financiers locaux et à mieux outiller les investisseurs face aux risques de crédit.",
-    "Bien qu'intégrée au réseau de S&P Global, Agusto & Co conservera son autonomie opérationnelle et continuera d'appliquer ses propres méthodologies de notation. L'agence, qui accompagne une clientèle variée allant des institutions financières aux émetteurs souverains, entend ainsi renforcer ses capacités d'analyse, notamment dans le domaine de la finance durable. Les détails financiers de ce rapprochement n'ont pas été communiqués par les parties prenantes."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66459",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-18T17:14:00Z",
-   "writtenAt": "2026-12-18T17:30:32.890Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/notation-financiere-sp-global-finalise-le-rachat-du-nigerian-agusto-co_66459",
-    "title": "Notation Financière : S&P Global finalise le rachat du nigérian Agusto & Co"
    },
    "rewritten": true
   }

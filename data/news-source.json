@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-31T18:00:30.655Z",
+ "updatedAt": "2026-12-31T18:15:30.859Z",
  "items": [
+  {
+   "id": "sika-66651",
+   "title": "Changement d’échelle pour la BRVM en 2026 : Un bond de 44,93% et un record historique d’échanges",
+   "summary": "En 2026, année du 30e anniversaire de sa création, la BRVM franchit de nouveaux paliers de performance, de valori...",
+   "url": "https://www.sikafinance.com/marches/changement-dechelle-pour-la-brvm-en-2026-un-bond-de-44-93-et-un-record-historique-dechanges_66651",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-31T18:00:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66650",
    "title": "\" Un SIBeau Noël \" : La Société Ivoirienne de Banque sème un peu de magie et beaucoup d’amour auprès des enfants malades",
@@ -26,7 +40,7 @@
    "source": "Financial Afrik",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-31T16:54:34.000Z",
+   "publishedAt": "2026-12-31T16:57:33.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4279,20 +4293,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-09T09:26:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-g6m24u",
-   "title": "BRVM Academy : La bourse s'ouvre à tous",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vRlFTeE9pOV9NTm02dVdQRWtRQ3dWUzlXOGZ4bFFoTGZ0ZHlaaXN4U2lLU2NLMGlNcjBtMVRPY0h3R01GTEVHRS1IUmVwaXBlZ0I3ZWpoVmZVMV9t?oc=5",
-   "image": null,
-   "source": "Medi1 News",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
