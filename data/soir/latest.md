@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 31 décembre 2026
 
-> Script généré automatiquement le 2026-12-31 à 16:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (585 mots).
+> Script généré automatiquement le 2026-12-31 à 16:59 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (574 mots).
 
 ## 0:00 · Générique
 
@@ -38,8 +38,8 @@ L'action Bank of Africa Burkina Faso a marqué les esprits en 2026 en voyant sa 
 Lors de la dernière séance de l'année, l'action a confirmé cette tendance haussière en progressant de 3,95 %, pour s'établir à 7 900 FCFA. Cette clôture vient couronner une ascension fulgurante observée tout au long des douze derniers mois sur le marché financier régional.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Clôture annuelle dynamique pour la Bourse régionale des valeurs mobilières. La BRVM conclut l'exercice 2026 sur une note très positive, enregistrant une progression annuelle marquée de ses indices.
 Énergie et numérique : Endeavor Energy et Cybastion s'allient pour les datacenters en Afrique. Endeavor Energy et Cybastion ont conclu un accord pour concevoir des solutions énergétiques adaptées aux futurs centres de données africains.
-Le Sénégal renforce sa présence sur la BRVM avec 338,2 milliards FCFA d'emprunts. L'État du Sénégal a procédé à la cotation de nouveaux titres de créance sur le marché financier régional, pour un montant total de 338,2 milliards FCFA.
 
 ## 3:15 · Le mot de la fin
 
