@@ -1,6 +1,23 @@
 {
- "updatedAt": "2026-12-31T15:30:26.255Z",
+ "updatedAt": "2026-12-31T15:45:27.582Z",
  "items": [
+  {
+   "id": "sika-66648",
+   "title": "BRVM : Le Composite repasse les 500 points, Coris Bank BF et BOA Niger brillent pour l'ultime séance de 2026",
+   "summary": "La dernière séance de cotation de l'année s'est achevée sur une note résolument positive à la BRVM, au terme d'une jour...",
+   "url": "https://www.sikafinance.com/marches/brvm-le-composite-repasse-les-500-points-coris-bank-bf-et-boa-niger-brillent-pour-l-ultime-seance-de-2026_66648",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-31T15:35:00Z",
+   "symbols": [
+    "BOAN",
+    "CBIBF"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "sika-66636",
    "title": "Endeavor Energy et Cybastion s'associent pour alimenter en électricité les datacenters africains",
@@ -4271,20 +4288,6 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zRGdJanJ5S3A0Q19qNEZOd1VQaFJ0VGNtY2RRZmlxQldEN3EzT1ozUkdQQk5kdWg0TWVQOFZhSkFpOW0wVENPbk1iQW1MUFZ2RE5lYjFYMHNHZEpfNUhr?oc=5",
    "image": null,
    "source": "allAfrica.fr",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T08:00:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
-  },
-  {
-   "id": "gn-q2ksb3",
-   "title": "UEMOA : La Bourse régionale lance BRVM Academy, une plateforme dédiée à l’éducation financière et aux métiers des marchés de capitaux",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFhUNFJXcnBkcFJ0VzBEVkMzTjhyNEdmTUVabmQtMkpzSkU0T3ctS3RQQjJkbi1SQmhNNmhUZGt5TGFzdjMxSFJKakIxbmVvNGJ5QnlfbzdrVGZGM0p5QzZnbXM3Sm00aFUxX0s3T3I4Ul84VWV3eVc3S0s5T2Z1RV9PZGFKMmpwTDNJVmsxTmFhYmc?oc=5",
-   "image": null,
-   "source": "leFaso.net - L'actualité au Burkina Faso",
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-09T08:00:00.000Z",

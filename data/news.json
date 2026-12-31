@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T15:30:26.257Z",
+ "updatedAt": "2026-12-31T15:45:27.585Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,35 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66648",
+   "title": "La BRVM clôture l'année 2026 en hausse avec un Composite au-dessus des 500 points",
+   "summary": "La Bourse régionale a terminé l'année sur une note positive lors d'une séance écourtée, marquée par une progression généralisée des indices et une forte dynamique des valeurs bancaires.",
+   "body": [
+    "Pour la dernière séance de l'année 2026, arrêtée à midi, les indices de la BRVM ont affiché une orientation haussière. Le BRVM-Composite a franchi le seuil symbolique des 500 points, terminant à 501,11 points (+1,90 %). Le BRVM-30 et le BRVM-Prestige ont également progressé, respectivement de 1,99 % et 1,73 %. Au total, 21 titres ont enregistré une hausse, contre 11 replis.",
+    "Coris Bank International Burkina Faso (+7,49 %) et Bank of Africa Niger (+7,45 %) ont dominé les performances, suivies par Solibra Côte d'Ivoire. À l'inverse, CIE a subi le recul le plus marqué avec une baisse de 6,59 %. Le volume global des échanges a atteint 1,55 milliard FCFA, porté principalement par Sonatel Sénégal, qui a concentré 21,82 % des transactions de cette demi-journée."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66648",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-31T15:35:00Z",
+   "writtenAt": "2026-12-31T15:45:27.582Z",
+   "symbols": [
+    "BOAN",
+    "CBIBF",
+    "SLBC",
+    "SNTS"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/brvm-le-composite-repasse-les-500-points-coris-bank-bf-et-boa-niger-brillent-pour-l-ultime-seance-de-2026_66648",
+    "title": "BRVM : Le Composite repasse les 500 points, Coris Bank BF et BOA Niger brillent pour l'ultime séance de 2026"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66636",
@@ -3734,30 +3763,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/brvm-sonatel-en-premiere-ligne-d-un-rebond-etroit-sur-la-cote_66454",
     "title": "BRVM : Sonatel en première ligne d'un rebond étroit sur la cote"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1esrzub",
-   "title": "La BRVM célèbre trente ans d'existence sous le signe des réformes en Côte d'Ivoire",
-   "summary": "À l'occasion du trentième anniversaire de la Bourse régionale des valeurs mobilières, le ministre ivoirien Adama Coulibaly a souligné le chemin parcouru et l'importance des réformes futures.",
-   "body": [
-    "Le 18 décembre 2026, la place boursière régionale a marqué trois décennies d'activité. Adama Coulibaly, ministre ivoirien, a profité de cette commémoration pour mettre en avant les avancées significatives réalisées par l'institution depuis sa création.",
-    "Le responsable a également insisté sur la nécessité de poursuivre les réformes structurelles. Ces évolutions sont jugées essentielles pour renforcer la dynamique de la Bourse régionale des valeurs mobilières dans les années à venir."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1esrzub",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T15:21:00.000Z",
-   "writtenAt": "2026-12-18T16:45:37.473Z",
-   "symbols": [],
-   "origin": {
-    "name": "Koaci",
-    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPbXRxbm9HV3pfbnYtWlBrTjFPS2ZEUVllQy1QMGJfTVVTeUk5cElVX3hhUDJPcS1nSkxjQU13VEhSNXQyQU0zQXM4bUw2WlliM2JaODJOTlJyTHhHd0x2MGJZZ25qczZKckNzVVMxWm45ZW1pMEd4TjJSTzI0Z19ta2pfNlVBOHAxUG5zUWhTTHc0N3laRE1JdU0yU05VNlpQR1pNOUZfVEcyMG51cEhEU3hBeDltcm9UQ2ZEa1Jpc1Z1Z0RlUm5sZF9KZGtsV2NQSUU4UVZOYWhsX00zbGhZX0M3NXR3SEZfTlY2LTVKd3ZRd25YdFBPNVNZdTFSTWxncXFONlM0U3VZUHlZUE8tSFE1aw?oc=5",
-    "title": "Côte d'Ivoire : Anniversaire de la BRVM, Adama Coulibaly salue trois décennies de progrès et mise sur les réformes"
    },
    "rewritten": true
   }
