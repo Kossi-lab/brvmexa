@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T08:30:31.690Z",
+ "updatedAt": "2026-12-31T08:45:27.165Z",
  "items": [
   {
    "id": "sika-66636",
@@ -25,20 +25,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-31T04:46:56.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-22px9t",
-   "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
-   "image": null,
-   "source": "L'economiste du faso",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-31T00:30:50.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -940,22 +926,6 @@
     "SOGC"
    ],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-mfpk6q",
-   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "SGBC"
-   ],
-   "status": "skip",
    "tries": 1
   },
   {
@@ -1955,7 +1925,7 @@
    "source": "Africtelegraph",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-19T08:00:00.000Z",
+   "publishedAt": "2026-12-19T05:07:44.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -2748,6 +2718,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-16T12:12:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-22px9t",
+   "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
+   "image": null,
+   "source": "L'economiste du faso",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-16T11:59:13.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4295,6 +4279,20 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-ozv1wb",
+   "title": "Afrique de l'Ouest: La Bourse régionale des valeurs mobilières lance BRVM Academy",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zRGdJanJ5S3A0Q19qNEZOd1VQaFJ0VGNtY2RRZmlxQldEN3EzT1ozUkdQQk5kdWg0TWVQOFZhSkFpOW0wVENPbk1iQW1MUFZ2RE5lYjFYMHNHZEpfNUhr?oc=5",
+   "image": null,
+   "source": "allAfrica.fr",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T08:00:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   }
  ]
 }
