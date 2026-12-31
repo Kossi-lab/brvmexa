@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T19:30:44.288Z",
+ "updatedAt": "2026-12-31T19:45:29.863Z",
  "items": [
   {
    "id": "sika-66651",
@@ -3912,34 +3912,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1dl726g",
-   "title": "Développement du marché financier régional : La Brvm annonce de nouveaux chantiers",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEs5TC1DRDZLdEZXZmlDNDZqdE5hTDVlZURqTzFsdi1pWXI0Um9uNzRadjJIV0F5RTlwQW1ydXVXeVZGTnJqZ2JITHF4V3JFRFBSOEFjZVRCc0xGenNCd2o4cnlVY2pJMWI4Mk5yXy05cFNxSmFnWERhYjkxZHAwWUdzOEhrbGhIR0dmdTQxT0owa0FsOGh2TE9PTE9zZ2VsMTRwdGw5Yw?oc=5",
-   "image": null,
-   "source": "LeQuotidien.sn",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-10T11:22:05.000Z",
-   "symbols": [],
-   "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "gn-8gckbh",
-   "title": "BRVM Niger : Une participation limitée au marché boursier, des sociétés qui rechignent à se faire coter",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTHBNaGsxaU9CZnAtazBUOVF2X1FUZTFtRTF1VVdzeFZoQmhWMTFrYVMxLVd4ZDB6c0FVNWtZTk9MdE50V2RhNkEzZkJTZDd5bmNqS1dBX1FGWndXUktNZWZkMzlMb2lveTNnVE44aVFSU190ZEJrVWhzaXNTMEp1TDJEZmlkUnIyaE9CTUxoczU5SExrM0tEWDBHdXFNbDQ4VjdUYVlmTlk4eUc3TmwyLWV4NWZyVms?oc=5",
-   "image": null,
-   "source": "Agence Nigérienne de Presse",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-10T11:04:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "sika-66269",
    "title": "Côte d’Ivoire : Le mobile money capte jusqu’à 78% des transferts des migrants, mais la consommation absorbe tout",
    "summary": "En Côte d'Ivoire, l'infrastructure de base de la solidarité économique des ménages est le mobile money. L'Enquête...",
@@ -4060,6 +4032,34 @@
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaFpUeVZDQmJVbzhWY3Y4NWRZOVdRRE9haTBScDJoM2lPdVIzTFFEUzdaZXBqNkZkczVJZHRSYVMzblhFd1ZhaEdjVzExRUFSdF9QZlFVUVBDejREWUpId3dWamUtSFFZU1RZV3F6NTRYUnVXem9QZm9IbVN1NGNfT3M5ZUNaWmNpbklWOVA0SjV3OXpNenF5Qm04NktPY1pYR19TbEtOOERpbTE1REo4OWNFa2VLY1I0ODc2TWxIWlowZlBqQTNLYkJnM2VaQnhocVNPNl9UTldsRkFVMm55ZGhPU2dGQQ?oc=5",
    "image": null,
    "source": "Le Sahel.org",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T08:00:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1dl726g",
+   "title": "Développement du marché financier régional : La Brvm annonce de nouveaux chantiers",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEs5TC1DRDZLdEZXZmlDNDZqdE5hTDVlZURqTzFsdi1pWXI0Um9uNzRadjJIV0F5RTlwQW1ydXVXeVZGTnJqZ2JITHF4V3JFRFBSOEFjZVRCc0xGenNCd2o4cnlVY2pJMWI4Mk5yXy05cFNxSmFnWERhYjkxZHAwWUdzOEhrbGhIR0dmdTQxT0owa0FsOGh2TE9PTE9zZ2VsMTRwdGw5Yw?oc=5",
+   "image": null,
+   "source": "LeQuotidien.sn",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-10T08:00:00.000Z",
+   "symbols": [],
+   "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "gn-8gckbh",
+   "title": "BRVM Niger : Une participation limitée au marché boursier, des sociétés qui rechignent à se faire coter",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTHBNaGsxaU9CZnAtazBUOVF2X1FUZTFtRTF1VVdzeFZoQmhWMTFrYVMxLVd4ZDB6c0FVNWtZTk9MdE50V2RhNkEzZkJTZDd5bmNqS1dBX1FGWndXUktNZWZkMzlMb2lveTNnVE44aVFSU190ZEJrVWhzaXNTMEp1TDJEZmlkUnIyaE9CTUxoczU5SExrM0tEWDBHdXFNbDQ4VjdUYVlmTlk4eUc3TmwyLWV4NWZyVms?oc=5",
+   "image": null,
+   "source": "Agence Nigérienne de Presse",
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-10T08:00:00.000Z",
