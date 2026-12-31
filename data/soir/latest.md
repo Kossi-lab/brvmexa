@@ -1,7 +1,7 @@
-# BRVMexa Soir — mercredi 30 décembre 2026
+# BRVMexa Soir — jeudi 31 décembre 2026
 
-> Script généré automatiquement le 2026-12-31 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (593 mots).
+> Script généré automatiquement le 2026-12-31 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (463 mots).
 
 ## 0:00 · Générique
 
@@ -9,10 +9,10 @@
 
 ## 0:10 · Les titres
 
-Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le mercredi 30 décembre 2026.
+Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 31 décembre 2026.
 Au programme ce soir : une BRVM en hausse.
 Tractafric Motors CI signe la meilleure performance du jour.
-Et à la une : Orange Côte d’Ivoire : entre maîtrise des usages numériques et vigilance juridique.
+Et dans l’actualité : Énergie et numérique : Endeavor Energy et Cybastion s'allient pour les datacenters en Afrique.
 
 ## 0:30 · La séance
 
@@ -32,17 +32,13 @@ La valeur la plus échangée du jour est Sonatel, avec 275 290 titres, à 4 100 
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : Orange Côte d’Ivoire : entre maîtrise des usages numériques et vigilance juridique.
-Face à la hausse des consommations de données, Orange Côte d’Ivoire guide ses abonnés vers une gestion optimisée de leur connexion. L'opérateur rappelle également l'importance d'un comportement responsable sur les plateformes numériques pour protéger son image de marque.
-Parmi les solutions techniques suggérées, l'opérateur encourage le recours systématique au Wi-Fi pour les tâches gourmandes en bande passante, telles que les mises à jour logicielles ou le téléchargement de fichiers volumineux. L'activation du mode « économie de données » et la désactivation de la lecture automatique des vidéos sont également présentées comme des leviers efficaces pour mieux maîtriser sa consommation au quotidien.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
 Énergie et numérique : Endeavor Energy et Cybastion s'allient pour les datacenters en Afrique. Endeavor Energy et Cybastion ont conclu un accord pour concevoir des solutions énergétiques adaptées aux futurs centres de données africains.
 Le Sénégal renforce sa présence sur la BRVM avec 338,2 milliards FCFA d'emprunts. L'État du Sénégal a procédé à la cotation de nouveaux titres de créance sur le marché financier régional, pour un montant total de 338,2 milliards FCFA.
 
 ## 3:15 · Le mot de la fin
 
-Le mot du jour : « introduction en bourse ». C’est le moment où une société met pour la première fois ses actions en vente au public, avant leur cotation. C’est une occasion de devenir actionnaire, mais le cours peut ensuite monter comme baisser.
+Le mot du jour : « obligation ». C’est un prêt que vous accordez à un État ou à une entreprise, en échange d’intérêts. Le risque et le rendement sont en général plus faibles que ceux d’une action, mais pas nuls.
 
 ## 3:35 · BRVMexa, partout avec vous
 
