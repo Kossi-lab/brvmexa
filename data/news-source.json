@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T09:45:25.206Z",
+ "updatedAt": "2026-12-31T10:00:43.317Z",
  "items": [
   {
    "id": "sika-66636",
@@ -25,20 +25,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-31T04:46:56.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-22px9t",
-   "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
-   "image": null,
-   "source": "L'economiste du faso",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-31T00:30:50.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -1931,20 +1917,6 @@
    "tries": 1
   },
   {
-   "id": "gn-1jp9z54",
-   "title": "BRVM : trois décennies plus tard, un marché régional encore étroit",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkRoN1RMY2RkZ0x6YWdoeEc5S2w4VHhVclN4VkQwMGpYdnk1S0VGcUpaMnpldHRPWFhKaURMYWJqQk1BWGV0VGUtX0gtS0M3RTFCSU1lQ1A1R25MbzA3T1ZhRTVMbkdUTElFemJQd1kzYzNZejhtU2xpNHBaUmpoN0VXekoyR1VJM1VUMVo3dnRSR2N5V3lGcHBIdEc?oc=5",
-   "image": null,
-   "source": "Africtelegraph",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-19T08:00:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-1vubw1w",
    "title": "Abidjan: un pacte entre trois bourses pour orienter l’épargne africaine vers l’industrialisation",
    "summary": null,
@@ -1953,7 +1925,21 @@
    "source": "Le360 Afrique",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-19T00:05:00.000Z",
+   "publishedAt": "2026-12-19T08:00:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-1jp9z54",
+   "title": "BRVM : trois décennies plus tard, un marché régional encore étroit",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkRoN1RMY2RkZ0x6YWdoeEc5S2w4VHhVclN4VkQwMGpYdnk1S0VGcUpaMnpldHRPWFhKaURMYWJqQk1BWGV0VGUtX0gtS0M3RTFCSU1lQ1A1R25MbzA3T1ZhRTVMbkdUTElFemJQd1kzYzNZejhtU2xpNHBaUmpoN0VXekoyR1VJM1VUMVo3dnRSR2N5V3lGcHBIdEc?oc=5",
+   "image": null,
+   "source": "Africtelegraph",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-19T05:07:44.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -2732,6 +2718,20 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-16T12:12:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-22px9t",
+   "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
+   "image": null,
+   "source": "L'economiste du faso",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-16T11:59:13.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
