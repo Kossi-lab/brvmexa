@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 31 décembre 2026
 
-> Script généré automatiquement le 2026-12-31 à 11:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (564 mots).
+> Script généré automatiquement le 2026-12-31 à 12:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (585 mots).
 
 ## 0:00 · Générique
 
@@ -10,25 +10,26 @@
 ## 0:10 · Les titres
 
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 31 décembre 2026.
-Au programme ce soir : une BRVM quasiment stable.
-Solibra CI signe la meilleure performance du jour.
+Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
+Coris Bank International signe la meilleure performance du jour.
 Et à la une : BOA Burkina Faso : une ascension boursière historique à la BRVM en 2026.
 
 ## 0:30 · La séance
 
 Commençons par le marché.
-L’indice BRVM Composite, qui regroupe toutes les actions, termine à 493 points, en hausse de 0,2 %.
-Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 0,2 %, et le BRVM Prestige en hausse de 0,7 %.
-Sur l’ensemble de la séance, 14 actions ont progressé, 20 ont reculé et 14 sont restées stables.
-Côté activité, environ 1,3 milliards de francs CFA ont été échangés aujourd’hui.
-Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 1,7 %, tandis que l’Énergie ferme la marche, en baisse de 1,0 %.
+L’indice BRVM Composite, qui regroupe toutes les actions, termine à 501 points, en hausse de 1,9 %.
+Le BRVM 30, l’indice des trente valeurs les plus actives, est en hausse de 2,0 %, et le BRVM Prestige en hausse de 1,7 %.
+Sur l’ensemble de la séance, 21 actions ont progressé, 11 ont reculé et 16 sont restées stables.
+Côté activité, environ 2,0 milliards de francs CFA ont été échangés aujourd’hui.
+Du côté des secteurs, meilleur score pour la Consommation de base, en hausse de 2,9 %, tandis que les Services publics ferme la marche, en baisse de 4,0 %.
 
 ## 1:15 · Le palmarès
 
-Dans le haut du tableau, Solibra CI gagne 6,1 % à 39 800 francs CFA.
-Suivent Ecobank Côte d’Ivoire, en hausse de 5,8 %, et Filtisac CI, en hausse de 3,8 %.
-En bas du tableau, Erium CI cède 6,8 %, Coris Bank International 5,0 % et Uniwax CI 4,2 %.
-La valeur la plus échangée du jour est Sonatel, avec 35 141 titres, à 4 000 francs CFA, en baisse de 2,4 %.
+Dans le haut du tableau, Coris Bank International gagne 7,5 % à 29 560 francs CFA.
+Suivent BOA Niger, en hausse de 7,5 %, et Solibra CI, en hausse de 6,7 %.
+En bas du tableau, CIE Côte d’Ivoire cède 6,6 %, Servair Abidjan 3,4 % et BOA Côte d’Ivoire 3,0 %.
+La valeur la plus échangée du jour est Sonatel, avec 82 594 titres, à 4 100 francs CFA, stable.
+À noter aussi : Coris Bank International, très échangée, progresse de 7,5 %.
 
 ## 2:00 · L’actualité du jour
 
