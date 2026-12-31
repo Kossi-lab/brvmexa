@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T04:45:30.686Z",
+ "updatedAt": "2026-12-31T05:00:33.650Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-10ypigy",
+   "title": "Le Sénégal renforce sa présence sur la BRVM avec 338,2 milliards FCFA d'emprunts",
+   "summary": "L'État du Sénégal a procédé à la cotation de nouveaux titres de créance sur le marché financier régional, pour un montant total de 338,2 milliards FCFA.",
+   "body": [
+    "Le marché financier régional de l'UEMOA enregistre une opération significative avec l'admission à la cote de la Bourse Régionale des Valeurs Mobilières (BRVM) d'emprunts émis par le Sénégal. Cette opération porte sur une valeur globale de 338,2 milliards FCFA.",
+    "Cet enregistrement officiel permet désormais à ces titres de dette publique d'être négociés sur le marché boursier. Cette initiative souligne le recours continu des États membres aux mécanismes de financement offerts par la place boursière régionale."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-10ypigy",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-31T04:46:56.000Z",
+   "writtenAt": "2026-12-31T05:00:33.647Z",
+   "symbols": [],
+   "origin": {
+    "name": "Socialnetlink",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdE1GeHd6UF9zYko5RlN3UFZpMGZaWVR4VzFMZVVNTkxvV1ZCMTFyOHZsTlVCVVNxS3JFVlltNnFzQlNDSDdUV2RoMERTSmk3ZHl5Ml92c2hmUXZjSE5hQVR5bm5TczkxdzZNY3NVd0llWnBPZVFVZTZfV1lDakt3ZDRPbG5uaXVQRGtwWjc0OUFrY1kzOHc?oc=5",
+    "title": "BRVM : 338,2 milliards FCFA d’emprunts du Sénégal cotés"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-1ycurrw",
@@ -3734,30 +3758,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/cote-divoire-gna-ci-et-kaydan-technology-sallient-pour-developper-lassurance-contre-les-cyberrisques_66452",
     "title": "Côte d’Ivoire : GNA-CI et Kaydan Technology s’allient pour développer l’assurance contre les cyberrisques"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-1nb65zs",
-   "title": "L'équipe du professeur Koffi Sodokin distinguée pour ses travaux de recherche par la BRVM",
-   "summary": "À l'occasion de son trentième anniversaire, la Bourse régionale des valeurs mobilières a décerné un prix de recherche à l'équipe dirigée par le professeur Koffi Sodokin.",
-   "body": [
-    "Dans le cadre des célébrations marquant les trois décennies d'existence de la Bourse régionale des valeurs mobilières (BRVM), une distinction a été remise pour récompenser l'excellence académique.",
-    "Le prix de la recherche a été attribué à l'équipe menée par le professeur Koffi Sodokin, une reconnaissance qui s'inscrit dans les festivités organisées le 18 décembre 2026 à Abidjan."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-1nb65zs",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T14:19:29.000Z",
-   "writtenAt": "2026-12-18T14:30:33.140Z",
-   "symbols": [],
-   "origin": {
-    "name": "Le Nouveau Reporter",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVm9yZGNscjNZNkh0UV9fcmcxaGFXTXhJVkNBUUZjMlFQVU81WjNmTzFvdHlsRU50NFRMTFY0YkpnZFBlcEU2NWMtVjBQOHlSLS03YUZyNGM1Y181LVhiVXdpSU5STUNyMklMcnZpU2xTd2NIQkpCdWhIMHBMN1JRNWlPOTdiV18tQ3Vza2wxdy00OTRSMTJEM2MtZXJtUHVCYmdacjRZSmI1MDFHcGtlT0dQUjBrNnNH?oc=5",
-    "title": "Abidjan / 30 ans de la BRVM : l’équipe du Pr Koffi Sodokin remporte le prix de la recherche"
    },
    "rewritten": true
   }
