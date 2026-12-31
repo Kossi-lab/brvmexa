@@ -1,7 +1,7 @@
 # BRVMexa Soir — mercredi 30 décembre 2026
 
-> Script généré automatiquement le 2026-12-31 à 05:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (598 mots).
+> Script généré automatiquement le 2026-12-31 à 05:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 4,0 minutes (593 mots).
 
 ## 0:00 · Générique
 
@@ -37,8 +37,8 @@ Face à la hausse des consommations de données, Orange Côte d’Ivoire guide s
 Parmi les solutions techniques suggérées, l'opérateur encourage le recours systématique au Wi-Fi pour les tâches gourmandes en bande passante, telles que les mises à jour logicielles ou le téléchargement de fichiers volumineux. L'activation du mode « économie de données » et la désactivation de la lecture automatique des vidéos sont également présentées comme des leviers efficaces pour mieux maîtriser sa consommation au quotidien.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+Énergie et numérique : Endeavor Energy et Cybastion s'allient pour les datacenters en Afrique. Endeavor Energy et Cybastion ont conclu un accord pour concevoir des solutions énergétiques adaptées aux futurs centres de données africains.
 Le Sénégal renforce sa présence sur la BRVM avec 338,2 milliards FCFA d'emprunts. L'État du Sénégal a procédé à la cotation de nouveaux titres de créance sur le marché financier régional, pour un montant total de 338,2 milliards FCFA.
-Performance boursière remarquable pour Bank of Africa Burkina Faso en 2026. L'action de Bank of Africa Burkina Faso a enregistré une progression spectaculaire au cours de l'année 2026, voyant sa valeur plus que doubler sur le marché financier régional.
 
 ## 3:15 · Le mot de la fin
 

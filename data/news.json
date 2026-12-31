@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T05:00:33.650Z",
+ "updatedAt": "2026-12-31T05:15:29.375Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66636",
+   "title": "Énergie et numérique : Endeavor Energy et Cybastion s'allient pour les datacenters en Afrique",
+   "summary": "Endeavor Energy et Cybastion ont conclu un accord pour concevoir des solutions énergétiques adaptées aux futurs centres de données africains.",
+   "body": [
+    "Le 2 décembre dernier à Washington, Endeavor Energy et Cybastion ont officialisé un protocole d'accord visant à sécuriser l'alimentation électrique des infrastructures numériques sur le continent africain. Cette collaboration, annoncée lors d'une table ronde organisée par la Chambre de commerce américaine, prévoit une coopération étroite pour identifier et financer des solutions énergétiques fiables, indispensables au fonctionnement des datacenters que Cybastion projette de bâtir.",
+    "Ce partenariat réunit l'expertise d'Endeavor Energy, qui a déjà mobilisé 1,4 milliard de dollars pour 450 MW de capacité électrique, et le savoir-faire de Cybastion dans la cybersécurité et les infrastructures numériques. Face à la croissance des besoins en services cloud et en intelligence artificielle, les deux entités entendent répondre au défi de l'approvisionnement électrique continu, crucial pour le développement des centres de données au Gabon, en Côte d'Ivoire et au Liberia."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66636",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-31T05:08:00Z",
+   "writtenAt": "2026-12-31T05:15:29.372Z",
+   "symbols": [],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/endeavor-energy-et-cybastion-s-associent-pour-alimenter-en-electricite-les-datacenters-africains_66636",
+    "title": "Endeavor Energy et Cybastion s'associent pour alimenter en électricité les datacenters africains"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-10ypigy",
@@ -3734,30 +3758,6 @@
     "name": "Koaci",
     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPbXRxbm9HV3pfbnYtWlBrTjFPS2ZEUVllQy1QMGJfTVVTeUk5cElVX3hhUDJPcS1nSkxjQU13VEhSNXQyQU0zQXM4bUw2WlliM2JaODJOTlJyTHhHd0x2MGJZZ25qczZKckNzVVMxWm45ZW1pMEd4TjJSTzI0Z19ta2pfNlVBOHAxUG5zUWhTTHc0N3laRE1JdU0yU05VNlpQR1pNOUZfVEcyMG51cEhEU3hBeDltcm9UQ2ZEa1Jpc1Z1Z0RlUm5sZF9KZGtsV2NQSUU4UVZOYWhsX00zbGhZX0M3NXR3SEZfTlY2LTVKd3ZRd25YdFBPNVNZdTFSTWxncXFONlM0U3VZUHlZUE8tSFE1aw?oc=5",
     "title": "Côte d'Ivoire : Anniversaire de la BRVM, Adama Coulibaly salue trois décennies de progrès et mise sur les réformes"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66452",
-   "title": "Cybersécurité : GNA-CI et Kaydan Technology s'associent pour protéger les entreprises ivoiriennes",
-   "summary": "La compagnie d'assurances GNA-CI et l'expert en cybersécurité Kaydan Technology ont signé un partenariat pour coupler l'audit des systèmes d'information à la souscription d'assurances contre les cyberrisques.",
-   "body": [
-    "Signé le 16 décembre, cet accord de deux ans, renouvelable, instaure une collaboration stratégique entre Romuald Kouassi, directeur général de GNA-CI, et Didier Kla, à la tête de Kaydan Technology. Le dispositif repose sur une évaluation préalable des vulnérabilités informatiques des entreprises par Kaydan Technology, titulaire de l'agrément PASSI de l'ANSSI, avant toute proposition de couverture par l'assureur.",
-    "Ce partenariat vise à mieux anticiper les menaces numériques tout en proposant des solutions financières, telles que l'offre « Cyber Edge » de GNA-CI. Si les deux entités collaborent, elles conservent une stricte indépendance : l'audit technique ne garantit pas l'obtention d'une assurance, la compagnie restant seule décisionnaire des conditions de couverture, dans le respect des réglementations sur la protection des données personnelles."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66452",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-18T14:51:00Z",
-   "writtenAt": "2026-12-18T15:00:35.945Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/cote-divoire-gna-ci-et-kaydan-technology-sallient-pour-developper-lassurance-contre-les-cyberrisques_66452",
-    "title": "Côte d’Ivoire : GNA-CI et Kaydan Technology s’allient pour développer l’assurance contre les cyberrisques"
    },
    "rewritten": true
   }
