@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 31 décembre 2026
 
-> Script généré automatiquement le 2026-12-31 à 09:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,1 minutes (463 mots).
+> Script généré automatiquement le 2026-12-31 à 09:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (568 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 31 décembre 2026.
 Au programme ce soir : une BRVM en hausse.
 Tractafric Motors CI signe la meilleure performance du jour.
-Et dans l’actualité : Énergie et numérique : Endeavor Energy et Cybastion s'allient pour les datacenters en Afrique.
+Et à la une : BOA Burkina Faso : une ascension boursière historique à la BRVM en 2026.
 
 ## 0:30 · La séance
 
@@ -32,7 +32,11 @@ La valeur la plus échangée du jour est Sonatel, avec 275 290 titres, à 4 100 
 
 ## 2:00 · L’actualité du jour
 
-Dans l’actualité du jour :
+Notre sujet principal ce soir : BOA Burkina Faso : une ascension boursière historique à la BRVM en 2026.
+L'action Bank of Africa Burkina Faso a marqué les esprits en 2026 en voyant sa valeur plus que doubler. Une performance exceptionnelle qui clôture l'année sur une note très positive pour l'établissement bancaire.
+Lors de la dernière séance de l'année, l'action a confirmé cette tendance haussière en progressant de 3,95 %, pour s'établir à 7 900 FCFA. Cette clôture vient couronner une ascension fulgurante observée tout au long des douze derniers mois sur le marché financier régional.
+Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
+En bref :
 Énergie et numérique : Endeavor Energy et Cybastion s'allient pour les datacenters en Afrique. Endeavor Energy et Cybastion ont conclu un accord pour concevoir des solutions énergétiques adaptées aux futurs centres de données africains.
 Le Sénégal renforce sa présence sur la BRVM avec 338,2 milliards FCFA d'emprunts. L'État du Sénégal a procédé à la cotation de nouveaux titres de créance sur le marché financier régional, pour un montant total de 338,2 milliards FCFA.
 
