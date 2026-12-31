@@ -1,7 +1,7 @@
 # BRVMexa Soir — jeudi 31 décembre 2026
 
-> Script généré automatiquement le 2026-12-31 à 17:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,8 minutes (574 mots).
+> Script généré automatiquement le 2026-12-31 à 18:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (586 mots).
 
 ## 0:00 · Générique
 
@@ -38,8 +38,8 @@ L'action Bank of Africa Burkina Faso a marqué les esprits en 2026 en voyant sa 
 Lors de la dernière séance de l'année, l'action a confirmé cette tendance haussière en progressant de 3,95 %, pour s'établir à 7 900 FCFA. Cette clôture vient couronner une ascension fulgurante observée tout au long des douze derniers mois sur le marché financier régional.
 Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
 En bref :
+La Société Ivoirienne de Banque réitère son engagement solidaire auprès des enfants malades. Dans le cadre de son programme « Un SIBeau Noël », la Société Ivoirienne de Banque a apporté son soutien aux enfants hospitalisés au CHU de Treichville et à l'Institut de Cardiologie d'Abidjan.
 Clôture annuelle dynamique pour la Bourse régionale des valeurs mobilières. La BRVM conclut l'exercice 2026 sur une note très positive, enregistrant une progression annuelle marquée de ses indices.
-Énergie et numérique : Endeavor Energy et Cybastion s'allient pour les datacenters en Afrique. Endeavor Energy et Cybastion ont conclu un accord pour concevoir des solutions énergétiques adaptées aux futurs centres de données africains.
 
 ## 3:15 · Le mot de la fin
 

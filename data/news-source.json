@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-31T17:45:19.632Z",
+ "updatedAt": "2026-12-31T18:00:30.655Z",
  "items": [
+  {
+   "id": "sika-66650",
+   "title": "\" Un SIBeau Noël \" : La Société Ivoirienne de Banque sème un peu de magie et beaucoup d’amour auprès des enfants malades",
+   "summary": "À Noël, les plus beaux moments sont souvent ceux que l'on partage. Fidèle à son engagement sociétal, la Soc...",
+   "url": "https://www.sikafinance.com/marches/-un-sibeau-no%C3%ABl--la-societe-ivoirienne-de-banque-seme-un-peu-de-magie-et-beaucoup-damour-aupres-des-enfants-malades_66650",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-31T17:23:00Z",
+   "symbols": [
+    "SIBC"
+   ],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-17m0267",
    "title": "La BRVM termine l’année sur une hausse de 44,93 %",
@@ -4274,20 +4290,6 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vRlFTeE9pOV9NTm02dVdQRWtRQ3dWUzlXOGZ4bFFoTGZ0ZHlaaXN4U2lLU2NLMGlNcjBtMVRPY0h3R01GTEVHRS1IUmVwaXBlZ0I3ZWpoVmZVMV9t?oc=5",
    "image": null,
    "source": "Medi1 News",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T08:00:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-qr6kk9",
-   "title": "UEMOA : Lancement de BRVM Academy, nouvelle plateforme dédiée à l'éducation fina",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPOHZwSEdNblJZOGoyTEg0OEVkTy1Bd29WNEN5UFU0NEJxdWdkaXB1SlJlR0tlZ0ZTQUM5V1J2RjV5RzdaZXRhamJxdWprUjRZVUhLVEhBY0UwN0hsX0I5bGVVTGthd09QRlR2cUc3U0NHZmZZRml3d0JEby12dWFLVGZ1Ym5jX0tTTHdRcE5oSjVTRC1aOGZpeGRmODZjUmQ1WHUxVXBsNXRvcjBOSVg2Z3dwSkdwV0Uxald2dDY4NGhKa2FrdkVlTnJwQk9hekdRV2xnRC1ZdzJpWGFiandBOW1LSnR2a0NmZnFzX2RKZWl2ZmlXb2hvT19SaTNmb19fQzJoVHVqQmZQS2M?oc=5",
-   "image": null,
-   "source": "Sika Finance",
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-09T08:00:00.000Z",

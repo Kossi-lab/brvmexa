@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T17:45:19.634Z",
+ "updatedAt": "2026-12-31T18:00:30.657Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,32 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "sika-66650",
+   "title": "La Société Ivoirienne de Banque réitère son engagement solidaire auprès des enfants malades",
+   "summary": "Dans le cadre de son programme « Un SIBeau Noël », la Société Ivoirienne de Banque a apporté son soutien aux enfants hospitalisés au CHU de Treichville et à l'Institut de Cardiologie d'Abidjan.",
+   "body": [
+    "Le 22 décembre 2026, la Société Ivoirienne de Banque (SIB) a organisé l'opération « Un SIBeau Noël » au profit des jeunes patients de l'Unité de Néphrologie Pédiatrique du CHU de Treichville et de la Fondation de l'Institut de Cardiologie d'Abidjan (FICA). Cette initiative annuelle vise à offrir un moment de réconfort aux familles durant la période des fêtes.",
+    "Cet engagement s'inscrit dans une démarche de responsabilité sociétale durable. Au-delà des festivités, le soutien de la banque a permis en 2026 la prise en charge chirurgicale de 15 enfants au sein du service de cardiopédiatrie. La SIB, filiale du groupe Attijariwafa bank, emploie plus de 1 000 collaborateurs et a été distinguée cette année par les prix de « Meilleure innovation en banque de détail » et « Meilleure banque commerciale » en Côte d'Ivoire."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#sika-66650",
+   "image": null,
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2026-12-31T17:23:00Z",
+   "writtenAt": "2026-12-31T18:00:30.654Z",
+   "symbols": [
+    "SIBC"
+   ],
+   "origin": {
+    "name": "Sika Finance",
+    "url": "https://www.sikafinance.com/marches/-un-sibeau-no%C3%ABl--la-societe-ivoirienne-de-banque-seme-un-peu-de-magie-et-beaucoup-damour-aupres-des-enfants-malades_66650",
+    "title": "\" Un SIBeau Noël \" : La Société Ivoirienne de Banque sème un peu de magie et beaucoup d’amour auprès des enfants malades"
+   },
+   "rewritten": true
   },
   {
    "id": "gn-17m0267",
@@ -3730,31 +3756,6 @@
     "name": "Sika Finance",
     "url": "https://www.sikafinance.com/marches/notation-financiere-sp-global-finalise-le-rachat-du-nigerian-agusto-co_66459",
     "title": "Notation Financière : S&P Global finalise le rachat du nigérian Agusto & Co"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66456",
-   "title": "Alerte du ministère de l'Urbanisme face à une fraude foncière sur les réseaux sociaux",
-   "summary": "Le ministère ivoirien de l'Urbanisme met en garde contre une page Facebook usurpant son identité pour proposer de fausses ventes de terrains.",
-   "body": [
-    "Le ministère de l'Urbanisme, du Logement et du Cadre de vie a identifié un compte Facebook frauduleux utilisant son logo et son nom. Cette page incite les internautes à souscrire à des offres de parcelles résidentielles et commerciales à Abidjan, Yamoussoukro, Abengourou, Bouaké et Korhogo, en s'appuyant sur de faux documents administratifs et des références inventées.",
-    "Les autorités précisent que ces propositions, qui utilisent des sites web et des comptes bancaires non affiliés à l'Agence de gestion foncière, sont totalement fictives. Le ministère exhorte la population à la plus grande vigilance et demande de ne procéder à aucun versement financier, rappelant que toute transaction immobilière doit être vérifiée auprès des canaux officiels.",
-    "Cette mise en garde intervient dans un climat marqué par une recrudescence des litiges fonciers. La justice traite actuellement un dossier impliquant la société Ivoire Challenge Corporation SARL, accusée d'avoir collecté environ 320,7 millions FCFA auprès d'une soixantaine de victimes pour des terrains dont elle ne possédait pas les droits."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66456",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-18T17:01:00Z",
-   "writtenAt": "2026-12-18T17:15:35.447Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/arnaque-fonciere-en-cote-d-ivoire-le-ministere-de-l-urbanisme-alerte-sur-une-fausse-page-facebook_66456",
-    "title": "Arnaque foncière en Côte d'Ivoire : Le ministère de l'Urbanisme alerte sur une fausse page Facebook"
    },
    "rewritten": true
   }
