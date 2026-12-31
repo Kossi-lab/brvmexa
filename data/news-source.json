@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T08:45:27.165Z",
+ "updatedAt": "2026-12-31T09:00:32.421Z",
  "items": [
   {
    "id": "sika-66636",
@@ -25,6 +25,20 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-31T04:46:56.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-22px9t",
+   "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
+   "image": null,
+   "source": "L'economiste du faso",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-31T00:30:50.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -1925,7 +1939,7 @@
    "source": "Africtelegraph",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-19T05:07:44.000Z",
+   "publishedAt": "2026-12-19T08:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -2718,20 +2732,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-16T12:12:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-22px9t",
-   "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
-   "image": null,
-   "source": "L'economiste du faso",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-16T11:59:13.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
