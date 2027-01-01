@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T10:00:27.355Z",
+ "updatedAt": "2027-01-01T10:15:25.411Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -308,6 +308,30 @@
     "name": "Socialnetlink",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdE1GeHd6UF9zYko5RlN3UFZpMGZaWVR4VzFMZVVNTkxvV1ZCMTFyOHZsTlVCVVNxS3JFVlltNnFzQlNDSDdUV2RoMERTSmk3ZHl5Ml92c2hmUXZjSE5hQVR5bm5TczkxdzZNY3NVd0llWnBPZVFVZTZfV1lDakt3ZDRPbG5uaXVQRGtwWjc0OUFrY1kzOHc?oc=5",
     "title": "BRVM : 338,2 milliards FCFA d’emprunts du Sénégal cotés"
+   },
+   "rewritten": true
+  },
+  {
+   "id": "gn-22px9t",
+   "title": "La Bourse régionale des valeurs mobilières célèbre son trentenaire",
+   "summary": "L'institution boursière célèbre trois décennies d'engagement au service de l'économie régionale.",
+   "body": [
+    "La Bourse régionale des valeurs mobilières (BRVM) marque un tournant important de son histoire en célébrant ses trente années d'existence.",
+    "Depuis sa création, l'institution financière poursuit sa mission d'accompagnement pour le développement et la prospérité de l'économie à l'échelle régionale."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-22px9t",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-31T00:30:50.000Z",
+   "writtenAt": "2027-01-01T10:15:25.409Z",
+   "symbols": [],
+   "origin": {
+    "name": "L'economiste du faso",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
+    "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère"
    },
    "rewritten": true
   },
@@ -3735,30 +3759,6 @@
    "origin": {
     "name": "Boursenews.ma",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSHUxMUhWbFpVOTJZSVRmbjhNdmdqZll5Szl4VkUwa1huUEZ5S0VDZTFDTGIwRWpsdU1yLWI2QWRFRndTdzlHWmkzYkRrV0kwbjhkZno0Wk9aN1JfUHAyR2gtcjFBQURncGV0X2pXdFM3MTF5YTJnb01ERThTcGdnYXF1VG9tcWJkVGdhUVNlU195eFNE?oc=5",
-    "title": "La Bourse de Casablanca, la BRVM et la Bourse du Rwanda ouvrent la voie aux cotations simultanées"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "gn-uymiqt",
-   "title": "Vers une intégration boursière entre Casablanca, la BRVM et le Rwanda",
-   "summary": "Les places boursières de Casablanca, de la zone UEMOA et du Rwanda s'associent pour faciliter les cotations simultanées sur leurs marchés respectifs.",
-   "body": [
-    "Un nouveau cap est franchi dans la coopération financière africaine. La Bourse de Casablanca, la BRVM et la Bourse du Rwanda ont officiellement annoncé, ce 18 décembre 2026, leur intention de permettre des cotations croisées entre leurs plateformes d'échange.",
-    "Cette initiative vise à harmoniser les mécanismes de cotation pour offrir davantage d'opportunités aux entreprises et aux investisseurs. Ce rapprochement stratégique entre ces trois places boursières marque une étape importante pour le développement des marchés de capitaux sur le continent."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#gn-uymiqt",
-   "image": null,
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T17:50:21.000Z",
-   "writtenAt": "2026-12-18T18:45:33.061Z",
-   "symbols": [],
-   "origin": {
-    "name": "Boursenews.ma",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONkloODZrWV9VTkFCd2d2YXNGNFVBSlZ2d1V1NG40SDM4MnpZVmRLWUl2bFRRQ053VTdaVWNMUHZFai1QeXo3TDBaNjRnVFN1UGhQU1lUZDZkWGx4XzBNRXllYUxLNF9zekRpQ3FtNE5tRU5FNkpWcHZKcHlPQVZ5b0ROWUJha1dpMmpzb2lucw?oc=5",
     "title": "La Bourse de Casablanca, la BRVM et la Bourse du Rwanda ouvrent la voie aux cotations simultanées"
    },
    "rewritten": true
