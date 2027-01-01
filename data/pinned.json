@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "pin-lemag-n3",
+   "title": "📌 LE MAG BRVMexa N°3 · Octobre – Décembre 2026 est disponible : téléchargez-le",
+   "summary": "Notre premier trimestriel, 48 pages : le grand portrait d’Edoh Kossi Amenounvé, le bilan 2026 (+44,9 %), la SGI Togo, les 30 ans de la BRVM, les plans de David pour 2027 et la cote complète. Touchez pour télécharger le PDF.",
+   "url": "https://www.brvmexa.com/le-mag/",
+   "image": "https://www.brvmexa.com/le-mag/pin-n3.webp",
+   "source": "⭐ BRVMexa · Épinglé",
+   "category": "Le Mag",
+   "premium": false,
+   "publishedAt": "2027-01-01T14:30:00Z",
+   "symbols": [
+    "N°3",
+    "PDF",
+    "48 PAGES"
+   ],
+   "cta": "Télécharger Le Mag",
+   "until": "2027-03-31T00:00:00Z"
+  },
+  {
    "id": "pin-analyse-annonces",
    "title": "📌 Une annonce tombe ? Mesurez son impact sur le cours",
    "summary": "Résultats, dividendes, levées de fonds : sur la page Analyse de brvmexa.com, suivez la réaction du marché à chaque annonce, avec le graphique, les volumes, les ratios clés et l'avis de David pour chaque action. Touchez pour ouvrir l'analyse.",
@@ -17,23 +35,6 @@
    ],
    "cta": "Voir la réaction du marché",
    "until": "2027-02-15T00:00:00Z"
-  },
-  {
-   "id": "pin-lemag-n2",
-   "title": "📌 LE MAG BRVMexa N°2 - Novembre est disponible : téléchargez-le gratuitement",
-   "summary": "Novembre rouge à la BRVM (−14,7 %), Coris lève 62,7 milliards en 2 h 30, le cahier technique de David sur Sonatel, Orange CI et Coris… 24 pages offertes. Touchez pour télécharger le PDF.",
-   "url": "https://www.brvmexa.com/le-mag/",
-   "image": "https://www.brvmexa.com/le-mag/pin-n2.webp",
-   "source": "⭐ BRVMexa · Épinglé",
-   "category": "Le Mag",
-   "premium": false,
-   "publishedAt": "2026-12-03T16:00:00Z",
-   "symbols": [
-    "GRATUIT",
-    "PDF",
-    "24 PAGES"
-   ],
-   "until": "2027-01-10T00:00:00Z"
   }
  ]
 }
