@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T14:45:23.142Z",
+ "updatedAt": "2027-01-01T15:00:39.060Z",
  "items": [
   {
    "id": "gn-mfpk6q",
@@ -13,6 +13,22 @@
    "publishedAt": "2027-01-01T11:23:24.000Z",
    "symbols": [
     "SGBC"
+   ],
+   "status": "skip",
+   "tries": 1
+  },
+  {
+   "id": "gn-1d6gxfo",
+   "title": "Sonatel Senegal (SNTS) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzMnU4X1I1ZTVDM2NYdzRvR21KYzZ3SGREQ0pWdEhiLVdMZlpNRlhWMkFnU2FNNXpjbi1yYTdtbkdua1lQWklwWlZEa2xpMGtXLXlaUTNSR2JSOGZCRzY0VmpRTkppdw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2027-01-01T11:02:19.000Z",
+   "symbols": [
+    "SNTS"
    ],
    "status": "skip",
    "tries": 1
@@ -4284,20 +4300,6 @@
    "symbols": [],
    "status": "skip",
    "tries": 2
-  },
-  {
-   "id": "sika-66245",
-   "title": "Raffinage : Après le Nigeria et le Kenya, Dangote projette sa 3e grande raffinerie africaine en Égypte",
-   "summary": "Le groupe nigérian Dangote Industries accélère ses ambitions dans l'industrie pétrolière africaine. Après le Nigeria et...",
-   "url": "https://www.sikafinance.com/marches/raffinage-apres-le-nigeria-et-le-kenya-dangote-projette-sa-3e-grande-raffinerie-africaine-en-egypte_66245",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": true,
-   "publishedAt": "2026-12-09T11:22:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
   }
  ]
 }
