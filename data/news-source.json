@@ -1,6 +1,22 @@
 {
- "updatedAt": "2027-01-01T14:30:22.566Z",
+ "updatedAt": "2027-01-01T14:45:23.142Z",
  "items": [
+  {
+   "id": "gn-mfpk6q",
+   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2027-01-01T11:23:24.000Z",
+   "symbols": [
+    "SGBC"
+   ],
+   "status": "skip",
+   "tries": 1
+  },
   {
    "id": "gn-7knr84",
    "title": "BRVM : une progression record de 44,93 % en 2026, de nouvelles ambitions affichées pour 2027",
@@ -1547,6 +1563,20 @@
    "tries": 1
   },
   {
+   "id": "gn-1tzn5ro",
+   "title": "Afrique économie - Pour ses 30 ans, la Bourse ouest-africaine veut s'ouvrir davantage au privé",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaC1GcVBkTHhWQkFzS0Q1Z3J2SjFLMUZjZzJ5T2QyaGJDMG1ERHV5QWhpWFZJZ3NwajJ2T2dFQ1Z4NkVwTkdKeUZDZWFvbjQ4VjVibHdLc1hrM0d4VklCd1pmeWZsYTZiNHltN1BxYm1kS2xydndLc3F3WGZ3WkJlU1Jnd1hlOWw3NzJzTVFvTENzUi1BaWNNM1pORnZOclZ0OUpDSUlpUjk3dEgxTHpuUU1DT2p4aEhGT1FlR2tyX0NHN2VQelVFQkh1VE5CQ3BZelJWRC1Zdno?oc=5",
+   "image": null,
+   "source": "RFI",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-22T08:00:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "gn-zshjzt",
    "title": "BRVM, Casablanca et Kigali scellent le « Pacte de l’épargne africaine » pour ouvrir les marchés aux entreprises",
    "summary": null,
@@ -1556,20 +1586,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-22T06:39:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1tzn5ro",
-   "title": "Afrique économie - Pour ses 30 ans, la Bourse ouest-africaine veut s'ouvrir davantage au privé",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaC1GcVBkTHhWQkFzS0Q1Z3J2SjFLMUZjZzJ5T2QyaGJDMG1ERHV5QWhpWFZJZ3NwajJ2T2dFQ1Z4NkVwTkdKeUZDZWFvbjQ4VjVibHdLc1hrM0d4VklCd1pmeWZsYTZiNHltN1BxYm1kS2xydndLc3F3WGZ3WkJlU1Jnd1hlOWw3NzJzTVFvTENzUi1BaWNNM1pORnZOclZ0OUpDSUlpUjk3dEgxTHpuUU1DT2p4aEhGT1FlR2tyX0NHN2VQelVFQkh1VE5CQ3BZelJWRC1Zdno?oc=5",
-   "image": null,
-   "source": "RFI",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-21T23:00:00.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4282,20 +4298,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-eshbpp",
-   "title": "Point Marché : 7 actions affichent des mouvements notables sur la BRVM et la NGX",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TVDgyRjRST2FOSUtvSmZFbS1NZFZuNFlVaHhlQ3RLcFFTNlhQZEExR0NKUHI4cUhPeXp6NTRGSFBGLUt6STJCZkNSWE5sT3FyNU1OWlg5eEdUdURIam4xaE1RQ0xLMVBOdVJTMHdEVGQwV2VWZy1BR01Uc3M?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T10:10:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
