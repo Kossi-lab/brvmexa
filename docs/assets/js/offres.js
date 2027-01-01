@@ -14,7 +14,7 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href*="payer=1"]');
     if (!a || !window.BxMember || !window.BxMember.buy) return;
-    var m = /offre=(m1|m3|m6|m12)/.exec(a.getAttribute('href'));
+    var m = /offre=(m12|m6|m3|m1)(?![0-9])/.exec(a.getAttribute('href'));
     if (!m) return;
     e.preventDefault();
     window.BxMember.buy(m[1], a);
