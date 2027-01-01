@@ -1,6 +1,20 @@
 {
- "updatedAt": "2027-01-01T06:30:30.051Z",
+ "updatedAt": "2027-01-01T06:45:21.966Z",
  "items": [
+  {
+   "id": "gn-7knr84",
+   "title": "BRVM : une progression record de 44,93 % en 2026, de nouvelles ambitions affichées pour 2027",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeGxMMTFsMHZIZVR6NURuSk1vX1NRcUpXNEcyaVhWbThaZHRWNUJjMVR6eW9VWkhnYjJTZHJJbXVUQUZWcFN4enZGR2FZdm9GT1BHeERGTXV6Y1JVR2VMdGtmcURmUGZMbm1CcEs5ZmdyY2MyWXhMOVBFaTlLVEhvTDY3bnJTWElvUURiYU8xR1RoMko3ZkdibXlwM0ZxRG80RzRQUGt6WDRDZmF1dkViVVdCWmZFOVRXUHRacnJUMjhvNUU?oc=5",
+   "image": null,
+   "source": "Pressecotedivoire",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2027-01-01T06:36:52.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-wlw5cj",
    "title": "Coris Bank International (CBIBF) — BRVM",
@@ -4279,20 +4293,6 @@
    "category": "Marchés",
    "premium": false,
    "publishedAt": "2026-12-09T10:39:00Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "sika-66240",
-   "title": "UEMOA : Lancement de BRVM Academy, nouvelle plateforme dédiée à l'éducation financière et à la formation aux métiers des marchés de capitaux",
-   "summary": "La Bourse Régionale des Valeurs Mobilières (BRVM) a procédé ce 8 décembre 2026, au lancement officiel de BRVM Academy, ...",
-   "url": "https://www.sikafinance.com/marches/uemoa-lancement-de-brvm-academy-nouvelle-plateforme-dediee-a-l-education-financiere-et-a-la-formation-aux-metiers-des-marches-de-capitaux_66240",
-   "image": null,
-   "source": "Sika Finance",
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-09T10:15:00Z",
    "symbols": [],
    "status": "done",
    "tries": 1

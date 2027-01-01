@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T06:30:30.053Z",
+ "updatedAt": "2027-01-01T06:45:21.969Z",
  "items": [
   {
    "id": "pin-analyse-annonces",
@@ -35,6 +35,30 @@
     "24 PAGES"
    ],
    "pinned": true
+  },
+  {
+   "id": "gn-7knr84",
+   "title": "La BRVM affiche une performance historique de 44,93 % sur l'année 2026",
+   "summary": "Le marché boursier régional a clôturé l'exercice 2026 sur une hausse spectaculaire de 44,93 %, ouvrant la voie à de nouveaux objectifs stratégiques pour 2027.",
+   "body": [
+    "L'année 2026 a marqué un tournant majeur pour la Bourse régionale des valeurs mobilières (BRVM). Le marché a enregistré une progression exceptionnelle de 44,93 %, témoignant d'une dynamique particulièrement soutenue au cours des douze derniers mois.",
+    "Forts de ce bilan annuel record, les responsables de l'institution ont d'ores et déjà dévoilé leurs intentions pour l'année 2027. Ces nouvelles ambitions visent à poursuivre le développement et la consolidation des activités boursières dans la zone UEMOA."
+   ],
+   "author": "La Rédaction, BRVMexa",
+   "source": "La Rédaction, BRVMexa",
+   "url": "https://www.brvmexa.com/actualites/#gn-7knr84",
+   "image": null,
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2027-01-01T06:36:52.000Z",
+   "writtenAt": "2027-01-01T06:45:21.966Z",
+   "symbols": [],
+   "origin": {
+    "name": "Pressecotedivoire",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeGxMMTFsMHZIZVR6NURuSk1vX1NRcUpXNEcyaVhWbThaZHRWNUJjMVR6eW9VWkhnYjJTZHJJbXVUQUZWcFN4enZGR2FZdm9GT1BHeERGTXV6Y1JVR2VMdGtmcURmUGZMbm1CcEs5ZmdyY2MyWXhMOVBFaTlLVEhvTDY3bnJTWElvUURiYU8xR1RoMko3ZkdibXlwM0ZxRG80RzRQUGt6WDRDZmF1dkViVVdCWmZFOVRXUHRacnJUMjhvNUU?oc=5",
+    "title": "BRVM : une progression record de 44,93 % en 2026, de nouvelles ambitions affichées pour 2027"
+   },
+   "rewritten": true
   },
   {
    "id": "sika-66653",
@@ -3736,30 +3760,6 @@
     "name": "Boursenews.ma",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONkloODZrWV9VTkFCd2d2YXNGNFVBSlZ2d1V1NG40SDM4MnpZVmRLWUl2bFRRQ053VTdaVWNMUHZFai1QeXo3TDBaNjRnVFN1UGhQU1lUZDZkWGx4XzBNRXllYUxLNF9zekRpQ3FtNE5tRU5FNkpWcHZKcHlPQVZ5b0ROWUJha1dpMmpzb2lucw?oc=5",
     "title": "La Bourse de Casablanca, la BRVM et la Bourse du Rwanda ouvrent la voie aux cotations simultanées"
-   },
-   "rewritten": true
-  },
-  {
-   "id": "sika-66460",
-   "title": "BRVM : 30 ans après sa création, le défi de transformer l'épargne en capital productif",
-   "summary": "À l'occasion de son trentième anniversaire, la BRVM dresse un bilan historique tout en se tournant vers l'avenir : orienter davantage l'épargne régionale vers le financement des entreprises et de l'industrialisation.",
-   "body": [
-    "Depuis sa création à Cotonou le 18 décembre 1996, la BRVM a considérablement évolué. Alors qu'elle comptait 35 entreprises cotées lors de sa première séance en 1998 pour une capitalisation de 836,2 milliards FCFA, le marché affiche désormais 48 sociétés à la cote. Au 4 décembre 2026, la valeur totale du marché atteignait 19 157 milliards FCFA, le segment des actions ayant même franchi la barre symbolique des 20 000 milliards en cours d'année.",
-    "Malgré ces records, dont une mobilisation de 4 204,7 milliards FCFA en 2025, le marché reste largement dominé par les emprunts d'État. Le défi actuel, au cœur du plan stratégique 2026-2030, consiste à mieux canaliser l'épargne vers les besoins réels des entreprises, notamment les PME. Les acteurs du marché soulignent la nécessité de diversifier les instruments financiers et de renforcer la confiance des investisseurs pour soutenir durablement l'industrialisation et les infrastructures de la zone UEMOA."
-   ],
-   "author": "La Rédaction, BRVMexa",
-   "source": "La Rédaction, BRVMexa",
-   "url": "https://www.brvmexa.com/actualites/#sika-66460",
-   "image": null,
-   "category": "Marchés",
-   "premium": false,
-   "publishedAt": "2026-12-18T17:42:00Z",
-   "writtenAt": "2026-12-18T18:00:54.511Z",
-   "symbols": [],
-   "origin": {
-    "name": "Sika Finance",
-    "url": "https://www.sikafinance.com/marches/a-30-ans-la-brvm-veut-faire-de-lepargne-ouest-africaine-un-capital-de-long-terme_66460",
-    "title": "À 30 ans, la BRVM veut faire de l’épargne ouest-africaine un capital de long terme"
    },
    "rewritten": true
   }
