@@ -81,6 +81,15 @@
     if (modal) modal.remove();
     lastFocus = document.activeElement;
     setBack(back);
+    // Fenêtre d'inscription commune (même structure que Le Mag)
+    var J = window.BxMember && window.BxMember.join;
+    if (J) {
+      var dest = back || '/apprendre/' + kind + '/';
+      J({ product: kind, back: dest, locked: locked,
+        prepare: function () { setBack(dest); },
+        done: function () { location.href = dest; if (dest.split('#')[0] === location.pathname) location.reload(); } });
+      return;
+    }
     var pro = kind === 'masterclass', inv = kind === 'investisseur';
     var title = pro ? 'Inscrivez-vous pour suivre la Masterclass' : 'Inscrivez-vous pour suivre ce cours';
     if (inv) {

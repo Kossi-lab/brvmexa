@@ -222,72 +222,204 @@
     shell('<p class="nx-cat">Paiement sécurisé SasPay</p><h2 id="au-title">Le paiement n’a pas pu s’ouvrir</h2><p class="mb-msg err">' + esc(msg) + '</p><div class="pw-actions"><button type="button" class="btn btn--primary au-close">Fermer</button></div>');
     modal.querySelector('.au-close').addEventListener('click', closeModal);
   }
-  function authModal(plan, mode) {
-    mode = mode || 'login';
-    var P = PLANS[plan];
-    var signup = mode === 'signup';
-    shell('<p class="nx-cat">Paiement sécurisé SasPay</p>' +
-      '<h2 id="au-title">' + (signup ? 'Créez votre compte BRVMexa' : 'Connectez-vous pour payer') + '</h2>' +
-      '<p class="au-plan">Offre choisie : <b>Premium ' + esc(P.label) + ' – ' + money(P.price) + '</b></p>' +
-      '<div class="au-tabs" role="tablist"><button type="button" role="tab" data-au-mode="login" aria-selected="' + !signup + '">J’ai un compte</button><button type="button" role="tab" data-au-mode="signup" aria-selected="' + signup + '">Créer un compte</button></div>' +
-      '<button type="button" class="mb-google" data-au-google>' + GICON + '<span>Continuer avec Google</span></button>' +
-      '<div class="mb-or"><span>ou avec votre e-mail</span></div>' +
-      '<form data-au-form novalidate>' +
-      (signup ? '<label>Nom complet<input name="name" type="text" autocomplete="name"></label>' : '') +
-      '<label>Adresse e-mail<input name="email" type="email" autocomplete="email" required></label>' +
-      '<label>Mot de passe<input name="password" type="password" minlength="8" autocomplete="' + (signup ? 'new-password' : 'current-password') + '" required></label>' +
-      '<button class="btn btn--primary mb-submit" type="submit">' + (signup ? 'Créer mon compte et payer' : 'Se connecter et payer') + '</button></form>' +
-      '<p class="mb-msg" data-au-msg role="status" aria-live="polite"></p>' +
-      (signup ? '' : '<div class="mb-links"><a class="mb-link" href="' + MEMBER + '">Mot de passe oublié ?</a></div>') +
-      '<p class="au-note">Ensuite, la page de paiement SasPay s’ouvre directement : Mobile Money ou carte bancaire. Un seul compte pour le site et l’application.</p>');
-    var m = modal, msg = m.querySelector('[data-au-msg]');
-    var say = function (t, k) { msg.textContent = t || ''; msg.className = 'mb-msg ' + (k || ''); };
-    m.querySelectorAll('[data-au-mode]').forEach(function (b) {
-      b.addEventListener('click', function () { if (b.getAttribute('data-au-mode') !== mode) authModal(plan, b.getAttribute('data-au-mode')); });
-    });
-    m.querySelector('[data-au-google]').addEventListener('click', function (e) {
-      var b = e.currentTarget; b.disabled = true;
-      remember(plan); // au retour de Google, l'Espace membre ouvre SasPay tout seul
-      google(location.origin + MEMBER, '').then(function (r) { if (r && r.error) { b.disabled = false; say(trG(r.error.message), 'err'); } });
-    });
-    var form = m.querySelector('[data-au-form]');
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var v = function (n) { var f = form.querySelector('[name=' + n + ']'); return f ? f.value.trim() : ''; };
-      var email = v('email'), pw = form.querySelector('[name=password]').value;
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return say('Saisissez une adresse e-mail valide.', 'err');
-      if (pw.length < 8) return say('Le mot de passe doit contenir au moins 8 caractères.', 'err');
-      var lock = function (on) { form.querySelectorAll('button, input').forEach(function (x) { x.disabled = on; }); };
-      lock(true); say('Patientez…');
-      var go = function () {
-        return window.BxMember.refresh().then(function (st) {
-          if (st.user && !st.unverified) { say('Connexion réussie. Ouverture du paiement SasPay…', 'ok'); return payNow(plan); }
-          remember(plan); location.href = MEMBER; // adresse à confirmer : l'Espace membre s'en charge puis ouvre SasPay
-        });
-      };
-      var p;
-      if (!signup) {
-        p = sb.auth.signInWithPassword({ email: email, password: pw }).then(function (r) {
-          if (r.error) throw r.error;
-          return go();
-        });
-      } else {
-        p = methods(email).then(function (info) {
-          if (taken(info)) { var x = existing(info); throw new Error(x.text); }
-          remember(plan);
-          return sb.auth.signUp({ email: email, password: pw, options: { data: { full_name: v('name') }, emailRedirectTo: location.origin + MEMBER } }).then(function (r) {
-            if (r.error) throw r.error;
-            if (signupHitExisting(r)) throw new Error('Un compte existe déjà avec cette adresse e-mail : connectez-vous.');
-            if (r.data && r.data.session) return go();
-            lock(false);
-            m.querySelector('.au-dialog').innerHTML = '<button type="button" class="nx-close" aria-label="Fermer">×</button><p class="nx-cat">Dernière étape</p><h2 id="au-title">Confirmez votre adresse e-mail</h2>' +
-              '<p>Nous venons d’envoyer un lien à <b>' + esc(email) + '</b>. Ouvrez cet e-mail et cliquez sur le lien : votre compte sera confirmé et la page de paiement SasPay de l’offre <b>' + esc(P.label) + ' – ' + money(P.price) + '</b> s’ouvrira automatiquement.</p>' +
-              '<p class="au-note">Pensez à regarder dans les dossiers Promotions ou Spam.</p>';
-          });
-        });
+  // ───────── Fenêtre d'inscription commune à tous les produits (même structure que Le Mag) ─────────
+  // Colonne gauche : visuel du produit, nom et 3 avantages. Colonne droite : Google, e-mail, conditions.
+  var JX = {
+    x: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    ok: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    mail: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M4 7.5l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>',
+    lock: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
+  };
+  var PRODUCTS = {
+    essentiel: {
+      theme: 'green', img: '/assets/img/ecole/essentiel.jpg?v=2', shape: 'card',
+      label: 'École de la Bourse · BRVM Essentiel',
+      tag: 'Cours offert aux membres',
+      perks: [['4 leçons et 4 cours vidéo', ' pour comprendre la BRVM'], ['Un test de validation', ' pour vérifier vos acquis'], ['Votre progression', ' sauvegardée sur le site et l’application']],
+      kick: 'Inscription gratuite · 30 secondes', title: 'Suivez le cours BRVM Essentiel',
+      lead: 'Créez votre compte membre BRVMexa : le cours s’ouvre tout de suite après.',
+      kickIn: 'Content de vous revoir', titleIn: 'Connectez-vous pour suivre le cours',
+      cta: 'Créer mon compte et commencer', ctaIn: 'Me connecter et commencer',
+      after: 'le cours s’ouvrira automatiquement'
+    },
+    investisseur: {
+      theme: 'blue', img: '/assets/img/ecole/investisseur.jpg?v=5', shape: 'card',
+      label: 'BRVM Investisseur · intermédiaire',
+      tag: 'Module 1 offert · 15 000 FCFA',
+      perks: [['Le module 1 offert', ' dès la création de votre compte'], ['3 modules, 10 leçons', ' et 10 cours vidéo'], ['Bonus : 1 mois de suivi', ' avec la formation complète']],
+      kick: 'Inscription gratuite · module 1 offert', title: 'Commencez BRVM Investisseur',
+      lead: 'Créez votre compte membre BRVMexa : le module 1 s’ouvre tout de suite, puis vous débloquez la formation complète quand vous le souhaitez.',
+      kickIn: 'Content de vous revoir', titleIn: 'Connectez-vous pour continuer la formation',
+      cta: 'Créer mon compte et commencer', ctaIn: 'Me connecter et continuer',
+      after: 'la formation s’ouvrira automatiquement'
+    },
+    masterclass: {
+      theme: 'gold', img: '/assets/img/ecole/masterclass.jpg?v=4', shape: 'card',
+      label: 'BRVM Masterclass · avancé',
+      tag: 'Module 1 offert · 22 000 FCFA',
+      perks: [['26 cours vidéo', ' en 7 modules, avec études de cas'], ['Le module 1 offert', ' dès la création de votre compte'], ['Bonus : 1 mois de suivi', ' et le livre « Investir à la BRVM grâce à l’IA »']],
+      kick: 'Inscription gratuite · module 1 offert', title: 'Entrez dans la Masterclass',
+      lead: 'Créez votre compte membre BRVMexa : le module 1 s’ouvre tout de suite, puis vous achetez la formation complète depuis votre compte.',
+      kickIn: 'Content de vous revoir', titleIn: 'Connectez-vous pour suivre la Masterclass',
+      cta: 'Créer mon compte et commencer', ctaIn: 'Me connecter et continuer',
+      after: 'la Masterclass s’ouvrira automatiquement'
+    },
+    premium: {
+      theme: 'gold', img: '/assets/img/app/fiche.webp', shape: 'phone',
+      label: 'BRVMexa Premium',
+      perks: [['Comptes détaillés sur 5 ans', ' des 48 sociétés cotées'], ['Tous les ratios clés', ' : PER, rendement, dividendes, croissance'], ['David, votre analyste', ' : un avis argumenté sur chaque action']],
+      kick: 'Étape 1 sur 2 · votre compte', title: 'Activez votre abonnement Premium',
+      lead: 'Créez votre compte membre BRVMexa : la page de paiement sécurisé SasPay s’ouvre tout de suite après, en Mobile Money ou par carte.',
+      kickIn: 'Étape 1 sur 2 · connexion', titleIn: 'Connectez-vous pour payer',
+      cta: 'Créer mon compte et payer', ctaIn: 'Me connecter et payer',
+      after: 'la page de paiement SasPay s’ouvrira automatiquement'
+    }
+  };
+  var jm = null, jFocus = null;
+  function jClose() {
+    if (!jm || jm.hasAttribute('data-locked')) return;
+    jm.remove(); jm = null; document.body.classList.remove('nx-open');
+    if (jFocus && jFocus.focus) jFocus.focus();
+  }
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') jClose(); });
+  /* o = { product, plan (Premium), back (page de retour), locked (fenêtre sans fermeture), mode ('signup' | 'login'),
+           prepare() (mémorise où revenir avant Google ou le lien e-mail), done() (compte prêt : suite du parcours) } */
+  function join(o) {
+    var P = PRODUCTS[o.product];
+    if (!P || !sb) { location.href = memberUrl(o.back || location.pathname); return; }
+    var plan = o.plan && PLANS[o.plan];
+    var mode = o.mode === 'login' ? 'login' : 'signup';
+    var prepare = o.prepare || function () {};
+    closeModal(); if (jm) { jm.removeAttribute('data-locked'); jClose(); }
+    jFocus = document.activeElement;
+    jm = document.createElement('div');
+    jm.className = 'lmm lmm--' + P.theme;
+    if (o.locked) jm.setAttribute('data-locked', '');
+    jm.innerHTML = '<div class="lmm-back"' + (o.locked ? '' : ' data-j-close') + '></div><div class="lmm-dialog" role="dialog" aria-modal="true" aria-labelledby="lmm-t" tabindex="-1">' +
+      (o.locked ? '' : '<button type="button" class="lmm-x" data-j-close aria-label="Fermer">' + JX.x + '</button>') + '<div class="lmm-body"></div></div>';
+    document.body.appendChild(jm);
+    document.body.classList.add('nx-open');
+    requestAnimationFrame(function () { if (jm) jm.classList.add('is-in'); });
+
+    var tag = plan ? 'Premium ' + plan.label + ' · ' + money(plan.price) : P.tag;
+    var aside = function () {
+      var vis = P.shape === 'phone'
+        ? '<div class="lmm-phone"><img src="' + esc(P.img) + '" alt="" width="390" height="844" loading="lazy"></div>'
+        : '<img class="lmm-card" src="' + esc(P.img) + '" alt="" width="960" height="504">';
+      return '<div class="lmm-side">' + vis +
+        '<p class="lmm-issue">' + esc(P.label) + '</p>' +
+        (tag ? '<p class="lmm-tag">' + esc(tag) + '</p>' : '') +
+        '<ul class="lmm-perks">' + P.perks.map(function (k) { return '<li>' + JX.ok + '<span><b>' + esc(k[0]) + '</b>' + esc(k[1]) + '</span></li>'; }).join('') + '</ul>' +
+        (o.product === 'premium' ? '<p class="lmm-secure">' + JX.lock + '<span>Paiement sécurisé SasPay · sans engagement</span></p>' : '') +
+        '</div>';
+    };
+    var foot = function () { return o.locked ? ' · <a href="/apprendre/">Retour à l’École</a>' : ''; };
+    var put = function (html) {
+      if (!jm) return;
+      jm.querySelector('.lmm-body').innerHTML = aside() + html;
+      var f = jm.querySelector('input[name="name"], input[name="email"]');
+      (f || jm.querySelector('.lmm-dialog')).focus();
+    };
+    var say = function (t) { var m = jm && jm.querySelector('[data-j-msg]'); if (m) m.textContent = t || ''; };
+    var busy = function (on) { if (jm) jm.querySelectorAll('.lmm-main button, .lmm-main input').forEach(function (el) { el.disabled = on; }); };
+
+    function formView() {
+      var su = mode === 'signup';
+      put('<div class="lmm-main">' +
+        '<p class="lmm-kick">' + esc(su ? P.kick : P.kickIn) + '</p>' +
+        '<h2 id="lmm-t">' + esc(su ? P.title : P.titleIn) + '</h2>' +
+        '<p class="lmm-lead">' + esc(su ? P.lead : 'Utilisez le compte de votre application ou de votre Espace membre.') + '</p>' +
+        '<button type="button" class="lmm-google" data-j-google>' + GICON + '<span>Continuer avec Google</span></button>' +
+        '<div class="lmm-or"><span>ou avec votre e-mail</span></div>' +
+        '<form class="lmm-form" novalidate data-j-form>' +
+        (su ? '<label><span>Prénom et nom</span><input name="name" autocomplete="name" required maxlength="80" placeholder="Ex. Awa Koné"></label>' : '') +
+        '<label><span>Adresse e-mail</span><input name="email" type="email" autocomplete="email" required placeholder="vous@exemple.com"></label>' +
+        '<label><span>Mot de passe</span><input name="password" type="password" autocomplete="' + (su ? 'new-password' : 'current-password') + '" required minlength="8" placeholder="8 caractères minimum"></label>' +
+        (su ? '<label class="lmm-cgu"><input type="checkbox" name="cgu" required><span>J’accepte les <a href="/conditions/" target="_blank" rel="noopener">conditions d’utilisation</a> et la <a href="/confidentialite/" target="_blank" rel="noopener">politique de confidentialité</a>.</span></label>' : '') +
+        '<p class="lmm-msg" data-j-msg role="alert"></p>' +
+        '<button class="btn btn--primary lmm-submit" type="submit">' + esc(su ? P.cta : P.ctaIn) + '</button>' +
+        '</form>' +
+        '<p class="lmm-switch">' + (su ? 'Déjà membre ? <button type="button" data-j-mode="login">Se connecter</button>' : 'Pas encore de compte ? <button type="button" data-j-mode="signup">S’inscrire gratuitement</button> · <a href="' + MEMBER + '">Mot de passe oublié ?</a>') + foot() + '</p>' +
+        '</div>');
+    }
+    function existsView(email, info) {
+      var x = info ? existing(info) : { kind: 'unknown', google: true, title: 'Vous avez déjà un compte',
+        text: 'Un compte existe déjà avec cette adresse email. Connectez-vous avec votre mot de passe, ou avec l’option « Continuer avec Google » si vous vous êtes inscrit avec Google.' };
+      put('<div class="lmm-main lmm-exists">' +
+        '<p class="lmm-kick">Content de vous revoir</p><h2 id="lmm-t">' + esc(x.title) + '</h2>' +
+        '<p class="lmm-mail">' + esc(email) + '</p><p class="lmm-lead">' + esc(x.text) + '</p>' +
+        (x.google ? '<button type="button" class="lmm-google" data-j-google data-email="' + esc(email) + '">' + GICON + '<span>Continuer avec Google</span></button>' : '') +
+        (x.kind === 'password' || x.kind === 'unknown' ? '<button type="button" class="btn btn--primary lmm-submit" data-j-mode="login" data-email="' + esc(email) + '">Me connecter avec mon mot de passe</button>' : '') +
+        (x.kind === 'apple' ? '<a class="btn btn--primary lmm-submit" href="' + MEMBER + '">Choisir un mot de passe</a>' : '') +
+        '<p class="lmm-msg" data-j-msg role="alert"></p>' +
+        '<p class="lmm-switch"><button type="button" data-j-mode="signup">Utiliser une autre adresse</button>' + foot() + '</p></div>');
+    }
+    function mailView(email) {
+      put('<div class="lmm-main lmm-done">' +
+        '<span class="lmm-badge lmm-badge--mail">' + JX.mail + '</span>' +
+        '<h2 id="lmm-t">Dernière étape : confirmez votre e-mail</h2>' +
+        '<p class="lmm-lead">Nous avons envoyé un lien à <b>' + esc(email) + '</b>. Cliquez dessus : votre compte sera confirmé et <b>' + esc(P.after) + '</b>.</p>' +
+        '<p class="lmm-note">Rien reçu après 2 minutes ? Regardez dans les courriers indésirables (spam) ou l’onglet Promotions.</p>' +
+        (o.locked ? '<a class="btn btn--ghost lmm-submit" href="/apprendre/">Retour à l’École</a>' : '<button type="button" class="btn btn--ghost lmm-submit" data-j-close>J’ai compris</button>') + '</div>');
+    }
+    function ready2() {
+      return window.BxMember.refresh().then(function (st) {
+        if (jm) { jm.removeAttribute('data-locked'); }
+        if (st.user && !st.unverified) { say('C’est fait ! Un instant…'); return o.done(st); }
+        if (st.user) { prepare(); location.href = MEMBER; return; } // adresse à confirmer : l'Espace membre s'en charge
+      });
+    }
+
+    jm.addEventListener('click', function (e) {
+      var t = e.target.closest('[data-j-close], [data-j-mode], [data-j-google]');
+      if (!t) return;
+      if (t.hasAttribute('data-j-close')) return jClose();
+      if (t.hasAttribute('data-j-mode')) {
+        mode = t.getAttribute('data-j-mode'); formView();
+        var pre = t.getAttribute('data-email'), fe = jm.querySelector('input[name="email"]');
+        if (pre && fe) { fe.value = pre; var fp = jm.querySelector('input[name="password"]'); if (fp) fp.focus(); }
+        return;
       }
-      p.catch(function (err) { lock(false); say(trG(err && err.message), 'err'); });
+      busy(true); prepare();
+      google(location.origin + MEMBER, t.getAttribute('data-email') || '').then(function (r) { if (r && r.error) { busy(false); say(trG(r.error.message)); } });
     });
+    jm.addEventListener('submit', function (e) {
+      var form = e.target;
+      if (!form.hasAttribute('data-j-form')) return;
+      e.preventDefault();
+      var v = function (n) { var el = form.elements[n]; return el ? el.value.trim() : ''; };
+      var email = v('email'), pw = form.elements.password.value, su = mode === 'signup';
+      if (su && v('name').length < 2) return say('Indiquez votre prénom et votre nom.');
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return say('Saisissez une adresse e-mail valide.');
+      if (pw.length < 8) return say('Le mot de passe doit contenir au moins 8 caractères.');
+      if (su && !form.elements.cgu.checked) return say('Cochez la case pour accepter les conditions.');
+      busy(true); say('Patientez…'); prepare();
+      var known = null;
+      var pre = su ? methods(email).then(function (info) { known = info; return taken(info); }) : Promise.resolve(false);
+      pre.then(function (isTaken) {
+        if (isTaken) return { taken: true };
+        return su
+          ? sb.auth.signUp({ email: email, password: pw, options: { data: { full_name: v('name'), source: o.product + (o.plan ? '-' + o.plan : '') }, emailRedirectTo: location.origin + MEMBER } })
+          : sb.auth.signInWithPassword({ email: email, password: pw });
+      }).then(function (r) {
+        busy(false);
+        if (r.taken || (su && signupHitExisting(r))) return existsView(email, known);
+        if (r.error) {
+          if (/not confirmed/i.test(r.error.message)) return mailView(email);
+          if (!su && /invalid login/i.test(r.error.message)) {
+            return methods(email).then(function (info) {
+              if (info && info.exists && !info.password && (info.providers || []).indexOf('email') < 0) return existsView(email, info);
+              if (info && !info.exists) return say('Aucun compte n’existe avec cette adresse. Vérifiez-la, ou inscrivez-vous gratuitement.');
+              say(trG(r.error.message));
+            });
+          }
+          return say(trG(r.error.message));
+        }
+        if (r.data && r.data.session) return ready2();
+        mailView(email);
+      }).catch(function (err) { busy(false); say(trG(err && err.message)); });
+    });
+    formView();
   }
   // Point d'entrée : bouton « Choisir » d'un forfait
   function buy(plan, btn) {
@@ -296,7 +428,9 @@
     window.BxMember.ready().then(function (st) {
       if (st.user && !st.unverified) return payNow(plan, btn).catch(function (e) { payError(e.message); });
       if (st.user) { remember(plan); location.href = MEMBER; return; } // adresse à confirmer d'abord
-      authModal(plan);
+      join({ product: 'premium', plan: plan,
+        prepare: function () { remember(plan); },              // au retour de Google ou du lien e-mail, l'Espace membre ouvre SasPay
+        done: function () { return payNow(plan).catch(function (e) { payError(e.message); }); } });
     });
   }
 
@@ -311,6 +445,7 @@
     client: function () { return sb; },
     paywall: paywall,
     buy: buy,
+    join: join,
     url: memberUrl,
     // Données réservées aux membres Premium (protégées côté serveur : refusées aux autres comptes)
     data: function (key) {

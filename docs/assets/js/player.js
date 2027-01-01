@@ -541,12 +541,22 @@
   bPrev.addEventListener('click', function () { step(-1); });
   bNext.addEventListener('click', function () { step(1); });
   bDone.addEventListener('click', function () { if (guest) focusGate(); else if (cur && paidLock(itMod(cur))) buy(); else markDone(); });
+  // Fenêtre d'inscription commune (même structure que Le Mag) : on revient ensuite sur cette leçon
+  function joinOpen(mode) {
+    var J = window.BxMember && window.BxMember.join;
+    if (!J || closed) return false;
+    J({ product: C.id, mode: mode, back: location.pathname + location.hash, prepare: setBack,
+      done: function () { location.reload(); } });
+    return true;
+  }
   function focusGate() { var g = main.querySelector('[data-px-gate]'); if (g) { window.scrollTo({ top: app.offsetTop - 70, behavior: 'smooth' }); g.classList.remove('is-pulse'); void g.offsetWidth; g.classList.add('is-pulse'); } }
   app.addEventListener('click', function (e) {
     var t = e.target;
     if (t.closest('[data-px-side]')) app.classList.toggle(window.innerWidth > 900 ? 'is-collapsed' : 'is-side');
     if (t.closest('[data-px-veil]')) app.classList.remove('is-side');
     if (t.closest('[data-px-mark]')) markDone();
+    var su = t.closest('[data-px-signup], a[data-px-back]');
+    if (su && guest && joinOpen(/mode=login/.test(su.getAttribute('href') || '') ? 'login' : 'signup')) { e.preventDefault(); app.classList.remove('is-side'); return; }
     if (t.closest('[data-px-signup]')) { focusGate(); app.classList.remove('is-side'); }
     if (t.closest('[data-px-buy]')) buy();
     if (t.closest('[data-px-buyopen]')) { var fp = seq.filter(function (x) { return paidLock(itMod(x)); })[0]; if (fp) location.hash = idOf(fp); }

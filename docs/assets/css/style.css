@@ -1488,6 +1488,38 @@ html.dv-open { overflow: hidden; }
   .lmm-main h2 { font-size: 1.3rem; }
 }
 
+/* Fenêtre d'inscription commune (École, Premium) : même structure que Le Mag, visuel et couleurs du produit */
+.lmm-card { display: block; width: 236px; max-width: 100%; height: auto; aspect-ratio: 960 / 504; object-fit: cover; border-radius: 12px; border: 1px solid rgba(255,255,255,.12); box-shadow: 0 22px 40px rgba(0, 0, 0, .55); transform: rotate(-4deg); margin: 18px auto 30px; }
+.lmm-phone { width: 128px; margin: 0 auto 24px; padding: 6px; border-radius: 24px; background: #05080F; border: 1px solid rgba(255,255,255,.16); box-shadow: 0 24px 44px rgba(0, 0, 0, .6); transform: rotate(-4deg); }
+.lmm-phone img { display: block; width: 100%; height: 190px; object-fit: cover; object-position: top; border-radius: 18px; }
+.lmm-tag { display: table; margin: -8px auto 18px; padding: 5px 12px; border-radius: 99px; font-size: .74rem; font-weight: 700; color: #fff; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); text-align: center; }
+.lmm-secure { display: flex; align-items: center; gap: 8px; margin: 18px 0 0; font-size: .76rem; color: #9FB0C8; }
+.lmm-secure svg { flex: none; width: 15px; height: 15px; color: #F2B33D; }
+.lmm--blue .lmm-side { background: radial-gradient(120% 70% at 20% 0%, rgba(88, 132, 255, .32), transparent 60%), linear-gradient(180deg, #0D1B45, #0A0F1A); }
+.lmm--blue .lmm-issue { color: #9DB6FF; }
+.lmm--blue .lmm-perks svg { background: rgba(120, 156, 255, .18); color: #9DB6FF; }
+.lmm--gold .lmm-side { background: radial-gradient(120% 70% at 20% 0%, rgba(242, 179, 61, .30), transparent 60%), linear-gradient(180deg, #2A1D08, #0A0F1A); }
+.lmm--gold .lmm-perks svg { background: rgba(242, 179, 61, .18); color: #F2B33D; }
+.lmm--gold .lmm-kick { color: #F2B33D; }
+.lmm--gold .lmm-submit.btn--primary { background: linear-gradient(135deg, #F7C75A, #E29A1F); color: #1A1204; }
+.lmm--gold .lmm-form input:focus { outline-color: #F2B33D; }
+.lmm--gold .lmm-cgu input { accent-color: #E29A1F; }
+@media (max-width: 720px) {
+  .lmm-card { width: 84px; margin: 0; grid-row: span 2; transform: rotate(-3deg); border-radius: 7px; }
+  .lmm-side:has(.lmm-card) { grid-template-columns: 84px 1fr; }
+  .lmm-phone { width: 52px; margin: 0; grid-row: span 2; padding: 3px; border-radius: 11px; }
+  .lmm-phone img { height: 78px; border-radius: 8px; }
+  .lmm-tag { margin: 0; justify-self: start; font-size: .7rem; padding: 3px 10px; }
+  .lmm-tag ~ .lmm-perks, .lmm-secure { display: none; }
+}
+html[data-theme="light"] .lmm-tag { color: var(--text); background: rgba(15, 23, 42, .06); border-color: rgba(15, 23, 42, .12); }
+html[data-theme="light"] .lmm-secure { color: var(--sec); }
+html[data-theme="light"] .lmm--blue .lmm-side { background: radial-gradient(120% 70% at 20% 0%, rgba(88, 132, 255, .26), transparent 60%), linear-gradient(180deg, #DCE4FA, #FFFFFF); }
+html[data-theme="light"] .lmm--blue .lmm-issue { color: #3450B8; }
+html[data-theme="light"] .lmm--blue .lmm-perks svg { color: #3450B8; }
+html[data-theme="light"] .lmm--gold .lmm-side { background: radial-gradient(120% 70% at 20% 0%, rgba(242, 179, 61, .30), transparent 60%), linear-gradient(180deg, #F6EAD2, #FFFFFF); }
+html[data-theme="light"] .lmm--gold .lmm-perks svg, html[data-theme="light"] .lmm--gold .lmm-kick { color: #B7791F; }
+
 /* ═══════ Refonte v2 : univers BRVMexa ═══════ */
 .v2-kick { font-size: .78rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0 0 10px; }
 .v2-kick--gold { color: #F2B33D; }
