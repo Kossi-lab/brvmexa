@@ -23,6 +23,8 @@ jobs:
             data/status.json
             data/market.json
             scraper/src/freshness.mjs
+            scraper/src/holidays.mjs
+            docs/assets/js/market.js
           sparse-checkout-cone-mode: false
       - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
         with:

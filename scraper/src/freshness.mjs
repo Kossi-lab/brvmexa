@@ -1,6 +1,7 @@
 // Contrôle de fraîcheur des données (lancé par .github/workflows/surveillance.yml).
 // Aucune dépendance npm : seulement Node. Ouvre ou referme le ticket « Alerte données ».
 import fs from 'node:fs';
+import { isClosedDay } from './holidays.mjs';
 
 const read = (f) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return null; } };
 
@@ -11,9 +12,9 @@ export function problems(status, market, now = new Date()) {
   if (minutes > 60) out.push(`Le robot n'a rien publié depuis ${Number.isFinite(minutes) ? Math.round(minutes) + ' minutes' : 'longtemps'} (dernier passage : ${status?.lastRun ?? 'inconnu'}).`);
   if (status && status.ok === false) out.push(`Le dernier passage du robot a signalé des erreurs : ${(status.errors ?? []).join(' ; ').slice(0, 500)}`);
   const today = now.toISOString().slice(0, 10);
-  const weekday = now.getUTCDay() >= 1 && now.getUTCDay() <= 5;
-  if (weekday && now.getUTCHours() >= 11 && market?.sessionDate !== today) {
-    out.push(`Les cours de la séance du ${today} ne sont pas publiés (dernière séance enregistrée : ${market?.sessionDate ?? 'inconnue'}). Jour férié à la BRVM, ou panne de la collecte ?`);
+  // Week-ends et jours fériés BRVM (liste FERIES de docs/assets/js/market.js) : pas de séance, donc pas d'alerte
+  if (!isClosedDay(today) && now.getUTCHours() >= 11 && market?.sessionDate !== today) {
+    out.push(`Les cours de la séance du ${today} ne sont pas publiés (dernière séance enregistrée : ${market?.sessionDate ?? 'inconnue'}). Panne de la collecte ?`);
   }
   return out;
 }
