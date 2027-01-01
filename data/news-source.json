@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T04:45:18.193Z",
+ "updatedAt": "2027-01-01T05:00:25.868Z",
  "items": [
   {
    "id": "gn-wlw5cj",
@@ -1691,6 +1691,20 @@
    "tries": 1
   },
   {
+   "id": "gn-1h4y7pb",
+   "title": "Les Bourses de Casablanca, de la BRVM et du Rwanda signent un pacte pour mobiliser l’épargne africaine",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa0JKN01rVzY5Ym1WNm85dTdhWUc0N3AybzM4N2JYVzdYZ1h6VG15V1BPM0NLdVlzNlM1RUFESVFSWVpsd3FzdFA1TFZaTnYtcURUcXpxWjJYOThRM2o0NzNTaGE5MkZ0Z1RTTEZEUUJES1pCeGlxVWg5UEhCc0xzcjIyNW56ODhRaUJRRlhHM2h6eGhQaDlCeUtrV1FWcDVkdHNTd1V4Vlp3MFduNWx3Y0ZoOS1PaVU?oc=5",
+   "image": null,
+   "source": "La Nouvelle Tribune",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-21T14:33:30.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "sika-66481",
    "title": "Côte d’Ivoire : 1,42 milliard USD de la BADEA pour soutenir les investissements publics et privés sur la période 2027-2030",
    "summary": "La Côte d'Ivoire renforce son dispositif de mobilisation des financements extérieurs pour accélérer la mise en &o...",
@@ -1832,20 +1846,6 @@
    "symbols": [
     "NSBC"
    ],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1h4y7pb",
-   "title": "Les Bourses de Casablanca, de la BRVM et du Rwanda signent un pacte pour mobiliser l’épargne africaine",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa0JKN01rVzY5Ym1WNm85dTdhWUc0N3AybzM4N2JYVzdYZ1h6VG15V1BPM0NLdVlzNlM1RUFESVFSWVpsd3FzdFA1TFZaTnYtcURUcXpxWjJYOThRM2o0NzNTaGE5MkZ0Z1RTTEZEUUJES1pCeGlxVWg5UEhCc0xzcjIyNW56ODhRaUJRRlhHM2h6eGhQaDlCeUtrV1FWcDVkdHNTd1V4Vlp3MFduNWx3Y0ZoOS1PaVU?oc=5",
-   "image": null,
-   "source": "La Nouvelle Tribune",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-21T08:00:00.000Z",
-   "symbols": [],
    "status": "done",
    "tries": 1
   },
