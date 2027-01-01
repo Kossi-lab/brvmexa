@@ -98,7 +98,7 @@
     // Week-end et jours fériés (heure d'Abidjan = GMT) : la Bourse est fermée
     var fete = ferie();
     var ferme = weekEnd() || !!fete;
-    var fermeTxt = 'Séance fermée' + (fete ? ' · ' + fete : '');
+    var fermeTxt = 'Séance fermée' + (fete ? ' · ' + fete : '') + (quotes.sessionDate ? ' · cours du ' + quotes.sessionDate.split('-').reverse().join('/') : '');
     document.querySelectorAll('[data-bx-ticker]').forEach(function (el) {
       el.innerHTML = (ferme ? '<div class="ticker-closed"><span>' + esc(fermeTxt) + '</span></div>' : '') +
         '<div class="ticker-track">' + tickerItems + tickerItems + '</div>';

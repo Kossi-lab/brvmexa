@@ -28,6 +28,9 @@ async function main() {
   if (quotes.length < 45) throw new Error(`Seulement ${quotes.length} actions lues sur 48`);
   const session = parseLastUpdate(html);
   if (!session) throw new Error('Heure de mise à jour de la BRVM introuvable');
+  // Jour férié ou week-end : pas de séance, rien à publier en direct
+  const { isClosedDay } = await import('./holidays.mjs');
+  if (isClosedDay(session.date)) return 0;
   let published = null;
   try { published = JSON.parse(await fs.readFile(path.join(DATA, 'quotes.json'), 'utf8')); } catch { /* premier passage */ }
   if (!isNew(published, session, quotes)) return 0;

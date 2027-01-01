@@ -18,6 +18,7 @@ import { writeArticlePages } from './pages.mjs';
 import { writeStockPages } from './stocks.mjs';
 import { writeSitemap, pingIndexNow } from './sitemap.mjs';
 import { writeSoir } from './soir.mjs';
+import { isClosedDay, lastTradingDay } from './holidays.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const DATA = process.env.DATA_DIR ?? path.join(ROOT, 'data');
@@ -93,6 +94,14 @@ export async function updateMarket({ quick = false, quotesHtml: given } = {}) {
   const quotes = parseQuotes(quotesHtml);
   if (quotes.length < 45) throw new Error(`Seulement ${quotes.length} actions lues sur 48 : publication refusée (structure du site modifiée ?)`);
   const session = parseLastUpdate(quotesHtml) ?? { date: now.slice(0, 10), time: null };
+  // Jour férié ou week-end : brvm.org date sa page du jour, mais ce sont les cours de la dernière séance
+  if (isClosedDay(session.date)) {
+    const last = lastTradingDay(session.date);
+    const prev = await readJson(path.join(DATA, 'quotes.json'), {});
+    log(`Pas de séance le ${session.date} : cours rattachés à la séance du ${last}`);
+    session.date = last;
+    session.time = prev.sessionDate === last ? prev.sessionTime ?? null : null;
+  }
 
   // Secteurs officiels
   const sectorOf = {};
