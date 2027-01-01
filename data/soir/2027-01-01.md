@@ -1,7 +1,7 @@
 # BRVMexa Soir — vendredi 1er janvier 2027
 
-> Script généré automatiquement le 2027-01-01 à 08:45 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,2 minutes (482 mots).
+> Script généré automatiquement le 2027-01-01 à 09:00 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (586 mots).
 
 ## 0:00 · Générique
 
@@ -12,7 +12,7 @@
 Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 1er janvier 2027.
 Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
 Coris Bank International signe la meilleure performance du jour.
-Et dans l’actualité : La BRVM affiche une performance historique de 44,93 % sur l'année 2026.
+Et à la une : BRVM : Une année 2026 historique marquée par des records de performance.
 
 ## 0:30 · La séance
 
@@ -33,9 +33,13 @@ La valeur la plus échangée du jour est Sonatel, avec 82 594 titres, à 4 100 f
 
 ## 2:00 · L’actualité du jour
 
-Dans l’actualité du jour :
-La BRVM affiche une performance historique de 44,93 % sur l'année 2026. Le marché boursier régional a clôturé l'exercice 2026 sur une hausse spectaculaire de 44,93 %, ouvrant la voie à de nouveaux objectifs stratégiques pour 2027.
+Notre sujet principal ce soir : BRVM : Une année 2026 historique marquée par des records de performance.
+Pour son 30e anniversaire, la Bourse régionale a enregistré une progression spectaculaire de 44,93 % de son indice phare. Cette dynamique, portée par une activité boursière inédite, confirme la solidité du marché financier de l'UEMOA.
+Cette dynamique a été largement partagée par la majorité des secteurs. Les services publics ont enregistré une envolée de 72,82 %, suivis par les télécommunications (+55,21 %) et les industriels (+52,80 %).
+Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
+En bref :
 Côte d’Ivoire : revalorisation salariale et lancement d'un fonds souverain. Lors de son allocution du 31 décembre 2026, le président Alassane Ouattara a annoncé une hausse du SMIG, l'instauration d'un 13e mois pour les fonctionnaires et retraités, ainsi que la création d'un fonds souverain.
+La Société Ivoirienne de Banque réitère son engagement solidaire auprès des enfants malades. Dans le cadre de son programme « Un SIBeau Noël », la Société Ivoirienne de Banque a apporté son soutien aux enfants hospitalisés au CHU de Treichville et à l'Institut de Cardiologie d'Abidjan.
 
 ## 3:15 · Le mot de la fin
 
