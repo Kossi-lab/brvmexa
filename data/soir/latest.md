@@ -1,7 +1,7 @@
-# BRVMexa Soir — jeudi 31 décembre 2026
+# BRVMexa Soir — vendredi 1er janvier 2027
 
-> Script généré automatiquement le 2027-01-01 à 00:15 GMT à partir des données publiées (source des cours : brvm.org, données différées).
-> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,9 minutes (586 mots).
+> Script généré automatiquement le 2027-01-01 à 00:30 GMT à partir des données publiées (source des cours : brvm.org, données différées).
+> **À relire et à vérifier avant l’enregistrement.** Durée de lecture estimée : 3,3 minutes (494 mots).
 
 ## 0:00 · Générique
 
@@ -9,10 +9,10 @@
 
 ## 0:10 · Les titres
 
-Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le jeudi 31 décembre 2026.
+Bonsoir et bienvenue dans BRVMexa Soir, nous sommes le vendredi 1er janvier 2027.
 Au programme ce soir : une BRVM en hausse, avec nettement plus de hausses que de baisses.
 Coris Bank International signe la meilleure performance du jour.
-Et à la une : BOA Burkina Faso : une ascension boursière historique à la BRVM en 2026.
+Et dans l’actualité : Performance historique pour la BRVM en 2026 avec un bond de 44,93% de son indice phare.
 
 ## 0:30 · La séance
 
@@ -33,17 +33,13 @@ La valeur la plus échangée du jour est Sonatel, avec 82 594 titres, à 4 100 f
 
 ## 2:00 · L’actualité du jour
 
-Notre sujet principal ce soir : BOA Burkina Faso : une ascension boursière historique à la BRVM en 2026.
-L'action Bank of Africa Burkina Faso a marqué les esprits en 2026 en voyant sa valeur plus que doubler. Une performance exceptionnelle qui clôture l'année sur une note très positive pour l'établissement bancaire.
-Lors de la dernière séance de l'année, l'action a confirmé cette tendance haussière en progressant de 3,95 %, pour s'établir à 7 900 FCFA. Cette clôture vient couronner une ascension fulgurante observée tout au long des douze derniers mois sur le marché financier régional.
-Retrouvez l’article complet dans la rubrique À la une de BRVMexa.
-En bref :
+Dans l’actualité du jour :
+Performance historique pour la BRVM en 2026 avec un bond de 44,93% de son indice phare. Pour son 30e anniversaire, la Bourse régionale a enregistré des résultats records en 2026, portés par une dynamique de croissance généralisée et une activité boursière sans précédent.
 La Société Ivoirienne de Banque réitère son engagement solidaire auprès des enfants malades. Dans le cadre de son programme « Un SIBeau Noël », la Société Ivoirienne de Banque a apporté son soutien aux enfants hospitalisés au CHU de Treichville et à l'Institut de Cardiologie d'Abidjan.
-Clôture annuelle dynamique pour la Bourse régionale des valeurs mobilières. La BRVM conclut l'exercice 2026 sur une note très positive, enregistrant une progression annuelle marquée de ses indices.
 
 ## 3:15 · Le mot de la fin
 
-Le mot du jour : « obligation ». C’est un prêt que vous accordez à un État ou à une entreprise, en échange d’intérêts. Le risque et le rendement sont en général plus faibles que ceux d’une action, mais pas nuls.
+Le mot du jour : « date de détachement ». C’est la date à partir de laquelle l’action se négocie sans le droit au prochain dividende. Pour toucher le dividende, il faut détenir l’action avant cette date.
 
 ## 3:35 · BRVMexa, partout avec vous
 
