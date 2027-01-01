@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T19:01:57.299Z",
+ "updatedAt": "2027-01-01T19:15:20.199Z",
  "items": [
   {
    "id": "gn-mfpk6q",
@@ -1103,22 +1103,6 @@
     "ONTBF"
    ],
    "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-c25ulg",
-   "title": "Nsia Banque Côte d'Ivoire (NSBC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWnZodnlzMzFOTjBpZDZnTGMwcTlQcndqaF9mbWlNN053QkRMRUlZMGtHUFVaM3Q2RGNQc3RjNzBXdk5VR2Y5OFgta0lidndUdGw5X3hMNUJKaXh1ejhtNkZkUXM1QQ?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-24T08:00:00.000Z",
-   "symbols": [
-    "NSBC"
-   ],
-   "status": "skip",
    "tries": 1
   },
   {
@@ -4300,6 +4284,20 @@
    "symbols": [],
    "status": "skip",
    "tries": 2
+  },
+  {
+   "id": "gn-eshbpp",
+   "title": "Point Marché : 7 actions affichent des mouvements notables sur la BRVM et la NGX",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TVDgyRjRST2FOSUtvSmZFbS1NZFZuNFlVaHhlQ3RLcFFTNlhQZEExR0NKUHI4cUhPeXp6NTRGSFBGLUt6STJCZkNSWE5sT3FyNU1OWlg5eEdUdURIam4xaE1RQ0xLMVBOdVJTMHdEVGQwV2VWZy1BR01Uc3M?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T10:10:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   }
  ]
 }
