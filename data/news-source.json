@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T09:45:19.610Z",
+ "updatedAt": "2027-01-01T10:00:27.347Z",
  "items": [
   {
    "id": "gn-7knr84",
@@ -14,22 +14,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-wlw5cj",
-   "title": "Coris Bank International (CBIBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2027-01-01T01:14:48.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "sika-66653",
@@ -172,20 +156,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-31T04:51:12.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-22px9t",
-   "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
-   "image": null,
-   "source": "L'economiste du faso",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-31T00:30:50.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4296,6 +4266,34 @@
    "symbols": [],
    "status": "done",
    "tries": 1
+  },
+  {
+   "id": "gn-eshbpp",
+   "title": "Point Marché : 7 actions affichent des mouvements notables sur la BRVM et la NGX",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TVDgyRjRST2FOSUtvSmZFbS1NZFZuNFlVaHhlQ3RLcFFTNlhQZEExR0NKUHI4cUhPeXp6NTRGSFBGLUt6STJCZkNSWE5sT3FyNU1OWlg5eEdUdURIam4xaE1RQ0xLMVBOdVJTMHdEVGQwV2VWZy1BR01Uc3M?oc=5",
+   "image": null,
+   "source": "Dabafinance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T10:10:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-g6m24u",
+   "title": "BRVM Academy : La bourse s'ouvre à tous",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vRlFTeE9pOV9NTm02dVdQRWtRQ3dWUzlXOGZ4bFFoTGZ0ZHlaaXN4U2lLU2NLMGlNcjBtMVRPY0h3R01GTEVHRS1IUmVwaXBlZ0I3ZWpoVmZVMV9t?oc=5",
+   "image": null,
+   "source": "Medi1 News",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T08:00:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
   }
  ]
 }
