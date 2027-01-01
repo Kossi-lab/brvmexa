@@ -1,6 +1,20 @@
 {
- "updatedAt": "2027-01-01T01:00:30.182Z",
+ "updatedAt": "2027-01-01T01:15:53.407Z",
  "items": [
+  {
+   "id": "sika-66653",
+   "title": "Côte d’Ivoire : 13e mois, hausse du SMIG, Fonds souverain… les bonnes nouvelles d’Alassane Ouattara",
+   "summary": "Dans son traditionnel message à la Nation, ce 31 décembre 2026, le président ivoirien Alassane Ouattara a annoncé plusi...",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-13e-mois-hausse-du-smig-fonds-souverain-les-bonnes-nouvelles-dalassane-ouattara_66653",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Marchés",
+   "premium": false,
+   "publishedAt": "2027-01-01T01:08:00Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
   {
    "id": "gn-dyyc8y",
    "title": "BRVM 2026 : un bond de 44,93 % et un record d’échanges",
@@ -4282,20 +4296,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-eshbpp",
-   "title": "Point Marché : 7 actions affichent des mouvements notables sur la BRVM et la NGX",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TVDgyRjRST2FOSUtvSmZFbS1NZFZuNFlVaHhlQ3RLcFFTNlhQZEExR0NKUHI4cUhPeXp6NTRGSFBGLUt6STJCZkNSWE5sT3FyNU1OWlg5eEdUdURIam4xaE1RQ0xLMVBOdVJTMHdEVGQwV2VWZy1BR01Uc3M?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T10:10:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
