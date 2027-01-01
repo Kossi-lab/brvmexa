@@ -48,7 +48,7 @@
       (cover ? '<img class="lmm-cover" src="' + esc(cover) + '" alt="" width="300" height="424">' : '') +
       '<p class="lmm-issue">' + esc(issue) + '</p>' +
       '<ul class="lmm-perks">' +
-      '<li>' + CHECK + '<span><b>Le Mag, chaque mois</b> gratuit, en PDF</span></li>' +
+      '<li>' + CHECK + '<span><b>Chaque numéro</b>, en PDF</span></li>' +
       '<li>' + CHECK + '<span><b>Un seul compte</b> pour le site et l’application</span></li>' +
       '<li>' + CHECK + '<span><b>Alertes, simulateur</b> et cours de la BRVM</span></li>' +
       '</ul></div>';
