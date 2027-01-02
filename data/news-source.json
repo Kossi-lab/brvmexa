@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T03:30:19.853Z",
+ "updatedAt": "2027-01-02T03:45:22.305Z",
  "items": [
   {
    "id": "gn-mfpk6q",
@@ -177,6 +177,20 @@
     "BOAN",
     "CBIBF"
    ],
+   "status": "done",
+   "tries": 1
+  },
+  {
+   "id": "gn-dwcxle",
+   "title": "La dette des États fait de l'ombre à la Bourse régionale",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQlozOWtzYzJnNU9fUnIxX1RYUVBHNU80MXUweFRaaUVoZ1g0dnZBbHBQbWtfdjUzRDJQWE9ab1A3MjNiOFEtSFR4aldlUDhWUTVYUTBaWXpkRzV6M056WDg3SF9TcWtKWVZua1JiamYtUGx4MlRGeXotUWpHNnF5Umd0Rm9nNGdKNGg3U1BMVQ?oc=5",
+   "image": null,
+   "source": "SenePlus",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-31T08:00:00.000Z",
+   "symbols": [],
    "status": "done",
    "tries": 1
   },
@@ -4284,20 +4298,6 @@
    "symbols": [],
    "status": "skip",
    "tries": 2
-  },
-  {
-   "id": "gn-eshbpp",
-   "title": "Point Marché : 7 actions affichent des mouvements notables sur la BRVM et la NGX",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TVDgyRjRST2FOSUtvSmZFbS1NZFZuNFlVaHhlQ3RLcFFTNlhQZEExR0NKUHI4cUhPeXp6NTRGSFBGLUt6STJCZkNSWE5sT3FyNU1OWlg5eEdUdURIam4xaE1RQ0xLMVBOdVJTMHdEVGQwV2VWZy1BR01Uc3M?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-09T10:10:00.000Z",
-   "symbols": [],
-   "status": "new",
-   "tries": 0
   }
  ]
 }
