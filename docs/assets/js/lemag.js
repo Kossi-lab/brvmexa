@@ -205,6 +205,12 @@
     }).catch(function (err) { busy(false); setMsg(tr(err && err.message)); });
   });
 
+  // Lien d'une notification ou d'un e-mail (?mag=1) : la fenêtre de téléchargement s'ouvre d'elle-même
+  if (/[?&]mag=1/.test(location.search)) {
+    if (history.replaceState) history.replaceState(null, '', location.pathname);
+    setTimeout(start, 600);
+  }
+
   // Retour depuis Google ou depuis le lien de confirmation : téléchargement automatique
   if (/[?&]telecharger=1/.test(location.search)) {
     var tries = 0;
