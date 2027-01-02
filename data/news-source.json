@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T09:32:17.827Z",
+ "updatedAt": "2027-01-02T09:45:17.715Z",
  "items": [
   {
    "id": "gn-mfpk6q",
@@ -181,20 +181,6 @@
    "tries": 1
   },
   {
-   "id": "gn-dwcxle",
-   "title": "La dette des États fait de l'ombre à la Bourse régionale",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQlozOWtzYzJnNU9fUnIxX1RYUVBHNU80MXUweFRaaUVoZ1g0dnZBbHBQbWtfdjUzRDJQWE9ab1A3MjNiOFEtSFR4aldlUDhWUTVYUTBaWXpkRzV6M056WDg3SF9TcWtKWVZua1JiamYtUGx4MlRGeXotUWpHNnF5Umd0Rm9nNGdKNGg3U1BMVQ?oc=5",
-   "image": null,
-   "source": "SenePlus",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-31T08:00:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
    "id": "gn-pfcddy",
    "title": "Bridge Bank Group (BBGC) — BRVM",
    "summary": null,
@@ -209,6 +195,20 @@
    ],
    "status": "new",
    "tries": 0
+  },
+  {
+   "id": "gn-dwcxle",
+   "title": "La dette des États fait de l'ombre à la Bourse régionale",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQlozOWtzYzJnNU9fUnIxX1RYUVBHNU80MXUweFRaaUVoZ1g0dnZBbHBQbWtfdjUzRDJQWE9ab1A3MjNiOFEtSFR4aldlUDhWUTVYUTBaWXpkRzV6M056WDg3SF9TcWtKWVZua1JiamYtUGx4MlRGeXotUWpHNnF5Umd0Rm9nNGdKNGg3U1BMVQ?oc=5",
+   "image": null,
+   "source": "SenePlus",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-31T08:00:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
   },
   {
    "id": "sika-66636",
