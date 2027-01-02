@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T05:15:18.492Z",
+ "updatedAt": "2027-01-02T05:30:23.583Z",
  "items": [
   {
    "id": "gn-mfpk6q",
@@ -1972,7 +1972,7 @@
    "source": "Africa News Agency",
    "category": "Presse",
    "premium": false,
-   "publishedAt": "2026-12-20T08:00:00.000Z",
+   "publishedAt": "2026-12-20T09:44:34.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -2456,6 +2456,20 @@
    "tries": 1
   },
   {
+   "id": "gn-1c5msm9",
+   "title": "La BRVM à 30 ans : Une Bourse commune, un nouveau cap pour l’épargne ouest-africaine",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTHM2cExzLUJKT2xYdGtaRUVLdV95aXJzckFMTDFLYjY1MHZFQUhQVGJKaTBuMERtZFNXMnY1UWgwdmVKRXA2eFF2UzR2SHFuMUlsYUF4M1l5akFDSWdlSlJQbTcxWHd5WnJ6cW1KalZSYmZ3dDM1dlhaRzEzei1fMHlOQ2MtS0Y2ci1iQllvTl9vaHl2N3djZXdBeXpfWWlYRTIteGpKQnhBMS1iOWdnS2w2cGR1UzB0RmRmUEN0NA?oc=5",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "symbols": [],
+   "status": "done",
+   "tries": 1
+  },
+  {
    "id": "gn-1n8jfco",
    "title": "Finance. Trois places boursières africaines s’allient pour financer l’industrialisation | L'observateur",
    "summary": null,
@@ -2476,20 +2490,6 @@
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTGVJOWctSkdjdkstcDRIcXlwZjdxX0tSYmJWZkpoY1UtdWk3ZWFlUjN6SnNlcWozWGEyQTRxdlZ2Vk15dzBQa1BaeE5vQ3pyTkotcm5QaEw4a2RfT0JaeEdtanZReThjTFlKbjlUZ1JvM2RqamhJamtJU3MyWFY2M1N0ZFlQNFk4UHlqeHEzZEJBUDhNZk8zNWF0ZVBqaHBfWWRTQXl1emE5d3NCLUdhLVFoQ3dhbEF4VHc0Smo2d3BwcEJ1Q2hUQ3JBTVFlNTVMSC1EOFYwbTA?oc=5",
    "image": null,
    "source": "Abidjan.net News",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-1c5msm9",
-   "title": "La BRVM à 30 ans : Une Bourse commune, un nouveau cap pour l’épargne ouest-africaine",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTHM2cExzLUJKT2xYdGtaRUVLdV95aXJzckFMTDFLYjY1MHZFQUhQVGJKaTBuMERtZFNXMnY1UWgwdmVKRXA2eFF2UzR2SHFuMUlsYUF4M1l5akFDSWdlSlJQbTcxWHd5WnJ6cW1KalZSYmZ3dDM1dlhaRzEzei1fMHlOQ2MtS0Y2ci1iQllvTl9vaHl2N3djZXdBeXpfWWlYRTIteGpKQnhBMS1iOWdnS2w2cGR1UzB0RmRmUEN0NA?oc=5",
-   "image": null,
-   "source": "Sika Finance",
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-18T08:00:00.000Z",
