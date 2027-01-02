@@ -1,38 +1,6 @@
 {
- "updatedAt": "2027-01-02T01:30:19.898Z",
+ "updatedAt": "2027-01-02T01:45:16.181Z",
  "items": [
-  {
-   "id": "gn-mfpk6q",
-   "title": "Société Générale Côte d'ivoire (SGBC) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SEgzNFp6M3JJWnk0U1RSOW9PSWZrekRUdGF0QUtvZTl6SjZLSmVfY0VPeFp2czFzcXpEOW9zejhlRHhGQmhncDZFOHdSSjZ4RTBBVWx5WUNwVVlPckFhMllVQzBqZw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2027-01-01T11:23:24.000Z",
-   "symbols": [
-    "SGBC"
-   ],
-   "status": "skip",
-   "tries": 1
-  },
-  {
-   "id": "gn-1d6gxfo",
-   "title": "Sonatel Senegal (SNTS) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzMnU4X1I1ZTVDM2NYdzRvR21KYzZ3SGREQ0pWdEhiLVdMZlpNRlhWMkFnU2FNNXpjbi1yYTdtbkdua1lQWklwWlZEa2xpMGtXLXlaUTNSR2JSOGZCRzY0VmpRTkppdw?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2027-01-01T11:02:19.000Z",
-   "symbols": [
-    "SNTS"
-   ],
-   "status": "skip",
-   "tries": 1
-  },
   {
    "id": "gn-7knr84",
    "title": "BRVM : une progression record de 44,93 % en 2026, de nouvelles ambitions affichées pour 2027",
@@ -46,22 +14,6 @@
    "symbols": [],
    "status": "done",
    "tries": 1
-  },
-  {
-   "id": "gn-wlw5cj",
-   "title": "Coris Bank International (CBIBF) — BRVM",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUmh2ZEpxU2wtNmpUcEtBQWFFQm9uN0F3ZG9nX3VDMEdiNlFYNFB5MHVRMTA4ekhRWnR6QXJqTHExdVV2djJPVDRMWVVLeUMwa1JkLURQa2VlblZQc2RIMldLblpBdG8?oc=5",
-   "image": null,
-   "source": "Dabafinance",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2027-01-01T01:14:48.000Z",
-   "symbols": [
-    "CBIBF"
-   ],
-   "status": "new",
-   "tries": 0
   },
   {
    "id": "sika-66653",
@@ -204,20 +156,6 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-31T04:51:12.000Z",
-   "symbols": [],
-   "status": "done",
-   "tries": 1
-  },
-  {
-   "id": "gn-22px9t",
-   "title": "Bourse régionale des valeurs mobilières (BRVM): 30 ans au service d’une économie régionale prospère",
-   "summary": null,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWFNVHVjSEU4aXV1VWd0dm5BNW5YMjRpaTk0Qk9lS2tHM2JGWXBpVklQTGIzc3ZNUGY0LThMU05CSnk4c0R2TktJNnk2YWZka0NlQnY0Q1dxS3hCMFNuOUJPd01yRzZtT3Mtc0FQNUFUOVBWUHJCdzFvX2Fiamx3QXdMUWdTQkNCSl81OXFQS2RKREN1N3RaTTR5T01IQTFpOGNrSkxIOHk5U0pjSENhSDg5U0dBS1FQZkJqLXhyRjFRd3JxMHpiTXEwbDVyaTBtUmhJ?oc=5",
-   "image": null,
-   "source": "L'economiste du faso",
-   "category": "Presse",
-   "premium": false,
-   "publishedAt": "2026-12-31T00:30:50.000Z",
    "symbols": [],
    "status": "done",
    "tries": 1
@@ -4295,6 +4233,62 @@
    "category": "Presse",
    "premium": false,
    "publishedAt": "2026-12-09T10:10:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-g6m24u",
+   "title": "BRVM Academy : La bourse s'ouvre à tous",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vRlFTeE9pOV9NTm02dVdQRWtRQ3dWUzlXOGZ4bFFoTGZ0ZHlaaXN4U2lLU2NLMGlNcjBtMVRPY0h3R01GTEVHRS1IUmVwaXBlZ0I3ZWpoVmZVMV9t?oc=5",
+   "image": null,
+   "source": "Medi1 News",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T08:00:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-qr6kk9",
+   "title": "UEMOA : Lancement de BRVM Academy, nouvelle plateforme dédiée à l'éducation fina",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPOHZwSEdNblJZOGoyTEg0OEVkTy1Bd29WNEN5UFU0NEJxdWdkaXB1SlJlR0tlZ0ZTQUM5V1J2RjV5RzdaZXRhamJxdWprUjRZVUhLVEhBY0UwN0hsX0I5bGVVTGthd09QRlR2cUc3U0NHZmZZRml3d0JEby12dWFLVGZ1Ym5jX0tTTHdRcE5oSjVTRC1aOGZpeGRmODZjUmQ1WHUxVXBsNXRvcjBOSVg2Z3dwSkdwV0Uxald2dDY4NGhKa2FrdkVlTnJwQk9hekdRV2xnRC1ZdzJpWGFiandBOW1LSnR2a0NmZnFzX2RKZWl2ZmlXb2hvT19SaTNmb19fQzJoVHVqQmZQS2M?oc=5",
+   "image": null,
+   "source": "Sika Finance",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T08:00:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-15368yr",
+   "title": "UEMOA : ce que la BRVM Academy va changer pour les épargnants et les étudiants",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlpjaTAtYVdFVEp5a1otS2Z1TVFaLXAwei1KbjNxNXB1TDNUT0pwSjZlNlF2c05BRkkzLTdmSE9weGVyTEFuUFNqWXMtU1FPRVhVWVdLQWU2amktcDlxR0ZwY3ZBNjZXSkJCZmlkOWdjMVFEeEJLcXlYdm8yWEFqR0pQUHVSOEloRVJ6dmhCeERadWx4a3d3WWh1ZEtERmRiX0VhMGFhcTEwS2NQQVg4U1QtaUFSRmM?oc=5",
+   "image": null,
+   "source": "La Nouvelle Tribune",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T08:00:00.000Z",
+   "symbols": [],
+   "status": "new",
+   "tries": 0
+  },
+  {
+   "id": "gn-ba8qx7",
+   "title": "La Bourse, comment ça marche ?",
+   "summary": null,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRFVBVVFtODQ4SWNRX1Fvd1JLREk1UUtibzNuUG9GZ0RUMkx1YmNwaXJhZmkyRWRIRl8zMXc3MkRyMUJlTXNJZktSWEdSMVFFRU45LW1OeVdhT0hSb0dYblEweV96TWlrVTFLc1VlR3Jta29rYzZZeklJemtYZjB5LWo2OUg0Qlg2bGJKemxiVUZQWDJyNGc?oc=5",
+   "image": null,
+   "source": "République Togolaise",
+   "category": "Presse",
+   "premium": false,
+   "publishedAt": "2026-12-09T08:00:00.000Z",
    "symbols": [],
    "status": "new",
    "tries": 0
